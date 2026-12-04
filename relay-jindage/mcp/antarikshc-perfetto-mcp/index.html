@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="./static/Perfetto-mcp-showcase.gif"><link rel="preload" as="image" href="../../ext/cursor.com/deeplink/mcp-install-dark.svg"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - perfetto-mcp MCP 详情</title><meta name="description" content="Perfetto MCP是一个模型上下文协议服务器，能够将自然语言提示转换为专业的Perfetto跟踪分析，帮助开发者无需编写SQL即可进行性能分析、ANR检测、CPU热点线程识别、锁竞争分析和内存泄漏检测。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - perfetto-mcp MCP 详情"><meta property="og:description" content="Perfetto MCP是一个模型上下文协议服务器，能够将自然语言提示转换为专业的Perfetto跟踪分析，帮助开发者无需编写SQL即可进行性能分析、ANR检测、CPU热点线程识别、锁竞争分析和内存泄漏检测。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - perfetto-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/antarikshc-perfetto-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/antarikshc-perfetto-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>perfetto-mcp</h1><p>Perfetto MCP是一个模型上下文协议服务器，能够将自然语言提示转换为专业的Perfetto跟踪分析，帮助开发者无需编写SQL即可进行性能分析、ANR检测、CPU热点线程识别、锁竞争分析和内存泄漏检测。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Perfetto MCP</h2>
+<p><em>将自然语言转化为强大的Perfetto跟踪分析工具</em></p>
+<p>Perfetto MCP是一个模型上下文协议（MCP）服务器，它能够将自然语言提示转化为针对性的Perfetto分析。无需编写SQL，就能快速解释卡顿现象、诊断应用程序无响应（ANR）事件、找出CPU热点线程、发现锁竞争问题以及检测内存泄漏。</p>
+<h2>✨ 主要特性</h2>
+<ul>
+<li><strong>自然语言转SQL</strong>：用简洁的英语提问，即可获得精确的Perfetto查询。</li>
+<li><strong>ANR检测</strong>：自动识别并分析应用程序无响应（ANR）事件。</li>
+<li><strong>性能分析</strong>：包括CPU性能分析、帧卡顿检测和内存泄漏检测。</li>
+<li><strong>线程竞争分析</strong>：找出同步瓶颈和锁竞争问题。</li>
+<li><strong>Binder性能分析</strong>：分析进程间通信（IPC）性能和缓慢的系统交互。</li>
+</ul>
+<p><img src="../../assets/letters/8efd86fb78a5.png" alt="til"></p>
+<h2>📋 前置要求</h2>
+<ul>
+<li><strong>Python 3.13+</strong>（macOS/Homebrew）：
+<pre><code class="hljs language-bash">brew install python@3.13
+</code></pre>
+</li>
+<li><strong>uv</strong>（推荐）：
+<pre><code class="hljs language-bash">brew install uv
+</code></pre>
+</li>
+</ul>
+<h2>🚀 快速开始</h2>
+<details>
+<summary><strong>Cursor</strong></summary>
+<p><a href="https://cursor.com/install-mcp?name=perfetto-mcp&amp;config=eyJjb21tYW5kIjoidXZ4IHBlcmZldHRvLW1jcCJ9"><img src="../../ext/cursor.com/deeplink/mcp-install-dark.svg" alt="安装MCP服务器"></a></p>
+<p>或者添加到 <code>~/.cursor/mcp.json</code>（全局）或 <code>.cursor/mcp.json</code>（项目）：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"perfetto-mcp"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"uvx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"perfetto-mcp"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+</details>
+<details>
+<summary><strong>Claude Code</strong></summary>
+<p>运行以下命令。更多信息请参考 <a href="https://docs.anthropic.com/en/docs/claude-code/mcp">Claude Code MCP文档</a>。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 添加到用户范围</span>
+claude mcp add perfetto-mcp --scope user -- uvx perfetto-mcp
+</code></pre>
+<p>或者编辑 <code>~/claude.json</code>（macOS）或 <code>%APPDATA%\Claude\claude.json</code>（Windows）：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"perfetto-mcp"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"uvx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"perfetto-mcp"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+</details>
+<details>
+<summary><strong>VS Code</strong></summary>
+<p><a href="https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%7B%22name%22%3A%22perfetto-mcp%22%2C%22type%22%3A%22stdio%22%2C%22command%22%3A%22uvx%22%2C%22args%22%3A%5B%22perfetto-mcp%22%5D%7D"></a></p>
+<p>或者添加到 <code>.vscode/mcp.json</code>（项目）或运行 “MCP: 添加服务器” 命令：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"perfetto-mcp"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"uvx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"perfetto-mcp"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>在GitHub Copilot Chat的代理模式中启用。</p>
+</details>
+<details>
+<summary><strong>Codex</strong></summary>
+<p>编辑 <code>~/.codex/config.toml</code>：</p>
+<pre><code class="hljs language-toml"><span class="hljs-section">[mcp_servers.perfetto-mcp]</span>
+<span class="hljs-attr">command</span> = <span class="hljs-string">"uvx"</span>
+<span class="hljs-attr">args</span> = [<span class="hljs-string">"perfetto-mcp"</span>]
+</code></pre>
+</details>
+<h3>本地安装（开发服务器）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cd</span> perfetto-mcp-server
+uv <span class="hljs-built_in">sync</span>
+uv run mcp dev src/perfetto_mcp/dev.py
+</code></pre>
+<details>
+<summary><strong>本地MCP</strong></summary>
+```json
+{
+  "mcpServers": {
+    "perfetto-mcp-local": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/path/to/git/repo/perfetto-mcp",
+        "run",
+        "-m",
+        "perfetto_mcp"
+      ],
+      "env": { "PYTHONPATH": "src" }
+    }
+  }
+}
+```
+</details>
+<details>
+<summary><strong>使用pip安装</strong></summary>
+```bash
+pip3 install perfetto-mcp
+python3 -m perfetto_mcp
+```
+</details>
+<h2>📖 如何使用</h2>
+<p>示例起始提示：</p>
+<blockquote>
+<p>在Perfetto跟踪中，我发现FragmentManager执行耗时438ms。你能找出耗时如此之久的原因吗？</p>
+</blockquote>
+<h3>必需参数</h3>
+<p>每个工具都需要以下两个输入：
+| 参数 | 描述 | 示例 |
+|-----------|-------------|---------|
+| <strong>trace_path</strong> | Perfetto跟踪文件的绝对路径 | <code>/path/to/trace.perfetto-trace</code> |
+| <strong>process_name</strong> | 目标进程/应用名称 | <code>com.example.app</code> |</p>
+<h3>在你的提示中</h3>
+<p>明确指定跟踪文件和进程，在提示前加上：
+<em>"使用Perfetto跟踪文件 <code>/absolute/path/to/trace.perfetto-trace</code> 分析进程 <code>com.example.app</code>"</em></p>
+<h3>可选过滤器</h3>
+<p>许多工具支持额外的过滤条件（可让大语言模型处理）：</p>
+<ul>
+<li><strong>time_range</strong>：<code>{start_ms: 10000, end_ms: 25000}</code></li>
+<li><strong>特定工具的阈值</strong>：<code>min_block_ms</code>、<code>jank_threshold_ms</code>、<code>limit</code></li>
+</ul>
+<h2>🛠️ 可用工具</h2>
+<h3>🔎 探索与发现</h3>
+<p>| 工具 | 用途 | 示例提示 |
+|------|---------|----------------|
+| <strong><code>find_slices</code></strong> | 查看切片名称并定位热点路径 | <em>"查找包含 'Choreographer' 的切片名称并展示前几个示例"</em> |
+| <strong><code>execute_sql_query</code></strong> | 运行自定义PerfettoSQL进行高级分析 | <em>"运行自定义SQL以关联前30秒内的线程和帧"</em> |</p>
+<h3>🚨 ANR分析</h3>
+<p>注意：如果记录的跟踪文件包含ANR事件，此功能将非常有用。
+| 工具 | 用途 | 示例提示 |
+|------|---------|----------------|
+| <strong><code>detect_anrs</code></strong> | 查找ANR事件并进行严重程度分类 | <em>"检测前10秒内的ANR事件并总结严重程度"</em> |
+| <strong><code>anr_root_cause_analyzer</code></strong> | 深入分析ANR原因并按可能性排序 | <em>"分析20,000ms左右的ANR根本原因并对可能的原因进行排序"</em> |</p>
+<h3>🎯 性能分析</h3>
+<p>| 工具 | 用途 | 示例提示 |
+|------|---------|----------------|
+| <strong><code>cpu_utilization_profiler</code></strong> | 线程级CPU使用情况和调度分析 | <em>"按线程分析CPU使用情况并标记热点线程"</em> |
+| <strong><code>main_thread_hotspot_slices</code></strong> | 找出主线程中运行时间最长的操作 | <em>"列出10秒至25秒内主线程中耗时超过50ms的热点操作"</em> |</p>
+<h3>📱 UI性能分析</h3>
+<p>| 工具 | 用途 | 示例提示 |
+|------|---------|----------------|
+| <strong><code>detect_jank_frames</code></strong> | 识别未按时完成的帧 | <em>"找出耗时超过16.67ms的卡顿帧并列出最严重的20个"</em> |
+| <strong><code>frame_performance_summary</code></strong> | 总结帧性能指标 | <em>"总结帧性能并报告卡顿率和P99 CPU时间"</em> |</p>
+<h3>🔒 并发与IPC分析</h3>
+<p>| 工具 | 用途 | 示例提示 |
+|------|---------|----------------|
+| <strong><code>thread_contention_analyzer</code></strong> | 找出同步瓶颈 | <em>"找出15秒至30秒内的锁竞争问题并展示最严重的等待情况"</em> |
+| <strong><code>binder_transaction_profiler</code></strong> | 分析Binder IPC性能 | <em>"分析缓慢的Binder事务并按服务器进程分组"</em> |</p>
+<h3>💾 内存分析</h3>
+<p>| 工具 | 用途 | 示例提示 |
+|------|---------|----------------|
+| <strong><code>memory_leak_detector</code></strong> | 检测持续的内存增长模式 | <em>"检测最后60秒内的内存泄漏信号"</em> |
+| <strong><code>heap_dominator_tree_analyzer</code></strong> | 找出占用大量内存的类 | <em>"分析堆主导类并列出占用内存最多的类"</em> |</p>
+<h3>输出格式</h3>
+<p>所有工具都返回结构化的JSON数据，包含：</p>
+<ul>
+<li><strong>摘要</strong>：高层次的分析结果。</li>
+<li><strong>详情</strong>：特定工具的分析结果。</li>
+<li><strong>元数据</strong>：执行上下文和使用的任何回退信息。</li>
+</ul>
+<h2>📚 资源</h2>
+<ul>
+<li><strong><a href="https://perfetto.dev/docs/analysis/trace-processor-python">跟踪处理器Python API</a></strong> - Perfetto的Python接口。</li>
+<li><strong><a href="https://perfetto.dev/docs/analysis/perfetto-sql-syntax">Perfetto SQL语法</a></strong> - 自定义查询的SQL参考。</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>本项目采用Apache 2.0许可证。详情请参考 <a href="https://github.com/antarikshc/perfetto-mcp/blob/main/LICENSE">LICENSE</a>。</p>
+<hr>
+<p align="center">
+  <a href="https://github.com/antarikshc/perfetto-mcp">GitHub</a> •
+  <a href="https://github.com/antarikshc/perfetto-mcp/issues">问题反馈</a> •
+  <a href="https://github.com/antarikshc/perfetto-mcp/blob/main/README-internal.md">文档</a>
+</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>antarikshc</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/antarikshc/perfetto-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 07:13:35</em></span><span><strong>ID</strong><em>antarikshc-perfetto-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2,
+  "dev_lang": "python",
+  "mcp_install": "{\n  \"mcpServers\": {\n    \"perfetto-mcp\": {\n      \"command\": \"uvx\",\n      \"args\": [\"perfetto-mcp\"]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"perfetto-mcp-local\": {\n      \"command\": \"uv\",\n      \"args\": [\n        \"--directory\",\n        \"/path/to/git/repo/perfetto-mcp\",\n        \"run\",\n        \"-m\",\n        \"perfetto_mcp\"\n      ],\n      \"env\": { \"PYTHONPATH\": \"src\" }\n    }\n  }\n}"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>性能分析</span><span>ANR检测</span><span>SQL转换</span><span>内存分析</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-workspace"><div class="mcp-generator-controls"><div class="mcp-client-picker" role="tablist" aria-label="MCP 客户端配置生成器"><button type="button" role="tab" aria-selected="true" class="is-selected-client"><strong>Claude Desktop</strong><small>claude_desktop_config.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Cursor</strong><small>.cursor/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>VS Code</strong><small>.vscode/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Codex</strong><small>~/.codex/config.toml</small></button><button type="button" role="tab" aria-selected="false"><strong>Cherry Studio</strong><small>MCP 设置</small></button></div><div class="mcp-generator-ready"><span class="material-symbols-outlined">check</span>无需填写环境变量，可以直接复制</div></div><div class="mcp-generated-config"><div class="mcp-config-toolbar"><span>Claude Desktop</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制配置</button></div><pre><code>{
+  "mcpServers": {
+    "perfetto-mcp": {
+      "command": "uvx",
+      "args": [
+        "perfetto-mcp"
+      ]
+    }
+  }
+}</code></pre><div class="mcp-config-destination"><span>建议保存到</span><code>claude_desktop_config.json</code></div></div></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

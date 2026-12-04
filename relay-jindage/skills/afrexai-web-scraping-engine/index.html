@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Web Scraping &amp; Data Extraction Engine Skill 详情</title><meta name="description" content="完整的网页抓取方法论——法律合规、架构设计、反检测、数据管道与生产运维。用于构建抓取系统。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Web Scraping &amp; Data Extraction Engine Skill 详情"><meta property="og:description" content="完整的网页抓取方法论——法律合规、架构设计、反检测、数据管道与生产运维。用于构建抓取系统。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Web Scraping &amp; Data Extraction Engine Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/afrexai-web-scraping-engine/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/afrexai-web-scraping-engine/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Web Scraping &amp; Data Extraction Engine</h1><p>完整的网页抓取方法论——法律合规、架构设计、反检测、数据管道与生产运维。用于构建抓取系统。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->1kalin</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/1kalin/afrexai-web-scraping-engine" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/afrexai-web-scraping-engine/package/index.html" download="Web Scraping &amp; Data Extraction Engine.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3K</dd></div><div><dt>安装</dt><dd>131</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Web Scraping &amp; Data Extraction Engine</h1>
+<h2>Quick Health Check (Run First)</h2>
+<p>Score your scraping operation (2 points each):</p>
+<p>| Signal | Healthy | Unhealthy |
+|--------|---------|-----------|
+| Legal compliance | robots.txt checked, ToS reviewed | Scraping blindly |
+| Architecture | Tool matches site complexity | Using Puppeteer for static HTML |
+| Anti-detection | Rotation, delays, fingerprint diversity | Single IP, no delays |
+| Data quality | Validation + dedup pipeline | Raw dumps, no cleaning |
+| Error handling | Retry logic, circuit breakers | Crashes on first 403 |
+| Monitoring | Success rates tracked, alerts set | No visibility |
+| Storage | Structured, deduplicated, versioned | Flat files, duplicates |
+| Scheduling | Appropriate frequency, off-peak | Hammering during business hours |</p>
+<p><strong>Score: /16</strong> → 12+: Production-ready | 8-11: Needs work | &lt;8: Stop and redesign</p>
+<hr>
+<h2>Phase 1: Legal &amp; Ethical Foundation</h2>
+<h3>Pre-Scrape Compliance Checklist</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">compliance_brief:</span>
+  <span class="hljs-attr">target_domain:</span> <span class="hljs-string">""</span>
+  <span class="hljs-attr">date_assessed:</span> <span class="hljs-string">""</span>
+  
+  <span class="hljs-attr">robots_txt:</span>
+    <span class="hljs-attr">checked:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">target_paths_allowed:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">crawl_delay_specified:</span> <span class="hljs-string">""</span>
+    <span class="hljs-attr">ai_bot_rules:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># Many sites now block AI crawlers specifically</span>
+    
+  <span class="hljs-attr">terms_of_service:</span>
+    <span class="hljs-attr">reviewed:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">scraping_mentioned:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">scraping_prohibited:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">api_available:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">api_sufficient:</span> <span class="hljs-literal">false</span>
+    
+  <span class="hljs-attr">data_classification:</span>
+    <span class="hljs-attr">type:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># public-factual | public-personal | behind-auth | copyrighted</span>
+    <span class="hljs-attr">contains_pii:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">pii_types:</span> []  <span class="hljs-comment"># name, email, phone, address, photo</span>
+    <span class="hljs-attr">gdpr_applies:</span> <span class="hljs-literal">false</span>  <span class="hljs-comment"># EU residents' data</span>
+    <span class="hljs-attr">ccpa_applies:</span> <span class="hljs-literal">false</span>  <span class="hljs-comment"># California residents' data</span>
+    
+  <span class="hljs-attr">legal_risk:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># low | medium | high | do-not-scrape</span>
+  <span class="hljs-attr">decision:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># proceed | use-api | request-permission | abandon</span>
+  <span class="hljs-attr">justification:</span> <span class="hljs-string">""</span>
+</code></pre>
+<h3>Legal Landscape Quick Reference</h3>
+<p>| Scenario | Risk Level | Key Case Law |
+|----------|-----------|--------------|
+| Public data, no login, robots.txt allows | LOW | hiQ v. LinkedIn (2022) |
+| Public data, robots.txt disallows | MEDIUM | Meta v. Bright Data (2024) |
+| Behind authentication | HIGH | Van Buren v. US (2021), CFAA |
+| Personal data without consent | HIGH | GDPR Art. 6, CCPA §1798.100 |
+| Republishing copyrighted content | HIGH | Copyright Act §106 |
+| Price/product comparison | LOW | eBay v. Bidder's Edge (fair use) |
+| Academic/research use | LOW-MEDIUM | Varies by jurisdiction |
+| Bypassing anti-bot measures | HIGH | CFAA "exceeds authorized access" |</p>
+<h3>Decision Rules</h3>
+<ol>
+<li><strong>API exists and covers your needs?</strong> → Use the API. Always.</li>
+<li><strong>robots.txt disallows your target?</strong> → Respect it unless you have written permission.</li>
+<li><strong>Data behind login?</strong> → Do not scrape without explicit authorization.</li>
+<li><strong>Contains PII?</strong> → GDPR/CCPA compliance required before collection.</li>
+<li><strong>Copyrighted content?</strong> → Extract facts/data points only, never full content.</li>
+<li><strong>Site explicitly prohibits scraping?</strong> → Request permission or find alternative source.</li>
+</ol>
+<h3>AI Crawler Considerations (2025+)</h3>
+<p>Many sites now specifically block AI-related crawlers:</p>
+<pre><code># Common AI bot blocks in robots.txt
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: ClaudeBot
+User-agent: Bytespider
+User-agent: PerplexityBot
+</code></pre>
+<p><strong>Rule</strong>: If collecting data for AI training, check for these specific blocks.</p>
+<hr>
+<h2>Phase 2: Architecture Decision</h2>
+<h3>Tool Selection Matrix</h3>
+<p>| Tool/Approach | Best For | Speed | JS Support | Complexity | Cost |
+|---------------|----------|-------|------------|------------|------|
+| HTTP client (requests/axios) | Static HTML, APIs | ⚡⚡⚡ | ❌ | Low | Free |
+| Beautiful Soup / Cheerio | Static HTML parsing | ⚡⚡⚡ | ❌ | Low | Free |
+| Scrapy | Large-scale structured crawling | ⚡⚡⚡ | Plugin | Medium | Free |
+| Playwright / Puppeteer | JS-rendered, SPAs, interactions | ⚡ | ✅ | Medium | Free |
+| Selenium | Legacy, browser automation | ⚡ | ✅ | High | Free |
+| Crawlee | Hybrid (HTTP + browser fallback) | ⚡⚡ | ✅ | Medium | Free |
+| Firecrawl / ScrapingBee | Managed, anti-bot bypass | ⚡⚡ | ✅ | Low | Paid |
+| Bright Data / Oxylabs | Enterprise, proxy + browser | ⚡⚡ | ✅ | Low | Paid |</p>
+<h3>Decision Tree</h3>
+<pre><code>Is the content in the initial HTML source?
+├── YES → Is the site structure consistent?
+│   ├── YES → Static scraper (requests + BeautifulSoup/Cheerio)
+│   └── NO → Scrapy with custom parsers
+└── NO → Does the page require user interaction?
+    ├── YES → Playwright/Puppeteer with interaction scripts
+    └── NO → Playwright in non-interactive mode
+        └── At scale (&gt;10K pages)? → Crawlee (hybrid mode)
+            └── Heavy anti-bot? → Managed service (Firecrawl/ScrapingBee)
+</code></pre>
+<h3>Architecture Brief YAML</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">scraping_project:</span>
+  <span class="hljs-attr">name:</span> <span class="hljs-string">""</span>
+  <span class="hljs-attr">objective:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># What data, why, how often</span>
+  
+  <span class="hljs-attr">targets:</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">domain:</span> <span class="hljs-string">""</span>
+      <span class="hljs-attr">pages_estimated:</span> <span class="hljs-number">0</span>
+      <span class="hljs-attr">rendering:</span> <span class="hljs-string">"static"</span> <span class="hljs-string">|</span> <span class="hljs-string">"javascript"</span> <span class="hljs-string">|</span> <span class="hljs-string">"spa"</span>
+      <span class="hljs-attr">anti_bot:</span> <span class="hljs-string">"none"</span> <span class="hljs-string">|</span> <span class="hljs-string">"basic"</span> <span class="hljs-string">|</span> <span class="hljs-string">"cloudflare"</span> <span class="hljs-string">|</span> <span class="hljs-string">"advanced"</span>
+      <span class="hljs-attr">rate_limit:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># requests per second safe limit</span>
+      
+  <span class="hljs-attr">tool_selected:</span> <span class="hljs-string">""</span>
+  <span class="hljs-attr">justification:</span> <span class="hljs-string">""</span>
+  
+  <span class="hljs-attr">data_schema:</span>
+    <span class="hljs-attr">fields:</span> []
+    <span class="hljs-attr">output_format:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># json | csv | database</span>
+    
+  <span class="hljs-attr">schedule:</span>
+    <span class="hljs-attr">frequency:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># once | hourly | daily | weekly</span>
+    <span class="hljs-attr">preferred_time:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># off-peak for target timezone</span>
+    
+  <span class="hljs-attr">infrastructure:</span>
+    <span class="hljs-attr">proxy_needed:</span> <span class="hljs-literal">false</span>
+    <span class="hljs-attr">proxy_type:</span> <span class="hljs-string">""</span>  <span class="hljs-comment"># residential | datacenter | mobile</span>
+    <span class="hljs-attr">storage:</span> <span class="hljs-string">""</span>
+    <span class="hljs-attr">monitoring:</span> <span class="hljs-string">""</span>
+</code></pre>
+<hr>
+<h2>Phase 3: Request Engineering</h2>
+<h3>HTTP Request Best Practices</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Python example — production request pattern</span>
+<span class="hljs-keyword">import</span> requests
+<span class="hljs-keyword">from</span> requests.adapters <span class="hljs-keyword">import</span> HTTPAdapter
+<span class="hljs-keyword">from</span> urllib3.util.retry <span class="hljs-keyword">import</span> Retry
+
+session = requests.Session()
+
+<span class="hljs-comment"># Retry strategy</span>
+retry = Retry(
+    total=<span class="hljs-number">3</span>,
+    backoff_factor=<span class="hljs-number">1</span>,      <span class="hljs-comment"># 1s, 2s, 4s</span>
+    status_forcelist=[<span class="hljs-number">429</span>, <span class="hljs-number">500</span>, <span class="hljs-number">502</span>, <span class="hljs-number">503</span>, <span class="hljs-number">504</span>],
+    respect_retry_after_header=<span class="hljs-literal">True</span>
+)
+session.mount(<span class="hljs-string">"https://"</span>, HTTPAdapter(max_retries=retry))
+
+<span class="hljs-comment"># Realistic headers</span>
+session.headers.update({
+    <span class="hljs-string">"User-Agent"</span>: <span class="hljs-string">"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"</span>,
+    <span class="hljs-string">"Accept"</span>: <span class="hljs-string">"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8"</span>,
+    <span class="hljs-string">"Accept-Language"</span>: <span class="hljs-string">"en-US,en;q=0.9"</span>,
+    <span class="hljs-string">"Accept-Encoding"</span>: <span class="hljs-string">"gzip, deflate, br"</span>,
+    <span class="hljs-string">"Connection"</span>: <span class="hljs-string">"keep-alive"</span>,
+    <span class="hljs-string">"Cache-Control"</span>: <span class="hljs-string">"no-cache"</span>,
+})
+</code></pre>
+<h3>Header Rotation Strategy</h3>
+<p>Rotate these to avoid fingerprinting:</p>
+<p>| Header | Rotation Pool Size | Notes |
+|--------|-------------------|-------|
+| User-Agent | 20-50 real browser UAs | Match OS distribution |
+| Accept-Language | 5-10 locale combos | Match proxy geo |
+| Sec-Ch-Ua | Match User-Agent | Chrome/Edge/Brave |
+| Referer | Vary per request | Previous page or search engine |</p>
+<h3>Rate Limiting Rules</h3>
+<p>| Site Type | Safe Delay | Aggressive (risky) |
+|-----------|-----------|-------------------|
+| Small business site | 5-10 seconds | 2-3 seconds |
+| Medium site | 2-5 seconds | 1-2 seconds |
+| Large platform (Amazon, etc.) | 3-5 seconds | 1 second |
+| API endpoint | Per API docs | Never exceed |
+| robots.txt crawl-delay | Respect exactly | Never below |</p>
+<p><strong>Rules:</strong></p>
+<ol>
+<li>Always respect <code>Crawl-delay</code> in robots.txt</li>
+<li>Add random jitter (±30%) to avoid pattern detection</li>
+<li>Slow down during business hours for smaller sites</li>
+<li>Respect <code>Retry-After</code> headers — they mean it</li>
+<li>Watch for 429s — back off exponentially (2x each time)</li>
+</ol>
+<hr>
+<h2>Phase 4: Parsing &amp; Extraction</h2>
+<h3>CSS Selector Strategy (Priority Order)</h3>
+<ol>
+<li><strong>Data attributes</strong> → <code>[data-product-id]</code>, <code>[data-price]</code> (most stable)</li>
+<li><strong>Semantic IDs</strong> → <code>#product-title</code>, <code>#price</code> (stable but can change)</li>
+<li><strong>ARIA attributes</strong> → <code>[aria-label="Price"]</code> (accessibility, fairly stable)</li>
+<li><strong>Semantic HTML</strong> → <code>article</code>, <code>main</code>, <code>nav</code> (structural, stable)</li>
+<li><strong>Class names</strong> → <code>.product-card</code> (can change with redesigns)</li>
+<li><strong>XPath position</strong> → <code>//div[3]/span[2]</code> (FRAGILE — last resort)</li>
+</ol>
+<h3>Extraction Patterns</h3>
+<p><strong>Structured data first</strong> — Check before writing CSS selectors:</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 1. Check JSON-LD (best source — structured, clean)</span>
+<span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">from</span> bs4 <span class="hljs-keyword">import</span> BeautifulSoup
+
+soup = BeautifulSoup(html, <span class="hljs-string">'html.parser'</span>)
+<span class="hljs-keyword">for</span> script <span class="hljs-keyword">in</span> soup.find_all(<span class="hljs-string">'script'</span>, <span class="hljs-built_in">type</span>=<span class="hljs-string">'application/ld+json'</span>):
+    data = json.loads(script.string)
+    <span class="hljs-comment"># Often contains: Product, Article, Organization, etc.</span>
+
+<span class="hljs-comment"># 2. Check Open Graph meta tags</span>
+og_title = soup.find(<span class="hljs-string">'meta'</span>, <span class="hljs-built_in">property</span>=<span class="hljs-string">'og:title'</span>)
+og_price = soup.find(<span class="hljs-string">'meta'</span>, <span class="hljs-built_in">property</span>=<span class="hljs-string">'product:price:amount'</span>)
+
+<span class="hljs-comment"># 3. Check microdata</span>
+items = soup.find_all(itemtype=<span class="hljs-literal">True</span>)
+
+<span class="hljs-comment"># 4. Fall back to CSS selectors only if above are empty</span>
+</code></pre>
+<p><strong>Table extraction pattern:</strong></p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> pandas <span class="hljs-keyword">as</span> pd
+
+<span class="hljs-comment"># Quick table extraction</span>
+tables = pd.read_html(html)  <span class="hljs-comment"># Returns list of DataFrames</span>
+
+<span class="hljs-comment"># For complex tables with merged cells</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">extract_table</span>(<span class="hljs-params">soup, selector</span>):
+    table = soup.select_one(selector)
+    headers = [th.get_text(strip=<span class="hljs-literal">True</span>) <span class="hljs-keyword">for</span> th <span class="hljs-keyword">in</span> table.select(<span class="hljs-string">'thead th'</span>)]
+    rows = []
+    <span class="hljs-keyword">for</span> tr <span class="hljs-keyword">in</span> table.select(<span class="hljs-string">'tbody tr'</span>):
+        cells = [td.get_text(strip=<span class="hljs-literal">True</span>) <span class="hljs-keyword">for</span> td <span class="hljs-keyword">in</span> tr.select(<span class="hljs-string">'td'</span>)]
+        rows.append(<span class="hljs-built_in">dict</span>(<span class="hljs-built_in">zip</span>(headers, cells)))
+    <span class="hljs-keyword">return</span> rows
+</code></pre>
+<p><strong>Pagination handling:</strong></p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Pattern 1: Next button</span>
+<span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+    <span class="hljs-comment"># ... scrape current page ...</span>
+    next_link = soup.select_one(<span class="hljs-string">'a.next-page, [rel="next"], .pagination .next a'</span>)
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> next_link <span class="hljs-keyword">or</span> <span class="hljs-keyword">not</span> next_link.get(<span class="hljs-string">'href'</span>):
+        <span class="hljs-keyword">break</span>
+    url = urljoin(base_url, next_link[<span class="hljs-string">'href'</span>])
+    
+<span class="hljs-comment"># Pattern 2: API pagination (infinite scroll sites)</span>
+page = <span class="hljs-number">1</span>
+<span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+    resp = session.get(<span class="hljs-string">f"<span class="hljs-subst">{api_url}</span>?page=<span class="hljs-subst">{page}</span>&amp;limit=50"</span>)
+    data = resp.json()
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> data.get(<span class="hljs-string">'results'</span>):
+        <span class="hljs-keyword">break</span>
+    <span class="hljs-comment"># ... process results ...</span>
+    page += <span class="hljs-number">1</span>
+
+<span class="hljs-comment"># Pattern 3: Cursor-based</span>
+cursor = <span class="hljs-literal">None</span>
+<span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+    params = {<span class="hljs-string">"limit"</span>: <span class="hljs-number">50</span>}
+    <span class="hljs-keyword">if</span> cursor:
+        params[<span class="hljs-string">"cursor"</span>] = cursor
+    resp = session.get(api_url, params=params)
+    data = resp.json()
+    <span class="hljs-comment"># ... process ...</span>
+    cursor = data.get(<span class="hljs-string">'next_cursor'</span>)
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> cursor:
+        <span class="hljs-keyword">break</span>
+</code></pre>
+<h3>JavaScript-Rendered Content</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Playwright pattern for JS-rendered pages</span>
+<span class="hljs-keyword">from</span> playwright.sync_api <span class="hljs-keyword">import</span> sync_playwright
+
+<span class="hljs-keyword">with</span> sync_playwright() <span class="hljs-keyword">as</span> p:
+    browser = p.chromium.launch(headless=<span class="hljs-literal">True</span>)
+    context = browser.new_context(
+        viewport={<span class="hljs-string">"width"</span>: <span class="hljs-number">1920</span>, <span class="hljs-string">"height"</span>: <span class="hljs-number">1080</span>},
+        user_agent=<span class="hljs-string">"Mozilla/5.0 ..."</span>,
+    )
+    page = context.new_page()
+    
+    <span class="hljs-comment"># Block unnecessary resources (speed + stealth)</span>
+    page.route(<span class="hljs-string">"**/*.{png,jpg,jpeg,gif,svg,woff,woff2}"</span>, 
+               <span class="hljs-keyword">lambda</span> route: route.abort())
+    
+    page.goto(url, wait_until=<span class="hljs-string">"networkidle"</span>)
+    
+    <span class="hljs-comment"># Wait for specific content (better than arbitrary sleep)</span>
+    page.wait_for_selector(<span class="hljs-string">'[data-product-id]'</span>, timeout=<span class="hljs-number">10000</span>)
+    
+    <span class="hljs-comment"># Extract after JS rendering</span>
+    content = page.content()
+    <span class="hljs-comment"># ... parse with BeautifulSoup/Cheerio ...</span>
+    
+    browser.close()
+</code></pre>
+<hr>
+<h2>Phase 5: Anti-Detection &amp; Stealth</h2>
+<h3>Detection Signals (What Sites Check)</h3>
+<p>| Signal | Detection Method | Mitigation |
+|--------|-----------------|------------|
+| IP reputation | IP blacklists, datacenter ranges | Residential proxies |
+| Request rate | Requests/min from same IP | Rate limiting + jitter |
+| TLS fingerprint | JA3/JA4 hash matching | Use real browser or curl-impersonate |
+| Browser fingerprint | Canvas, WebGL, fonts | Playwright with stealth plugin |
+| JavaScript challenges | Cloudflare Turnstile, hCaptcha | Managed browser services |
+| Cookie/session behavior | Missing cookies, no history | Full session management |
+| Navigation pattern | Direct URL hits, no referrer | Simulate natural browsing |
+| Mouse/keyboard events | No interaction telemetry | Event simulation (Playwright) |
+| Header consistency | Mismatched headers vs UA | Header sets that match |</p>
+<h3>Proxy Strategy</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">proxy_strategy:</span>
+  <span class="hljs-comment"># Tier 1: Free/Datacenter (for non-protected sites)</span>
+  <span class="hljs-attr">basic:</span>
+    <span class="hljs-attr">type:</span> <span class="hljs-string">"datacenter"</span>
+    <span class="hljs-attr">cost:</span> <span class="hljs-string">"$1-5/GB"</span>
+    <span class="hljs-attr">success_rate:</span> <span class="hljs-string">"60-80%"</span>
+    <span class="hljs-attr">use_for:</span> <span class="hljs-string">"APIs, small sites, no anti-bot"</span>
+    
+  <span class="hljs-comment"># Tier 2: Residential (for most protected sites)</span>
+  <span class="hljs-attr">standard:</span>
+    <span class="hljs-attr">type:</span> <span class="hljs-string">"residential"</span>
+    <span class="hljs-attr">cost:</span> <span class="hljs-string">"$5-15/GB"</span>
+    <span class="hljs-attr">success_rate:</span> <span class="hljs-string">"90-95%"</span>
+    <span class="hljs-attr">use_for:</span> <span class="hljs-string">"Cloudflare, major platforms"</span>
+    <span class="hljs-attr">rotation:</span> <span class="hljs-string">"per-request or sticky 10min"</span>
+    
+  <span class="hljs-comment"># Tier 3: Mobile/ISP (for maximum stealth)</span>
+  <span class="hljs-attr">premium:</span>
+    <span class="hljs-attr">type:</span> <span class="hljs-string">"mobile"</span>
+    <span class="hljs-attr">cost:</span> <span class="hljs-string">"$15-30/GB"</span>
+    <span class="hljs-attr">success_rate:</span> <span class="hljs-string">"95-99%"</span>
+    <span class="hljs-attr">use_for:</span> <span class="hljs-string">"Aggressive anti-bot, social media"</span>
+    
+  <span class="hljs-attr">rules:</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-string">Start</span> <span class="hljs-string">with</span> <span class="hljs-string">cheapest</span> <span class="hljs-string">tier,</span> <span class="hljs-string">escalate</span> <span class="hljs-string">only</span> <span class="hljs-string">on</span> <span class="hljs-string">blocks</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-string">Match</span> <span class="hljs-string">proxy</span> <span class="hljs-string">geo</span> <span class="hljs-string">to</span> <span class="hljs-string">target</span> <span class="hljs-string">audience</span> <span class="hljs-string">geo</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-string">Rotate</span> <span class="hljs-string">on</span> <span class="hljs-number">403</span><span class="hljs-string">/429,</span> <span class="hljs-string">not</span> <span class="hljs-string">every</span> <span class="hljs-string">request</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-string">Use</span> <span class="hljs-string">sticky</span> <span class="hljs-string">sessions</span> <span class="hljs-string">for</span> <span class="hljs-string">multi-page</span> <span class="hljs-string">scrapes</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-string">Monitor</span> <span class="hljs-string">proxy</span> <span class="hljs-string">health</span> <span class="hljs-string">—</span> <span class="hljs-string">remove</span> <span class="hljs-string">slow/blocked</span> <span class="hljs-string">IPs</span>
+</code></pre>
+<h3>Playwright Stealth Configuration</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Essential stealth for Playwright</span>
+<span class="hljs-keyword">from</span> playwright.sync_api <span class="hljs-keyword">import</span> sync_playwright
+
+<span class="hljs-keyword">with</span> sync_playwright() <span class="hljs-keyword">as</span> p:
+    browser = p.chromium.launch(
+        headless=<span class="hljs-literal">True</span>,
+        args=[
+            <span class="hljs-string">'--disable-blink-features=AutomationControlled'</span>,
+            <span class="hljs-string">'--disable-features=IsolateOrigins,site-per-process'</span>,
+        ]
+    )
+    context = browser.new_context(
+        viewport={<span class="hljs-string">"width"</span>: <span class="hljs-number">1920</span>, <span class="hljs-string">"height"</span>: <span class="hljs-number">1080</span>},
+        locale=<span class="hljs-string">"en-US"</span>,
+        timezone_id=<span class="hljs-string">"America/New_York"</span>,
+        geolocation={<span class="hljs-string">"latitude"</span>: <span class="hljs-number">40.7128</span>, <span class="hljs-string">"longitude"</span>: -<span class="hljs-number">74.0060</span>},
+        permissions=[<span class="hljs-string">"geolocation"</span>],
+    )
+    
+    <span class="hljs-comment"># Remove automation indicators</span>
+    page = context.new_page()
+    page.add_init_script(<span class="hljs-string">"""
+        Object.defineProperty(navigator, 'webdriver', {get: () =&gt; undefined});
+        Object.defineProperty(navigator, 'plugins', {get: () =&gt; [1, 2, 3]});
+    """</span>)
+</code></pre>
+<h3>Cloudflare Bypass Decision</h3>
+<pre><code>Cloudflare detected?
+├── JS Challenge only → Playwright with stealth + residential proxy
+├── Turnstile CAPTCHA → Managed service (ScrapingBee/Bright Data)
+├── Under Attack Mode → Wait, try later, or managed service
+└── WAF blocking → Different approach needed
+    ├── Check for API endpoints (network tab)
+    ├── Check for mobile app API
+    └── Consider if data is available elsewhere
+</code></pre>
+<hr>
+<h2>Phase 6: Data Pipeline &amp; Quality</h2>
+<h3>Data Validation Rules</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Validation pattern — validate BEFORE storing</span>
+<span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass, field
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Optional</span>
+<span class="hljs-keyword">import</span> re
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ScrapedProduct</span>:
+    url: <span class="hljs-built_in">str</span>
+    title: <span class="hljs-built_in">str</span>
+    price: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>]
+    currency: <span class="hljs-built_in">str</span> = <span class="hljs-string">"USD"</span>
+    scraped_at: <span class="hljs-built_in">str</span> = field(default_factory=<span class="hljs-keyword">lambda</span>: datetime.utcnow().isoformat())
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">validate</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-built_in">list</span>[<span class="hljs-built_in">str</span>]:
+        errors = []
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> <span class="hljs-variable language_">self</span>.url.startswith(<span class="hljs-string">'http'</span>):
+            errors.append(<span class="hljs-string">"Invalid URL"</span>)
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> <span class="hljs-variable language_">self</span>.title <span class="hljs-keyword">or</span> <span class="hljs-built_in">len</span>(<span class="hljs-variable language_">self</span>.title) &lt; <span class="hljs-number">3</span>:
+            errors.append(<span class="hljs-string">"Title too short or missing"</span>)
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.price <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span> <span class="hljs-keyword">and</span> <span class="hljs-variable language_">self</span>.price &lt; <span class="hljs-number">0</span>:
+            errors.append(<span class="hljs-string">"Negative price"</span>)
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.price <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span> <span class="hljs-keyword">and</span> <span class="hljs-variable language_">self</span>.price &gt; <span class="hljs-number">1_000_000</span>:
+            errors.append(<span class="hljs-string">"Price suspiciously high — verify"</span>)
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.currency <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> (<span class="hljs-string">"USD"</span>, <span class="hljs-string">"EUR"</span>, <span class="hljs-string">"GBP"</span>, <span class="hljs-string">"BTC"</span>):
+            errors.append(<span class="hljs-string">f"Unknown currency: <span class="hljs-subst">{self.currency}</span>"</span>)
+        <span class="hljs-keyword">return</span> errors
+</code></pre>
+<h3>Deduplication Strategy</h3>
+<p>| Method | When to Use | Implementation |
+|--------|------------|----------------|
+| URL-based | Pages with unique URLs | Hash the canonical URL |
+| Content hash | Same URL, changing content | MD5/SHA256 of key fields |
+| Fuzzy matching | Near-duplicate detection | Jaccard similarity &gt; 0.85 |
+| Composite key | Multi-field uniqueness | Hash(domain + product_id + variant) |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> hashlib
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">dedup_key</span>(<span class="hljs-params">item: <span class="hljs-built_in">dict</span>, fields: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">str</span>]</span>) -&gt; <span class="hljs-built_in">str</span>:
+    <span class="hljs-string">"""Generate dedup key from selected fields."""</span>
+    values = <span class="hljs-string">"|"</span>.join(<span class="hljs-built_in">str</span>(item.get(f, <span class="hljs-string">""</span>)) <span class="hljs-keyword">for</span> f <span class="hljs-keyword">in</span> fields)
+    <span class="hljs-keyword">return</span> hashlib.sha256(values.encode()).hexdigest()
+
+<span class="hljs-comment"># Usage</span>
+seen = <span class="hljs-built_in">set</span>()
+<span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> scraped_items:
+    key = dedup_key(item, [<span class="hljs-string">"url"</span>, <span class="hljs-string">"product_id"</span>])
+    <span class="hljs-keyword">if</span> key <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> seen:
+        seen.add(key)
+        clean_items.append(item)
+</code></pre>
+<h3>Data Cleaning Pipeline</h3>
+<pre><code>Raw HTML → Parse → Extract → Validate → Clean → Deduplicate → Store
+                                ↓
+                          Quarantine (failed validation)
+</code></pre>
+<p><strong>Common cleaning operations:</strong></p>
+<p>| Problem | Solution |
+|---------|----------|
+| HTML entities (<code>&amp;amp;</code>) | <code>html.unescape()</code> |
+| Extra whitespace | <code>" ".join(text.split())</code> |
+| Unicode issues | <code>unicodedata.normalize('NFKD', text)</code> |
+| Price in text ("$49.99") | Regex: <code>r'[\$£€]?([\d,]+\.?\d*)'</code> |
+| Date formats vary | <code>dateutil.parser.parse()</code> with <code>dayfirst</code> flag |
+| Relative URLs | <code>urllib.parse.urljoin(base, relative)</code> |
+| Encoding issues | <code>chardet.detect()</code> then decode |</p>
+<hr>
+<h2>Phase 7: Storage &amp; Export</h2>
+<h3>Storage Decision Guide</h3>
+<p>| Volume | Frequency | Query Needs | Recommendation |
+|--------|-----------|-------------|----------------|
+| &lt;10K records | One-time | None | JSON/CSV files |
+| &lt;10K records | Recurring | Simple lookups | SQLite |
+| 10K-1M records | Recurring | Complex queries | PostgreSQL |
+| 1M+ records | Continuous | Analytics | PostgreSQL + partitioning |
+| Append-only logs | Continuous | Time-series | ClickHouse / TimescaleDB |</p>
+<h3>SQLite Pattern (Most Common)</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> sqlite3
+<span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">init_db</span>(<span class="hljs-params">path=<span class="hljs-string">"scraper_data.db"</span></span>):
+    conn = sqlite3.connect(path)
+    conn.execute(<span class="hljs-string">"""
+        CREATE TABLE IF NOT EXISTS items (
+            id INTEGER PRIMARY KEY,
+            url TEXT UNIQUE,
+            data JSON NOT NULL,
+            scraped_at TEXT DEFAULT (datetime('now')),
+            updated_at TEXT,
+            checksum TEXT
+        )
+    """</span>)
+    conn.execute(<span class="hljs-string">"CREATE INDEX IF NOT EXISTS idx_url ON items(url)"</span>)
+    conn.execute(<span class="hljs-string">"CREATE INDEX IF NOT EXISTS idx_scraped ON items(scraped_at)"</span>)
+    <span class="hljs-keyword">return</span> conn
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">upsert</span>(<span class="hljs-params">conn, url, data, checksum</span>):
+    conn.execute(<span class="hljs-string">"""
+        INSERT INTO items (url, data, checksum) VALUES (?, ?, ?)
+        ON CONFLICT(url) DO UPDATE SET
+            data = excluded.data,
+            updated_at = datetime('now'),
+            checksum = excluded.checksum
+        WHERE items.checksum != excluded.checksum
+    """</span>, (url, json.dumps(data), checksum))
+    conn.commit()
+</code></pre>
+<h3>Export Formats</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># CSV export</span>
+<span class="hljs-keyword">import</span> csv
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">to_csv</span>(<span class="hljs-params">items, path, fields</span>):
+    <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(path, <span class="hljs-string">'w'</span>, newline=<span class="hljs-string">''</span>) <span class="hljs-keyword">as</span> f:
+        writer = csv.DictWriter(f, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(items)
+
+<span class="hljs-comment"># JSON Lines (best for large datasets — streaming)</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">to_jsonl</span>(<span class="hljs-params">items, path</span>):
+    <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(path, <span class="hljs-string">'w'</span>) <span class="hljs-keyword">as</span> f:
+        <span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> items:
+            f.write(json.dumps(item) + <span class="hljs-string">'\n'</span>)
+
+<span class="hljs-comment"># Incremental export (only new/changed since last export)</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">export_since</span>(<span class="hljs-params">conn, last_export_time</span>):
+    cursor = conn.execute(
+        <span class="hljs-string">"SELECT data FROM items WHERE scraped_at &gt; ? OR updated_at &gt; ?"</span>,
+        (last_export_time, last_export_time)
+    )
+    <span class="hljs-keyword">return</span> [json.loads(row[<span class="hljs-number">0</span>]) <span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> cursor]
+</code></pre>
+<hr>
+<h2>Phase 8: Error Handling &amp; Resilience</h2>
+<h3>Error Classification</h3>
+<p>| HTTP Code | Meaning | Action |
+|-----------|---------|--------|
+| 200 | Success | Process normally |
+| 301/302 | Redirect | Follow (max 5 hops) |
+| 403 | Forbidden/blocked | Rotate proxy, slow down |
+| 404 | Not found | Log, skip, mark URL dead |
+| 429 | Rate limited | Respect Retry-After, back off 2x |
+| 500-504 | Server error | Retry 3x with backoff |
+| Connection timeout | Network issue | Retry with different proxy |
+| SSL error | Certificate issue | Log, investigate, skip |</p>
+<h3>Circuit Breaker Pattern</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">CircuitBreaker</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, failure_threshold=<span class="hljs-number">5</span>, reset_timeout=<span class="hljs-number">300</span></span>):
+        <span class="hljs-variable language_">self</span>.failures = <span class="hljs-number">0</span>
+        <span class="hljs-variable language_">self</span>.threshold = failure_threshold
+        <span class="hljs-variable language_">self</span>.reset_timeout = reset_timeout
+        <span class="hljs-variable language_">self</span>.last_failure = <span class="hljs-number">0</span>
+        <span class="hljs-variable language_">self</span>.state = <span class="hljs-string">"closed"</span>  <span class="hljs-comment"># closed | open | half-open</span>
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">record_failure</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-variable language_">self</span>.failures += <span class="hljs-number">1</span>
+        <span class="hljs-variable language_">self</span>.last_failure = time.time()
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.failures &gt;= <span class="hljs-variable language_">self</span>.threshold:
+            <span class="hljs-variable language_">self</span>.state = <span class="hljs-string">"open"</span>
+            <span class="hljs-comment"># Alert: "Circuit open — too many failures"</span>
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">record_success</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-variable language_">self</span>.failures = <span class="hljs-number">0</span>
+        <span class="hljs-variable language_">self</span>.state = <span class="hljs-string">"closed"</span>
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">can_proceed</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.state == <span class="hljs-string">"closed"</span>:
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.state == <span class="hljs-string">"open"</span>:
+            <span class="hljs-keyword">if</span> time.time() - <span class="hljs-variable language_">self</span>.last_failure &gt; <span class="hljs-variable language_">self</span>.reset_timeout:
+                <span class="hljs-variable language_">self</span>.state = <span class="hljs-string">"half-open"</span>
+                <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>  <span class="hljs-comment"># Try one request</span>
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>  <span class="hljs-comment"># half-open: allow attempt</span>
+</code></pre>
+<h3>Checkpoint &amp; Resume</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">from</span> pathlib <span class="hljs-keyword">import</span> Path
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Checkpointer</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, path=<span class="hljs-string">"checkpoint.json"</span></span>):
+        <span class="hljs-variable language_">self</span>.path = Path(path)
+        <span class="hljs-variable language_">self</span>.state = <span class="hljs-variable language_">self</span>._load()
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_load</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-keyword">if</span> <span class="hljs-variable language_">self</span>.path.exists():
+            <span class="hljs-keyword">return</span> json.loads(<span class="hljs-variable language_">self</span>.path.read_text())
+        <span class="hljs-keyword">return</span> {<span class="hljs-string">"completed_urls"</span>: [], <span class="hljs-string">"last_page"</span>: <span class="hljs-number">0</span>, <span class="hljs-string">"cursor"</span>: <span class="hljs-literal">None</span>}
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">save</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-variable language_">self</span>.path.write_text(json.dumps(<span class="hljs-variable language_">self</span>.state))
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">is_done</span>(<span class="hljs-params">self, url</span>):
+        <span class="hljs-keyword">return</span> url <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.state[<span class="hljs-string">"completed_urls"</span>]
+    
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">mark_done</span>(<span class="hljs-params">self, url</span>):
+        <span class="hljs-variable language_">self</span>.state[<span class="hljs-string">"completed_urls"</span>].append(url)
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(<span class="hljs-variable language_">self</span>.state[<span class="hljs-string">"completed_urls"</span>]) % <span class="hljs-number">50</span> == <span class="hljs-number">0</span>:
+            <span class="hljs-variable language_">self</span>.save()  <span class="hljs-comment"># Periodic save</span>
+</code></pre>
+<hr>
+<h2>Phase 9: Monitoring &amp; Operations</h2>
+<h3>Scraper Health Dashboard</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">dashboard:</span>
+  <span class="hljs-attr">real_time:</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"requests_per_minute"</span>
+      <span class="hljs-attr">alert_if:</span> <span class="hljs-string">"&gt; 60 for small sites"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"success_rate"</span>
+      <span class="hljs-attr">alert_if:</span> <span class="hljs-string">"&lt; 90%"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"avg_response_time_ms"</span>
+      <span class="hljs-attr">alert_if:</span> <span class="hljs-string">"&gt; 5000"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"blocked_rate"</span>
+      <span class="hljs-attr">alert_if:</span> <span class="hljs-string">"&gt; 10%"</span>
+      
+  <span class="hljs-attr">per_run:</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"pages_scraped"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"items_extracted"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"items_validated"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"items_deduplicated"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"new_items"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"updated_items"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"errors_by_type"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"run_duration"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"proxy_cost"</span>
+    
+  <span class="hljs-attr">weekly:</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"data_freshness"</span>
+      <span class="hljs-attr">description:</span> <span class="hljs-string">"% of records updated in last 7 days"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"site_structure_changes"</span>
+      <span class="hljs-attr">description:</span> <span class="hljs-string">"Selectors that stopped matching"</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">metric:</span> <span class="hljs-string">"total_cost"</span>
+      <span class="hljs-attr">description:</span> <span class="hljs-string">"Proxy + compute + storage"</span>
+</code></pre>
+<h3>Breakage Detection</h3>
+<p>Sites redesign. Selectors break. Detect it early:</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">health_check</span>(<span class="hljs-params">results: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">dict</span>], expected_fields: <span class="hljs-built_in">list</span>[<span class="hljs-built_in">str</span>]</span>) -&gt; <span class="hljs-built_in">dict</span>:
+    <span class="hljs-string">"""Check if scraper is still extracting correctly."""</span>
+    total = <span class="hljs-built_in">len</span>(results)
+    <span class="hljs-keyword">if</span> total == <span class="hljs-number">0</span>:
+        <span class="hljs-keyword">return</span> {<span class="hljs-string">"status"</span>: <span class="hljs-string">"CRITICAL"</span>, <span class="hljs-string">"message"</span>: <span class="hljs-string">"Zero results — likely broken"</span>}
+    
+    field_coverage = {}
+    <span class="hljs-keyword">for</span> field <span class="hljs-keyword">in</span> expected_fields:
+        filled = <span class="hljs-built_in">sum</span>(<span class="hljs-number">1</span> <span class="hljs-keyword">for</span> r <span class="hljs-keyword">in</span> results <span class="hljs-keyword">if</span> r.get(field))
+        coverage = filled / total
+        field_coverage[field] = coverage
+        
+    issues = []
+    <span class="hljs-keyword">for</span> field, coverage <span class="hljs-keyword">in</span> field_coverage.items():
+        <span class="hljs-keyword">if</span> coverage &lt; <span class="hljs-number">0.5</span>:
+            issues.append(<span class="hljs-string">f"<span class="hljs-subst">{field}</span>: <span class="hljs-subst">{coverage:<span class="hljs-number">.0</span>%}</span> fill rate (expected &gt;50%)"</span>)
+    
+    <span class="hljs-keyword">if</span> issues:
+        <span class="hljs-keyword">return</span> {<span class="hljs-string">"status"</span>: <span class="hljs-string">"WARNING"</span>, <span class="hljs-string">"issues"</span>: issues}
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"status"</span>: <span class="hljs-string">"OK"</span>, <span class="hljs-string">"field_coverage"</span>: field_coverage}
+</code></pre>
+<h3>Operational Runbook</h3>
+<p><strong>Daily:</strong></p>
+<ul>
+<li>Check success rate per target domain</li>
+<li>Review error logs for new patterns</li>
+<li>Verify data freshness</li>
+</ul>
+<p><strong>Weekly:</strong></p>
+<ul>
+<li>Compare extraction counts vs baseline (&gt;20% drop = investigate)</li>
+<li>Review proxy spend</li>
+<li>Spot-check 10 random records for accuracy</li>
+</ul>
+<p><strong>Monthly:</strong></p>
+<ul>
+<li>Full selector validation against live pages</li>
+<li>Review legal compliance (robots.txt changes, ToS updates)</li>
+<li>Cost optimization review</li>
+<li>Prune dead URLs from queue</li>
+</ul>
+<hr>
+<h2>Phase 10: Common Scraping Patterns</h2>
+<h3>Pattern 1: E-commerce Price Monitor</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">use_case:</span> <span class="hljs-string">"Track competitor prices daily"</span>
+<span class="hljs-attr">tool:</span> <span class="hljs-string">"requests + BeautifulSoup"</span>
+<span class="hljs-attr">schedule:</span> <span class="hljs-string">"Daily at 03:00 UTC (off-peak)"</span>
+<span class="hljs-attr">targets:</span> [<span class="hljs-string">"competitor-a.com/products"</span>, <span class="hljs-string">"competitor-b.com/api"</span>]
+<span class="hljs-attr">data:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">product_id</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">product_name</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">price</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">currency</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">in_stock</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">scraped_at</span>
+<span class="hljs-attr">storage:</span> <span class="hljs-string">"SQLite with price history"</span>
+<span class="hljs-attr">alerts:</span> <span class="hljs-string">"Price change &gt; 10% → notify"</span>
+</code></pre>
+<h3>Pattern 2: Job Board Aggregator</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">use_case:</span> <span class="hljs-string">"Aggregate job listings from multiple boards"</span>
+<span class="hljs-attr">tool:</span> <span class="hljs-string">"Scrapy with per-site spiders"</span>
+<span class="hljs-attr">schedule:</span> <span class="hljs-string">"Every 6 hours"</span>
+<span class="hljs-attr">targets:</span> [<span class="hljs-string">"board-a.com"</span>, <span class="hljs-string">"board-b.com"</span>, <span class="hljs-string">"board-c.com"</span>]
+<span class="hljs-attr">data:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">title</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">company</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">location</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">salary_range</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">posted_date</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">url</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">source</span>
+<span class="hljs-attr">dedup:</span> <span class="hljs-string">"Hash(title + company + location)"</span>
+<span class="hljs-attr">storage:</span> <span class="hljs-string">"PostgreSQL"</span>
+</code></pre>
+<h3>Pattern 3: News &amp; Content Monitor</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">use_case:</span> <span class="hljs-string">"Monitor industry news mentions"</span>
+<span class="hljs-attr">tool:</span> <span class="hljs-string">"requests + RSS feeds (preferred) + web fallback"</span>
+<span class="hljs-attr">schedule:</span> <span class="hljs-string">"Every 30 minutes"</span>
+<span class="hljs-attr">approach:</span>
+  <span class="hljs-attr">1:</span> <span class="hljs-string">"RSS/Atom feeds (fastest, cleanest)"</span>
+  <span class="hljs-attr">2:</span> <span class="hljs-string">"Google News RSS for topic"</span>
+  <span class="hljs-attr">3:</span> <span class="hljs-string">"Direct scraping if no feed"</span>
+<span class="hljs-attr">data:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">headline</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">source</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">url</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">published_at</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">snippet</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">sentiment</span>
+<span class="hljs-attr">alerts:</span> <span class="hljs-string">"Keyword match → immediate notification"</span>
+</code></pre>
+<h3>Pattern 4: Social Media Intelligence</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">use_case:</span> <span class="hljs-string">"Track brand mentions and sentiment"</span>
+<span class="hljs-attr">tool:</span> <span class="hljs-string">"Official APIs (always) + web search fallback"</span>
+<span class="hljs-attr">rules:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">NEVER</span> <span class="hljs-string">scrape</span> <span class="hljs-string">social</span> <span class="hljs-string">platforms</span> <span class="hljs-string">directly</span> <span class="hljs-string">—</span> <span class="hljs-string">use</span> <span class="hljs-string">APIs</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">Twitter/X:</span> <span class="hljs-string">Official</span> <span class="hljs-string">API</span> <span class="hljs-string">($100/mo</span> <span class="hljs-string">basic)</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">Reddit:</span> <span class="hljs-string">Official</span> <span class="hljs-string">API</span> <span class="hljs-string">(free</span> <span class="hljs-string">tier</span> <span class="hljs-string">available)</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">LinkedIn:</span> <span class="hljs-literal">No</span> <span class="hljs-string">scraping</span> <span class="hljs-string">(aggressive</span> <span class="hljs-string">legal</span> <span class="hljs-string">action)</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">Instagram:</span> <span class="hljs-string">Official</span> <span class="hljs-string">API</span> <span class="hljs-string">only</span> <span class="hljs-string">(Meta</span> <span class="hljs-string">Business)</span>
+<span class="hljs-attr">fallback:</span> <span class="hljs-string">"Brave/Google search for public mentions"</span>
+</code></pre>
+<h3>Pattern 5: Real Estate Listings</h3>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">use_case:</span> <span class="hljs-string">"Track property listings and prices"</span>
+<span class="hljs-attr">tool:</span> <span class="hljs-string">"Playwright (most listing sites are JS-heavy)"</span>
+<span class="hljs-attr">schedule:</span> <span class="hljs-string">"Daily"</span>
+<span class="hljs-attr">challenges:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">Heavy</span> <span class="hljs-string">JavaScript</span> <span class="hljs-string">rendering</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">Anti-bot</span> <span class="hljs-string">measures</span> <span class="hljs-string">(Cloudflare</span> <span class="hljs-string">common)</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">Frequent</span> <span class="hljs-string">layout</span> <span class="hljs-string">changes</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-string">Map-based</span> <span class="hljs-string">results</span>
+<span class="hljs-attr">approach:</span> <span class="hljs-string">"API endpoint discovery via network tab first"</span>
+</code></pre>
+<hr>
+<h2>Phase 11: Scaling Strategies</h2>
+<h3>Concurrency Architecture</h3>
+<pre><code>Single machine (small scale):
+├── asyncio + aiohttp (Python) → 50-200 concurrent requests
+├── Worker pool (ThreadPoolExecutor) → 10-50 threads
+└── Scrapy reactor → Built-in concurrency
+
+Multi-machine (large scale):
+├── URL queue: Redis / RabbitMQ / SQS
+├── Workers: Multiple Scrapy/custom workers
+├── Results: Shared PostgreSQL / S3
+└── Coordinator: Celery / custom scheduler
+</code></pre>
+<h3>Cost Optimization</h3>
+<p>| Lever | Impact | How |
+|-------|--------|-----|
+| Static &gt; Browser | 10-50x cheaper | Always try HTTP first |
+| Block images/CSS/fonts | 60-80% bandwidth saved | Route filtering |
+| Cache DNS | Minor but cumulative | Local DNS cache |
+| Compress responses | 50-70% bandwidth | Accept-Encoding: gzip, br |
+| Smart scheduling | Avoid redundant scrapes | Change detection before full re-scrape |
+| Proxy tier matching | 3-10x cost difference | Don't use residential for easy sites |</p>
+<hr>
+<h2>Phase 12: Advanced Patterns</h2>
+<h3>API Discovery (Network Tab Mining)</h3>
+<p>Before building a scraper, check if the site has hidden API endpoints:</p>
+<ol>
+<li>Open DevTools → Network tab</li>
+<li>Filter by XHR/Fetch</li>
+<li>Navigate the site, click load-more, filter/sort</li>
+<li>Look for JSON responses — these are your goldmine</li>
+<li>Most SPAs load data via REST/GraphQL APIs</li>
+</ol>
+<p><strong>Common hidden API patterns:</strong></p>
+<ul>
+<li><code>/api/v1/products?page=1&amp;limit=20</code></li>
+<li><code>/graphql</code> with query parameters</li>
+<li><code>/_next/data/...</code> (Next.js data routes)</li>
+<li><code>/wp-json/wp/v2/posts</code> (WordPress)</li>
+</ul>
+<h3>Headless Browser Optimization</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Minimize browser resource usage</span>
+context = browser.new_context(
+    viewport={<span class="hljs-string">"width"</span>: <span class="hljs-number">1280</span>, <span class="hljs-string">"height"</span>: <span class="hljs-number">720</span>},
+    java_script_enabled=<span class="hljs-literal">True</span>,  <span class="hljs-comment"># Only if needed</span>
+    has_touch=<span class="hljs-literal">False</span>,
+    is_mobile=<span class="hljs-literal">False</span>,
+)
+
+<span class="hljs-comment"># Block resource types you don't need</span>
+page.route(<span class="hljs-string">"**/*"</span>, <span class="hljs-keyword">lambda</span> route: (
+    route.abort() <span class="hljs-keyword">if</span> route.request.resource_type <span class="hljs-keyword">in</span> 
+    [<span class="hljs-string">"image"</span>, <span class="hljs-string">"stylesheet"</span>, <span class="hljs-string">"font"</span>, <span class="hljs-string">"media"</span>] 
+    <span class="hljs-keyword">else</span> route.continue_()
+))
+</code></pre>
+<h3>Scraping Behind Authentication</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># When authorized to scrape behind login</span>
+<span class="hljs-comment"># ALWAYS use session-based auth, never store passwords in code</span>
+
+<span class="hljs-comment"># Pattern: Login once, reuse session</span>
+session = requests.Session()
+login_resp = session.post(<span class="hljs-string">"https://example.com/login"</span>, data={
+    <span class="hljs-string">"username"</span>: os.environ[<span class="hljs-string">"SCRAPE_USER"</span>],
+    <span class="hljs-string">"password"</span>: os.environ[<span class="hljs-string">"SCRAPE_PASS"</span>],
+})
+<span class="hljs-keyword">assert</span> login_resp.ok, <span class="hljs-string">"Login failed"</span>
+
+<span class="hljs-comment"># Session cookies are now stored — use for subsequent requests</span>
+data_resp = session.get(<span class="hljs-string">"https://example.com/api/data"</span>)
+</code></pre>
+<h3>Change Detection (Avoid Redundant Scrapes)</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> hashlib
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">has_changed</span>(<span class="hljs-params">url, session, last_etag=<span class="hljs-literal">None</span>, last_modified=<span class="hljs-literal">None</span></span>):
+    <span class="hljs-string">"""Check if page changed without downloading full content."""</span>
+    headers = {}
+    <span class="hljs-keyword">if</span> last_etag:
+        headers[<span class="hljs-string">"If-None-Match"</span>] = last_etag
+    <span class="hljs-keyword">if</span> last_modified:
+        headers[<span class="hljs-string">"If-Modified-Since"</span>] = last_modified
+    
+    resp = session.head(url, headers=headers)
+    
+    <span class="hljs-keyword">if</span> resp.status_code == <span class="hljs-number">304</span>:
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>, resp.headers.get(<span class="hljs-string">"ETag"</span>), resp.headers.get(<span class="hljs-string">"Last-Modified"</span>)
+    
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>, resp.headers.get(<span class="hljs-string">"ETag"</span>), resp.headers.get(<span class="hljs-string">"Last-Modified"</span>)
+</code></pre>
+<hr>
+<h2>Quality Scoring Rubric (0-100)</h2>
+<p>| Dimension | Weight | What to Assess |
+|-----------|--------|---------------|
+| Legal compliance | 20% | robots.txt, ToS, PII handling, audit trail |
+| Data quality | 20% | Validation, accuracy, completeness, freshness |
+| Resilience | 15% | Error handling, retries, circuit breakers, checkpointing |
+| Anti-detection | 15% | Proxy rotation, fingerprint diversity, rate limiting |
+| Architecture | 10% | Right tool selection, clean code, modularity |
+| Monitoring | 10% | Success rates, breakage detection, alerting |
+| Performance | 5% | Speed, cost efficiency, resource usage |
+| Documentation | 5% | Runbook, schema docs, legal assessment |</p>
+<p><strong>Grading:</strong> 90+ Excellent | 75-89 Good | 60-74 Needs work | &lt;60 Redesign</p>
+<hr>
+<h2>10 Common Mistakes</h2>
+<p>| # | Mistake | Fix |
+|---|---------|-----|
+| 1 | No robots.txt check | Always check first — it's your legal defense |
+| 2 | Fixed delays (no jitter) | Add ±30% random jitter to all delays |
+| 3 | No data validation | Validate every field before storing |
+| 4 | Using browser for static HTML | HTTP client is 10-50x faster and cheaper |
+| 5 | Single IP, no rotation | Proxy rotation for any serious scraping |
+| 6 | No breakage detection | Monitor extraction counts and field fill rates |
+| 7 | Storing raw HTML only | Extract + structure immediately |
+| 8 | No checkpoint/resume | Long scrapes must be resumable |
+| 9 | Ignoring structured data | JSON-LD/microdata is cleaner than CSS selectors |
+| 10 | Scraping when API exists | Always check for API first |</p>
+<hr>
+<h2>5 Edge Cases</h2>
+<ol>
+<li>
+<p><strong>Single-page apps (React/Vue/Angular)</strong>: Must use browser rendering OR find the underlying API (network tab). Prefer API discovery — it's faster and more reliable.</p>
+</li>
+<li>
+<p><strong>Infinite scroll</strong>: Intercept the XHR/fetch calls that load more content. Simulate scrolling only as last resort. The API endpoint usually accepts <code>page</code> or <code>offset</code> params.</p>
+</li>
+<li>
+<p><strong>CAPTCHAs</strong>: If you're hitting CAPTCHAs, you're scraping too aggressively. Slow down first. If CAPTCHAs persist: managed services (2Captcha, Anti-Captcha) or rethink approach.</p>
+</li>
+<li>
+<p><strong>Dynamic class names</strong> (CSS modules, Tailwind): Use data attributes, ARIA labels, or text content selectors instead. <code>[data-testid="price"]</code> survives redesigns. <code>.sc-bdVTJa</code> does not.</p>
+</li>
+<li>
+<p><strong>Multi-language sites</strong>: Detect language via <code>html[lang]</code> attribute. Set <code>Accept-Language</code> header to get desired locale. Watch for different URL structures (<code>/en/</code>, <code>/de/</code>, subdomains).</p>
+</li>
+</ol>
+<hr>
+<h2>Natural Language Commands</h2>
+<ol>
+<li><strong>"Check if I can scrape [URL]"</strong> → Run compliance checklist (robots.txt, ToS, data type)</li>
+<li><strong>"What tool should I use for [site]?"</strong> → Analyze site rendering, anti-bot, recommend tool</li>
+<li><strong>"Build a scraper for [description]"</strong> → Full architecture brief + code pattern</li>
+<li><strong>"My scraper is getting blocked"</strong> → Anti-detection diagnostic + proxy/stealth recommendations</li>
+<li><strong>"Extract [data] from [URL]"</strong> → Check structured data first, then CSS selectors</li>
+<li><strong>"Monitor [site] for changes"</strong> → Change detection + scheduling + alerting setup</li>
+<li><strong>"How do I handle pagination on [site]?"</strong> → Identify pagination type + code pattern</li>
+<li><strong>"Scrape at scale ([N] pages)"</strong> → Concurrency architecture + cost estimate</li>
+<li><strong>"Clean and store this scraped data"</strong> → Validation + dedup + storage recommendation</li>
+<li><strong>"Is my scraper healthy?"</strong> → Run health check + breakage detection</li>
+<li><strong>"Find the API behind [site]"</strong> → Network tab mining guide + common patterns</li>
+<li><strong>"Set up price monitoring for [competitors]"</strong> → Full e-commerce monitor pattern</li>
+</ol></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>3</dd></div><div><dt>未压缩大小</dt><dd>34.9 KB</dd></div><div><dt>更新于</dt><dd>2026-10-22 15:48:09</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

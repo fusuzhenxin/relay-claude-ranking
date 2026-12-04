@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 热点数据采集 Skill 详情</title><meta name="description" content="中国实时热点数据采集工具。当用户询问热搜、热榜、热点、排行榜、榜单、票房、收视率、音乐排行、歌曲排名、报纸、新闻头条、人民日报等话题时使用此技能。覆盖：抖音/微博/百度/B站/快手热搜，QQ音乐/网易云/酷狗/酷我音乐榜，猫眼电影票房/电视剧收视/综艺热度，App Store游戏/应用排行榜，人民日报电子版PDF及高清版面图。通过 Node.js 脚本实时获取数据，JSON 格式输出，无需 API Key，无需服务器。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 热点数据采集 Skill 详情"><meta property="og:description" content="中国实时热点数据采集工具。当用户询问热搜、热榜、热点、排行榜、榜单、票房、收视率、音乐排行、歌曲排名、报纸、新闻头条、人民日报等话题时使用此技能。覆盖：抖音/微博/百度/B站/快手热搜，QQ音乐/网易云/酷狗/酷我音乐榜，猫眼电影票房/电视剧收视/综艺热度，App Store游戏/应用排行榜，人民日报电子版PDF及高清版面图。通过 Node.js 脚本实时获取数据，JSON 格式输出，无需 API Key，无需服务器。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 热点数据采集 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/hot/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/hot/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>热点数据采集</h1><p>中国实时热点数据采集工具。当用户询问热搜、热榜、热点、排行榜、榜单、票房、收视率、音乐排行、歌曲排名、报纸、新闻头条、人民日报等话题时使用此技能。覆盖：抖音/微博/百度/B站/快手热搜，QQ音乐/网易云/酷狗/酷我音乐榜，猫眼电影票房/电视剧收视/综艺热度，App Store游戏/应用排行榜，人民日报电子版PDF及高清版面图。通过 Node.js 脚本实时获取数据，JSON 格式输出，无需 API Key，无需服务器。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_8b0d9d84</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/hot/package/index.html" download="热点数据采集.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>45.8K</dd></div><div><dt>安装</dt><dd>417</dd></div><div><dt>星标</dt><dd>67</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>中国实时热点数据采集工具</h1>
+<p>实时获取中国各大平台热点数据的 OpenClaw Skill。通过运行 Node.js 脚本获取最新数据，JSON 格式输出。</p>
+<h2>何时使用此技能</h2>
+<p><strong>当用户的问题涉及以下任意话题时，你应该使用此技能：</strong></p>
+<h3>热搜/热点类</h3>
+<p>用户提到：热搜、热榜、热门、热点、趋势、什么最火、大家在搜什么、今天发生了什么、吃瓜、全网热议、抖音、微博、百度、B站、哔哩哔哩、快手</p>
+<p>→ 使用 <code>crawl-hot.js</code></p>
+<h3>音乐/歌曲类</h3>
+<p>用户提到：音乐、歌曲、歌、热歌、新歌、飙升、排行榜、榜单、什么歌好听、现在流行什么歌、QQ音乐、网易云、酷狗、酷我</p>
+<p>→ 使用 <code>crawl-music.js</code></p>
+<h3>影视/娱乐/游戏类</h3>
+<p>用户提到：电影、票房、电视剧、网剧、综艺、收视率、热度、游戏排行、App Store、应用排行、好看的剧、最近上映、猫眼</p>
+<p>→ 使用 <code>crawl-entertainment.js</code></p>
+<h3>报纸/新闻类</h3>
+<p>用户提到：报纸、人民日报、看报、今日新闻头条、头版头条、要闻、日报</p>
+<p>→ 使用 <code>crawl-paper.js</code></p>
+<h2>使用方式</h2>
+<p>所有脚本通过 <code>node</code> 命令运行，输出 JSON 到标准输出。需要 Node.js 18+（内置 fetch）。</p>
+<p><strong>重要：运行脚本时，工作目录必须在本技能的根目录下，即脚本路径相对于技能安装目录。</strong></p>
+<h3>快速选择指南</h3>
+<p>根据用户意图，选择对应命令：</p>
+<p>| 用户想了解的内容 | 运行命令 |
+|----------------|---------|
+| 某平台热搜 | <code>node scripts/crawl-hot.js --platform=平台名</code> |
+| 所有平台热搜 | <code>node scripts/crawl-hot.js</code> |
+| 某平台音乐榜 | <code>node scripts/crawl-music.js --platform=平台名 --type=hot或rising</code> |
+| 所有音乐榜 | <code>node scripts/crawl-music.js</code> |
+| 电影票房/电视剧/综艺/游戏等 | <code>node scripts/crawl-entertainment.js --type=类型</code> |
+| 所有影视游戏数据 | <code>node scripts/crawl-entertainment.js</code> |
+| 今日/指定日期报纸 | <code>node scripts/crawl-paper.js --date=日期</code> |</p>
+<hr>
+<h3>🔥 获取热搜数据</h3>
+<p>采集抖音、微博、百度、B站、快手五大平台的实时热搜榜单。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 获取抖音热搜</span>
+node scripts/crawl-hot.js --platform=douyin
+
+<span class="hljs-comment"># 获取微博热搜</span>
+node scripts/crawl-hot.js --platform=weibo
+
+<span class="hljs-comment"># 获取百度热搜</span>
+node scripts/crawl-hot.js --platform=baidu
+
+<span class="hljs-comment"># 获取B站热搜</span>
+node scripts/crawl-hot.js --platform=bilibili
+
+<span class="hljs-comment"># 获取快手热搜</span>
+node scripts/crawl-hot.js --platform=kuaishou
+
+<span class="hljs-comment"># 获取全部平台热搜（默认）</span>
+node scripts/crawl-hot.js --platform=all
+node scripts/crawl-hot.js
+</code></pre>
+<p><strong>参数：</strong> <code>--platform=douyin|weibo|baidu|bilibili|kuaishou|all</code>（默认 all）</p>
+<p><strong>平台名对照：</strong></p>
+<ul>
+<li>抖音 / TikTok → <code>douyin</code></li>
+<li>微博 / Weibo → <code>weibo</code></li>
+<li>百度 / Baidu → <code>baidu</code></li>
+<li>B站 / 哔哩哔哩 / Bilibili → <code>bilibili</code></li>
+<li>快手 / Kuaishou → <code>kuaishou</code></li>
+</ul>
+<h3>🎵 获取音乐排行榜</h3>
+<p>采集QQ音乐、网易云音乐、酷狗音乐、酷我音乐的热歌榜和飙升榜。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 获取QQ音乐热歌榜</span>
+node scripts/crawl-music.js --platform=qq --<span class="hljs-built_in">type</span>=hot
+
+<span class="hljs-comment"># 获取网易云飙升榜</span>
+node scripts/crawl-music.js --platform=wangyi --<span class="hljs-built_in">type</span>=rising
+
+<span class="hljs-comment"># 获取酷狗全部榜单</span>
+node scripts/crawl-music.js --platform=kugou
+
+<span class="hljs-comment"># 获取全部平台全部榜单（默认）</span>
+node scripts/crawl-music.js
+</code></pre>
+<p><strong>参数：</strong></p>
+<ul>
+<li><code>--platform=qq|wangyi|kugou|kuwo|all</code>（默认 all）</li>
+<li><code>--type=hot|rising|all</code>（默认 all，hot=热歌榜，rising=飙升榜）</li>
+</ul>
+<p><strong>平台名对照：</strong></p>
+<ul>
+<li>QQ音乐 → <code>qq</code></li>
+<li>网易云音乐 / 网易 → <code>wangyi</code></li>
+<li>酷狗音乐 → <code>kugou</code></li>
+<li>酷我音乐 → <code>kuwo</code></li>
+</ul>
+<h3>🎬 获取影视/游戏数据</h3>
+<p>采集猫眼票房和App Store排行数据。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 获取电影票房</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=movie
+
+<span class="hljs-comment"># 获取电视剧收视</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=tv
+
+<span class="hljs-comment"># 获取网播热度</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=web
+
+<span class="hljs-comment"># 获取综艺热度</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=variety
+
+<span class="hljs-comment"># 获取App Store免费游戏排行</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=game_free
+
+<span class="hljs-comment"># 获取App Store付费游戏排行</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=game_paid
+
+<span class="hljs-comment"># 获取App Store免费应用排行</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=app_free
+
+<span class="hljs-comment"># 获取App Store付费应用排行</span>
+node scripts/crawl-entertainment.js --<span class="hljs-built_in">type</span>=app_paid
+
+<span class="hljs-comment"># 获取全部影视/游戏数据（默认）</span>
+node scripts/crawl-entertainment.js
+</code></pre>
+<p><strong>参数：</strong> <code>--type=movie|tv|web|variety|game_free|game_paid|app_free|app_paid|all</code>（默认 all）</p>
+<p><strong>类型对照：</strong></p>
+<ul>
+<li>电影 / 票房 → <code>movie</code></li>
+<li>电视剧 / 收视 → <code>tv</code></li>
+<li>网播 / 网剧 / 网络剧 → <code>web</code></li>
+<li>综艺 / 综艺节目 → <code>variety</code></li>
+<li>免费游戏 → <code>game_free</code></li>
+<li>付费游戏 → <code>game_paid</code></li>
+<li>免费应用 / 免费APP → <code>app_free</code></li>
+<li>付费应用 / 付费APP → <code>app_paid</code></li>
+</ul>
+<h3>📰 获取人民日报电子版</h3>
+<p>采集人民日报每日各版面的 PDF 下载链接和高清版面图片。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 获取今日人民日报全部版面 PDF</span>
+node scripts/crawl-paper.js
+
+<span class="hljs-comment"># 获取昨日报纸</span>
+node scripts/crawl-paper.js --<span class="hljs-built_in">date</span>=yesterday
+
+<span class="hljs-comment"># 获取指定日期报纸</span>
+node scripts/crawl-paper.js --<span class="hljs-built_in">date</span>=2026-03-10
+
+<span class="hljs-comment"># 只获取前 5 个版面</span>
+node scripts/crawl-paper.js --pages=1,2,3,4,5
+</code></pre>
+<p><strong>参数：</strong></p>
+<ul>
+<li><code>--date=today|yesterday|YYYY-MM-DD</code>（默认 today）</li>
+<li><code>--pages=1,2,3</code>（可选，指定版面编号，默认全部）</li>
+</ul>
+<p><strong>提示：</strong> 返回结果中的 <code>image_url</code> 字段是版面高清大图链接，你可以用 Markdown 语法 <code>![版面标题](image_url)</code> 直接在聊天窗口渲染图片给用户阅读，无需让用户下载 PDF。</p>
+<h2>输出格式</h2>
+<p>所有脚本统一输出 JSON：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ok"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"results"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"平台名"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"success"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"label"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"描述"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"sj"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span> ... <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2026-01-01 12:00:00"</span>
+      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"count"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">50</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>热搜数据字段</h3>
+<p>| 字段 | 说明 |
+|------|------|
+| <code>word</code> | 热搜关键词 |
+| <code>hot_value</code> | 热度值 |
+| <code>url</code> | 搜索链接 |
+| <code>label</code> | 标签（热/新等） |</p>
+<h3>音乐数据字段</h3>
+<p>| 字段 | 说明 |
+|------|------|
+| <code>name</code> | 歌曲名 |
+| <code>geshou</code> | 歌手 |
+| <code>hot</code> | 排名/热度 |
+| <code>img</code> | 封面URL（部分） |</p>
+<h3>影视数据字段</h3>
+<p><strong>电影：</strong> <code>name</code>（片名）、<code>piaofang</code>（票房）、<code>pfzb</code>（占比）、<code>syts</code>（上映天数）</p>
+<p><strong>电视剧/网播/综艺：</strong> <code>name</code>（名称）、<code>piaofang</code>（收视率/热度）、<code>pfzb</code>（频道/平台）</p>
+<p><strong>App Store：</strong> <code>name</code>（应用名）、<code>pingfen</code>（评分）、<code>img</code>（图标）、<code>url</code>（链接）</p>
+<h3>报纸数据字段</h3>
+<p>| 字段 | 说明 |
+|------|------|
+| <code>page</code> | 版面编号（1, 2, 3...） |
+| <code>title</code> | 版面标题（如「01版：要闻」） |
+| <code>pdf_url</code> | PDF 下载链接 |
+| <code>file_name</code> | PDF 文件名 |
+| <code>image_url</code> | 版面高清大图链接（可用 <code>![标题](url)</code> 直接渲染） |</p>
+<h2>用户意图 → 命令映射（完整参考）</h2>
+<p>以下是用户可能的提问方式和对应的命令。如果用户的问题与下表中的示例语义相近，请调用对应命令：</p>
+<p>| 用户可能的问法 | 应运行的命令 |
+|--------------|------------|
+| "现在抖音上什么最火？" | <code>node scripts/crawl-hot.js --platform=douyin</code> |
+| "今天微博热搜有哪些？" | <code>node scripts/crawl-hot.js --platform=weibo</code> |
+| "帮我看看百度热搜" | <code>node scripts/crawl-hot.js --platform=baidu</code> |
+| "B站上大家在看什么？" | <code>node scripts/crawl-hot.js --platform=bilibili</code> |
+| "快手热门是什么？" | <code>node scripts/crawl-hot.js --platform=kuaishou</code> |
+| "全网在讨论什么？" | <code>node scripts/crawl-hot.js</code> |
+| "看看所有热搜" | <code>node scripts/crawl-hot.js</code> |
+| "有什么热点新闻？" | <code>node scripts/crawl-hot.js</code> |
+| "今天有什么大事？" | <code>node scripts/crawl-hot.js</code> |
+| "帮我吃个瓜" | <code>node scripts/crawl-hot.js</code> |
+| "现在最火的歌是什么？" | <code>node scripts/crawl-music.js --type=hot</code> |
+| "有什么好听的歌推荐？" | <code>node scripts/crawl-music.js --type=hot</code> |
+| "QQ音乐热歌榜" | <code>node scripts/crawl-music.js --platform=qq --type=hot</code> |
+| "网易云音乐飙升榜" | <code>node scripts/crawl-music.js --platform=wangyi --type=rising</code> |
+| "酷狗飙升榜有什么新歌？" | <code>node scripts/crawl-music.js --platform=kugou --type=rising</code> |
+| "现在流行听什么歌？" | <code>node scripts/crawl-music.js</code> |
+| "音乐排行榜" | <code>node scripts/crawl-music.js</code> |
+| "今天电影票房排行" | <code>node scripts/crawl-entertainment.js --type=movie</code> |
+| "最近什么电影好看？" | <code>node scripts/crawl-entertainment.js --type=movie</code> |
+| "最近有什么好看的电视剧？" | <code>node scripts/crawl-entertainment.js --type=tv</code> |
+| "综艺节目排行" | <code>node scripts/crawl-entertainment.js --type=variety</code> |
+| "网播热度排行" | <code>node scripts/crawl-entertainment.js --type=web</code> |
+| "App Store游戏排行" | <code>node scripts/crawl-entertainment.js --type=game_free</code> |
+| "有什么好玩的游戏？" | <code>node scripts/crawl-entertainment.js --type=game_free</code> |
+| "App Store付费应用排行" | <code>node scripts/crawl-entertainment.js --type=app_paid</code> |
+| "看今日报纸" | <code>node scripts/crawl-paper.js</code> |
+| "今天人民日报说了什么？" | <code>node scripts/crawl-paper.js</code> |
+| "看昨天的报纸" | <code>node scripts/crawl-paper.js --date=yesterday</code> |
+| "3月10号的人民日报" | <code>node scripts/crawl-paper.js --date=2026-03-10</code> |
+| "头版头条是什么？" | <code>node scripts/crawl-paper.js --pages=1</code> |</p>
+<h2>注意事项</h2>
+<ol>
+<li>需要 Node.js 18+ 版本（使用内置 fetch API）</li>
+<li>所有数据实时获取，响应时间取决于上游数据源（通常 1-3 秒）</li>
+<li>快手热搜较不稳定，偶尔可能返回空数据</li>
+<li>无需任何 API Key 或密钥配置</li>
+</ol></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>7</dd></div><div><dt>未压缩大小</dt><dd>38.6 KB</dd></div><div><dt>更新于</dt><dd>2026-11-05 15:56:31</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

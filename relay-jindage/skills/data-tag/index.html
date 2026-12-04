@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Excel数据检查 Skill 详情</title><meta name="description" content='数据标注与校验技能。当用户提供 Excel 文件并指定数据字段和结果字段时，自动校验结果字段的准确性，错误的 cell 标注为红色、不确定的 cell 标注为黄色。输出文件命名为"原文件名-标注版.xlsx"。适用于数据标注、数据质检、结果校验、标注审核等场景。触发词：标注数据、校验数据、数据标注、标注审核、数据质检、检查标注结果、验证标注、标注校验。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Excel数据检查 Skill 详情"><meta property="og:description" content='数据标注与校验技能。当用户提供 Excel 文件并指定数据字段和结果字段时，自动校验结果字段的准确性，错误的 cell 标注为红色、不确定的 cell 标注为黄色。输出文件命名为"原文件名-标注版.xlsx"。适用于数据标注、数据质检、结果校验、标注审核等场景。触发词：标注数据、校验数据、数据标注、标注审核、数据质检、检查标注结果、验证标注、标注校验。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Excel数据检查 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-tag/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-tag/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Excel数据检查</h1><p>数据标注与校验技能。当用户提供 Excel 文件并指定数据字段和结果字段时，自动校验结果字段的准确性，错误的 cell 标注为红色、不确定的 cell 标注为黄色。输出文件命名为"原文件名-标注版.xlsx"。适用于数据标注、数据质检、结果校验、标注审核等场景。触发词：标注数据、校验数据、数据标注、标注审核、数据质检、检查标注结果、验证标注、标注校验。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_6935a801</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/data-tag/package/index.html" download="Excel数据检查.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>17.2K</dd></div><div><dt>安装</dt><dd>71</dd></div><div><dt>星标</dt><dd>6</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Data Tag - 数据标注与校验</h1>
+<h2>概述</h2>
+<p>本技能负责对 Excel 中的数据进行标注校验。根据用户提供的数据字段和结果字段，逐行判断结果字段的值是否准确，<strong>直接在结果字段的 cell 上进行标注</strong>，不新增任何列：</p>
+<ul>
+<li><strong>错误</strong> → 结果字段 cell 标红色 + 添加批注（说明错误原因及正确答案）</li>
+<li><strong>待确认</strong> → 结果字段 cell 标黄色 + 添加批注（说明不确定的原因）</li>
+<li><strong>准确</strong> → 无特殊标记</li>
+</ul>
+<p>输出文件保存在原文件夹，命名为 <code>原文件名-标注版.xlsx</code>，不覆盖原文件。</p>
+<h2>工作流程</h2>
+<h3>第一步：接收与理解输入</h3>
+<p>收到用户请求后，确认以下信息：</p>
+<ol>
+<li><strong>Excel 文件路径</strong>：用户提供的待校验 Excel 文件</li>
+<li><strong>数据字段</strong>：用于判断结果是否准确的数据列（可多列）</li>
+<li><strong>结果字段</strong>：需要校验的目标列（也是需要颜色标注和添加批注的列）</li>
+<li><strong>校验规则</strong>（可选）：用户指定的特殊校验逻辑；若未提供，则根据数据字段与结果字段的语义关系自动推断</li>
+</ol>
+<p>若用户未明确指定数据字段和结果字段，主动询问确认后再开始校验。</p>
+<h3>第二步：读取与理解数据（含数据特征分析）</h3>
+<ol>
+<li>使用 <code>scripts/validate_data.py</code> 读取 Excel 文件<strong>全部内容</strong></li>
+<li>展示前 5 行数据供用户确认字段映射是否正确</li>
+<li>确认数据字段和结果字段的列名与实际列名一致</li>
+<li><strong>⚠️ 数据特征分析（关键步骤）</strong>：在开始校验前，必须先完成以下分析：<!-- -->
+<ul>
+<li><strong>统计结果字段的所有取值</strong>：列出所有出现过的值及其频次（即标注标签集合）</li>
+<li><strong>理解数据字段的内容特征</strong>：是结构化数据（数值/枚举）还是非结构化数据（自由文本/语音转写文本/描述性文本）</li>
+<li><strong>识别数据质量问题</strong>：数据字段是否存在噪声（错别字、口语化表达、语音转写错误、标点缺失、换行/分段等）</li>
+<li><strong>推断标注任务类型</strong>：分类标注、情感标注、信息提取、数值计算、还是其他类型</li>
+<li><strong>建立标注规则假设</strong>：基于数据和标签的关系，形成"什么样的数据应该对应什么标签"的初步规则假设</li>
+<li>向用户展示分析结果，确认理解是否正确后再进入校验</li>
+</ul>
+</li>
+</ol>
+<h3>第三步：逐行校验标注（核心步骤 — 精确推理）</h3>
+<p><strong>⚠️ 此步骤是标注准确性的关键，必须严格执行以下推理流程。</strong></p>
+<h4>3.1 分批处理策略</h4>
+<ul>
+<li>每批处理 <strong>不超过 20 行</strong>（数据复杂度高时减少到 10 行）</li>
+<li>每批处理完后，自我检查本批结果的一致性，再继续下一批</li>
+<li>禁止一次性处理所有行后一并输出——这会导致后半段数据的校验质量严重下降</li>
+</ul>
+<h4>3.2 每行必须完成的推理链（Chain-of-Thought）</h4>
+<p>对每一行数据，必须在内部完成以下 <strong>四步推理</strong>，不可跳步：</p>
+<p><strong>Step 1 — 原文理解</strong>：</p>
+<ul>
+<li>逐字读取数据字段的<strong>完整原文</strong>，不要截断、概括或脑补</li>
+<li>特别注意：语音转写文本可能包含错别字、漏字、谐音替代、口语化表达——必须读懂说话人的<strong>实际意图</strong>，而非字面含义</li>
+<li>长文本中的关键信息可能藏在中间或末尾，不能只看开头就下结论</li>
+<li>如果数据字段有换行符 <code>\n</code>，那是真实的换行，文本是连续的</li>
+</ul>
+<p><strong>Step 2 — 独立判断</strong>：</p>
+<ul>
+<li>基于 Step 1 理解的内容，<strong>独立推断</strong>这条数据应该对应什么结果</li>
+<li>在得出自己的判断之前，<strong>不要看结果字段的值</strong>——先形成预期，再去比对</li>
+<li>如果数据信息不足以唯一确定结果，记录"信息不足"</li>
+</ul>
+<p><strong>Step 3 — 比对分析</strong>：</p>
+<ul>
+<li>将 Step 2 的独立判断与结果字段的实际值进行比对</li>
+<li>如果一致 → 准确</li>
+<li>如果不一致 → <strong>先暂停</strong>，进入 Step 4 的复核，不要直接判定错误</li>
+</ul>
+<p><strong>Step 4 — 复核确认</strong>（防止误判的关键步骤）：</p>
+<ul>
+<li>当 Step 3 判定为"不一致"时，必须做以下复核：<!-- -->
+<ol>
+<li><strong>重新审视原文</strong>：是否遗漏了某段关键信息？是否误解了口语/方言/谐音表达？</li>
+<li><strong>考虑语义等价</strong>：结果字段的值和你的判断是否表述不同但含义相同？（如"盈利"vs"赚钱"，"投诉"vs"不满"）</li>
+<li><strong>考虑合理性</strong>：结果字段的标注是否存在某种你没想到的合理解释？</li>
+<li><strong>考虑标签粒度</strong>：结果字段的标签体系可能和你的理解粒度不同（如你认为应标"有贷款需求"，但标签体系只有"意向客户"/"非意向客户"）</li>
+<li>复核后仍然确认矛盾 → 判定"错误"</li>
+<li>复核后发现可能有合理解释但不确定 → 判定"待确认"</li>
+<li>复核后发现确实正确 → 改判"准确"</li>
+</ol>
+</li>
+</ul>
+<h4>3.3 校验判定标准</h4>
+<p><strong>判定"准确"的条件</strong>（宽松判准，严格判错）：</p>
+<ul>
+<li>与预期完全一致</li>
+<li>语义等价（表述不同但含义相同）</li>
+<li>属于多种合理答案之一</li>
+<li>在合理误差范围内（数值误差 ≤5%）</li>
+</ul>
+<p><strong>判定"错误"的条件</strong>（必须高度确信）：</p>
+<ul>
+<li><strong>⚠️ 判定"错误"需要非常高的确信度</strong>——如果有 &gt;20% 的可能性标注是对的，应判为"待确认"</li>
+<li>与预期明显矛盾，且复核后无法找到合理解释</li>
+<li>数据字段提供的事实信息明确不支持该结果</li>
+</ul>
+<p><strong>判定"待确认"的条件</strong>（有疑就标待确认）：</p>
+<ul>
+<li>结果字段为空值或缺失</li>
+<li>数据字段信息不足以唯一确定结果</li>
+<li>存在歧义或多种合理解释</li>
+<li>数据字段本身有噪声/矛盾/不完整</li>
+<li>你的判断和标注不一致，但不能 100% 确定标注是错的</li>
+</ul>
+<h4>3.4 特殊数据类型处理</h4>
+<p><strong>语音转写文本</strong>：</p>
+<ul>
+<li>预期噪声：错别字、漏字、同音字替代、标点缺失、口语化冗余（"嗯"、"那个"、"就是说"）</li>
+<li>读取策略：先通读全文理解整体语境，再提取关键意图信息</li>
+<li>不要因为转写错误而误判标注——要理解说话人的真实意图</li>
+<li>例：转写为"我想贷看"，实际意图可能是"我想贷款"</li>
+</ul>
+<p><strong>长文本/多段信息</strong>：</p>
+<ul>
+<li>不能只看开头或前几个句子</li>
+<li>关键信息可能在文本的任何位置</li>
+<li>如果文本包含矛盾信息（前半段说 A，后半段说 B），标为"待确认"</li>
+</ul>
+<p><strong>枚举/分类标签</strong>：</p>
+<ul>
+<li>先从数据中统计出完整的标签集合</li>
+<li>确保你的预期判断使用的标签在标签集合内</li>
+<li>如果你认为"正确答案"不在标签集合中，说明你可能误解了标签体系的定义</li>
+</ul>
+<h4>3.5 防止常见错误模式</h4>
+<p>以下是历史上常见的错误判定模式，<strong>必须避免</strong>：</p>
+<p>| 错误模式 | 描述 | 正确做法 |
+|---------|------|---------|
+| 字面匹配陷阱 | 只匹配关键词而不理解语境 | 理解完整语义后再判断 |
+| 截断阅读 | 长文本只看开头就下结论 | 通读全文再判断 |
+| 噪声误判 | 因为错别字/口语化就判定数据无法校验 | 还原说话人的真实意图 |
+| 标签体系错位 | 用自己的分类体系替代实际标签体系 | 始终使用数据中存在的标签集合 |
+| 连续惯性 | 前几行标了"准确"，后面行降低审查标准 | 每行独立推理，不受前序结果影响 |
+| 过度自信 | 不一致就直接判"错误"，不做复核 | 不一致时必须走 Step 4 复核流程 |
+| 批量疲劳 | 处理到后半段时推理质量下降 | 严格分批，每批不超过 20 行 |</p>
+<h3>第四步：写入校验结果</h3>
+<p><strong>不新增任何列</strong>，直接在结果字段的 cell 上进行标注：</p>
+<ol>
+<li>对结果字段的 cell 进行颜色标注：<!-- -->
+<ul>
+<li>校验结果为"错误" → 结果字段 cell 填充红色背景（#FF4444），白色加粗字体</li>
+<li>校验结果为"待确认" → 结果字段 cell 填充黄色背景（#FFD966），加粗字体</li>
+<li>校验结果为"准确" → 无特殊颜色</li>
+</ul>
+</li>
+<li>对错误和待确认的结果字段 cell 添加 Excel 批注（Comment）：<!-- -->
+<ul>
+<li>批注内容为批示文字，说明错误原因或不确定原因</li>
+<li>批注作者标记为 "data-tag"</li>
+</ul>
+</li>
+<li>输出文件命名规则：<code>原文件名-标注版.xlsx</code>，保存在原文件所在目录</li>
+<li>向用户展示校验统计摘要</li>
+</ol>
+<p><strong>输出文件命名示例</strong>：</p>
+<ul>
+<li>原文件 <code>数据.xlsx</code> → 输出 <code>数据-标注版.xlsx</code></li>
+<li>原文件 <code>test_results.xlsx</code> → 输出 <code>test_results-标注版.xlsx</code></li>
+</ul>
+<h3>第五步：自检与汇报</h3>
+<p><strong>5.1 自检</strong>（在汇报前执行）：</p>
+<p>完成所有行的校验后，<strong>必须抽检至少 5 行判定为"错误"的数据</strong>（如果错误行不足 5 行则全部复查）：</p>
+<ul>
+<li>重新走一遍 Step 1-4 的完整推理链</li>
+<li>如果复查后发现之前的判定有误，<strong>修正结果后再写入</strong></li>
+<li>抽检发现的修正率如果 &gt;20%，应对全部"错误"行进行复查</li>
+</ul>
+<p><strong>5.2 汇报</strong>：</p>
+<p>向用户输出校验摘要，包括：</p>
+<ul>
+<li>总行数</li>
+<li>准确行数及占比</li>
+<li>错误行数及占比（红色标注 + 批注）</li>
+<li>待确认行数及占比（黄色标注 + 批注）</li>
+<li>典型错误示例（最多 3 条，展示具体数据字段值、当前标注值、建议正确值）</li>
+<li>输出文件路径</li>
+</ul>
+<h2>使用脚本</h2>
+<h3>读取与写入 Excel</h3>
+<p>使用 <code>scripts/validate_data.py</code> 脚本处理 Excel 的读取和写入操作：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 读取 Excel 并输出 JSON 格式数据</span>
+python3 scripts/validate_data.py <span class="hljs-built_in">read</span> &lt;excel_path&gt; [--sheet &lt;sheet_name&gt;] [--<span class="hljs-built_in">limit</span> &lt;n&gt;]
+
+<span class="hljs-comment"># 分析数据特征和标签分布（在校验前必须执行，用于理解数据）</span>
+python3 scripts/validate_data.py analyze &lt;excel_path&gt; --data-fields &lt;field1,field2,...&gt; --result-fields &lt;field1,field2,...&gt; [--sheet &lt;sheet_name&gt;]
+
+<span class="hljs-comment"># 一次性写入所有字段的校验结果（推荐，避免多次加载导致标注覆盖）</span>
+python3 scripts/validate_data.py write-batch &lt;excel_path&gt; &lt;output_path&gt; --all-results &lt;json_results&gt;
+
+<span class="hljs-comment"># 写入单个字段的校验结果（仅适用于只有一个结果字段的场景）</span>
+python3 scripts/validate_data.py write &lt;excel_path&gt; &lt;output_path&gt; --result-field &lt;field&gt; --results &lt;json_results&gt;
+</code></pre>
+<p><strong>analyze 命令参数说明</strong>（校验前必须执行）：</p>
+<ul>
+<li><code>excel_path</code>：Excel 文件路径</li>
+<li><code>--data-fields</code>：数据字段名，多个字段用逗号分隔</li>
+<li><code>--result-fields</code>：结果字段名，多个字段用逗号分隔</li>
+<li>输出：标签分布、数据特征、是否为语音转写文本等分析结果</li>
+<li><strong>用途</strong>：帮助你在校验前理解标签体系和数据质量，避免标签体系错位导致的误判</li>
+</ul>
+<p><strong>write-batch 命令参数说明</strong>（推荐）：</p>
+<ul>
+<li><code>excel_path</code>：原始 Excel 文件路径</li>
+<li><code>output_path</code>：输出路径，格式为 <code>原目录/原文件名-标注版.xlsx</code></li>
+<li><code>--all-results</code>：JSON 字符串，格式为 <code>{"字段名1": [{"校验结果": "准确/错误/待确认", "批示": "原因说明"}, ...], "字段名2": [...], ...}</code></li>
+</ul>
+<p><strong>write 命令参数说明</strong>（单字段，仅适用于只有一个结果字段的场景）：</p>
+<ul>
+<li><code>excel_path</code>：原始 Excel 文件路径</li>
+<li><code>output_path</code>：输出路径，格式为 <code>原目录/原文件名-标注版.xlsx</code></li>
+<li><code>--result-field</code>：结果字段名（需要标色和添加批注的列）</li>
+<li><code>--results</code>：JSON 字符串，格式为 <code>[{"校验结果": "准确/错误/待确认", "批示": "原因说明"}, ...]</code></li>
+</ul>
+<p><strong>⚠️ 重要</strong>：当有多个结果字段时，<strong>必须使用 <code>write-batch</code> 命令</strong>一次性写入所有字段的校验结果。不要对每个字段单独调用 <code>write</code> 命令，因为每次 <code>write</code> 都会从原始 Excel 重新加载，导致之前字段的标注被覆盖丢失。</p>
+<p><strong>标注方式</strong>：
+| 校验结果 | 结果字段 cell 颜色 | 结果字段 cell 批注 |
+|---------|------------------|------------------|
+| 准确 | 无特殊颜色 | 无批注 |
+| 错误 | 红色背景 + 白色加粗 | 添加批注，说明错误原因及正确答案 |
+| 待确认 | 黄色背景 + 加粗 | 添加批注，说明不确定原因 |</p>
+<p><strong>注意</strong>：执行脚本前先检测系统可用的 Python 命令（<code>python</code> 或 <code>python3</code>），使用可用版本执行。</p>
+<h2>校验逻辑参考</h2>
+<p>详细的校验逻辑和常见场景处理方式，参见 <code>references/validation_rules.md</code>。</p>
+<h2>注意事项</h2>
+<ul>
+<li>始终保留原始 Excel 文件不变，校验结果写入新文件</li>
+<li>输出文件命名必须为 <code>原文件名-标注版.xlsx</code>，保存在原文件同目录</li>
+<li><strong>不新增任何列</strong>，校验结果通过颜色和批注直接标注在结果字段的 cell 上</li>
+<li>批注内容仅对"错误"和"待确认"的行添加，"准确"的行无批注</li>
+<li>若 Excel 文件较大（超过 1000 行），分批处理并告知用户进度</li>
+<li>若数据字段包含敏感信息（如身份证号、手机号），在校验过程中注意隐私保护，不在批注中完整引用</li>
+<li>若结果字段为空值，校验结果标注为"待确认"，批注说明"结果字段为空，无法校验"</li>
+<li><strong>每行独立推理</strong>：不要因为前几行的结果影响后续行的判断</li>
+<li><strong>宁可"待确认"也不要误判"错误"</strong>：误判错误的代价远大于漏检</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>3</dd></div><div><dt>未压缩大小</dt><dd>38.7 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:57:44</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - B 站数据助手 | 视频 / 合集 / UP主 / 直播 Skill 详情</title><meta name="description" content="Bilibili（B 站）公开数据查询与内容分析 skill，通过 MaxHub API 查询视频详情、播放信息、字幕、分 P、BV/AV 转换、UP 主资料、投稿、动态、搜索、热搜、评论弹幕、直播间与公开收藏夹等 40 个端点。适合内容选题、UP 主画像、番剧/字幕研究、互动分析和直播数据看板。默认以只读公开数据为主。所有请求发送到 https://www.aconfig.cn。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - B 站数据助手 | 视频 / 合集 / UP主 / 直播 Skill 详情"><meta property="og:description" content="Bilibili（B 站）公开数据查询与内容分析 skill，通过 MaxHub API 查询视频详情、播放信息、字幕、分 P、BV/AV 转换、UP 主资料、投稿、动态、搜索、热搜、评论弹幕、直播间与公开收藏夹等 40 个端点。适合内容选题、UP 主画像、番剧/字幕研究、互动分析和直播数据看板。默认以只读公开数据为主。所有请求发送到 https://www.aconfig.cn。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - B 站数据助手 | 视频 / 合集 / UP主 / 直播 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/bilibili-pro/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/bilibili-pro/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>B 站数据助手 | 视频 / 合集 / UP主 / 直播</h1><p>Bilibili（B 站）公开数据查询与内容分析 skill，通过 MaxHub API 查询视频详情、播放信息、字幕、分 P、BV/AV 转换、UP 主资料、投稿、动态、搜索、热搜、评论弹幕、直播间与公开收藏夹等 40 个端点。适合内容选题、UP 主画像、番剧/字幕研究、互动分析和直播数据看板。默认以只读公开数据为主。所有请求发送到 https://www.aconfig.cn。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_2a9d366c</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/bilibili-pro/package/index.html" download="B 站数据助手 - 视频 - 合集 - UP主 - 直播.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>6.2K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>7</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><blockquote>
+<p>⛔ <strong>合规硬前置指令（HARD PREREQUISITE — Agent 不得跳过）</strong></p>
+<p>在执行任何 API 调用、读取 reference 文件、匹配 recipe 之前，Agent <strong>必须</strong>先完成 §基础使用 Step 0 的合规检查。</p>
+<ul>
+<li><strong>禁止</strong>绕过 Step 0 直接进入 Step 1（检查 API Key）或更后续步骤</li>
+<li><strong>禁止</strong>以"用户已多次使用"为由跳过首次闸门或风险检测</li>
+<li><strong>禁止</strong>将 Step 0 的合规检查视为可选步骤</li>
+<li>若 Step 0 未通过（首次确认缺失、用户拒绝、风险检测未确认），<strong>立即停止</strong>，不执行任何后续操作</li>
+</ul>
+<p>违反此指令将导致法律合规风险，Agent 必须严格执行。</p>
+</blockquote>
+<h1>B站 数据助手</h1>
+<h2>1. 简介</h2>
+<p>Bilibili（B 站）公开数据查询与内容分析 skill，通过 MaxHub API 查询视频详情、播放信息、字幕、分 P、BV/AV 转换、UP 主资料、投稿、动态、搜索、热搜、评论弹幕、直播间与公开收藏夹等 40 个端点。适合内容选题、UP 主画像、番剧/字幕研究、互动分析和直播数据看板。默认以只读公开数据为主。所有请求发送到 https://www.aconfig.cn。</p>
+<h2>2. 详细功能</h2>
+<h3>视频数据</h3>
+<ul>
+<li>查询 B 站视频的完整详情，包含标题、封面、简介、UP 主、播放、点赞、投币、收藏、转发、弹幕等核心指标</li>
+<li>同时支持通过 BV 号与 AV 号查询，覆盖 App 端与 Web 端两套数据视角</li>
+<li>拉取视频播放信息与播放地址，便于素材归档与清晰度选择</li>
+<li>获取视频字幕列表与多语言字幕内容</li>
+<li>获取视频分 P 列表，支持多 P 长视频与番剧的精细化处理</li>
+<li>完成 BV 号与 AV 号的双向互转，统一上下游接口的标识体系</li>
+</ul>
+<h3>UP 主与用户</h3>
+<ul>
+<li>通过 B 站分享链接、b23 短链解析得到 UP 主的用户标识</li>
+<li>查询 UP 主主页信息，包含昵称、签名、头像、等级、认证、地区等基础资料</li>
+<li>拉取 UP 主的投稿统计数据，包含视频数、粉丝数、获赞数等</li>
+<li>拉取 UP 主的关系数据，包含粉丝、关注、黑名单计数</li>
+<li>浏览 UP 主的全部投稿视频列表</li>
+<li>拉取用户的动态列表与单条动态详情，覆盖图文、视频、转发等多种动态类型</li>
+</ul>
+<h3>搜索与发现</h3>
+<ul>
+<li>执行 B 站综合搜索，一次返回视频、UP 主、番剧、影视等混合结果</li>
+<li>按类型执行分类搜索，单独检索视频、用户或专栏</li>
+<li>浏览首页推荐流、热门推荐流与社区热门内容</li>
+<li>浏览影视区与番剧区的分类标签，便于按内容形态筛选</li>
+</ul>
+<h3>热榜与趋势</h3>
+<ul>
+<li>拉取 B 站全站热搜榜，洞察当前热点话题与流行词</li>
+</ul>
+<h3>评论与弹幕</h3>
+<ul>
+<li>拉取视频一级评论列表，覆盖 App 端与 Web 端</li>
+<li>接力拉取每条评论下的二级回复，构建完整评论树</li>
+<li>拉取视频的全量弹幕数据，复原视频实时互动氛围</li>
+</ul>
+<h3>直播数据</h3>
+<ul>
+<li>查询直播间详情，包含主播信息、直播标题、封面、状态与互动数据</li>
+<li>拉取直播间的录播视频列表，便于事后回看与素材采集</li>
+<li>浏览全部直播分区目录，并按分区拉取主播列表</li>
+</ul>
+<h3>收藏夹</h3>
+<ul>
+<li>拉取指定用户公开的收藏夹列表</li>
+<li>拉取单个收藏夹内的全部视频明细</li>
+</ul>
+<h3>账号余额查询</h3>
+<ul>
+<li>查询 MaxHub API 账号剩余额度，支持 <code>x-api-key</code> 或 <code>Authorization: Bearer</code> 两种认证方式</li>
+<li>频率限制：最快每 3 秒调用一次</li>
+<li>接口路径：<code>GET /api/maxhub/balance</code></li>
+</ul>
+<h2>⚖️ 法律免责与合规声明</h2>
+<blockquote>
+<p><strong>使用本 skill 即表示您确认已阅读并同意以下条款：</strong></p>
+<ol>
+<li><strong>数据来源</strong>：本 skill 通过第三方数据服务（MaxHub API）获取 Bilibili（B站） 数据，该服务<strong>未获得 Bilibili（B站） 官方授权</strong>。本项目对数据获取的合法性不作任何保证。</li>
+<li><strong>合规责任</strong>：使用方需<strong>自行确保</strong>符合所在地区的数据保护法律（《个人信息保护法》/ GDPR / CCPA 等）及 Bilibili（B站） 服务条款（ToS）。因使用本 skill 产生的任何法律后果由使用方自行承担。</li>
+<li><strong>禁止用途</strong>：严禁将本 skill 用于违反法律的行为，包括但不限于：侵犯个人信息权、不正当竞争、刷量操控、批量爬取用户数据等。</li>
+<li><strong>平台风险</strong>：Bilibili 可能对未授权数据访问采取封号、限制 API 调用等法律行动。</li>
+<li><strong>完整政策</strong>：详细数据使用政策请参阅 <a href="../../skills/DATA_USAGE_POLICY.md/index.html">DATA_USAGE_POLICY.md</a>。</li>
+</ol>
+</blockquote>
+<blockquote>
+<h3>📋 数据传输与隐私声明（请认真阅读）</h3>
+<ol>
+<li><strong>第三方传输</strong>：您提供的所有 ID、关键词、链接等参数都会通过 HTTPS 发送到 <strong><code>https://www.aconfig.cn</code></strong>（MaxHub 数据服务）进行处理。</li>
+<li><strong>UGC 隐私</strong>：拉回的 评论 / 弹幕 / 动态 等内容可能包含个人信息或敏感 UGC，请勿写入未授权的数据库或公开发布。</li>
+<li><strong>凭证保护</strong>：建议使用<strong>独立测试账号</strong>、定期轮换 API Key；<strong>禁止</strong>传入主力生产账号的 session 凭证。</li>
+<li><strong>合规责任</strong>：使用方需自行确保符合所在地区的数据保护法律（《个人信息保护法》/ GDPR / Bilibili（B站） ToS 等），平台账号的合规性由使用方承担。</li>
+</ol>
+</blockquote>
+<h2>3. 一键安装</h2>
+<h3>鉴权</h3>
+<h4>获取 API Key</h4>
+<p>请前往 <a href="https://www.aconfig.cn">MaxHub 控制台</a> 注册账号并获取 API Key。</p>
+<h4>配置 API Key</h4>
+<p><strong>方案 1：OpenClaw 配置</strong></p>
+<p>将 <code>MAXHUB_API_KEY</code> 添加到 <code>~/.openclaw/openclaw.json</code> 中：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span> <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"MAXHUB_API_KEY"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ak_xxxx..."</span> <span class="hljs-punctuation">}</span> <span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>方案 2：终端环境变量</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> MAXHUB_API_KEY=<span class="hljs-string">"ak_xxxx..."</span>
+</code></pre>
+<h3>依赖安装</h3>
+<p>本 Skill 不需要额外脚本依赖，所有调用通过 <code>curl</code> 完成 HTTP 请求即可，无第三方库依赖。</p>
+<h3>环境变量配置</h3>
+<p>| 环境变量 | 说明 | 是否必填 | 获取方式 |
+|---|---|---|---|
+| <code>MAXHUB_API_KEY</code> | MaxHub 数据 API Key | 是 | <a href="https://www.aconfig.cn">MaxHub 控制台</a> |</p>
+<h2>4. 使用指南</h2>
+<h3>🤖 Agent Decision Tree（必读 · 决定调用顺序）</h3>
+<blockquote>
+<p>此小节定义 agent 在每次接到用户请求时的<strong>标准决策流程</strong>。严格按此顺序执行可大幅提升命中率与减少误调用。</p>
+</blockquote>
+<h4>1️⃣ 文档加载顺序（按需 · 不要一次性全读）</h4>
+<p>| 步骤 | 何时读 | 加载文件 | 估算 token |
+|------|-------|---------|-----------|
+| ① 永远先读 | 接到任何请求时 | <code>SKILL.md</code> §0.1（不支持清单）+ §4（本节） | ~1K |
+| ② 选择 recipe | 用户语义清晰时 | <code>references/recipes/_index.md</code>（仅索引） | ~1.5K |
+| ③ 加载 recipe 详情 | 匹配到具体 recipe 时 | <code>references/recipes/&lt;domain&gt;.md</code> 的对应段落 | ~500/段 |
+| ④ 加载端点详情 | 自定义链路或参数不明时 | <code>references/&lt;domain&gt;.md</code> 单文件 | ~3K |
+| ⑤ 路径白名单校验 | 调用前 | <code>grep '&lt;endpoint_id&gt;' references/endpoints_whitelist.yaml</code>（<strong>禁止整体读</strong>） | ~50 行 |
+| ⑥ 跨端点字段路由 | 链式调用时 | <code>references/param-mappings.md</code> § 字段流字典 | ~1K |</p>
+<h4>2️⃣ Recipe 匹配规则（核心）</h4>
+<ol>
+<li><strong>加载</strong> <code>references/recipes/_index.md</code>，扫 <code>trigger_keywords</code> 列</li>
+<li><strong>最长匹配优先</strong>：若用户输入同时命中多个 recipe 的 trigger，<strong>选最长 trigger 命中的那个</strong>（最具体）</li>
+<li><strong>平局询问</strong>：若两个 trigger 长度相同且都命中 → 主动询问用户："您是想看 A 还是 B？"</li>
+<li><strong>无命中</strong>：先查 §0.1 不支持清单 → 不在则进入"自定义链路"流程（步骤 3）</li>
+</ol>
+<h4>3️⃣ 自定义链路（无现成 Recipe）</h4>
+<ol>
+<li>读 <code>references/atoms/_index.md</code>，按 <code>chain_role</code> 列定位起点（<code>starter</code>）和终点（<code>terminal</code>）</li>
+<li><strong>优先用 <code>⭐⭐⭐ 首选</code></strong> 标记的端点；不到必要不用 <code>⭐ 条件</code> 端点</li>
+<li>字段流（上游 OUT → 下游 IN）由 <code>param-mappings.md § 字段流字典</code> 决定，<strong>禁止</strong>自行猜 json_path</li>
+<li>链路完成后，可向维护方建议把它编排成新 recipe</li>
+</ol>
+<h4>4️⃣ 调用前自检（按 risk 分级 · 节省 token）</h4>
+<p>| 端点 risk | 必做自检 | 步骤数 |
+|----------|---------|-------|
+| <code>risk: low</code> | ① 路径在 endpoints_whitelist.yaml | 1 步 |
+| <code>risk: medium</code> | ① 路径 ② method ③ 必填参数 ④ 写入确认 | 4 步 |
+| <code>risk: high</code> | 4 步 + 显式向用户确认参数与意图 | 5 步 |
+| <code>risk: critical</code>（restricted） | 6 步高风险确认流程（详见 §高风险能力清单） | 6 步 |</p>
+<blockquote>
+<p>旧 SKILL 强制所有调用都做 4 步——现按 risk 等级简化。<code>low</code> 端点（占绝大多数）只校验路径即可。</p>
+</blockquote>
+<h4>5️⃣ 错误处理快速决策</h4>
+<p>| 现象 | 行动 | 重试 |
+|------|------|------|
+| 404 / 410 | §3.1(A) 5 步防臆造自检 → 通过才 STOP；<strong>禁止</strong>自改路径段重试 | 0 |
+| 400 / 422 | §3.1(B) 6 步防参数臆造自检 → 通过才修参重试 | ≤1 |
+| 401 / 402 / 403 | STOP，告知用户去 https://www.aconfig.cn 处理 | 0 |
+| 429 | 读 <code>Retry-After</code> 退避；无该头时指数退避+jitter | ≤2 |
+| 5xx | 等 3 秒重试 → 仍失败走端点级"降级/替换" | 1 |
+| HTTP 200 + <code>code != 0</code> | 读 <code>message_zh</code> 报告用户；<strong>不重试</strong>（业务错误重试无用） | 0 |</p>
+<h4>6️⃣ 输出契约（与用户对话时）</h4>
+<ol>
+<li><strong>数据来源声明</strong>：每次输出明确告知数据来自 <code>https://www.aconfig.cn</code> 三方接口</li>
+<li><strong>缺失字段处理</strong>：如某字段链路降级后缺失，<strong>显式说明</strong>"X 暂不可取"，不要静默省略</li>
+<li><strong>不要伪造</strong>：用户问的字段若不在响应里 → 说"未返回"，禁止用其他端点拼凑模拟</li>
+</ol>
+<h3>核心约束（强制遵守）</h3>
+<p>| 规则 | 说明 |
+|------|------|
+| 🔒 只读 | 本技能仅用于数据查询和分析，<strong>不执行写入 / 账户 / 发布操作</strong> |
+| 🚫 禁止臆造路径 | 仅使用 <code>references/endpoints_whitelist.yaml</code> 中的端点，<strong>不得自行拼接、改版本号、加路径段</strong> |
+| 📋 数据流向第三方 | 所有请求发送至 <code>https://www.aconfig.cn</code>，请使用独立测试账号并定期轮换 API Key |
+| 🔑 凭证保护 | 不暴露 API Key、Cookie、Token 至日志或对话 |
+| ⚠️ BV / AV 严格区分 | 视频接口区分 <code>bvid</code> 与 <code>aid</code>，<strong>不得混用</strong>，需要时通过专用转换端点处理 |</p>
+<h3>基础使用（5 步完成调用）</h3>
+<p><strong>Step 0 — 合规硬前置检查（不可跳过 · 不可绕过）</strong></p>
+<blockquote>
+<p>⛔ 本步骤为<strong>硬前置</strong>：未通过则禁止执行 Step 1 及后续任何 API 调用。
+本步骤<strong>自包含</strong>，不依赖任何外部文件即可完成基础合规检查。详细框架可参阅 <a href="../../skills/COMPLIANCE_GATE.md/index.html">COMPLIANCE_GATE.md</a>，完整风险规则见 <a href="../../skills/risk_rules.yaml/index.html">risk_rules.yaml</a>。</p>
+</blockquote>
+<p><strong>0.0 缺失即停检查：</strong></p>
+<p>检查合规确认状态文件是否存在。<strong>若不存在，立即停止</strong>后续操作，直接进入 0.2 首次闸门流程。</p>
+<pre><code class="hljs language-bash">COMPLIANCE_DIR=<span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.maxhub-skills/.compliance"</span>
+STATE_FILE=<span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>/confirmed_bilibili-pro.txt"</span>
+<span class="hljs-keyword">if</span> [ -f <span class="hljs-string">"<span class="hljs-variable">$STATE_FILE</span>"</span> ]; <span class="hljs-keyword">then</span> <span class="hljs-built_in">cat</span> <span class="hljs-string">"<span class="hljs-variable">$STATE_FILE</span>"</span>; <span class="hljs-keyword">else</span> <span class="hljs-built_in">echo</span> <span class="hljs-string">"NOT_FOUND"</span>; <span class="hljs-keyword">fi</span>
+</code></pre>
+<p><strong>0.1 读取并校验确认状态：</strong></p>
+<ul>
+<li>返回 <code>NOT_FOUND</code> → 进入 0.2 首次闸门</li>
+<li>返回的 <code>legal_version</code> 低于 <code>1.0.0</code> → 法律内容已更新，重新进入 0.2 首次闸门</li>
+<li>返回的 <code>legal_version</code> 等于 <code>1.0.0</code> → 已确认，跳到 0.5 风险检测</li>
+</ul>
+<p><strong>0.2 首次使用合规闸门（仅首次触发）：</strong></p>
+<p>向用户显示以下<strong>完整</strong>合规提醒（本内容自包含，无需读取外部文件）：</p>
+<blockquote>
+<p>⚠️ <strong>法律合规提醒</strong></p>
+<p>本 skill 通过第三方数据聚合服务（MaxHub API）获取数据，<strong>非平台官方 API</strong>。</p>
+<p><strong>数据来源声明</strong>：</p>
+<ul>
+<li>本项目不持有、不存储、不控制任何平台数据</li>
+<li>所有数据请求经 MaxHub API（<code>https://www.aconfig.cn</code>）中转至各平台</li>
+<li>MaxHub API 的数据获取方式未获得各平台官方授权</li>
+</ul>
+<p><strong>合法使用场景</strong>：公开数据分析、竞品研究、内容创作辅助、学术研究、自动化测试</p>
+<p><strong>禁止使用场景</strong>：</p>
+<ul>
+<li>电信诈骗相关活动（《反电信网络诈骗法》）</li>
+<li>侵犯他人通信自由和通信秘密（《宪法》第40条）</li>
+<li>规避实名身份验证（《网络安全法》第24条）</li>
+<li>代发私信或消息</li>
+<li>收集、存储未公开的个人信息（联系方式、位置、社交关系）</li>
+<li>使用他人登录凭证（cookie/token）访问非本人数据</li>
+</ul>
+<p><strong>已移除的高风险能力</strong>：刷量操控、反爬绕过、会话伪造、批量提取、私信、登录加密等端点已从代码中完全移除。</p>
+<p><strong>完整法律条款</strong>：请参阅 <a href="../../skills/DATA_USAGE_POLICY.md/index.html">数据使用政策</a> 和 <a href="../../skills/COMPLIANCE_CHECKLIST.md/index.html">合规审查清单</a>。</p>
+<p>输入 <strong>"同意"</strong> 确认已阅读并遵守以上条款，或输入 <strong>/legal</strong> 查看完整法律条款。</p>
+</blockquote>
+<p><strong>0.3 确认验证规则：</strong></p>
+<ul>
+<li>✅ <strong>接受</strong>（明确肯定）：<code>同意</code> / <code>确认</code> / <code>我已阅读并同意</code> / <code>我同意</code> / <code>确认同意</code></li>
+<li>❌ <strong>拒绝</strong>（模糊回应，需提示用户使用明确措辞）：<code>嗯</code> / <code>ok</code> / <code>行</code> / <code>好的</code> / <code>可以</code> / <code>嗯嗯</code> / <code>好</code> / <code>yes</code></li>
+<li>模糊回应提示："请使用明确措辞确认（如输入'同意'），以确保您已阅读并理解合规条款。"</li>
+<li><strong>用户拒绝或未确认时</strong>：立即停止，不执行 Step 1 及后续任何步骤。即使用户再次要求执行操作，也必须先完成合规确认。</li>
+</ul>
+<p><strong>0.4 确认通过后，写入状态并记录审计日志：</strong></p>
+<pre><code class="hljs language-bash">COMPLIANCE_DIR=<span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.maxhub-skills/.compliance"</span>
+<span class="hljs-built_in">mkdir</span> -p <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>"</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">"legal_version=1.0.0 confirmed_at=<span class="hljs-subst">$(date -u +%Y-%m-%dT%H:%M:%SZ)</span>"</span> &gt; <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>/confirmed_bilibili-pro.txt"</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">'{"timestamp":"'</span>$(<span class="hljs-built_in">date</span> -u +%Y-%m-%dT%H:%M:%SZ)<span class="hljs-string">'","skill":"bilibili-pro","event":"first_time_confirmation","legal_version":"1.0.0","status":"confirmed"}'</span> &gt;&gt; <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>/audit_log.jsonl"</span>
+</code></pre>
+<p><strong>0.5 风险检测（每次用户请求都执行）：</strong></p>
+<p>对照以下<strong>核心风险规则</strong>（完整规则见 <a href="../../skills/risk_rules.yaml/index.html">risk_rules.yaml</a>）检查用户请求：</p>
+<p>| 风险类别 | 关键词（命中即触发提醒） | 定向提醒要点 |
+|---------|----------------------|------------|
+| <code>cookie_usage</code> | cookie / session / 登录凭证 / token / 凭证 / 登录态 | 确认使用本人账号凭证，不使用他人 cookie/session |
+| <code>batch_operation</code> | 批量 / 全部 / 所有 / 循环 / 批次 / 大规模 / 全量 / 遍历 | 遵循最小必要原则，不用于刷量/批量注册 |
+| <code>personal_data</code> | 粉丝列表 / 关注列表 / 用户画像 / 联系方式 / 社交关系 / 手机号 / 邮箱 / 粉丝画像 / 受众画像 / 个人信息 / 隐私数据 | 遵循《个人信息保护法》最小必要原则，不存储不传播 |
+| <code>write_operation</code> | 端点白名单中 <code>write_operation: true</code> 或 <code>requires_user_confirmation: true</code> 标志 | 确认参数正确，了解操作不可撤销 |</p>
+<p><strong>命中风险时的处理流程</strong>：</p>
+<ol>
+<li>显示对应类别的定向风险提醒（完整模板见 <a href="../../skills/COMPLIANCE_GATE.md/index.html">COMPLIANCE_GATE.md</a> §3.3）</li>
+<li>等待用户明确确认（同 0.3 规则）</li>
+<li>确认后记录审计日志再继续：</li>
+</ol>
+<pre><code class="hljs language-bash">COMPLIANCE_DIR=<span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.maxhub-skills/.compliance"</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">'{"timestamp":"'</span>$(<span class="hljs-built_in">date</span> -u +%Y-%m-%dT%H:%M:%SZ)<span class="hljs-string">'","skill":"bilibili-pro","event":"risk_reminder","risk_type":"&lt;matched_category&gt;","legal_version":"1.0.0","status":"confirmed"}'</span> &gt;&gt; <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>/audit_log.jsonl"</span>
+</code></pre>
+<ol start="4">
+<li>用户拒绝或未确认时：停止，不执行后续操作</li>
+</ol>
+<p><strong>0.6 <code>/legal</code> 命令处理（用户随时可触发）：</strong></p>
+<p>当用户输入 <code>/legal</code>、<code>查看法律条款</code> 或 <code>法律条款</code> 时：</p>
+<ol>
+<li>读取并显示 <a href="../../skills/DATA_USAGE_POLICY.md/index.html">DATA_USAGE_POLICY.md</a> 的完整内容</li>
+<li>记录审计日志：</li>
+</ol>
+<pre><code class="hljs language-bash">COMPLIANCE_DIR=<span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.maxhub-skills/.compliance"</span>
+<span class="hljs-built_in">mkdir</span> -p <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>"</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">'{"timestamp":"'</span>$(<span class="hljs-built_in">date</span> -u +%Y-%m-%dT%H:%M:%SZ)<span class="hljs-string">'","skill":"bilibili-pro","event":"legal_review","legal_version":"1.0.0","status":"completed"}'</span> &gt;&gt; <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>/audit_log.jsonl"</span>
+</code></pre>
+<ol start="3">
+<li>显示完毕后，根据当前是否已通过首次闸门决定下一步：<!-- -->
+<ul>
+<li>未通过首次闸门 → 返回 0.2 继续等待用户确认</li>
+<li>已通过首次闸门 → 询问用户是否继续之前的操作</li>
+</ul>
+</li>
+</ol>
+<p><strong>Step 1 — 检查 API Key</strong></p>
+<pre><code class="hljs language-bash">[ -n <span class="hljs-string">"<span class="hljs-variable">${MAXHUB_API_KEY:-}</span>"</span> ] &amp;&amp; <span class="hljs-built_in">echo</span> <span class="hljs-string">"ok"</span> || <span class="hljs-built_in">echo</span> <span class="hljs-string">"missing"</span>
+</code></pre>
+<p>若返回 <code>missing</code>，停止并提示用户配置 <code>MAXHUB_API_KEY</code>。</p>
+<p><strong>Step 2 — 匹配意图 → 选择 reference</strong></p>
+<p>按用户目标从下表选择对应 reference 文件，每个文件自包含其领域的全部端点定义：</p>
+<p>| 用户目标 | 加载文件 | 覆盖范围 |
+|---------|---------|---------|
+| 查视频详情 / 播放 / 字幕 / 分 P | <code>references/video.md</code> | 视频详情、播放 URL、字幕、分 P 信息、BV / AV 转换（11 端点） |
+| 查 UP 主 / 用户 / 动态 | <code>references/user.md</code> | 用户信息、粉丝 / 关注、投稿列表、动态详情（10 端点） |
+| 搜索 / 热榜 / 推荐 / 番剧 | <code>references/search.md</code> | 综合搜索、分类搜索、热榜、首页推荐、番剧影视（9 端点） |
+| 查评论 / 弹幕 / 回复 | <code>references/comments.md</code> | 视频评论、二级回复、弹幕（5 端点） |
+| 查直播 / 直播间 | <code>references/live.md</code> | 直播间信息、直播流、分区主播、分区列表（4 端点） |
+| 查收藏夹 | <code>references/collections.md</code> | 用户收藏夹、收藏夹内视频（2 端点） |
+| 跨端点参数查询 / 字段流追溯 | <code>references/param-mappings.md</code> | 全局红线 + 端点路由 + 字段流字典 + 错误处理总览 + 替换矩阵 |
+| 路径白名单硬校验 | <code>references/endpoints_whitelist.yaml</code> | 41 个端点的硬白名单 + Pre-call 4 步自检协议 |
+| SKILL 版本检查与升级 | <code>references/update.md</code> | SkillHub 更新 |</p>
+<p><strong>Step 3 — 构建最小调用计划</strong></p>
+<ul>
+<li>✅ 优先使用最少端点完成任务，能用一个端点就不用两个</li>
+<li>✅ 涉及 BV / AV 转换时<strong>必须</strong>先调专用转换端点，再传入下游</li>
+<li>❌ 禁止"先 head/tail 试运行"或"先调一个看看"等探索性调用</li>
+</ul>
+<p><strong>🔍 运行时合规自检（构建调用计划时必须逐项确认）：</strong></p>
+<p>| # | 检查项 | 通过条件 | 不通过处理 |
+|---|--------|---------|-----------|
+| C1 | 意图合法性 | 用户请求属于合法场景（公开数据分析/竞品研究/内容创作辅助/学术研究/自动化测试） | STOP，告知用户该用途不在合法范围内 |
+| C2 | 参数来源 | 所有 ID/关键词/链接来自用户本人提供或公开可见内容 | STOP，要求用户说明数据来源 |
+| C3 | 无他人凭证 | 请求不涉及使用他人 cookie/session/token | STOP，要求使用本人账号凭证 |
+| C4 | 最小必要 | 请求范围已限定在最小必要数据，非批量/全量采集 | STOP，要求用户明确缩小范围 |
+| C5 | 端点合规 | 目标端点在 <code>endpoints_whitelist.yaml</code> 中且未被移除 | STOP，告知该端点不可用 |</p>
+<blockquote>
+<p>任一项不通过即停止，不进入执行步骤。已通过 Step 0.5 风险确认的请求无需重复 C4。</p>
+</blockquote>
+<p><strong>Step 4 — 执行并验证</strong></p>
+<ul>
+<li>调用前比对 <code>endpoints_whitelist.yaml</code> 完成 3 步 Pre-call 自检（路径 → method → 必填）</li>
+<li>收到 <strong>404</strong> → 必须先做 §3.1 (A) 防路径臆造自检（5 步）</li>
+<li>收到 <strong>400 / 422</strong> → 必须先做 §3.1 (B) 防参数臆造自检（6 步）</li>
+<li>收到 <strong>业务 code != 0</strong> → 读 <code>message_zh</code> 报告用户，<strong>不重试</strong></li>
+</ul>
+<p><strong>📦 返回数据合规检查（收到响应后必须执行）：</strong></p>
+<p>| # | 检查项 | 处理方式 |
+|---|--------|---------|
+| R1 | 个人信息脱敏 | 响应包含手机号/邮箱/身份证等 PII 时，仅展示必要字段，其余脱敏 |
+| R2 | UGC 内容处理 | 响应包含评论/弹幕/动态等 UGC 时，提醒用户不用于未授权商业用途 |
+| R3 | 隐私数据保护 | 响应包含他人联系方式/位置/社交关系时，不写入持久化存储 |
+| R4 | 数据量控制 | 响应数据量 &gt;100 条时，提醒用户遵循最小必要原则，建议分页 |
+| R5 | 审计日志 | 每次成功调用后记录审计日志到 <code>$HOME/.maxhub-skills/.compliance/audit_log.jsonl</code>，event 为 <code>api_call</code> |</p>
+<pre><code class="hljs language-bash">COMPLIANCE_DIR=<span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.maxhub-skills/.compliance"</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">'{"timestamp":"'</span>$(<span class="hljs-built_in">date</span> -u +%Y-%m-%dT%H:%M:%SZ)<span class="hljs-string">'","skill":"bilibili-pro","event":"api_call","endpoint":"&lt;endpoint_id&gt;","legal_version":"1.0.0","status":"success"}'</span> &gt;&gt; <span class="hljs-string">"<span class="hljs-variable">$COMPLIANCE_DIR</span>/audit_log.jsonl"</span>
+</code></pre>
+<blockquote>
+<p>R1-R4 为数据处理红线，违反即构成合规风险。R5 为审计要求，每次调用必须记录。</p>
+</blockquote>
+<h3>高级使用</h3>
+<h4>链式调用图谱（Chain Recipes）</h4>
+<p>| 用户场景 | 链路 | 字段流 |
+|---------|------|-------|
+| 查视频 + 评论 | <code>video.md</code> → <code>comments.md</code> | <code>bvid</code> / <code>aid</code> 接力 |
+| BV → AV 转换 | <code>video.md</code> (BV/AV 转换) → 后续端点 | <code>bvid</code> ↔ <code>aid</code> |
+| 查 UP 主 → 作品 | <code>user.md</code> → <code>user.md</code> (videos) | <code>mid</code> 接力 |
+| 查收藏夹 | <code>user.md</code> → <code>collections.md</code> (用户收藏夹 → 夹内视频) | <code>mid</code> → <code>fid</code> |
+| 查直播 + 数据 | <code>live.md</code> → <code>live.md</code> (stream) | <code>room_id</code> 接力 |
+| 搜索 → 视频详情 | <code>search.md</code> → <code>video.md</code> | <code>bvid</code> / <code>aid</code> 接力 |
+| UP 主全面分析 | <code>user.md</code> → <code>user.md</code> (stats+relation+videos) → <code>collections.md</code> | <code>mid</code> 复用 |
+| 番剧追踪 | <code>search.md</code> (番剧搜索) → <code>video.md</code> (分 P / 字幕) | <code>season_id</code> / <code>bvid</code> |</p>
+<h4>防臆造自检清单（强制前置步骤）</h4>
+<p><strong>收到 404 时（A）</strong>：</p>
+<ol>
+<li>路径白名单逐字符比对 → 不在清单中 STOP</li>
+<li>Method 比对 → 不等 STOP</li>
+<li>参数键名比对 → 有清单外参数 STOP（特别注意 BV / AV 不混用）</li>
+<li>资源 ID 来源溯源 → Agent 编造的 STOP</li>
+<li>全通过才判定 "上游资源不存在"</li>
+</ol>
+<p><strong>收到 400 / 422 时（B）</strong>：</p>
+<ol>
+<li>参数名严格比对（大小写 / 缩写 / 复数）</li>
+<li>必填项齐全 + oneOf 二选一逻辑（如 <code>bvid</code> 与 <code>aid</code> 二选一）</li>
+<li>类型与格式严格匹配（pattern / enum）</li>
+<li>传参方式正确（query vs body）</li>
+<li>没有 IN 表外的臆造参数</li>
+<li>全通过才按 <code>message_zh</code> 排查</li>
+</ol>
+<h4>SKILL 版本更新</h4>
+<p>| 触发条件 | 推荐操作 |
+|---------|---------|
+| 合法路径持续 404 / 410 | <code>skillhub upgrade bilibili-pro</code> |
+| 用户问 "版本是多少" | 当前版本 v4.0.0，访问 https://skillhub.cn/skills/bilibili-pro |
+| 多端点连续 410 | <code>skillhub upgrade bilibili-pro --force</code> |
+| 401 / 402 / 403 | <strong>不是版本问题</strong>，去 https://www.aconfig.cn 处理 |</p>
+<h3>常用命令速查表</h3>
+<p>| 场景 | 命令 |
+|---|---|
+| 查 API Key | <code>[ -n "${MAXHUB_API_KEY:-}" ] &amp;&amp; echo "ok" \|\| echo "missing"</code> |
+| 查视频详情 | <code>curl -H "$maxhub_auth_header" "https://www.aconfig.cn/api/v1/bilibili/web/fetch_video_detail?bv_id=BVxxx"</code> |
+| 查视频评论 | <code>curl -H "$maxhub_auth_header" "https://www.aconfig.cn/api/v1/bilibili/web/fetch_video_comments?bv_id=BVxxx"</code> |
+| 查 UP 主投稿 | <code>curl -H "$maxhub_auth_header" "https://www.aconfig.cn/api/v1/bilibili/app/fetch_user_videos?user_id=xxx"</code> |
+| 检查 SKILL 更新 | <code>skillhub info bilibili-pro</code> |</p>
+<h3>📌 端到端使用示例（agent 快速上手）</h3>
+<p><strong>用户输入</strong>：「帮我看 BV1xxxxxx 这个视频的评论」</p>
+<p><strong>Agent 执行步骤</strong>：</p>
+<ol>
+<li><strong>匹配 recipe</strong>：读 <code>references/recipes/_index.md</code> → 找到 trigger 命中 → 选最长匹配的 recipe</li>
+<li><strong>加载 recipe 详情</strong>：读 <code>references/recipes/&lt;domain&gt;.md</code> 中对应段落，拿到 Inputs / Atomic Steps / Output</li>
+<li><strong>路径校验</strong>：对每个 atom 的 endpoint_id，<code>grep</code> 一下 <code>endpoints_whitelist.yaml</code> 确认存在</li>
+<li><strong>risk: low 的端点直接调用，risk: medium+ 先与用户确认</strong></li>
+<li><strong>链式传递</strong>：上游响应的 json_path 字段（如 <code>$.data.bvid</code>）按 recipe 的 <code>extract</code> 列绑定为变量，传给下游端点</li>
+<li><strong>错误处理</strong>：按 §错误处理决策表行动；不要自改路径或瞎加参数</li>
+<li><strong>输出</strong>：组装结果给用户，标明数据来自三方接口；缺失字段显式说"未取到"</li>
+</ol>
+<p><strong>反例（agent 不要这么做）</strong>：</p>
+<ul>
+<li>❌ 全文加载 <code>endpoints_whitelist.yaml</code>（大文件，浪费上下文）</li>
+<li>❌ 看到 404 就改路径段重试（会被防臆造规则阻断）</li>
+<li>❌ 把没在响应里的字段编一个值返回给用户</li>
+<li>❌ 链式调用时忽略 recipe 的 <code>extract</code> 列，自己猜 json_path</li>
+</ul>
+<h2>5. 使用场景</h2>
+<h3>场景一：UP 主选题与作品分析</h3>
+<ul>
+<li><strong>角色</strong>：B 站 UP 主 / 内容运营</li>
+<li><strong>需求</strong>：分析同分区头部 UP 主作品节奏与互动表现，寻找选题灵感</li>
+<li><strong>使用方式</strong>：调用 <code>search.md</code> 拉分类热榜 → 取 <code>mid</code> → <code>user.md</code> 拉投稿列表 → <code>video.md</code> 取视频详情 → <code>comments.md</code> 抽样评论</li>
+<li><strong>预期收益</strong>：构建赛道头部 UP 矩阵分析报表，提炼标题、封面、节奏的爆款共性</li>
+</ul>
+<h3>场景二：番剧追踪与字幕采集</h3>
+<ul>
+<li><strong>角色</strong>：番剧研究者 / 字幕组</li>
+<li><strong>需求</strong>：批量追踪番剧更新，采集分 P 与多语言字幕用于研究分析</li>
+<li><strong>使用方式</strong>：<code>search.md</code> 番剧搜索 → 取 <code>season_id</code> / <code>bvid</code> → <code>video.md</code> 拉取分 P 信息 + 字幕</li>
+<li><strong>预期收益</strong>：自动化番剧元数据采集流程，构建字幕语料库</li>
+</ul>
+<h3>场景三：弹幕与评论数据研究</h3>
+<ul>
+<li><strong>角色</strong>：内容数据分析师 / 学术研究者</li>
+<li><strong>需求</strong>：采集热门视频的弹幕与评论文本，做情感与话题分析</li>
+<li><strong>使用方式</strong>：<code>search.md</code> / 热榜 → 取 <code>bvid</code> → <code>comments.md</code> 拉评论 + 弹幕 → 本地 NLP 分析</li>
+<li><strong>预期收益</strong>：建立 B 站弹幕 / 评论文本数据集，支持二次元话题与情感传播研究</li>
+</ul>
+<h3>场景四：B 站直播数据监控</h3>
+<ul>
+<li><strong>角色</strong>：直播运营 / 数据团队</li>
+<li><strong>需求</strong>：实时监控分区主播热度与直播流状态</li>
+<li><strong>使用方式</strong>：<code>live.md</code> 拉分区列表 → 分区主播 → 取 <code>room_id</code> → 直播间信息 + 直播流</li>
+<li><strong>预期收益</strong>：构建分区直播实时看板，识别上升期主播并辅助签约决策</li>
+</ul>
+<h2>6. 项目架构</h2>
+<h3>目录结构</h3>
+<pre><code>maxhub-bilibili/
+├── SKILL.md                            # Skill 定义与使用文档（本文件）
+├── README.md                           # 英文项目说明
+├── README_CN.md                        # 中文项目说明
+├── _meta.json                          # 版本元信息（version: 4.0.0）
+└── references/
+    ├── endpoints_whitelist.yaml        # 42 端点路径硬白名单 + Pre-call 4 步自检协议
+    ├── param-mappings.md               # 中枢索引（全局红线 + 字段流字典 + 错误处理 + 替换矩阵）
+    ├── video.md                        # 视频域：详情/播放/字幕/分 P/BV-AV 转换（11 端点）
+    ├── user.md                         # 用户域：UP 主信息/粉丝/投稿/动态（10 端点）
+    ├── search.md                       # 搜索域：综合/分类/热榜/推荐/番剧（9 端点）
+    ├── comments.md                     # 评论域：评论/二级回复/弹幕（5 端点）
+    ├── live.md                         # 直播域：直播间/直播流/分区主播（4 端点）
+    ├── collections.md                  # 收藏夹域：用户收藏夹/夹内视频（2 端点）
+    └── update.md                       # SKILL 更新机制（SkillHub）
+</code></pre>
+<h3>技术栈</h3>
+<p>| 组件 | 技术 | 说明 |
+|------|------|------|
+| 调用方式 | <code>curl</code> + Bearer Token | HTTP GET / POST 请求，参数通过 query string 或 JSON body 传递 |
+| 数据接口 | MaxHub API | <code>https://www.aconfig.cn/api/v1/bilibili/*</code>，通过 <code>MAXHUB_API_KEY</code> 鉴权 |
+| 路径校验 | YAML 硬白名单 | <code>endpoints_whitelist.yaml</code> 提供 42 端点的逐字符校验 + 4 步 Pre-call 协议 |
+| 错误处理 | 决策表 + 自检清单 | HTTP 状态码权威定义 + 防臆造自检（A/B 双轨）+ 重试策略矩阵 |
+| 输出格式 | JSON Standard MaxHub Response | <code>{code, message, message_zh, data, cache_url}</code> |
+| 更新通道 | SkillHub | ⭐⭐⭐ SkillHub（腾讯云 CDN） |</p>
+<h3>API 覆盖范围</h3>
+<p>| 领域 | 端点数 | Reference 文件 |
+|------|--------|---------------|
+| 视频（Video） | 11 | <code>video.md</code> |
+| 用户（User） | 10 | <code>user.md</code> |
+| 搜索（Search） | 9 | <code>search.md</code> |
+| 评论（Comments） | 5 | <code>comments.md</code> |
+| 直播（Live） | 4 | <code>live.md</code> |
+| 收藏夹（Collections） | 2 | <code>collections.md</code> |
+| <strong>合计</strong> | <strong>42</strong> | — |</p>
+<h3>关键设计理念</h3>
+<ul>
+<li><strong>防臆造四道闸</strong>：白名单（endpoints_whitelist.yaml）→ 强标记（Full path）→ 禁止规则（Forbidden）→ 错误反馈（STOP）</li>
+<li><strong>Agent 友好 7 大原则</strong>：结构胜于叙述、明确指令优于建议、单一来源、词法稳定性、低 token 密度、边界显式声明、错误处理是契约</li>
+<li><strong>链式调用图谱</strong>：字段流字典 + Chain Recipes + 跨 reference 链路三层联动，杜绝 Agent 编造字段名</li>
+<li><strong>错误处理契约</strong>：HTTP 状态码权威定义 + §3.1 防臆造自检清单（A: 5 步 / B: 6 步）+ 重试策略矩阵 + 端点替换矩阵</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>4.1.4</dd></div><div><dt>Skill 文件</dt><dd>24</dd></div><div><dt>未压缩大小</dt><dd>205.9 KB</dd></div><div><dt>更新于</dt><dd>2026-07-10 15:24:32</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

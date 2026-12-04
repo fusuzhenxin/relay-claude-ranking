@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - email-mcp MCP 详情</title><meta name="description" content="一个基于Model Context Protocol的通用邮箱管理服务器，支持QQ、163、Gmail等主流邮箱服务商的自动配置，提供邮件发送、接收、附件管理等完整功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - email-mcp MCP 详情"><meta property="og:description" content="一个基于Model Context Protocol的通用邮箱管理服务器，支持QQ、163、Gmail等主流邮箱服务商的自动配置，提供邮件发送、接收、附件管理等完整功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - email-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/timecyber-email-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/timecyber-email-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>email-mcp</h1><p>一个基于Model Context Protocol的通用邮箱管理服务器，支持QQ、163、Gmail等主流邮箱服务商的自动配置，提供邮件发送、接收、附件管理等完整功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 📧 通用邮箱 MCP Server</h2>
+<p>一个让AI轻松接管邮箱的通用MCP服务器，基于 Model Context Protocol (MCP) 构建，支持在 MCP-X、Claude Desktop 等 MCP 客户端中使用。支持多种邮箱服务商自动配置，如QQ邮箱、163邮箱、Gmail、Outlook、腾讯企业邮箱、网易企业邮箱、阿里云邮箱、新浪邮箱、搜狐邮箱等。</p>
+<h2>🚀 快速开始</h2>
+<h3>方式一：直接使用npm包（推荐）</h3>
+<h4>1. 安装npm包</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 全局安装</span>
+npm install -g mcp-email
+
+<span class="hljs-comment"># 或本地安装</span>
+npm install mcp-email
+</code></pre>
+<h4>2. 在MCP客户端中配置</h4>
+<p><strong>MCP-X 配置示例：</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"universal-email"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"mcp-email"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"EMAIL_USER"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-email@domain.com"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"EMAIL_PASSWORD"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-password-or-auth-code"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"EMAIL_TYPE"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"auto"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>方式二：从源码安装</h3>
+<h4>1. 克隆项目</h4>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/TimeCyber/email-mcp.git
+<span class="hljs-built_in">cd</span> email-mcp
+</code></pre>
+<h4>2. 安装依赖</h4>
+<pre><code class="hljs language-bash">npm install
+</code></pre>
+<h4>3. 配置 MCP 客户端（源码安装）</h4>
+<p><strong>MCP-X 配置：</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"universal-email"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"F:\\path\\to\\email-mcp\\index.js"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"EMAIL_USER"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-email@domain.com"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"EMAIL_PASSWORD"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-password-or-auth-code"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"EMAIL_TYPE"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"auto"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>企业邮箱配置：</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"enterprise-email"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"F:\\path\\to\\email-mcp\\index.js"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"EMAIL_USER"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"user@company.com"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"EMAIL_PASSWORD"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-enterprise-auth-code"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"EMAIL_TYPE"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"exmail"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>4. 测试配置</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 测试邮件配置是否成功</span>
+node test-auto-config.js
+</code></pre>
+<h2>✨ 主要特性</h2>
+<ul>
+<li>📤 <strong>邮件发送</strong>：支持发送HTML和纯文本邮件</li>
+<li>👥 <strong>多收件人</strong>：支持多个收件人、抄送、密送</li>
+<li>📎 <strong>附件支持</strong>：支持文件附件和Base64编码内容</li>
+<li>🔧 <strong>动态配置</strong>：支持运行时配置邮箱服务器</li>
+<li>🔍 <strong>连接测试</strong>：内置SMTP服务器连接测试</li>
+<li>🛡️ <strong>安全认证</strong>：支持微信企业邮箱授权码认证</li>
+<li>⚡ <strong>高性能</strong>：优化的连接超时和重试机制</li>
+</ul>
+<h2>📦 安装指南</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># npm 安装</span>
+npm install -g mcp-email
+
+<span class="hljs-comment"># 使用 npx 运行（推荐）</span>
+npx mcp-email
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>发送邮件</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"to"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"recipient@example.com"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"subject"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"测试邮件"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"这是一封测试邮件"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>获取最近邮件</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"limit"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">10</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"days"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">7</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>获取邮件内容</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"uid"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"12345"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>设置邮箱账号</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"email"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"user@qq.com"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"password"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-auth-code"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>列出支持的邮箱</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span><span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>手动配置服务器</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"user"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-email@domain.com"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"password"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-password"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"smtpHost"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"smtp.domain.com"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"smtpPort"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">465</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"smtpSecure"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>测试连接</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"testType"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"smtp"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>高级用法</h3>
+<h4>带抄送和HTML内容的邮件发送</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"to"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"recipient1@example.com"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"recipient2@example.com"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"cc"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"manager@example.com"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"subject"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"项目报告"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"请查看项目报告"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"html"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"&lt;h1&gt;项目报告&lt;/h1&gt;&lt;p&gt;项目进展顺利。&lt;/p&gt;"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>带附件的邮件发送</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"to"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"recipient@example.com"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"subject"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"带附件的邮件"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"请查看附件"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"attachments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"filename"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"report.pdf"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"path"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"C:\\path\\to\\report.pdf"</span>
+    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"filename"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"data.txt"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"content"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"SGVsbG8gV29ybGQ="</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>企业邮箱设置</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"email"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"user@company.com"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"password"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-enterprise-auth-code"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"provider"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"exmail"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>📚 详细文档</h2>
+<p>项目提供了详细的配置指南，包含各大邮箱服务商的配置说明：
+📖 <strong><a href="../../mcp/CONFIG_GUIDE.md/index.html">CONFIG_GUIDE.md</a></strong> - 完整配置指南，包含：</p>
+<ul>
+<li>📧 163邮箱详细配置教程</li>
+<li>🏢 微信企业邮箱配置指南</li>
+<li>🌐 QQ邮箱、Gmail等主流邮箱配置</li>
+<li>🛠️ 故障排除和常见问题解决</li>
+</ul>
+<h2>🔧 技术细节</h2>
+<h3>MCP 工具说明</h3>
+<h4>1. <code>send_email</code> - 发送邮件</h4>
+<p>发送邮件，支持多种格式和收件人。</p>
+<ul>
+<li><strong>参数</strong>：
+<ul>
+<li><strong><code>to</code></strong> (必需)：收件人邮箱地址数组</li>
+<li><strong><code>subject</code></strong> (必需)：邮件主题</li>
+<li><strong><code>text</code></strong> (必需)：纯文本邮件内容</li>
+<li><strong><code>cc</code></strong> (可选)：抄送邮箱地址数组</li>
+<li><strong><code>bcc</code></strong> (可选)：密送邮箱地址数组</li>
+<li><strong><code>html</code></strong> (可选)：HTML格式邮件内容</li>
+<li><strong><code>attachments</code></strong> (可选)：附件数组</li>
+</ul>
+</li>
+</ul>
+<h4>2. <code>get_recent_emails</code> - 获取最近邮件</h4>
+<p>获取最近几天的邮件列表，自动选择最佳协议（IMAP/POP3）。</p>
+<ul>
+<li><strong>参数</strong>：
+<ul>
+<li><strong><code>limit</code></strong> (可选)：返回邮件数量限制，默认20</li>
+<li><strong><code>days</code></strong> (可选)：获取最近几天的邮件，默认3天</li>
+</ul>
+</li>
+</ul>
+<h4>3. <code>get_email_content</code> - 获取邮件内容</h4>
+<p>获取指定邮件的详细内容。</p>
+<ul>
+<li><strong>参数</strong>：
+<ul>
+<li><strong><code>uid</code></strong> (必需)：邮件唯一标识符（从邮件列表中获取）</li>
+</ul>
+</li>
+</ul>
+<h4>4. <code>setup_email_account</code> - 设置邮箱账号</h4>
+<p>自动识别邮箱类型并配置服务器，支持8大邮箱服务商。</p>
+<ul>
+<li><strong>参数</strong>：
+<ul>
+<li><strong><code>email</code></strong> (必需)：邮箱地址</li>
+<li><strong><code>password</code></strong> (必需)：邮箱密码或授权码</li>
+<li><strong><code>provider</code></strong> (可选)：邮箱提供商（手动指定，用于企业邮箱）</li>
+</ul>
+</li>
+<li><strong>支持的邮箱类型</strong>：
+<ul>
+<li><code>qq</code> - QQ邮箱</li>
+<li><code>163</code> - 网易邮箱</li>
+<li><code>gmail</code> - Gmail</li>
+<li><code>outlook</code> - Outlook/Hotmail</li>
+<li><code>exmail</code> - 腾讯企业邮箱</li>
+<li><code>netease-enterprise</code> - 网易企业邮箱</li>
+<li><code>aliyun</code> - 阿里云邮箱</li>
+<li><code>sina</code> - 新浪邮箱</li>
+<li><code>sohu</code> - 搜狐邮箱</li>
+</ul>
+</li>
+</ul>
+<h4>5. <code>list_supported_providers</code> - 列出支持的邮箱</h4>
+<p>查看所有支持的邮箱服务商及其配置信息。</p>
+<ul>
+<li><strong>参数</strong>：无需参数</li>
+</ul>
+<h4>6. <code>configure_email_server</code> - 手动配置服务器</h4>
+<p>手动配置邮箱服务器设置（高级用户使用）。</p>
+<ul>
+<li><strong>参数</strong>：
+<ul>
+<li><strong><code>user</code></strong> (必需)：邮箱账号</li>
+<li><strong><code>password</code></strong> (必需)：邮箱密码或授权码</li>
+<li><strong><code>smtpHost</code></strong> (可选)：SMTP服务器地址</li>
+<li><strong><code>smtpPort</code></strong> (可选)：SMTP端口</li>
+<li><strong><code>smtpSecure</code></strong> (可选)：是否使用SSL</li>
+<li><strong><code>imapHost</code></strong> (可选)：IMAP服务器地址</li>
+<li><strong><code>imapPort</code></strong> (可选)：IMAP端口</li>
+<li><strong><code>imapSecure</code></strong> (可选)：是否使用SSL</li>
+</ul>
+</li>
+</ul>
+<h4>7. <code>test_email_connection</code> - 测试连接</h4>
+<p>测试邮箱服务器连接状态。</p>
+<ul>
+<li><strong>参数</strong>：
+<ul>
+<li><strong><code>testType</code></strong> (可选)：测试类型
+<ul>
+<li><code>smtp</code> - 仅测试发送服务器</li>
+<li><code>imap</code> - 仅测试接收服务器</li>
+<li><code>both</code> - 测试全部（默认）</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3>支持的邮箱服务商</h3>
+<h4>主流邮箱服务器配置</h4>
+<p>| 邮箱类型 | SMTP服务器 | SMTP端口 | IMAP服务器 | IMAP端口 | 推荐协议 |
+|---------|------------|----------|------------|----------|----------|
+| QQ邮箱 | smtp.qq.com | 587 | imap.qq.com | 993 | IMAP |
+| 网易邮箱 | smtp.163.com | 465 | imap.163.com | 993 | POP3* |
+| Gmail* | smtp.gmail.com | 587 | imap.gmail.com | 993 | IMAP |
+| Outlook | smtp-mail.outlook.com | 587 | outlook.office365.com | 993 | IMAP |
+| 腾讯企业邮箱 | smtp.exmail.qq.com | 465 | imap.exmail.qq.com | 993 | IMAP |
+| 阿里云邮箱 | smtp.mxhichina.com | 465 | imap.mxhichina.com | 993 | IMAP |</p>
+<p>*<strong>网易邮箱（163/126/yeah）自动使用POP3协议以避免"Unsafe Login"错误</strong></p>
+<p><em><strong>Gmail特殊说明</strong>：从2025年5月1日起，Google Workspace账号不再支持"less secure apps"，必须使用OAuth认证。个人Gmail需要使用应用专用密码。详见<a href="../../mcp/CONFIG_GUIDE.md/index.html#gmail-%E8%AF%A6%E7%BB%86%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B">配置指南</a>。</em>*</p>
+<h4>自动配置特性</h4>
+<ul>
+<li>✅ <strong>智能识别</strong>：根据邮箱域名自动选择服务器配置</li>
+<li>✅ <strong>协议优化</strong>：163邮箱自动使用POP3，其他使用IMAP</li>
+<li>✅ <strong>企业邮箱</strong>：支持通过 <code>EMAIL_TYPE</code> 字段手动指定</li>
+<li>✅ <strong>错误处理</strong>：IMAP失败时自动尝试POP3协议</li>
+</ul>
+<h3>故障排除</h3>
+<h4>常见错误和解决方案</h4>
+<h5>1. <code>535 Error: authentication failed</code></h5>
+<p><strong>原因</strong>：认证失败
+<strong>解决方案</strong>：</p>
+<ul>
+<li>确认已在邮箱设置中开启SMTP/IMAP/POP3服务</li>
+<li>重新生成授权码或应用专用密码</li>
+<li>检查邮箱地址和授权码是否正确</li>
+<li>对于企业邮箱，确认管理员已允许第三方访问</li>
+</ul>
+<h5>2. <code>[IMAP] EXAMINE Unsafe Login</code> (网易邮箱常见)</h5>
+<p><strong>原因</strong>：网易邮箱安全限制
+<strong>解决方案</strong>：</p>
+<ul>
+<li>系统会自动切换到POP3协议</li>
+<li>确认已在网易邮箱中开启POP3/SMTP服务</li>
+<li>使用最新生成的16位授权码</li>
+</ul>
+<h5>3. <code>ECONNREFUSED</code> 或连接超时</h5>
+<p><strong>原因</strong>：网络连接问题
+<strong>解决方案</strong>：</p>
+<ul>
+<li>检查网络连接状态</li>
+<li>确认防火墙没有阻挡邮件端口 (25, 465, 587, 993, 995)</li>
+<li>尝试不同的网络环境或VPN</li>
+</ul>
+<h5>4. <code>EMAIL_TYPE</code> 相关错误</h5>
+<p><strong>原因</strong>：企业邮箱域名和服务器不匹配
+<strong>解决方案</strong>：</p>
+<ul>
+<li>为企业邮箱设置正确的 <code>EMAIL_TYPE</code> 字段</li>
+<li>腾讯企业邮箱设置为 <code>"exmail"</code></li>
+<li>网易企业邮箱设置为 <code>"netease-enterprise"</code></li>
+</ul>
+<h4>诊断工具</h4>
+<p>使用内置诊断命令：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 测试邮箱配置</span>
+node test-auto-config.js
+
+<span class="hljs-comment"># 测试EMAIL_TYPE功能</span>
+node test-email-type.js
+
+<span class="hljs-comment"># 使用MCP工具测试连接</span>
+<span class="hljs-comment"># 在MCP客户端中调用 test_email_connection</span>
+</code></pre>
+<h4>调试技巧</h4>
+<ol>
+<li><strong>查看详细日志</strong>：系统会自动输出配置和连接信息</li>
+<li><strong>使用测试工具</strong>：通过 <code>test_email_connection</code> 诊断问题</li>
+<li><strong>检查邮箱类型</strong>：使用 <code>list_supported_providers</code> 确认支持</li>
+<li><strong>逐步配置</strong>：先使用 <code>setup_email_account</code> 自动配置</li>
+</ol>
+<h3>项目结构</h3>
+<pre><code>├── index.js                     # MCP Server主程序
+├── package.json                # 项目依赖配置
+├── README.md                   # 项目主文档
+├── CONFIG_GUIDE.md            # 详细配置指南
+├── .gitignore                 # Git忽略文件
+├── 📁 配置模板/
+│   ├── mcp-x_config_v2.json      # 通用配置模板
+│   └── mcp-x_config_multi.json   # 多账户配置
+├── 📁 测试工具/
+│   ├── test-auto-config.js       # 自动配置测试
+│   └── test-email-type.js        # EMAIL_TYPE功能测试
+└── LICENSE                     # 开源许可证
+</code></pre>
+<h4>核心文件说明</h4>
+<ul>
+<li><strong><code>index.js</code></strong> - 主要的MCP服务器程序，包含所有邮件功能</li>
+<li><strong><code>CONFIG_GUIDE.md</code></strong> - 详细的配置指南，包含各种邮箱配置说明</li>
+<li><strong><code>mcp-x_config_v2.json</code></strong> - 通用配置模板，支持EMAIL_TYPE字段</li>
+<li><strong><code>test-auto-config.js</code></strong> - 测试自动配置功能的脚本</li>
+<li><strong><code>test-email-type.js</code></strong> - 验证EMAIL_TYPE字段功能的测试脚本</li>
+</ul>
+<h2>📦 邮箱配置指南</h2>
+<h3>获取授权码</h3>
+<h4>腾讯企业邮箱</h4>
+<ol>
+<li>访问 <a href="https://exmail.qq.com/">企业邮箱管理后台</a></li>
+<li>进入 <strong>"设置"</strong> → <strong>"账户"</strong> → <strong>"客户端专用密码"</strong></li>
+<li>生成 <strong>客户端专用密码</strong> (授权码)</li>
+<li>进入 <strong>"设置"</strong> → <strong>"收发信设置"</strong> → <strong>"设置方法"</strong></li>
+<li>开启 <strong>"POP/IMAP/SMTP服务"</strong></li>
+</ol>
+<h4>QQ邮箱</h4>
+<ol>
+<li>登录QQ邮箱，进入**"设置"** → <strong>"账户"</strong></li>
+<li>开启**"POP3/IMAP/SMTP/Exchange/CardDAV/CalDAV服务"**</li>
+<li>生成授权码</li>
+</ol>
+<h4>163邮箱</h4>
+<ol>
+<li>登录163邮箱，进入**"设置"** → <strong>"POP3/SMTP/IMAP"</strong></li>
+<li>开启**"POP3/SMTP/IMAP服务"**</li>
+<li>设置客户端授权密码</li>
+</ol>
+<blockquote>
+<p>💡 <strong>使用建议</strong></p>
+<ul>
+<li>企业邮箱必须设置 <code>EMAIL_TYPE</code> 字段！</li>
+<li>个人邮箱可以使用 <code>EMAIL_TYPE: "auto"</code> 自动识别</li>
+</ul>
+</blockquote>
+<p>📖 <strong><a href="../../mcp/CONFIG_GUIDE.md/index.html">CONFIG_GUIDE.md</a></strong> - 完整配置指南，包含所有邮箱类型详细说明</p>
+<h2>🔐 安全注意事项</h2>
+<ol>
+<li><strong>保护授权码</strong>：不要将授权码提交到版本控制系统</li>
+<li><strong>使用环境变量</strong>：推荐使用环境变量存储敏感信息</li>
+<li><strong>定期更新</strong>：定期更新授权码和检查安全设置</li>
+<li><strong>权限控制</strong>：确保只有授权用户可以访问MCP服务器</li>
+</ol>
+<h2>📞 技术支持</h2>
+<h3>文档资源</h3>
+<ul>
+<li>📋 <strong><a href="../../mcp/CONFIG_GUIDE.md/index.html">CONFIG_GUIDE.md</a></strong> - 完整配置指南</li>
+<li>🔧 <strong>测试工具</strong> - 使用 <code>test-auto-config.js</code> 和 <code>test-email-type.js</code></li>
+<li>🛠️ <strong>内置诊断</strong> - 使用 <code>test_email_connection</code> 工具</li>
+</ul>
+<h3>官方文档</h3>
+<ul>
+<li><a href="https://help.mail.163.com/faqDetail.do?code=d7a5dc8471cd0c0e8b4b8f4f8e49998b374173cfe9171305fa1ce630d7f67ac2a5feb28b66796d3b">网易邮箱客户端设置</a></li>
+<li><a href="https://open.work.weixin.qq.com/help2/pc/19886?person_id=1">腾讯企业邮箱配置</a></li>
+<li><a href="https://kf.qq.com/product/tx_mail.html">QQ邮箱帮助中心</a></li>
+<li><a href="https://support.google.com/mail/answer/7126229">Gmail设置指南</a></li>
+</ul>
+<h3>贡献指南</h3>
+<p>欢迎提交 Issue 和 Pull Request 来改进这个项目！</p>
+<ul>
+<li>🐛 <strong>报告Bug</strong>：请详细描述问题和复现步骤</li>
+<li>💡 <strong>功能建议</strong>：欢迎提出新的邮箱支持需求</li>
+<li>📝 <strong>文档改进</strong>：帮助完善使用文档</li>
+</ul>
+<h3>项目状态</h3>
+<ul>
+<li>✅ <strong>生产就绪</strong>：支持8大主流邮箱服务商</li>
+<li>🔄 <strong>持续更新</strong>：根据用户反馈不断改进</li>
+<li>🛡️ <strong>安全保障</strong>：支持SSL/TLS加密和授权码认证</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>MIT License - 详见 <a href="../../mcp/LICENSE/index.html">LICENSE</a> 文件</p>
+<hr>
+<h2>🎉 快速测试</h2>
+<p>配置完成后，可以在MCP客户端中测试功能：
+<strong>发送测试邮件</strong>：</p>
+<pre><code>请发送一封测试邮件到 test@example.com，主题为"MCP测试邮件"，内容为"Hello from Universal Email MCP!"
+</code></pre>
+<p><strong>获取邮件列表</strong>：</p>
+<pre><code>请获取最近3天的邮件列表，限制10封邮件
+</code></pre>
+<p><strong>测试连接</strong>：</p>
+<pre><code>请测试邮箱连接状态
+</code></pre>
+<p>如果一切配置正确，所有功能都应该正常工作！🚀</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>timecyber</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/timecyber/email-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 09:01:53</em></span><span><strong>ID</strong><em>timecyber-email-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "javascript",
+  "mcp_install": "{\n  \"mcpServers\": {\n    \"universal-email\": {\n      \"command\": \"npx\",\n      \"args\": [\"mcp-email\"],\n      \"env\": {\n        \"EMAIL_USER\": \"your-email@domain.com\",\n        \"EMAIL_PASSWORD\": \"your-password-or-auth-code\",\n        \"EMAIL_TYPE\": \"auto\"\n      }\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"universal-email\": {\n      \"command\": \"node\",\n      \"args\": [\"F:\\\\path\\\\to\\\\email-mcp\\\\index.js\"],\n      \"env\": {\n        \"EMAIL_USER\": \"your-email@domain.com\",\n        \"EMAIL_PASSWORD\": \"your-password-or-auth-code\",\n        \"EMAIL_TYPE\": \"auto\"\n      }\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"enterprise-email\": {\n      \"command\": \"node\",\n      \"args\": [\"F:\\\\path\\\\to\\\\email-mcp\\\\index.js\"],\n      \"env\": {\n        \"EMAIL_USER\": \"user@company.com\",\n        \"EMAIL_PASSWORD\": \"your-enterprise-auth-code\",\n        \"EMAIL_TYPE\": \"exmail\"\n      }\n    }\n  }\n}"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>沟通协作</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>邮箱管理</span><span>邮件发送</span><span>多协议支持</span><span>自动配置</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-workspace"><div class="mcp-generator-controls"><div class="mcp-client-picker" role="tablist" aria-label="MCP 客户端配置生成器"><button type="button" role="tab" aria-selected="true" class="is-selected-client"><strong>Claude Desktop</strong><small>claude_desktop_config.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Cursor</strong><small>.cursor/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>VS Code</strong><small>.vscode/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Codex</strong><small>~/.codex/config.toml</small></button><button type="button" role="tab" aria-selected="false"><strong>Cherry Studio</strong><small>MCP 设置</small></button></div><div class="mcp-env-form"><div class="mcp-env-form-head"><strong>环境变量</strong><small><span class="material-symbols-outlined">lock</span>填写内容仅保留在当前浏览器标签页，不会上传或保存</small></div><label><span><strong>EMAIL_USER</strong><em>必填</em></span><input type="text" autocomplete="off" spellcheck="false" placeholder="&lt;EMAIL_USER&gt;" value="your-email@domain.com"></label><label><span><strong>EMAIL_PASSWORD</strong><em>必填</em></span><input type="password" autocomplete="off" spellcheck="false" placeholder="&lt;EMAIL_PASSWORD&gt;" value="your-password-or-auth-code"></label><label><span><strong>EMAIL_TYPE</strong><em>必填</em></span><input type="text" autocomplete="off" spellcheck="false" placeholder="&lt;EMAIL_TYPE&gt;" value="auto"></label></div></div><div class="mcp-generated-config"><div class="mcp-config-toolbar"><span>Claude Desktop</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制配置</button></div><pre><code>{
+  "mcpServers": {
+    "universal-email": {
+      "command": "npx",
+      "args": [
+        "mcp-email"
+      ],
+      "env": {
+        "EMAIL_USER": "your-email@domain.com",
+        "EMAIL_PASSWORD": "your-password-or-auth-code",
+        "EMAIL_TYPE": "auto"
+      }
+    }
+  }
+}</code></pre><div class="mcp-config-destination"><span>建议保存到</span><code>claude_desktop_config.json</code></div></div></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

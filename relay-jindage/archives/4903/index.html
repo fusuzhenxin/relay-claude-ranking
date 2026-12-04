@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>AI工作流自动化指南：用Zapier或Make串联你的AI工具 - 金大哥</title><meta name="description" content="还在手动地在不同AI工具间复制粘贴？本篇教程将带你入门Zapier和Make，通过3个实战案例，教你如何将ChatGPT、Midjourney等工具串联起来，打造属于你自己的自动化AI工作流。"><meta name="keywords" content="AI工作流, 自动化, Zapier, Make.com, API集成, 提高效率, 流程自动化, AI应用, 人机协作, ChatGPT"><meta property="og:title" content="AI工作流自动化指南：用Zapier或Make串联你的AI工具 - 金大哥"><meta property="og:description" content="还在手动地在不同AI工具间复制粘贴？本篇教程将带你入门Zapier和Make，通过3个实战案例，教你如何将ChatGPT、Midjourney等工具串联起来，打造属于你自己的自动化AI工作流。"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-09-03T23:51:29.000Z"><meta property="article:modified_time" content="2025-09-03T23:51:29.000Z"><meta property="article:section" content="AI 图像设计教程"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI工作流自动化指南：用Zapier或Make串联你的AI工具 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4903/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4903/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-image-design-tutorials/index.html">AI 图像设计教程</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">《AI工作流自动化：如何用Zapier或Make，将你最爱的AI工具串联起来？》</span></nav><header class="wordpress-article-header"><h1>《AI工作流自动化：如何用Zapier或Make，将你最爱的AI工具串联起来？》</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-09-04 07:51:29"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年9月4日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>987<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">你现在，是不是已经成为了一个“AI工具大师”？ 你能在**Midjourney里，用咒语般的Prompt，画出绝美的艺术品；你能在ChatGPT里，通过角色扮演，让它为你写出滴水不漏的文案；你还能一键将静态...</p></header><div class="wordpress-content"><!-- wp:image {"id":4904,"sizeSlug":"full","linkDestination":"none"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>你现在，是不是已经成为了一个“AI工具大师”？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>你能在**<a href="https://www.midjourney.com/" target="_blank" rel="noreferrer noopener">Midjourney</a><strong>里，用咒语般的Prompt，画出绝美的艺术品；你能在</strong><a href="https://chat.openai.com/" target="_blank" rel="noreferrer noopener">ChatGPT</a><strong>里，通过角色扮演，让它为你写出滴水不漏的文案；你还能</strong>一键将静态图变为动态视频。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>你拥有了一个由“超级明星”组成的“AI梦之队”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>但，你有没有发现一个新的、更令人沮-丧的“瓶颈”？这些“超级明星”，他们彼此之间，不会“说话”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>你依然需要扮演一个最辛苦的“<strong>人工搬运工</strong>”。你从Midjourney里，辛辛苦苦地下载一张图片，再手动地，上传到你的社交媒体发布工具里。你从客户的邮件里，小心翼翼地复制一段反馈，再粘贴到ChatGPT里，让它帮你草拟回复，然后再把它的回复，一个字一个字地，粘贴回你的邮件客户端。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>你拥有了世界上最顶尖的球员，但他们，却不会“传球”。你，这位“主教练”，只能亲自跑遍全场，把球从梅西的脚下，手动地，搬到C罗的脚下。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>这个过程，依然充满了大量的、低效的、足以扼杀你所有创造力的“<strong>复制与粘贴</strong>”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>那么，有没有一种“魔法”，能让你的这些“AI超级明星”，组成一个真正的“球队”？有没有一种“战术体系”，能让它们在你设定的规则下，自动地、流畅地，完成“传球”、“射门”这一系列动作？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当然有。这个“魔法”，就是我们今天要揭秘的——<strong>工作流自动化</strong>。而能施展这个魔法的“魔杖”，就是像**<a target="_blank" rel="noreferrer noopener" href="https://zapier.com/">Zapier</a><strong>和</strong><a target="_blank" rel="noreferrer noopener" href="https://www.make.com/en">Make</a>**这样的“<strong>连接器</strong>”工具。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3><strong>“连接器”是什么？—— 你数字世界的“超级胶水”</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>在开始实战之前，你必须先理解Zapier这类工具的本质。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>你可以把它想象成“<strong>数字世界的超级胶水</strong>”或“<strong>APP语言的万能翻译官</strong>”。它的唯一使命，就是让你那些原本“老死不相往来”的App和AI工具，能够互相“听懂”对方的话，并根据你设定的规则，进行“自动化合作”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>它们的工作逻辑，都基于一个极其简单的、幼儿园小朋友都能听懂的模型：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“当【这个】发生时 (Trigger)，就自动地，去做【那个】 (Action)。”</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>当</strong> 我在Gmail里收到一封带“发票”标题的邮件时 (<strong>Trigger</strong>)，</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>就</strong> 自动地，把这封邮件的内容，发送给<strong>ChatGPT</strong>，让它总结 (<strong>Action</strong>)。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>你只需要像搭乐高一样，把这些“当……”和“就……”的模块，拼接在一起。然后，一条不知疲倦的“自动化流水线”，就为你诞生了。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>下面，我就为你展示三个，从“入门”到“进阶”的、能让你肾上腺素飙升的“AI自动化工作流”配方。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3><strong>配方一：“自动化社交媒体内容引擎”（入门级）</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>目标：</strong> 当我在我的博客上发布一篇新文章后，AI能自动帮我把文章的核心观点，改写成一条微博，并自动发布。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“流水线”配料：</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>你的博客 (需要有RSS源)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://zapier.com/" target="_blank" rel="noreferrer noopener">Zapier</a></strong></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://chat.openai.com/" target="_blank" rel="noreferrer noopener">ChatGPT</a></strong></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>你的微博账号</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>搭建步骤（在Zapier里）：</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li><strong>设置Trigger (触发器):</strong> <code>New Item in RSS Feed</code> (当我的博客RSS源里，出现一个新项目时)。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>设置Action 1 (第一个动作):</strong> <code>Send Prompt to ChatGPT</code> (将新文章的标题和内容，发送给ChatGPT)。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>给ChatGPT下达“指令”:</strong> 在Prompt指令框里，写入你的要求：“你是一位社交媒体运营专家。请阅读以下文章，为我提炼出最核心、最吸引人的一个观点，并把它改写成一条140字以内的、适合在微博发布的、语气轻松有趣的帖子。请自带hashtags。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>设置Action 2 (第二个动作):</strong> <code>Create a New Post on Weibo</code> (在微博上创建一个新帖子)。帖子的“内容”，就选择上一步“ChatGPT的回复”。</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>好了，大功告成。从现在开始，你只需要专注于写出最高质量的深度好文。而“<strong>内容分发</strong>”这个最繁琐的“体力活”，你的AI自动化流水线，会替你完成。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3><strong>配方二：“AI客服反馈分析师”（进阶级）</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>目标：</strong> 自动分析所有用户通过“意见反馈”表单提交的文本，并对他们的“情绪”进行分类，最后将结果，汇总到一个Excel或Google Sheet里。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“流水线”配料：</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>任意在线表单工具 (如金数据、Typeform)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://www.make.com/en" target="_blank" rel="noreferrer noopener">Make</a></strong> (另一个强大的连接器，界面更可视化)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://chat.openai.com/" target="_blank" rel="noreferrer noopener">ChatGPT</a></strong></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Google Sheets</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>搭建步骤（在Make里）：</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li><strong>设置Trigger:</strong> <code>Watch for New Submissions in Typeform</code> (监控Typeform里新提交的表单)。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>设置Action 1 (通往AI):</strong> <code>Send a Prompt to ChatGPT</code>。将表单中，用户填写的那段“反馈意见”文本，发送给ChatGPT。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>给ChatGPT下达“指令”:</strong> “你是一位专业的客户体验分析师。请分析以下这段用户反馈。你的任务有两件：第一，判断这段反馈的情绪，只回答‘积极’、‘中性’或‘消极’。第二，用一句话，总结用户反馈的核心问题是什么。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>设置Action 2 (回归表格):</strong> <code>Add a New Row to Google Sheets</code> (在Google Sheet里增加一行)。在这一行里，分别填入“用户反馈原文”、“ChatGPT判断的情绪”和“ChatGPT总结的核心问题”。</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>这条流水线一旦开始运转，你的那张Google Sheet，就会变成一个<strong>实时的、由AI自动为你进行“情绪标注”和“问题归纳”的“用户声音数据库”</strong>。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3><strong>配方三：“视觉灵感到购物清单”的魔法（专家级）</strong></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>目标：</strong> 当我在Pinterest上，收藏一张我喜欢的“室内设计”图片时，AI能自动识别图片里的家具，并把它们，变成一个购物清单，添加到我的任务管理工具里。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“流水线”配料：</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>Pinterest</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://zapier.com/" target="_blank" rel="noreferrer noopener">Zapier</a></strong></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong><a href="https://chat.openai.com/" target="_blank" rel="noreferrer noopener">ChatGPT</a></strong> (需要支持图片识别的GPT-4o版本)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>任务管理工具 (如Trello, Asana)</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>搭建步骤（在Zapier里）：</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li><strong>设置Trigger:</strong> <code>New Pin on a Specific Board in Pinterest</code> (当我在Pinterest的“客厅灵感”这个画板上，收藏一张新图片时)。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>设置Action 1:</strong> <code>Analyze Image with ChatGPT</code> (用ChatGPT分析这张图片)。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>给ChatGPT下达“指令”:</strong> “你是一位专业的室内设计师助理。请识别这张客厅图片中，所有主要的家具单品（比如，沙发、茶几、地毯、落地灯）。然后，以‘待办事项清单’的格式，把这些单品列出来。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>设置Action 2:</strong> <code>Create Multiple New Cards in Trello</code> (在Trello里创建多个新卡片)。让Zapier读取上一步ChatGPT生成的“清单”，并为清单里的每一个项目（沙发、茶几…），都在Trello的“客厅购物清单”看板里，自动创建一个对应的卡片。</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>这条流水线，真正地，将虚无缥缈的“<strong>灵感</strong>”，无缝地，转化为了可以被执行的“<strong>任务</strong>”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>现在，你是否感觉到，一个全新的、令人兴奋的世界，正在向你敞开大门？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>我们正从一个“<strong>使用工具</strong>”的时代，跨入一个“<strong>创造系统</strong>”的时代。你的核心竞争力，不再是你对某一个单一AI工具，用得有多么熟练。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>而是，你是否拥有那种，能将多个强大的“点”（AI工具），连接成一条高效的“线”（工作流），并最终编织成一张能覆盖你整个业务的“面”（自动化系统）的——<strong>“系统设计师”思维</strong>。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>AI，给了我们无数个能力超凡的“超级英雄”。而Zapier和Make，则给了我们那本，能将所有英雄，都集结起来，组成“复仇者联盟”的“神盾局手册”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>现在，仔细想一想。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>在你日常工作中，最让你感到繁琐、重复、最常让你脱口而出“要是能自动就好了”的那个“复制粘贴”的动作，是什么？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>也许，它就是你构建第一条“自动化流水线”的、最佳的起点。</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../models/wiki/index.html">模型百科参数</a><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5703/index.html"><strong>用AI做活动策划：从方案生成到执行清单，一套活动组织者的省心方案</strong><span>下午三点，林薇被拉进一个临时群：“公司团建你来策划，预算5000，20人，下周六。”她脑子一片空白。去哪？玩什么？吃什么？预算怎么分？她连第一步都不知道怎么走。 她打开AI：“我要策划一次...</span></a><a class="wordpress-related-card" href="../../archives/5688/index.html"><strong>用AI做旅行摄影：从构图建议到后期修图，一套手机党的出片方案</strong><span>下午三点，林薇站在洱海边，举起手机拍了十几张。回家翻看，没有一张能发朋友圈。天空灰白、构图歪斜、人太小、背景太乱。她看着别人发的“旅拍大片”，不知道差距在哪。 她拍了张照片发给AI：...</span></a><a class="wordpress-related-card" href="../../archives/5676/index.html"><strong>用AI做电商运营：从选品分析到客服话术，一套中小卖家的提效方案</strong><span>晚上十点，林薇盯着后台的订单数据，今天只有3单。她上了新款，改了主图，降了价格，没用。她不知道问题出在哪——是选品不对？标题没写好？还是详情页没打动用户？ 她打开AI，把竞品的链接和...</span></a><a class="wordpress-related-card" href="../../archives/5501/index.html"><strong>《让设计小白3分钟出图：实测这些AI工具，如何把文字描述变成宣传海报？》</strong><span>深夜十一点，创业团队的产品经理小李在微信群发出紧急需求：“明天早会需要一张产品发布会海报，科技感、蓝色调、要有未来感！”过去，这意味着设计师的熬夜加班或高昂的外包费用。而现在，小...</span></a><a class="wordpress-related-card" href="../../archives/5251/index.html"><strong>AI创意伙伴：当人工智能成为艺术创作的新画笔</strong><span>朋友，当你听说AI在艺术领域创作出令人惊叹的作品时，是否曾暗自思忖：这究竟是艺术的民主化，还是对创作本身的亵渎？ 让我告诉你一个正在发生的真相：AI不是来取代艺术家的，而是为每个心怀...</span></a><a class="wordpress-related-card" href="../../archives/5212/index.html"><strong>《AI与3D创作碰撞：这4款工具正在重新定义三维设计》</strong><span>朋友，还记得第一次打开专业3D软件时的感受吗？满屏的复杂菜单、令人望而生畏的拓扑结构、还有那动辄数小时的渲染等待——这一切都让三维创作成了少数技术精英的专利。 但今天，我想告诉你一个...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/4900/index.html"><span>上一篇</span><strong>《AI万花筒高阶玩法：如何用“风格融合”功能，创造独一无二的视觉艺术？》</strong></a><a class="wordpress-adjacent-post" href="../../archives/4906/index.html"><span>下一篇</span><strong>《“金大哥”杯AI创作大赛(第一期)：主题“秋日赛博”，上传你的作品赢取Midjourney会员！》</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,383 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,020 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,943 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,777 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,800 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

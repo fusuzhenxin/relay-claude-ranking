@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 基金实时估值抓取 Skill Details</title><meta name="description" content="此 skill 应在用户需要查询基金实时估值/预计涨跌幅度时使用。
+通过 Playwright 自动化访问同花顺爱基金 (fund.10jqka.com.cn)，抓取基金重仓持股的实时数据，并基于持仓加权计算基金的预计涨跌幅。
+支持单只查询和批量查询多只基金。触发场景包括：「查一下XX基金的涨跌」、「看看这几只基金今天的估值」、「抓取基金实时数据」等。"><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 基金实时估值抓取 Skill Details"><meta property="og:description" content="此 skill 应在用户需要查询基金实时估值/预计涨跌幅度时使用。
+通过 Playwright 自动化访问同花顺爱基金 (fund.10jqka.com.cn)，抓取基金重仓持股的实时数据，并基于持仓加权计算基金的预计涨跌幅。
+支持单只查询和批量查询多只基金。触发场景包括：「查一下XX基金的涨跌」、「看看这几只基金今天的估值」、「抓取基金实时数据」等。"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 基金实时估值抓取 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/fund-realtime-scraper/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/fund-realtime-scraper/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>No API key required</span></div><h1>基金实时估值抓取</h1><p>此 skill 应在用户需要查询基金实时估值/预计涨跌幅度时使用。
+通过 Playwright 自动化访问同花顺爱基金 (fund.10jqka.com.cn)，抓取基金重仓持股的实时数据，并基于持仓加权计算基金的预计涨跌幅。
+支持单只查询和批量查询多只基金。触发场景包括：「查一下XX基金的涨跌」、「看看这几只基金今天的估值」、「抓取基金实时数据」等。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_516b4287</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/fund-realtime-scraper/package/index.html" download="基金实时估值抓取.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>21K</dd></div><div><dt>Installs</dt><dd>250</dd></div><div><dt>Stars</dt><dd>12</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>基金实时估值抓取 Skill</h1>
+<h2>概述</h2>
+<p>通过同花顺爱基金平台（<code>fund.10jqka.com.cn</code>）获取基金的<strong>重仓持股实时数据</strong>，
+利用<strong>加权平均算法</strong>计算出基金的<strong>预计涨跌幅度</strong>。</p>
+<h3>核心能力</h3>
+<ul>
+<li>📊 <strong>单只/批量查询</strong>：支持一次查询一只或多只基金的实时估值</li>
+<li>📈 <strong>加权算法</strong>：基于「占净资产比 × 股票日涨幅」的加权平均，计算预计涨跌幅</li>
+<li>💾 <strong>多格式输出</strong>：表格展示 + JSON 文件保存</li>
+<li>⚡ <strong>Playwright 驱动</strong>：处理 JavaScript 动态渲染的页面</li>
+</ul>
+<h3>数据来源</h3>
+<p>| 项目 | 来源 |
+|------|------|
+| 平台 | 同花顺爱基金 fund.10jqka.com.cn |
+| 基金名称 | 页面 <code>.name</code> 或 <code>h1</code> 选择器 |
+| 重仓持股 | <code>#czContent ul &gt; li</code> 结构（序号、股票名、日涨幅、占比、市值） |
+| 估值算法 | Σ(日涨幅 × 占比) / Σ(占比) |</p>
+<h2>使用方式</h2>
+<h3>前置条件</h3>
+<ul>
+<li>Python 3.8+</li>
+<li><code>playwright</code> 包已安装（<code>pip install playwright</code>）</li>
+<li>Playwright 浏览器已安装（<code>playwright install chromium</code>）</li>
+</ul>
+<h3>执行脚本</h3>
+<p>核心脚本位于 <code>scripts/fund_scraper.py</code>，提供 CLI 接口：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 查询单只基金</span>
+python scripts/fund_scraper.py --code 519674
+
+<span class="hljs-comment"># 批量查询（逗号分隔）</span>
+python scripts/fund_scraper.py --codes 519674,002190,161725,161726
+
+<span class="hljs-comment"># JSON 格式输出</span>
+python scripts/fund_scraper.py --code 519674 --format json
+
+<span class="hljs-comment"># 自定义输出路径</span>
+python scripts/fund_scraper.py --codes 519674,002190 --output my_result.json
+
+<span class="hljs-comment"># 显示浏览器窗口（调试用）</span>
+python scripts/fund_scraper.py --code 519674 --no-headless
+</code></pre>
+<h3>CLI 参数说明</h3>
+<p>| 参数 | 缩写 | 必填 | 说明 |
+|------|------|------|------|
+| <code>--code</code> | <code>-c</code> | 二选一 | 单只基金代码（6位数字） |
+| <code>--codes</code> | — | 二选一 | 多只基金代码，逗号分隔 |
+| <code>--format</code> | <code>-f</code> | 否 | 输出格式：<code>table</code>（默认）/ <code>json</code> |
+| <code>--output</code> | <code>-o</code> | 否 | 输出文件路径（JSON） |
+| <code>--headless</code> | — | 否 | 无头模式（默认开启） |
+| <code>--no-headless</code> | — | 否 | 显示浏览器窗口（调试用） |
+| <code>--timeout</code> | — | 否 | 页面加载超时毫秒数（默认 60000） |</p>
+<h2>工作流程</h2>
+<p>当用户请求查询基金实时估值时，按以下步骤操作：</p>
+<h3>Step 1: 确认基金代码</h3>
+<p>从用户输入中提取基金代码。用户可能以以下方式提供：</p>
+<ul>
+<li>直接给出代码：「查一下 519674」</li>
+<li>给出多个代码：「看看 519674 和 002190」</li>
+<li>给出名称但未给代码 → 需要询问或搜索确认</li>
+</ul>
+<p>如果用户没有明确指定基金代码，<strong>必须先向用户确认</strong>。</p>
+<h3>Step 2: 执行抓取脚本</h3>
+<p>使用 execute_command 运行脚本。确保：</p>
+<ul>
+<li>使用绝对路径调用脚本</li>
+<li>设置适当的编码环境</li>
+<li>根据用户需求选择参数格式</li>
+</ul>
+<p>示例命令：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 单只基金</span>
+PYTHONIOENCODING=utf-8 python <span class="hljs-string">"&lt;SKILL_PATH&gt;/scripts/fund_scraper.py"</span> --code &lt;FUND_CODE&gt; --format json --output &lt;OUTPUT_PATH&gt;
+
+<span class="hljs-comment"># 批量基金</span>
+PYTHONIOENCODING=utf-8 python <span class="hljs-string">"&lt;SKILL_PATH&gt;/scripts/fund_scraper.py"</span> --codes &lt;CODE1&gt;,&lt;CODE2&gt;,&lt;CODE3&gt; --format json --output &lt;OUTPUT_PATH&gt;
+</code></pre>
+<p>将 <code>&lt;SKILL_PATH&gt;</code> 替换为当前 skill 的实际路径，
+将 <code>&lt;FUND_CODE&gt;</code> 替换为实际基金代码，
+将 <code>&lt;OUTPUT_PATH&gt;</code> 替换为期望的输出文件路径（建议输出到工作区目录）。</p>
+<h3>Step 3: 读取结果</h3>
+<p>脚本执行成功后，读取输出的 JSON 文件，解析结果并向用户呈现：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"基金代码"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"519674"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"基金名称"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"银河创新混合A"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"抓取时间"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2026-04-10 16:30:00"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"预计涨跌幅"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"+1.94%"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"状态"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"success"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"重仓持股"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-punctuation">{</span>
+            <span class="hljs-attr">"序号"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"股票名称"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"寒武纪"</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"日涨幅"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"+1.06%"</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"占净资产比"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"9.78%"</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"市值"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"138266.10万元"</span>
+        <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+        ...
+    <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>Step 4: 向用户汇报结果</h3>
+<p>按以下格式汇总结果：</p>
+<pre><code>📈 基金实时估值报告
+
+【银河创新混合A (519674)】
+⏰ 抓取时间：2026-04-10 16:30
+📊 预计涨跌幅：+1.94%
+✅ 状态：数据完整（10 只重仓股）
+
+重仓股贡献明细：
+  #1 寒武纪   +1.06% (占比 9.78%)
+  #2 海光信息  +2.12% (占比 9.77%)
+  ...
+</code></pre>
+<p>对于批量查询结果，制作对比汇总表。</p>
+<h3>Step 5: 异常处理</h3>
+<p>| 错误现象 | 处理方式 |
+|----------|----------|
+| 页面加载超时 | 增加 <code>--timeout</code> 参数值（如 90000），或稍后重试 |
+| 未找到持仓数据 | 可能是基金类型不支持（如货币基金），告知用户 |
+| 所有数据显示"暂无数据" | 可能是非交易时间或盘前/盘后时段，提示用户 |
+| Playwright 未安装 | 提示运行 <code>pip install playwright &amp;&amp; playwright install chromium</code> |
+| 基金代码无效 | 校验代码应为6位数字 |</p>
+<h2>输出规范</h2>
+<h3>必须包含的信息</h3>
+<ol>
+<li><strong>基金基本信息</strong>：代码、名称</li>
+<li><strong>预计涨跌幅</strong>：加权计算结果，保留2位小数，带正负号</li>
+<li><strong>抓取时间</strong>：数据时效性参考</li>
+<li><strong>状态标识</strong>：正常 / 部分 / 失败</li>
+<li><strong>重仓持股明细</strong>：至少列出 Top 5 重仓股及其贡献</li>
+</ol>
+<h3>数值显示约定</h3>
+<ul>
+<li><strong>涨跌颜色语义</strong>：中国股市惯例 — 涨(+)为红/正，跌(-)为绿/负</li>
+<li><strong>百分比格式</strong>：始终带 <code>%</code> 符号和正负号，如 <code>+1.94%</code>、<code>-0.50%</code></li>
+<li><strong>金额单位</strong>：万元，保留2位小数</li>
+</ul>
+<h2>注意事项</h2>
+<ol>
+<li><strong>数据时效性</strong>：持仓数据来自最近披露的季报，不是实时的真实持仓变动；"预计涨跌幅"是<strong>估算值</strong>，基于假设持仓不变的前提下计算</li>
+<li><strong>交易时间限制</strong>：非交易时间段（周末、节假日、夜间）股票的"日涨幅"可能为前一交易日数据或无数据</li>
+<li><strong>频率控制</strong>：避免过于频繁地大量抓取，尊重目标网站的资源</li>
+<li><strong>算法局限</strong>：仅覆盖前十大重仓股，实际基金持仓可能包含更多股票，因此估算存在一定偏差</li>
+</ol></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API key requirement</h2><p>This skill is marked as not requiring an API key. You can still check the skill introduction for optional environment variables or setup notes.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>1.0.2</dd></div><div><dt>Skill files</dt><dd>2</dd></div><div><dt>Uncompressed size</dt><dd>28 KB</dd></div><div><dt>Updated</dt><dd>2026-11-08 15:56:43</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

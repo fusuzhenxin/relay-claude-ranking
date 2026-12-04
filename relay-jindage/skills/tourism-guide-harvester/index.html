@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 旅游攻略多平台抓取助手 Skill 详情</title><meta name="description" content="从多个平台（小红书、马蜂窝、携程、微信公众号）抓取高评分旅游攻略，按优先级和时间权重整合，输出综合攻略文档。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 旅游攻略多平台抓取助手 Skill 详情"><meta property="og:description" content="从多个平台（小红书、马蜂窝、携程、微信公众号）抓取高评分旅游攻略，按优先级和时间权重整合，输出综合攻略文档。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 旅游攻略多平台抓取助手 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/tourism-guide-harvester/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/tourism-guide-harvester/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>旅游攻略多平台抓取助手</h1><p>从多个平台（小红书、马蜂窝、携程、微信公众号）抓取高评分旅游攻略，按优先级和时间权重整合，输出综合攻略文档。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->whhh1994</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/whhh1994/tourism-guide-harvester" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/tourism-guide-harvester/package/index.html" download="旅游攻略多平台抓取助手.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>30.7K</dd></div><div><dt>安装</dt><dd>17</dd></div><div><dt>星标</dt><dd>4</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Tourism Guide Harvester Skill</h1>
+<h2>版本</h2>
+<ul>
+<li><strong>v1.5.0 (2026-04-24):</strong> Phase 4 六步法详细版 + Phase 5 临时文件清理提醒（需用户批准）</li>
+<li><strong>v1.3.0 (2026-04-24):</strong> 新增输出优化规则 - 信息源优先级排序、时间季节权重、攻略提及次数标注、参考攻略原文分平台展示</li>
+<li><strong>v1.1.0 (2026-04-23):</strong> 小红书优化 - 多排序搜索、JavaScript正文提取、正确分享链接格式</li>
+<li><strong>v1.0.0 (2026-04-23):</strong> 初始版本</li>
+</ul>
+<h2>技能描述</h2>
+<p>从多个旅游平台（小红书、马蜂窝、携程、微信公众号等）获取评分排名最高的旅游攻略，整合输出综合攻略文档。</p>
+<p><strong>v1.3.0 输出优化规则：</strong></p>
+<ul>
+<li>信息源优先级：小红书 &gt; 微信公众号 &gt; 马蜂窝 &gt; 其他（基础权重 ×1.0 / 0.9 / 0.8 / 0.6）</li>
+<li>时间权重：近一年更新 ×1.0，超一年降权；季节匹配内容 ×1.2（当前春季）</li>
+<li>所有景点/美食/住宿/打卡点标注【共X篇攻略提及】并列出所有来源链接</li>
+<li>参考攻略原文统一放在报告最后，按平台分组展示</li>
+</ul>
+<h2>触发词</h2>
+<ul>
+<li>旅游攻略获取</li>
+<li>攻略抓取</li>
+<li>多平台攻略整合</li>
+<li>台州攻略</li>
+<li>亲子游攻略</li>
+</ul>
+<hr>
+<h2>核心原则</h2>
+<h3>1. Subagent分工原则</h3>
+<ul>
+<li><strong>信息收集工作：</strong> 全部由 subagent 执行</li>
+<li><strong>Main Agent职责：</strong> 进度汇报、最终总结、整合输出</li>
+<li><strong>浏览器操作：</strong> Subagent 不能同时操作浏览器，必须按顺序执行</li>
+</ul>
+<h3>1.5 Subagent记忆固化原则（防止任务丢失）</h3>
+<p><strong>核心：同时使用固定 session + 完整 task + 三文件持久化。</strong></p>
+<p>| 机制 | 用法 |
+|------|------|
+| 持久化 Session | <code>mode: "session"</code> + 固定 <code>sessionKey</code> |
+| 完整 task 参数 | 所有关键要求写进 <code>sessions_spawn(task=...)</code> |
+| 任务真迹 | <code>~/.openclaw/workspace/tasks/[平台]_[日期]_任务.md</code> |</p>
+<p><strong>SessionKey：</strong> <code>tourism-[平台简称]-[日期]</code></p>
+<p><strong>最小 spawn 模板：</strong></p>
+<pre><code class="hljs language-javascript"><span class="hljs-title function_">sessions_spawn</span>({
+  <span class="hljs-attr">label</span>: <span class="hljs-string">"[平台]攻略获取"</span>,
+  <span class="hljs-attr">mode</span>: <span class="hljs-string">"session"</span>,
+  <span class="hljs-attr">sessionKey</span>: <span class="hljs-string">"tourism-[platform]-[yyyymmdd]"</span>,
+  <span class="hljs-attr">task</span>: <span class="hljs-string">`
+目标：抓取至少5篇[目的地]攻略。
+只读：_任务.md
+只写：_状态.md + _数据.md
+浏览器：CDP 18800
+异常：立即写入状态文件并提示人工介入
+`</span>
+})
+</code></pre>
+<p><strong>原则：</strong> task 参数是运行真迹，文件是恢复真迹，session 只是执行容器。</p>
+<h3>2. 数据来源原则（重要！）</h3>
+<ul>
+<li><strong>严格遵循用户指定的平台：</strong> 不能擅自切换信息来源</li>
+<li><strong>数据纯正性验证：</strong> 每个平台有特有的指标，用于验证数据来源</li>
+<li><strong>切换来源需用户同意：</strong> 如果指定平台不可用，必须先征求用户确认</li>
+</ul>
+<p>| 平台 | 特有指标 | 数据验证方法 |
+|------|---------|-------------|
+| 小红书 | 点赞数、收藏数、标签 | 不要用"浏览量"（那是马蜂窝指标） |
+| 马蜂窝 | 浏览量、游记格式 | 浏览量是核心指标 |
+| 携程 | 携程评分（⭐x.x/5）、点评数 | 评分格式是携程特有 |
+| 微信公众号 | 来源公众号名称 | URL包含 mp.weixin.qq.com |</p>
+<h3>3. 输出文件原则（三文件分离，降低 token 消耗）</h3>
+<p>| 文件 | 谁写 | 谁读 | 作用 |
+|------|------|------|------|
+| <code>_任务.md</code> | Main Agent | Subagent | 任务要求/验收标准 |
+| <code>_状态.md</code> | Subagent | Main Agent | 进度/断点/问题 |
+| <code>_数据.md</code> | Subagent | Main Agent | 纯攻略数据 |</p>
+<p><strong>命名：</strong> <code>~/.openclaw/workspace/tasks/[平台]_[日期]_{任务|状态|数据}.md</code></p>
+<p><strong>规则：</strong></p>
+<ul>
+<li>Subagent 不回写 <code>_任务.md</code></li>
+<li>Main Agent 汇总仅读 <code>_数据.md</code></li>
+<li><code>_状态.md</code> 只用于确认进度</li>
+<li>token 只随攻略数据增长，不再随任务说明/进度日志重复膨胀</li>
+</ul>
+<h3>4. 三文件分离原则</h3>
+<p>旧方案把任务、进度、数据混在一处；新方案把三者拆开。</p>
+<p><strong>只记四条：</strong></p>
+<ul>
+<li><code>_任务.md</code>：Main Agent 写一次，Subagent 只读</li>
+<li><code>_状态.md</code>：Subagent 增量写，Main Agent 快速读</li>
+<li><code>_数据.md</code>：Subagent 增量写，Main Agent 汇总只读它</li>
+<li>Subagent 重启后优先看 <code>task</code> 参数，其次看文件，不依赖会话记忆</li>
+</ul>
+<hr>
+<h2>🚀 速查表（快速参考）</h2>
+<h3>信息源优先度（重要！新规则）</h3>
+<p>| 优先级 | 平台 | 说明 |
+|--------|------|------|
+| 🥇 1 | 小红书 | 首选来源，热门内容多 |
+| 🥈 2 | 微信公众号 | 深度攻略，质量稳定 |
+| 🥉 3 | 马蜂窝 | 游记为主，行程详细 |
+| 🏅 4 | 其他（携程等） | 补充参考 |</p>
+<p><strong>时间权重规则（适用于所有平台）：</strong></p>
+<ul>
+<li>近一年内的攻略权重更高</li>
+<li>更新时间接近当前季节（当前：春季）的攻略优先度提升</li>
+<li>季节特征判断：<!-- -->
+<ul>
+<li>春季(3-5月)：赏花、踏青、湿地、露营</li>
+<li>夏季(6-8月)：海滨、漂流、避暑、主题乐园</li>
+<li>秋季(9-11月)：红叶、采摘、温泉、晒秋</li>
+<li>冬季(12-2月)：冰雪、温泉、年味、暖冬目的地</li>
+</ul>
+</li>
+</ul>
+<p><strong>综合排序公式：</strong></p>
+<pre><code>最终优先级 = 平台基础权重 × 时间衰减系数 × 内容相关性
+时间衰减系数：90天内=1.0，180天内=0.85，365天内=0.7，超过1年=0.5
+</code></pre>
+<p>| 参数 | 效果 | 用途 |
+|------|------|------|
+| <code>sort=hot</code> | 热度排序 | 热门爆款 |
+| <code>sort=collect_count</code> | 收藏排序 | 高质量精选 |
+| <code>sort=time_descending</code> | 时间降序 | 最新攻略 |
+| 正文提取 | <code>eval "$(cat ~/.openclaw/workspace/skills/xiaohongshu-crawler/scripts/extract-article.js)"</code> --json | 获取正文 + 分享链接 |
+| 分享链接 | <code>discovery/item/{noteId}?xsec_token={token}</code> | 有效链接，不跳转首页 |</p>
+<h3>各平台特有指标</h3>
+<p>| 平台 | 指标 | 验证方法 |
+|------|------|----------|
+| 小红书 | 点赞数、收藏数、标签 | 不用浏览量 |
+| 马蜂窝 | 浏览量 | 必须提取 |
+| 携程 | ⭐x.x/5 评分格式 | 必须提取 |
+| 微信公众号 | 来源公众号名称 | URL含 <code>mp.weixin.qq.com</code> |</p>
+<h3>常见问题速查</h3>
+<p>| 问题 | 解决方案 |
+|------|----------|
+| 浏览器操作冲突 | 串行执行，一个subagent用浏览器完了再下一个 |
+| 小红书正文获取失败 | 不要用 snapshot，必须用 <code>eval</code> + JavaScript |
+| 分享链接跳转首页 | 用 <code>discovery/item</code> 格式带 <code>xsec_token</code> |
+| 二维码风控拦截 | 输出提示，等待用户扫码后继续 |
+| Chrome未启动/CDP连不上 | <code>google-chrome --remote-debugging-port=18800 &amp;</code> 启动 |</p>
+<hr>
+<h2>执行流程</h2>
+<h3>Phase 1: 准备三文件（Main Agent）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 为每个平台创建 3 个文件</span>
+<span class="hljs-comment"># 任务文件（Main Agent 写一次）</span>
+write ~/.openclaw/workspace/tasks/小红书_2026-04-24_任务.md
+<span class="hljs-comment"># 状态文件（Subagent 写进度，Main Agent 读状态）</span>
+write ~/.openclaw/workspace/tasks/小红书_2026-04-24_状态.md
+<span class="hljs-comment"># 数据文件（Subagent 写攻略，Main Agent 读汇总）</span>
+write ~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md
+
+<span class="hljs-comment"># 其他平台同理</span>
+write ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_任务.md
+write ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_状态.md
+write ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_数据.md
+</code></pre>
+<p><strong>任务文件模板（Main Agent 写入，一次性）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># [平台]攻略获取任务（[日期]）</span>
+
+<span class="hljs-section">## 任务要求</span>
+<span class="hljs-bullet">-</span> 目标平台：[平台名]
+<span class="hljs-bullet">-</span> 获取数量：至少5篇评分排名最高的攻略
+<span class="hljs-bullet">-</span> 排序方式：[平台特有排序]
+<span class="hljs-bullet">-</span> 数据纯正确认：[平台特有指标]
+<span class="hljs-bullet">-</span> 输出文件：~/.openclaw/workspace/tasks/[平台]<span class="hljs-emphasis">_[日期]_</span>数据.md
+
+<span class="hljs-section">## 浏览器状态</span>
+<span class="hljs-bullet">-</span> CDP端口：18800（如需使用）
+<span class="hljs-bullet">-</span> 执行顺序：第N个（避免冲突）
+
+<span class="hljs-section">## 操作提示</span>
+<span class="hljs-bullet">-</span> 搜索URL：xxx
+<span class="hljs-bullet">-</span> 排序按钮：xxx
+<span class="hljs-bullet">-</span> 特有问题处理：xxx
+
+<span class="hljs-section">## 验收标准</span>
+<span class="hljs-bullet">-</span> 至少5篇完整攻略
+<span class="hljs-bullet">-</span> 每篇必须包含：标题、作者、平台指标、正文摘要
+<span class="hljs-bullet">-</span> 所有景点/美食/住宿必须附【来源链接】
+<span class="hljs-bullet">-</span> 原文链接必须是有效分享链接
+
+<span class="hljs-section">## 数据文件格式（Subagent 每篇攻略写入数据文件）</span>
+<span class="hljs-section">### [序号]. [文章标题]</span>
+<span class="hljs-bullet">-</span> 作者：xxx | 发布日期：xxxx-xx-xx | 平台：[平台名]
+<span class="hljs-bullet">-</span> [平台特有指标]：xxx
+<span class="hljs-bullet">-</span> 正文摘要：xxx（100字以内）
+<span class="hljs-bullet">-</span> 【景点】[景点名]：[一句话描述]（门票：xxx）
+  来源：[<span class="hljs-string">原文链接</span>](<span class="hljs-link">url</span>)
+<span class="hljs-bullet">-</span> 【美食】[美食名]：[一句话描述]
+  来源：[<span class="hljs-string">原文链接</span>](<span class="hljs-link">url</span>)
+<span class="hljs-bullet">-</span> 【住宿】[住宿名/类型]：[一句话描述]
+  来源：[<span class="hljs-string">原文链接</span>](<span class="hljs-link">url</span>)
+<span class="hljs-bullet">-</span> 【打卡点】[打卡点]：[一句话描述]
+  来源：[<span class="hljs-string">原文链接</span>](<span class="hljs-link">url</span>)（可选）
+<span class="hljs-section">- 原文链接：[<span class="hljs-string">点击查看</span>](<span class="hljs-link">有效分享链接</span>)
+---</span>
+</code></pre>
+<p><strong>状态文件初始内容（Main Agent 写入，Subagent 增量更新）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># [平台]攻略获取状态（[日期]）</span>
+
+<span class="hljs-section">## 执行进度</span>
+<span class="hljs-bullet">-</span> [时间] 等待启动
+
+<span class="hljs-section">## 断点记录</span>
+<span class="hljs-bullet">-</span> 上次完成：0篇
+<span class="hljs-bullet">-</span> 下一步：连接浏览器，开始搜索
+
+<span class="hljs-section">## 任务状态</span>
+<span class="hljs-bullet">-</span> 状态：⏳ 等待启动
+<span class="hljs-bullet">-</span> 完成进度：0/5篇
+<span class="hljs-bullet">-</span> 数据文件：~/.openclaw/workspace/tasks/[平台]<span class="hljs-emphasis">_[日期]_</span>数据.md
+
+<span class="hljs-section">## 待解决问题</span>
+<span class="hljs-bullet">-</span> 无
+</code></pre>
+<p><strong>数据文件初始内容（Subagent 增量写入）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># [平台]攻略数据（[日期]）</span>
+（每篇攻略完成后 append到此文件，Main Agent Phase4 仅读此文件）
+</code></pre>
+<h3>Phase 2: 启动Subagent（串行 + 方案二+四强化记忆）</h3>
+<pre><code>执行顺序（避免浏览器冲突）：
+1. 小红书 → 使用浏览器 CDP 18800
+2. 马蜂窝 → 等小红书完成后使用同一浏览器
+3. 携程 → 等马蜂窝完成后使用同一浏览器
+4. 微信公众号 → 不需要浏览器，可并行执行
+</code></pre>
+<p><strong>每次 spawn 必须同时满足：</strong></p>
+<ul>
+<li>✅ <code>mode: "session"</code> — 持久化 session，任务累积不丢失</li>
+<li>✅ <code>sessionKey: "tourism-[平台]-[日期]"</code> — 固定 key，可跨 compact 恢复</li>
+<li>✅ 完整 <code>task</code> 参数 — 塞满所有任务细节，每次回复都能看到</li>
+<li>✅ 在 <code>task</code> 中告知三文件路径 — subagent 读取任务文件、写状态文件和数据文件```</li>
+</ul>
+<h3>Phase 2: 各平台操作步骤</h3>
+<h4>小红书操作流程</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 连接浏览器（已登录）</span>
+agent-browser --cdp 18800
+
+<span class="hljs-comment"># 2. 多维度搜索（3种排序覆盖热门/精选/最新）</span>
+<span class="hljs-comment"># 热度排序 → 热门爆款</span>
+agent-browser --cdp 18800 open <span class="hljs-string">"https://www.xiaohongshu.com/search_result?keyword=[关键词]&amp;type=note&amp;sort=hot"</span>
+agent-browser --cdp 18800 snapshot -i --json
+
+<span class="hljs-comment"># 收藏排序 → 高质量精选  </span>
+agent-browser --cdp 18800 open <span class="hljs-string">"https://www.xiaohongshu.com/search_result?keyword=[关键词]&amp;type=note&amp;sort=collect_count"</span>
+agent-browser --cdp 18800 snapshot -i --json
+
+<span class="hljs-comment"># 时间排序 → 最新攻略</span>
+agent-browser --cdp 18800 open <span class="hljs-string">"https://www.xiaohongshu.com/search_result?keyword=[关键词]&amp;type=note&amp;sort=time_descending"</span>
+agent-browser --cdp 18800 snapshot -i --json
+
+<span class="hljs-comment"># 3. 从 snapshot 提取文章链接</span>
+<span class="hljs-comment"># 每篇文章进入详情页</span>
+
+<span class="hljs-comment"># 4. 获取完整内容 + 分享链接（必须用 eval + JavaScript）</span>
+agent-browser --cdp 18800 <span class="hljs-built_in">eval</span> <span class="hljs-string">"<span class="hljs-subst">$(cat ~/.openclaw/workspace/skills/xiaohongshu-crawler/scripts/extract-article.js)</span>"</span> --json
+
+<span class="hljs-comment"># 提取结果：标题、作者、正文、点赞数、标签、图片、shareUrl（有效分享链接）</span>
+</code></pre>
+<p><strong>小红书排序参数：</strong>
+| 参数 | 效果 | 用途 |
+|------|------|------|
+| <code>sort=hot</code> | 热度排序 | 热门爆款 |
+| <code>sort=collect_count</code> | 收藏排序 | 高质量精选 |
+| <code>sort=time_descending</code> | 时间降序 | 最新攻略 |</p>
+<p><strong>小红书特有要点：</strong></p>
+<ul>
+<li><strong>正文提取：</strong> 不要用 <code>snapshot</code>，必须用 <code>eval</code> + JavaScript</li>
+<li><strong>分享链接：</strong> 必须用 <code>discovery/item/{noteId}?xsec_token={token}</code> 格式</li>
+<li><strong>二维码拦截：</strong> 输出提示"⚠️ 小红书检测到自动化操作，请手动扫码登录"，等待用户确认</li>
+<li><strong>press Enter无效：</strong> 改用 <code>goto</code> 直接导航搜索URL</li>
+<li><strong>文章内容需要登录：</strong> 通过连接用户已登录浏览器解决</li>
+</ul>
+<h4>马蜂窝操作流程</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 连接浏览器（小红书完成后）</span>
+agent-browser --cdp 18800
+
+<span class="hljs-comment"># 2. 导航到搜索页面</span>
+goto <span class="hljs-string">"https://www.mafengwo.cn/search?q=[关键词]&amp;type=2"</span>
+
+<span class="hljs-comment"># 3. 获取攻略列表</span>
+snapshot -i --json
+<span class="hljs-comment"># 提取：标题、浏览量（马蜂窝特有）、点赞数、发布日期</span>
+
+<span class="hljs-comment"># 4. 逐篇点击获取详细内容</span>
+click [文章ref]
+<span class="hljs-comment"># 提取：行程安排、景点推荐、美食推荐</span>
+
+<span class="hljs-comment"># 5. 输出到文件</span>
+</code></pre>
+<p><strong>马蜂窝特有问题处理：</strong></p>
+<ul>
+<li><strong>目的地页面404：</strong> 改用搜索功能访问</li>
+<li><strong>WAF反爬拦截：</strong> 使用已登录的浏览器状态</li>
+<li><strong>浏览量指标：</strong> 必须提取浏览量数据（马蜂窝特有）</li>
+</ul>
+<h4>携程操作流程</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 连接浏览器（马蜂窝完成后）</span>
+agent-browser --cdp 18800
+
+<span class="hljs-comment"># 2. 导航到景点页面</span>
+goto <span class="hljs-string">"https://you.ctrip.com/sight/[城市代码].html"</span>
+
+<span class="hljs-comment"># 3. 获取景点评分排行</span>
+snapshot -i --json
+<span class="hljs-comment"># 提取：景点名称、携程评分（⭐x.x/5）、点评数、门票价格</span>
+
+<span class="hljs-comment"># 4. 导航到游记页面</span>
+goto <span class="hljs-string">"https://you.ctrip.com/travels/[城市代码].html"</span>
+
+<span class="hljs-comment"># 5. 获取游记列表并提取详细内容</span>
+</code></pre>
+<p><strong>携程特有问题处理：</strong></p>
+<ul>
+<li><strong>JS动态加载：</strong> 必须使用浏览器，web_fetch无法获取评分数据</li>
+<li><strong>IP重定向：</strong> 可能被重定向到其他城市，需检查页面内容</li>
+<li><strong>评分格式：</strong> 必须提取 ⭐x.x/5 格式的评分（携程特有）</li>
+</ul>
+<h4>微信公众号操作流程</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 使用搜狗微信搜索</span>
+web_fetch <span class="hljs-string">"https://wx.sogou.com/"</span> 或搜索关键词
+
+<span class="hljs-comment"># 2. 获取文章列表</span>
+<span class="hljs-comment"># 提取：标题、来源公众号名称、摘要</span>
+
+<span class="hljs-comment"># 3. 尝试访问文章详情（可能失败）</span>
+<span class="hljs-comment"># 微信公众号文章URL格式：https://mp.weixin.qq.com/s/[文章ID]</span>
+
+<span class="hljs-comment"># 4. 输出到文件</span>
+</code></pre>
+<p><strong>微信公众号特有问题处理：</strong></p>
+<ul>
+<li><strong>搜狗重定向到小红书：</strong> 立即停止，报告问题，征求用户确认</li>
+<li><strong>反爬虫验证码：</strong> 无法绕过，建议用户提供具体文章URL</li>
+<li><strong>数据来源验证：</strong> 确认URL包含 mp.weixin.qq.com</li>
+</ul>
+<h3>Phase 3: Subagent执行（5步法）</h3>
+<ol>
+<li>读 <code>task</code> 参数，必要时核对 <code>_任务.md</code></li>
+<li>按平台步骤抓取；遇验证码/重定向立即记录并暂停</li>
+<li>每完成 1 篇就 append 到 <code>_数据.md</code></li>
+<li>每次进度变化就更新 <code>_状态.md</code></li>
+<li>完成写 <code>✅ 完成</code>；中断写 <code>⚠️ 部分完成</code> / <code>❌ 失败</code></li>
+</ol>
+<p><strong>原则：</strong> task 参数优先；任务文件只读；状态/数据文件读写</p>
+<p><strong>Subagent 写数据文件格式（每篇攻略 append）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">### [序号]. [文章标题]</span>
+<span class="hljs-bullet">-</span> 作者：xxx | 发布日期：xxxx-xx-xx | 平台：[平台名]
+<span class="hljs-bullet">-</span> [平台特有指标]：xxx
+<span class="hljs-bullet">-</span> 正文摘要：xxx（100字以内）
+<span class="hljs-bullet">-</span> 【景点】
+<span class="hljs-bullet">  -</span> [景点名]：[一句话描述]（门票：xxx）
+<span class="hljs-code">    来源：[原文链接](url)
+- 【美食】
+  - [美食名]：[一句话描述]
+    来源：[原文链接](url)
+- 【住宿】
+  - [住宿名/类型]：[一句话描述]
+    来源：[原文链接](url)
+- 【打卡点】（可选）
+  - [打卡点]：[一句话描述]
+    来源：[原文链接](url)
+- 原文链接：[点击查看](有效分享链接)
+---
+</span></code></pre>
+<p><strong>Subagent 写状态文件格式（每次进度变化，替换或 append）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## 执行进度</span>
+<span class="hljs-bullet">-</span> 19:30 任务启动
+<span class="hljs-bullet">-</span> 19:32 连接浏览器成功
+<span class="hljs-bullet">-</span> 19:35 导航到搜索页面成功
+<span class="hljs-bullet">-</span> 19:38 获取文章列表（12篇）
+<span class="hljs-bullet">-</span> 19:45 第1篇完成 → 已写入数据文件
+<span class="hljs-bullet">-</span> 20:10 第5篇完成
+
+<span class="hljs-section">## 断点记录</span>
+<span class="hljs-bullet">-</span> 上次完成：第5篇（最后1篇）
+<span class="hljs-bullet">-</span> 下一步：更新状态文件 → 任务完成
+<span class="hljs-bullet">-</span> 最后活跃：20:15
+
+<span class="hljs-section">## 任务状态</span>
+<span class="hljs-bullet">-</span> 状态：✅ 完成
+<span class="hljs-bullet">-</span> 完成进度：5/5篇
+<span class="hljs-bullet">-</span> 数据文件：~/.openclaw/workspace/tasks/[平台]<span class="hljs-emphasis">_[日期]_</span>数据.md
+
+<span class="hljs-section">## 待解决问题</span>
+<span class="hljs-bullet">-</span> 无
+</code></pre>
+<h2>信息源优先级与排序规则（新优化）</h2>
+<h3>优先级量化表</h3>
+<p>| 优先级 | 平台 | 基础权重 | 说明 |
+|--------|------|----------|------|
+| 🥇 第1优先 | 小红书 | ×1.0 | 热门爆款多，内容鲜活 |
+| 🥈 第2优先 | 微信公众号 | ×0.9 | 深度长文，质量稳定 |
+| 🥉 第3优先 | 马蜂窝 | ×0.8 | 游记详细，行程可落地 |
+| 🏅 第4优先 | 其他（携程等） | ×0.6 | 补充参考 |</p>
+<h3>时间与季节权重</h3>
+<p><strong>综合排序公式：</strong></p>
+<pre><code>最终优先级分 = 平台基础权重 × 时间衰减系数 × 季节匹配系数
+</code></pre>
+<p>| 时间范围 | 衰减系数 | 说明 |
+|----------|----------|------|
+| 90天内 | 1.0 | 最新鲜，权重最高 |
+| 91-180天 | 0.85 | 近期内容 |
+| 181-365天 | 0.70 | 一年内的内容仍优先 |
+| 超过1年 | 0.50 | 降权参考，历史数据 |</p>
+<p>| 当前季节 | 适合主题 | 权重提升 |
+|----------|----------|----------|
+| 春季(3-5月) | 赏花、踏青、湿地、露营、户外 | ×1.2 |
+| 夏季(6-8月) | 海滨、漂流、避暑、乐园、水上 | ×1.2 |
+| 秋季(9-11月) | 红叶、采摘、温泉、晒秋 | ×1.2 |
+| 冬季(12-2月) | 冰雪、温泉、年味、暖冬 | ×1.2 |</p>
+<h3>整合策略</h3>
+<ol>
+<li><strong>同一景点/美食/住宿出现多次时：</strong> 保留提及次数最多的，引用所有来源链接</li>
+<li><strong>内容冲突时：</strong> 优先高权重平台 + 新发布时间</li>
+<li><strong>数据不足时：</strong> 不凑数，宁缺毋滥</li>
+</ol>
+<h3>Phase 4: Main Agent整合</h3>
+<h4>Subagent → Main Agent 数据传递机制</h4>
+<p><strong>核心：三文件各司其职，Main Agent 只读数据文件汇总，token 消耗降到最低。</strong></p>
+<pre><code>Subagent 执行  ──→  写数据文件（攻略正文）
+                 写状态文件（进度状态）    ──→  Main Agent 读状态文件（快速确认）
+                                                        Main Agent 读数据文件（仅此文件汇总）
+                                                                              ↓
+~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md  ──→  ~/llm-wiki/raw/articles/台州综合攻略.md
+</code></pre>
+<p><strong>文件职责：</strong></p>
+<ul>
+<li>任务文件：Main Agent 写，Subagent 启动时读一次，之后不碰</li>
+<li>状态文件：Subagent 写，Main Agent 快速读（确认进度）</li>
+<li>数据文件：Subagent 写，Main Agent <strong>仅读此文件汇总</strong>（纯攻略内容）</li>
+</ul>
+<p><strong>token 优化对比：</strong></p>
+<pre><code>旧方案 token 消耗（Main Agent Phase4 读文件）：
+  任务要求（500字）+ 进度日志（800字）× 5篇 = 4500+ token
+
+新方案 token 消耗（Main Agent Phase4 读文件）：
+  数据文件：纯攻略内容 5篇 ≈ 1500 token
+  状态文件：极小 ≈ 100 token
+  合计 ≈ 1600 token（减少 ~65%）
+</code></pre>
+<h4>Phase 4 整合执行步骤（v1.5.0 详细版）</h4>
+<p><strong>Phase 4 共 6 步，每步可核查，失败可断点续传：</strong></p>
+<p><strong>第1步：快速扫状态文件（极小文件，token≈0）</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/小红书_2026-04-24_状态.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/微信公众号_2026-04-24_状态.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_状态.md
+</code></pre>
+<p>判断：全✅→继续 | 有⚠️/❌→汇总已有+标注 | 有⏳→汇总已完成部分</p>
+<p><strong>第2步：仅读数据文件（纯攻略内容，无冗余token）</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 按优先级顺序读：优先读小红书（权重最高）</span>
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/微信公众号_2026-04-24_数据.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_数据.md
+</code></pre>
+<p>原则：只读数据文件，不读任务文件，不重复读状态文件。</p>
+<p><strong>第3步：跨篇统计景点/美食/住宿/打卡点</strong></p>
+<pre><code>景点统计：
+  ① 从所有数据文件提取所有【景点】项
+  ② 同名景点归一（忽略空格/标点差异）
+  ③ 每归并一次 → 提及次数+1
+  ④ 每项附加所有来源链接（跨平台）
+  ⑤ 按提及次数降序，生成景点汇总表
+美食/住宿/打卡点统计：同上（步骤①改为提取对应项）
+</code></pre>
+<p><strong>第4步：计算优先级分并排序</strong></p>
+<pre><code>最终优先级分 = 平台权重 × 时间衰减系数 × 季节匹配系数
+
+| 项目 | 计算方式 |
+|------|----------|
+| 平台权重 | 小红书×1.0 / 公众号×0.9 / 马蜂窝×0.8 / 其他×0.6 |
+| 时间衰减 | 90天内×1.0 / 91-180天×0.85 / 181-365天×0.70 / 超1年×0.50 |
+| 季节匹配 | 当季主题×1.2 / 其他×1.0 |
+| 提及次数 | 直接计入推荐指数：5次=⭐⭐⭐⭐⭐ |
+
+排序：先按最终优先级分降序，同分按提及次数降序
+</code></pre>
+<p><strong>第5步：生成最终攻略文件</strong></p>
+<pre><code class="hljs language-bash">write ~/llm-wiki/raw/articles/[目的地]综合攻略.md
+</code></pre>
+<p>输出前逐项检查：</p>
+<ul>
+<li>[ ] 景点/美食/住宿/打卡点每项有【共X篇提及】+ 来源链接（同平台最多3条代表性链接）</li>
+<li>[ ] 超1年攻略标注「⚠️ 内容较旧」</li>
+<li>[ ] 参考攻略原文放在报告末尾，按平台分组</li>
+<li>[ ] 当前季节（春季）适合内容标注【🌸春季推荐】</li>
+</ul>
+<p><strong>第6步：输出完成报告</strong></p>
+<pre><code>【综合攻略生成完成】
+📊 数据来源：小红书X篇 / 公众号X篇 / 马蜂窝X篇
+📋 景点：共X个 | 美食：共X个 | 住宿：共X个 | 打卡点：共X个
+📁 完整攻略：~/llm-wiki/raw/articles/[目的地]综合攻略.md
+</code></pre>
+<hr>
+<h3>Phase 5: 临时文件清理提醒（需用户批准）</h3>
+<p><strong>触发（出现任一情况时，也必须先经用户批准）：</strong> 任务完成 / 失败 / 超7天未动 / 用户主动要求清理。</p>
+<p><strong>流程：</strong></p>
+<ol>
+<li>先列出 <code>tasks/</code> 下候选文件</li>
+<li>向用户展示“本次任务 / 历史文件 / 保留文件”</li>
+<li>未获明确批准前，不执行任何清理</li>
+<li>获批后使用 <code>trash</code>，不要用 <code>rm</code></li>
+</ol>
+<p><strong>规则：</strong></p>
+<ul>
+<li>只清理中间文件，不删最终攻略</li>
+<li>默认保留 72h 内文件</li>
+<li>“可以清理 / 全删了 / 只清这次”算批准；“先看看”不算</li>
+</ul>
+<hr>
+<h2>常见问题与解决方案</h2>
+<h3>问题1: 浏览器操作冲突</h3>
+<p><strong>现象：</strong> 多个subagent同时操作浏览器，导致状态混乱
+<strong>原因：</strong> CDP端口只能同时被一个agent使用
+<strong>解决方案：</strong></p>
+<ul>
+<li>Subagent按顺序执行（小红书 → 马蜂窝 → 携程）</li>
+<li>微信公众号不使用浏览器，可并行执行</li>
+<li>Main Agent监控进度，协调启动顺序</li>
+</ul>
+<h3>问题2: 小红书文章内容无法获取</h3>
+<p><strong>现象：</strong> 使用 <code>snapshot</code> 无法提取到文章正文
+<strong>原因：</strong> 小红书正文不在 accessibility tree 中，只在静态 HTML 中
+<strong>解决方案：</strong></p>
+<ul>
+<li>不要使用 <code>snapshot</code>，必须用 <code>eval</code> + JavaScript 提取</li>
+<li>正确选择器：正文 <code>#detail-desc</code>，标题 <code>.note-content</code></li>
+<li>使用 <code>xiaohongshu-crawler</code> 提供的提取脚本：<!-- -->
+<pre><code class="hljs language-bash">agent-browser --cdp 18800 <span class="hljs-built_in">eval</span> <span class="hljs-string">"<span class="hljs-subst">$(cat ~/.openclaw/workspace/skills/xiaohongshu-crawler/scripts/extract-article.js)</span>"</span> --json
+</code></pre>
+</li>
+</ul>
+<h3>问题3: 小红书分享链接无效</h3>
+<p><strong>现象：</strong> 保存的链接点进去跳转到首页
+<strong>原因：</strong> <code>explore/{noteId}</code> 格式需要 <code>xsec_token</code> 参数，否则会被拦截
+<strong>解决方案：</strong></p>
+<ul>
+<li>使用 <code>discovery/item/{noteId}?source=webshare&amp;xsec_token={token}</code> 格式</li>
+<li>从当前页面 URL 提取 <code>xsec_token</code> 参数</li>
+<li>xiaohongshu-crawler 提取脚本自动处理</li>
+</ul>
+<h3>问题4: 小红书二维码拦截</h3>
+<p><strong>现象：</strong> 小红书弹出二维码，拦截自动化操作
+<strong>原因：</strong> 小红书反爬虫机制检测非人类操作
+<strong>解决方案：</strong></p>
+<ul>
+<li>输出提示："⚠️ 小红书检测到自动化操作，请手动扫码登录"</li>
+<li>暂停操作，等待用户确认登录成功</li>
+<li>用户确认后继续操作</li>
+</ul>
+<h3>问题5: 数据来源不正确</h3>
+<p><strong>现象：</strong> Subagent返回的数据混入了其他平台
+<strong>原因：</strong> 搜索引擎重定向或agent误判
+<strong>解决方案：</strong></p>
+<ul>
+<li>每个平台有特有指标（见上方表格），用于验证</li>
+<li>发现数据来源问题时立即停止</li>
+<li>报告问题并征求用户确认是否接受替代数据</li>
+</ul>
+<h3>问题6: 携程评分数据缺失</h3>
+<p><strong>现象：</strong> web_fetch只能获取静态框架，无法获取评分
+<strong>原因：</strong> 携程使用JavaScript动态加载内容
+<strong>解决方案：</strong></p>
+<ul>
+<li>必须使用浏览器（agent-browser）访问携程</li>
+<li>等其他浏览器任务完成后启动携程subagent</li>
+</ul>
+<h3>问题7: 微信公众号详细内容无法获取</h3>
+<p><strong>现象：</strong> 只能获取文章列表，无法进入详情页
+<strong>原因：</strong> 搜狗反爬虫机制触发验证码
+<strong>解决方案：</strong></p>
+<ul>
+<li>获取文章列表输出到文件（至少有价值）</li>
+<li>建议用户提供具体文章URL（https://mp.weixin.qq.com/s/xxxxx）</li>
+<li>使用 <code>wechat-article-spider</code> 技能抓取具体URL</li>
+</ul>
+<h3>问题8: Gateway重启导致Subagent失败</h3>
+<p><strong>现象：</strong> Subagent报告 "gateway closed" 错误
+<strong>原因：</strong> Gateway服务重启，CDP连接断开
+<strong>解决方案：</strong></p>
+<ul>
+<li>Main Agent检测到失败后重新启动Subagent</li>
+<li>通知用户重新启动Chrome浏览器（--remote-debugging-port=18800）</li>
+</ul>
+<h3>问题9: Chrome未启动/CDP连接失败</h3>
+<p><strong>现象：</strong> 报告 "Chrome未启动" 或 "CDP端口18800不可用"
+<strong>原因：</strong> 浏览器没有启用远程调试
+<strong>解决方案：</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Linux</span>
+google-chrome --remote-debugging-port=18800 &amp;
+
+<span class="hljs-comment"># macOS  </span>
+/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --remote-debugging-port=18800 &amp;
+
+<span class="hljs-comment"># Windows</span>
+chrome.exe --remote-debugging-port=18800
+</code></pre>
+<p>Skill会检测到CDP不可用时，提示用户执行以上命令启动浏览器。</p>
+<h3>问题10: Subagent进度卡住</h3>
+<p><strong>现象：</strong> Subagent长时间无响应或重复失败
+<strong>原因：</strong> 浏览器页面跳转异常、网络问题等
+<strong>解决方案：</strong></p>
+<ul>
+<li>Main Agent定期检查subagent状态（subagents list）</li>
+<li>发现卡住时kill并重新启动</li>
+<li>或手动操作浏览器帮助恢复状态</li>
+</ul>
+<hr>
+<h2>优化建议</h2>
+<h3>1. 排序优化</h3>
+<ul>
+<li>小红书：尝试按"最多点赞"/"最多收藏"排序（如果有）</li>
+<li>马蜂窝：按浏览量排序</li>
+<li>携程：按评分/点评数排序</li>
+<li>微信公众号：按阅读量排序（如果可用）</li>
+</ul>
+<h3>2. 增量式文件更新</h3>
+<pre><code>步骤：
+1. 先获取文章列表，输出到文件
+2. 逐篇点击进入详情页
+3. 补充详细内容到文件
+4. 最后一篇完成后，文件包含完整信息
+</code></pre>
+<h3>3. 进度汇报模板</h3>
+<pre><code>## 📊 进度汇报
+
+| 平台 | 状态 | 结果 | 问题 |
+|------|------|------|------|
+| 小红书 | 🔄/✅/⚠️ | xx篇 | — |
+| 马蜂窝 | 🔄/✅/⚠️ | xx篇 | — |
+| 携程 | 🔄/✅/⚠️ | xx篇 | — |
+| 微信公众号 | 🔄/✅/⚠️ | xx篇 | — |
+
+下一步：xxx
+</code></pre>
+<hr>
+<h2>输出格式模板</h2>
+<h3>单平台输出文件模板</h3>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># [<span class="hljs-string">平台名</span>][<span class="hljs-symbol">目的地</span>]旅游攻略（[日期]）</span>
+
+<span class="hljs-section">## 数据来源</span>
+<span class="hljs-bullet">-</span> 平台：[平台名] ([域名])
+<span class="hljs-bullet">-</span> 排序方式：[排序方法]
+<span class="hljs-bullet">-</span> 获取时间：[日期]
+<span class="hljs-bullet">-</span> ✅ 数据来源确认
+
+<span class="hljs-section">## 攻略列表</span>
+
+<span class="hljs-section">### 1. [文章标题]</span>
+<span class="hljs-bullet">-</span> 作者：xxx
+<span class="hljs-bullet">-</span> 发布日期：xxx
+<span class="hljs-bullet">-</span> [平台特有指标1]：xxx
+<span class="hljs-bullet">-</span> [平台特有指标2]：xxx
+
+<span class="hljs-section">#### 行程安排</span>
+<span class="hljs-bullet">-</span> Day1: xxx
+<span class="hljs-bullet">-</span> Day2: xxx
+
+<span class="hljs-section">#### 景点推荐</span>
+<span class="hljs-bullet">-</span> 景点1：xxx（门票：xxx）
+
+<span class="hljs-section">#### 美食推荐</span>
+<span class="hljs-bullet">-</span> 美食1：xxx
+
+<span class="hljs-section">#### 交通方式</span>
+xxx
+
+<span class="hljs-section">#### 住宿建议</span>
+xxx
+</code></pre>
+<h3>最终综合攻略模板</h3>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># [<span class="hljs-string">目的地</span>][<span class="hljs-symbol">天数</span>]日亲子游综合攻略（[年份]终极版）</span>
+
+<span class="hljs-quote">&gt; <span class="hljs-strong">**适合人群：**</span> [目标人群]</span>
+<span class="hljs-quote">&gt; <span class="hljs-strong">**推荐旅行季节：**</span> [季节]</span>
+<span class="hljs-quote">&gt; <span class="hljs-strong">**数据来源：**</span> 小红书、微信公众号、马蜂窝（多平台综合，加权排序）</span>
+<span class="hljs-quote">&gt; <span class="hljs-strong">**更新时间：**</span> [日期]</span>
+<span class="hljs-quote">&gt; <span class="hljs-strong">**信息源优先级：**</span> 小红书 &gt; 微信公众号 &gt; 马蜂窝 &gt; 其他</span>
+
+<span class="hljs-section">## 📊 数据来源说明</span>
+| 平台 | 基础权重 | 获取篇数 | 代表链接 |
+|------|----------|----------|----------|
+| 小红书 | ×1.0 | xx篇 | [<span class="hljs-string">查看热门攻略</span>](<span class="hljs-link">#小红书热门攻略</span>) |
+| 微信公众号 | ×0.9 | xx篇 | [<span class="hljs-string">查看热门攻略</span>](<span class="hljs-link">#公众号热门攻略</span>) |
+| 马蜂窝 | ×0.8 | xx篇 | [<span class="hljs-string">查看热门攻略</span>](<span class="hljs-link">#马蜂窝热门攻略</span>) |
+| 其他 | ×0.6 | xx篇 | — |
+
+<span class="hljs-section">## 📋 综合推荐榜（加权排序）</span>
+
+<span class="hljs-section">### 🏞️ 景点推荐【共X个，被Y篇攻略提及】</span>
+| 景点 | 推荐理由 | 提及次数 | 推荐指数 | 适合季节 | 来源攻略 |
+|------|----------|----------|----------|----------|----------|
+| 景点1 | 一句话亮点 | 【共3篇】⭐⭐⭐⭐ | 全年皆宜 | [<span class="hljs-string">链接1</span>](<span class="hljs-link">url</span>) [<span class="hljs-string">链接2</span>](<span class="hljs-link">url</span>) [<span class="hljs-string">链接3</span>](<span class="hljs-link">url</span>) |
+| 景点2 | 一句话亮点 | 【共1篇】⭐⭐ | 春季最佳 | [<span class="hljs-string">链接</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">### 🍜 美食推荐【共X个，被Y篇攻略提及】</span>
+| 美食 | 推荐理由 | 提及次数 | 推荐指数 | 推荐店铺 | 来源攻略 |
+|------|----------|----------|----------|----------|----------|
+| 美食1 | 一句话亮点 | 【共5篇】⭐⭐⭐⭐⭐ | 必吃推荐 | xxx老店 | [<span class="hljs-string">链接1</span>](<span class="hljs-link">url</span>) [<span class="hljs-string">链接2</span>](<span class="hljs-link">url</span>) |
+| 美食2 | 一句话亮点 | 【共2篇】⭐⭐⭐ | 特色小吃 | xxx店 | [<span class="hljs-string">链接</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">### 🏨 住宿推荐【共X个，被Y篇攻略提及】</span>
+| 住宿 | 位置/类型 | 提及次数 | 推荐指数 | 价位 | 来源攻略 |
+|------|----------|----------|----------|------|----------|
+| 住宿1 | 市中心/亲子友好 | 【共4篇】⭐⭐⭐⭐ | ¥300-500/晚 | [<span class="hljs-string">链接1</span>](<span class="hljs-link">url</span>) [<span class="hljs-string">链接2</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">### 📸 打卡点推荐【共X个，被Y篇攻略提及】</span>
+| 打卡点 | 拍照亮点 | 提及次数 | 推荐指数 | 出片时间 | 来源攻略 |
+|------|----------|----------|----------|----------|----------|
+| 打卡点1 | 日落/建筑 | 【共2篇】⭐⭐⭐ | 傍晚最佳 | [<span class="hljs-string">链接</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">## 🗓️ 行程总览（加权排序整合）</span>
+[按天列出行程，行程中的景点/美食/住宿均标注来源链接]
+
+<span class="hljs-section">## 🎯 分板块详解</span>
+
+<span class="hljs-section">### 🏞️ 景点详解</span>
+[按推荐指数排序，每景点标注：【共X篇攻略提及】+ 所有来源链接]
+
+<span class="hljs-section">### 🍜 美食地图</span>
+[按提及次数排序，每美食标注：【共X篇攻略提及】+ 所有来源链接]
+
+<span class="hljs-section">### 🏨 住宿指南</span>
+[按推荐指数排序，每住宿标注：【共X篇攻略提及】+ 所有来源链接]
+
+<span class="hljs-section">### 📸 打卡点攻略</span>
+[按推荐指数排序，每打卡点标注：【共X篇攻略提及】+ 所有来源链接]
+
+<span class="hljs-section">## ⚠️ 注意事项</span>
+[避坑指南，标注数据来源]
+
+---
+
+<span class="hljs-section">## 📎 参考攻略原文（按平台分组，附链接）</span>
+
+<span class="hljs-section">### 🔴 小红书热门攻略【共X篇】</span>
+| # | 标题 | 作者 | 发布日期 | 点赞 | 收藏 | 链接 |
+|---|------|------|----------|------|------|------|
+| 1 | 攻略标题 | @作者名 | 2025-03-15 | 3.2k | 8.5k | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+| 2 | 攻略标题 | @作者名 | 2025-01-20 | 1.8k | 4.2k | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">### 🟠 微信公众号热门攻略【共X篇】</span>
+| # | 标题 | 公众号名称 | 发布日期 | 链接 |
+|---|------|------------|----------|------|
+| 1 | 攻略标题 | 公众号名称 | 2025-02-10 | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+| 2 | 攻略标题 | 公众号名称 | 2024-11-05 | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">### 🟡 马蜂窝热门攻略【共X篇】</span>
+| # | 标题 | 作者 | 发布日期 | 浏览量 | 链接 |
+|---|------|------|----------|--------|------|
+| 1 | 攻略标题 | @作者名 | 2024-09-20 | 12.5k | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+| 2 | 攻略标题 | @作者名 | 2024-08-15 | 8.3k | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+
+<span class="hljs-section">### 🟢 其他平台热门攻略【共X篇】</span>
+| 平台 | 标题 | 发布日期 | 链接 |
+|------|------|----------|------|
+| 携程 | 攻略标题 | 2025-01-10 | [<span class="hljs-string">查看原文</span>](<span class="hljs-link">url</span>) |
+</code></pre>
+<p><strong>输出格式说明：</strong></p>
+<ul>
+<li>所有景点、美食、住宿、打卡点必须标注【共X篇攻略提及】</li>
+<li>每项的来源攻略链接全部列出（同一平台最多3篇代表性链接）</li>
+<li>参考攻略原文板块放在报告最后，按平台分组展示</li>
+<li>链接使用 markdown 格式：<code>[查看原文](url)</code></li>
+<li>时间权重：当前季节（春季）适合的内容标注【🌸春季推荐】等季节标签</li>
+</ul>
+<hr>
+<h2>使用示例</h2>
+<h3>用户请求</h3>
+<pre><code>调用subagent从小红书、马蜂窝、携程和微信公众号中获取至少5篇评分排名最高的台州旅游攻略，
+总结后输出一份详细的综合攻略到raw/article/文件夹下。
+</code></pre>
+<h3>Main Agent执行流程</h3>
+<h4>Step 1: 准备三文件（Main Agent）</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 创建任务目录</span>
+<span class="hljs-built_in">mkdir</span> -p ~/.openclaw/workspace/tasks
+
+<span class="hljs-comment"># 为每个平台创建 3 个文件</span>
+write ~/.openclaw/workspace/tasks/小红书_2026-04-24_任务.md
+write ~/.openclaw/workspace/tasks/小红书_2026-04-24_状态.md
+write ~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md
+</code></pre>
+<p><strong>任务文件内容（Main Agent 写入，一次性）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># 小红书攻略获取任务（2026-04-24）</span>
+
+<span class="hljs-section">## 任务要求</span>
+<span class="hljs-bullet">-</span> 目标平台：小红书 (xiaohongshu.com)
+<span class="hljs-bullet">-</span> 获取数量：至少5篇点赞排名最高的攻略
+<span class="hljs-bullet">-</span> 排序方式：综合排序（小红书默认热度）
+<span class="hljs-bullet">-</span> 数据纯正确认：点赞数、收藏数（小红书特有）
+
+<span class="hljs-section">## 浏览器状态</span>
+<span class="hljs-bullet">-</span> CDP端口：18800
+<span class="hljs-bullet">-</span> 执行顺序：第1个
+
+<span class="hljs-section">## 操作提示</span>
+<span class="hljs-bullet">-</span> 搜索URL：https://www.xiaohongshu.com/search<span class="hljs-emphasis">_result?keyword=台州旅游攻略&amp;type=note
+- 排序按钮：综合排序（默认）
+- 特有问题：二维码拦截 → 通知用户扫码登录
+
+## 验收标准
+- 至少5篇完整攻略
+- 每篇必须包含：标题、作者、点赞数、收藏数、正文摘要
+- 所有景点/美食/住宿必须附【来源链接】
+- 原文链接必须是有效分享链接
+
+## 三文件分离说明
+- 任务文件：仅写此文件（一次），Subagent 启动时读一次后不再碰
+- 状态文件：Subagent 写进度（每次进度变化）
+- 数据文件：Subagent 写攻略正文（每篇攻略增量 append）
+</span></code></pre>
+<p><strong>状态文件初始内容（Main Agent 写入）：</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># 小红书攻略获取状态（2026-04-24）</span>
+<span class="hljs-section">## 执行进度</span>
+<span class="hljs-bullet">-</span> 等待启动
+<span class="hljs-section">## 断点记录</span>
+<span class="hljs-bullet">-</span> 上次完成：0篇
+<span class="hljs-bullet">-</span> 下一步：连接浏览器，开始搜索
+<span class="hljs-section">## 任务状态</span>
+<span class="hljs-bullet">-</span> 状态：⏳ 等待启动
+<span class="hljs-bullet">-</span> 完成进度：0/5篇
+<span class="hljs-bullet">-</span> 数据文件：~/.openclaw/workspace/tasks/小红书<span class="hljs-emphasis">_2026-04-24_</span>数据.md
+<span class="hljs-section">## 待解决问题</span>
+<span class="hljs-bullet">-</span> 无
+</code></pre>
+<h4>Step 2: 启动Subagent</h4>
+<blockquote>
+<p>完整规范见上方 <strong>Spawn 调用规范</strong>；这里只保留最小示例。</p>
+</blockquote>
+<pre><code class="hljs language-javascript"><span class="hljs-title function_">sessions_spawn</span>({
+  <span class="hljs-attr">label</span>: <span class="hljs-string">"小红书攻略获取"</span>,
+  <span class="hljs-attr">mode</span>: <span class="hljs-string">"session"</span>,
+  <span class="hljs-attr">sessionKey</span>: <span class="hljs-string">"tourism-xiaohongshu-20260424"</span>,
+  <span class="hljs-attr">task</span>: <span class="hljs-string">`
+## 任务（必须完整执行，不得遗漏任何步骤）
+
+### 目标
+1. 从小红书获取至少5篇「台州旅游攻略」点赞排名最高的攻略
+2. 提取每篇的标题、作者、点赞数、收藏数、正文摘要
+3. 所有景点/美食/住宿标注【共X篇提及】+ 原文链接
+4. 输出到 ~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md（攻略正文，仅写此文件）
+
+### 执行顺序
+1. 连接浏览器（Subagent 启动时任务文件已在 task 参数中，无需重读）
+2. 执行3种排序搜索
+3. 提取文章列表（去重，约10篇）
+4. 逐篇提取正文（至少完成5篇高质量攻略）
+5. **每篇完成后 append 攻略到数据文件**（详见下方格式）
+6. **每篇完成后更新状态文件**（进度 + 断点）
+7. 全部完成后更新状态文件任务状态为「✅ 完成」
+8. 如遇二维码拦截，输出「⚠️ 小红书检测到自动化操作，请手动扫码登录」，等待用户确认
+9. 如遇任何问题，**更新状态文件**并输出「⚠️ 需要人工介入」
+
+### Subagent 写文件规范（必须严格遵守！）
+**数据文件（每篇攻略 append）：**
+### 1. [文章标题]
+- 作者：xxx | 发布日期：xxx
+- 点赞数：xxx | 收藏数：xxx
+- 正文摘要：xxx
+- 【景点】[景点名]：[一句话描述]
+  来源：[原文链接](url)
+- 【美食】[美食名]：[一句话描述]
+  来源：[原文链接](url)
+- 【住宿】[住宿名/类型]：[一句话描述]
+  来源：[原文链接](url)
+- 【打卡点】[打卡点]：[一句话描述]
+  来源：[原文链接](url)（可选）
+- 原文链接：[查看原文](有效分享链接)
+---
+
+**状态文件（每次进度变化，更新进度/断点/状态）：**
+`</span><span class="hljs-string">``</span>markdown
+## 执行进度
+- [时间] 第<span class="hljs-number">1</span>篇完成 → 已写入数据文件
+## 断点记录
+- 上次完成：第<span class="hljs-number">1</span>篇
+- 下一步：继续提取第<span class="hljs-number">2</span>篇
+## 任务状态
+- 状态：⏳ 进行中
+- 完成进度：<span class="hljs-number">1</span>/<span class="hljs-number">5</span>篇
+</code></pre>
+<h2>任务文件路径（Main Agent 写一次，Subagent 启动后不重读）</h2>
+<p>~/.openclaw/workspace/tasks/小红书_2026-04-24_任务.md</p>
+<h2>数据文件路径（Subagent 增量写，Main Agent Phase4 仅读此文件汇总）</h2>
+<p>~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md</p>
+<h2>状态文件路径（Subagent 增量写，Main Agent 读状态确认进度）</h2>
+<p>~/.openclaw/workspace/tasks/小红书_2026-04-24_状态.md
+`
+})</p>
+<pre><code>
+#### Step 3: Subagent执行（写数据文件和状态文件）
+
+**Subagent 行为：**
+- 任务文件：启动后从 task 参数读取一次，之后不重读
+- 数据文件：每篇攻略完成后 append 攻略正文
+- 状态文件：每篇完成后更新进度（进度时间线 + 断点 + 任务状态）
+
+**状态文件更新示例（每篇完成后）：**
+```markdown
+## 执行进度
+- 19:30 任务启动
+- 19:32 连接浏览器CDP 18800成功
+- 19:35 导航到搜索页面成功
+- 19:38 获取文章列表（12篇）
+- 19:45 第1篇完成 → 已写入数据文件
+- 19:50 ⚠️ 遇到二维码拦截
+- 19:50 输出提示：【需要用户帮助】请手动扫码登录小红书
+- 20:05 用户确认登录成功
+- 20:10 第5篇完成
+
+## 断点记录
+- 上次完成：第5篇
+- 下一步：更新状态 → 任务完成
+- 最后活跃：20:15
+
+## 任务状态
+- 状态：✅ 完成
+- 完成进度：5/5篇
+- 数据文件：~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md
+
+## 待解决问题
+- 无
+</code></pre>
+<h4>Step 4: Main Agent检查状态并整合（三文件分离后）</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 快速读状态文件确认各平台进度（极小文件）</span>
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/小红书_2026-04-24_状态.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_状态.md
+<span class="hljs-comment"># 读状态文件只为了确认：✅ 完成 / ⚠️ 部分完成 / ❌ 失败</span>
+
+<span class="hljs-comment"># 2. 仅读数据文件汇总（纯攻略内容，不含任务/状态指令）</span>
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/小红书_2026-04-24_数据.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/微信公众号_2026-04-24_数据.md
+<span class="hljs-built_in">read</span> ~/.openclaw/workspace/tasks/马蜂窝_2026-04-24_数据.md
+<span class="hljs-comment"># 数据文件只包含攻略正文，token 消耗最低</span>
+
+<span class="hljs-comment"># 3. 跨篇统计（景点/美食/住宿/打卡点各统计一次）</span>
+<span class="hljs-comment">#    工具：LLM 从数据文件中抽取、归类、去重、统计提及次数</span>
+
+<span class="hljs-comment"># 4. 计算优先级分并排序</span>
+<span class="hljs-comment">#    公式：平台权重 × 时间衰减 × 季节匹配</span>
+
+<span class="hljs-comment"># 5. 输出最终攻略</span>
+write ~/llm-wiki/raw/articles/台州综合攻略.md
+
+<span class="hljs-comment"># 确认输出路径</span>
+<span class="hljs-string">"最终攻略将输出到：~/llm-wiki/raw/articles/台州综合攻略.md，是否确认？"</span>
+</code></pre>
+<hr>
+<h2>快捷脚本</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 一键创建三文件，自动检测浏览器，自动启动（如果找不到）</span>
+./scripts/start-tourism-guide.sh <span class="hljs-string">"目的地"</span> [数量] [平台...]
+
+<span class="hljs-comment"># 示例</span>
+./scripts/start-tourism-guide.sh <span class="hljs-string">"台州亲子游"</span> 5 xiaohongshu mafengwo ctrip
+./scripts/start-tourism-guide.sh <span class="hljs-string">"黄山三日游"</span> 5 xiaohongshu
+</code></pre>
+<h2>技能元数据</h2>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"tourism-guide-harvester"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"version"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"1.5.0"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"author"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"OpenClaw + darwin-skill"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"description"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"多平台旅游攻略获取与整合技能 - v1.3输出优化版"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"requires"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tools"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"sessions_spawn"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"exec"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"read"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"write"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"web_fetch"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"skills"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"xiaohongshu-crawler"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"agent-browser-clawdbot"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"multi-search-engine"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"wechat-article-spider"</span><span class="hljs-punctuation">]</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"optimizations"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-string">"添加速查表"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"一键脚本 start-tourism-guide.sh"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"自动检测并启动Chrome浏览器 (CDP 18800)"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"小红书多维度排序 (hot/collect_count/time_descending)"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"JavaScript 提取正文，解决 snapshot 提取失败"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"v1.5.0 Phase4六步法详细版 + Phase5清理提醒机制（需用户批准）"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"v1.3 时间/季节权重公式"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"v1.3 攻略提及次数标注与来源链接"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"v1.3 参考攻略分平台展示在报告末尾"</span>
+  <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"platforms"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"小红书"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"马蜂窝"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"携程"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"微信公众号"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"output_path"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"~/llm-wiki/raw/articles/"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"scripts"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"start"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"scripts/start-tourism-guide.sh"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"extract-article"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"scripts/extract-article.js"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.5.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>44.5 KB</dd></div><div><dt>更新于</dt><dd>2026-11-05 15:56:46</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

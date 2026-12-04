@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 股票回测助手 Skill 详情</title><meta name="description" content="生成「假如买入 100 万 X 股票，从上市持有到现在值多少」的动态回放网页（抖音/财经爆款那种）。用户给股票代码或名称（如「腾讯」「茅台」）+ 金额，本 skill 先把名称解析成具体股票并让用户确认，再自动抓取该股票上市至今的每日收盘价，渲染成一个 16:9 的折线回放动画网页：大数字随时间跳动显示市值、涨跌额/涨幅（A股红涨绿跌），下方有播放/暂停、速度、重新开始控制。支持「对比模式」——用户给两只股票（如「中国联通、中国电信各投入10万」），同页渲染两条回测曲线（纵轴为累计净值倍数，谁高谁赚得多），最多两只。覆盖 A股、港股、美股。当用户提到「假如买100万股票」「股票历史走势模拟」「股票回测/回放网页」「投资模拟器」「持有到现在值多少」「100万股票走势」「两只股票对比/比较回测」等，或想做任何「投入一笔钱买入某股票并按历史走势回放」的可视化网页时，务必使用本 skill。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 股票回测助手 Skill 详情"><meta property="og:description" content="生成「假如买入 100 万 X 股票，从上市持有到现在值多少」的动态回放网页（抖音/财经爆款那种）。用户给股票代码或名称（如「腾讯」「茅台」）+ 金额，本 skill 先把名称解析成具体股票并让用户确认，再自动抓取该股票上市至今的每日收盘价，渲染成一个 16:9 的折线回放动画网页：大数字随时间跳动显示市值、涨跌额/涨幅（A股红涨绿跌），下方有播放/暂停、速度、重新开始控制。支持「对比模式」——用户给两只股票（如「中国联通、中国电信各投入10万」），同页渲染两条回测曲线（纵轴为累计净值倍数，谁高谁赚得多），最多两只。覆盖 A股、港股、美股。当用户提到「假如买100万股票」「股票历史走势模拟」「股票回测/回放网页」「投资模拟器」「持有到现在值多少」「100万股票走势」「两只股票对比/比较回测」等，或想做任何「投入一笔钱买入某股票并按历史走势回放」的可视化网页时，务必使用本 skill。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 股票回测助手 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/ahx001/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/ahx001/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>股票回测助手</h1><p>生成「假如买入 100 万 X 股票，从上市持有到现在值多少」的动态回放网页（抖音/财经爆款那种）。用户给股票代码或名称（如「腾讯」「茅台」）+ 金额，本 skill 先把名称解析成具体股票并让用户确认，再自动抓取该股票上市至今的每日收盘价，渲染成一个 16:9 的折线回放动画网页：大数字随时间跳动显示市值、涨跌额/涨幅（A股红涨绿跌），下方有播放/暂停、速度、重新开始控制。支持「对比模式」——用户给两只股票（如「中国联通、中国电信各投入10万」），同页渲染两条回测曲线（纵轴为累计净值倍数，谁高谁赚得多），最多两只。覆盖 A股、港股、美股。当用户提到「假如买100万股票」「股票历史走势模拟」「股票回测/回放网页」「投资模拟器」「持有到现在值多少」「100万股票走势」「两只股票对比/比较回测」等，或想做任何「投入一笔钱买入某股票并按历史走势回放」的可视化网页时，务必使用本 skill。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_1947fccc</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/ahx001/package/index.html" download="股票回测助手.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>5.8K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>股票假如买入 · 走势回放网页</h1>
+<h2>这个 skill 做什么</h2>
+<p>把抖音/财经爆款里很火的「<strong>假如 X 年前买入 100 万 XX 股票，现在值多少</strong>」做成一个可交互网页：</p>
+<ul>
+<li>用户输入 <strong>股票代码 + 投入金额</strong>（默认 100 万）。</li>
+<li>自动抓取该股票<strong>上市至今的每日收盘价</strong>。</li>
+<li>渲染成 <strong>16:9 展示区</strong>里的<strong>折线回放动画</strong>：曲线从左到右逐渐画出（红色发光线，A股红涨绿跌）。</li>
+<li><strong>信息条在图表上方</strong>（不压在图上）：实时显示日期、市值大数字、涨跌额/涨幅，右侧固定显示投入本金/区间最高/最大回撤。</li>
+<li><strong>初次打开默认暂停</strong>，需手动点「▶ 播放」开始。</li>
+<li>控制条：<strong>▶播放/⏸暂停 · ↺重新开始 · 速度(1x/2x/5x/10x) · 开始日期选择器</strong>；键盘 空格=播放暂停、R=重开、←/→=微调。</li>
+<li><strong>开始日期可改</strong>：选择器默认为空（=从上市/数据最早日起回测）；用户选一个日期后，以该日为新买入基准<strong>重算</strong>（本金÷新起点收盘价=新股数，市值/峰值/最大回撤/里程碑全部基于新起点），图表从该日起重新回放；清空又回到最早。对比模式下两只股票都从所选日期起（早于某只上市日的，那只仍从其上市日起）。</li>
+<li><strong>投入金额可改</strong>：金额框默认 100 万（对比页默认两只统一本金）；改金额后按新本金重算市值/峰值/盈亏（收益率不变），开始日期和金额任一改动都即时重算重绘。</li>
+<li><strong>里程碑暂停</strong>：播放到「区间最高」和「最大回撤」时会自动停 1 秒、弹出高亮卡片显示收益/回撤，然后继续。</li>
+<li><strong>结束后标记</strong>：自由播放走完停止时，在图上用悬浮卡片标出峰值点和最大回撤点（含数值与日期）。</li>
+<li>页面底部注明回测口径：<strong>仅基于不复权收盘价涨跌，不计分红/送股/配股/手续费，持有期间无买卖</strong>；拆股已修正使曲线连续。</li>
+<li>每只股票一个项目文件夹，<strong>过程数据（每日收盘价）也存盘</strong>。</li>
+</ul>
+<p>设计原则（用户拍板，别擅自改）：<strong>只看收盘走势、不记分红</strong> → 统一用「不复权收盘价」；为避免美股拆股造成的假跳水，对拆股做回溯修正让曲线连续。</p>
+<h2>工作流（每次调用都按这个顺序）</h2>
+<h3>1. 解析输入 + 确认（重要：先解析、用户确认后，再抓数）</h3>
+<p>先从用户原话里识别出<strong>股票 + 金额</strong>。用户常给的是<strong>名称</strong>（「腾讯」「茅台」「中国联通」）而不是代码，按下面处理：</p>
+<p><strong>(a) 大模型先解析（必须，别跳过直接查接口）</strong>：凭你自己的知识把名称映射到最可能的具体股票。常见映射：</p>
+<ul>
+<li>腾讯 → 腾讯控股 港股 <code>00700</code>；茅台 → 贵州茅台 A股 <code>600519</code>；苹果 → 美股 <code>AAPL</code></li>
+<li>中国联通 → A股 <code>600050</code> / 港股 <code>00762</code>；中国电信 → A股 <code>601728</code> / 港股 <code>00728</code>；比亚迪 → A股 <code>002594</code> / 港股 <code>01211</code></li>
+<li>名称带「A 股/港股/美股」就按指定市场；没指定就给<strong>最主流的上市地</strong>（如腾讯默认港股、茅台默认A股），并列出歧义项让用户选。</li>
+</ul>
+<p><strong>(b) 用接口校验</strong>：跑 <code>python3 &lt;skill&gt;/scripts/resolve_stock.py &lt;名称&gt;</code> 用腾讯 smartbox 校验你解析的代码、补全市场/全称，并列出候选（含 ADR、子品牌等同名项）。注意接口会漏（如「茅台」「贵州茅台」可能搜不到、A股中国联通/电信/比亚迪常只返回港股），<strong>所以以你(a)的解析为准、接口只作校验补全</strong>，接口没返回不代表不存在。</p>
+<p><strong>(c) 给用户确认一次</strong>：把解析结果简明列出，请用户拍板后再抓数。例如：</p>
+<blockquote>
+<p>已识别：<strong>中国联通（A股 600050）</strong>，投入 <strong>10 万</strong>。是这只吗？（港股另有 00762）
+对比：<strong>中国联通（A股 600050） VS 中国电信（A股 601728）</strong>，各投 10 万。确认开始？</p>
+</blockquote>
+<p><strong>只有用户确认后，才进入下一步抓数据。</strong> 用户若给了明确代码（<code>600519</code>/<code>AAPL</code>/<code>sz000001</code>），可跳过解析直接确认即可。</p>
+<ul>
+<li>投入金额默认 <code>1000000</code>（100 万）；用户说「10W/10万」就 <code>100000</code>。</li>
+<li>可选起始日期（默认自动从上市日起）。</li>
+<li><strong>对比模式</strong>：用户一次给<strong>两只</strong>股票（最多两只）→ 走对比流程（见下文「对比模式」）。</li>
+</ul>
+<h3>2. 在【当前工作目录】下建项目文件夹</h3>
+<p>一股一个文件夹，命名 <code>&lt;股票名&gt;-&lt;代码&gt;</code>（股票名抓到后才知道，可先用代码建，抓到后重命名；或直接先抓再建）。例如：</p>
+<pre><code>贵州茅台-600519/
+├── data.json      # 过程数据：每日收盘价 + 模拟市值 + meta（fetch 产出）
+├── closes.csv     # 过程数据：纯收盘价，人可读（build 额外产出）
+└── index.html     # 最终回放网页（build 产出，双击即开）
+</code></pre>
+<p><strong>文件夹建在用户当前 cwd 下</strong>，不要建到固定路径或 <code>.claude/</code> 下。</p>
+<h3>3. 抓数据（调用内置脚本）</h3>
+<pre><code class="hljs language-bash">python3 &lt;skill&gt;/scripts/fetch_kline.py &lt;代码&gt; --amount &lt;金额&gt; --out &lt;项目&gt;/data.json
+</code></pre>
+<ul>
+<li>脚本自动：识别市场 → 按 [上市日,今天] 拆段 → 多平台轮换抓取（腾讯/东方财富，每次间隔 2 秒防封）→ 组装去重 → 美股/港股拆股修正 → 计算「假如买入」模拟市值。</li>
+<li>进度会打到 stderr（看到「东财全量成功」=1 次调用搞定；看到「分段」=正在逐段抓）。</li>
+<li><strong>耐心等</strong>：长历史（如茅台 20 年 ≈ 9 段）每段 2 秒，全程可能 30~60 秒，属正常，别中途打断。</li>
+</ul>
+<h3>4. 渲染网页（调用内置脚本）</h3>
+<pre><code class="hljs language-bash">python3 &lt;skill&gt;/scripts/build_page.py \
+  --data &lt;项目&gt;/data.json \
+  --template &lt;skill&gt;/assets/replay-template.html \
+  --out &lt;项目&gt;/index.html
+</code></pre>
+<ul>
+<li><code>--template</code> 不传时按数据数量自动选：1 个 <code>--data</code> → <code>replay-template.html</code>（单股）；2 个 → <code>compare-template.html</code>（对比）。</li>
+<li>自动注入数据、生成 16:9 折线回放网页，并额外输出 <code>closes.csv</code>。</li>
+</ul>
+<h3>5. 交付</h3>
+<ul>
+<li>告诉用户项目文件夹路径，用 <code>open &lt;项目&gt;/index.html</code>（macOS）打开预览。</li>
+<li>简述结果：投入多少、最终市值、总收益率、区间最高、最大回撤。</li>
+</ul>
+<h2>对比模式（两只股票同页对比）</h2>
+<p>当用户一次给<strong>两只</strong>股票（<strong>最多两只</strong>，超过要让用户只选两只）：</p>
+<ol>
+<li>分别解析 + 确认两只（同步骤 1）。两只可不同市场、不同上市日、不同金额。</li>
+<li>建一个对比项目文件夹，命名 <code>对比-&lt;名A&gt;vs&lt;名B&gt;/</code>（建在当前 cwd 下），分别抓两只数据：<!-- -->
+<pre><code class="hljs language-bash">python3 &lt;skill&gt;/scripts/fetch_kline.py &lt;代码A&gt; --amount &lt;金额A&gt; --out 对比-XvsY/data_A.json
+python3 &lt;skill&gt;/scripts/fetch_kline.py &lt;代码B&gt; --amount &lt;金额B&gt; --out 对比-XvsY/data_B.json
+</code></pre>
+</li>
+<li>一次性传入两个 <code>--data</code> 生成对比页（自动选 <code>compare-template.html</code>）：<!-- -->
+<pre><code class="hljs language-bash">python3 &lt;skill&gt;/scripts/build_page.py \
+  --data 对比-XvsY/data_A.json --data 对比-XvsY/data_B.json \
+  --out 对比-XvsY/index.html
+</code></pre>
+<!-- -->产出：<code>index.html</code>（对比页）+ <code>closes_A.csv</code> + <code>closes_B.csv</code>。</li>
+</ol>
+<p><strong>对比页与单股页的不同</strong>（这是为对比专门做的样式适配）：</p>
+<ul>
+<li><strong>两条曲线同图</strong>：A 青色、B 橙色，各自从上市日起画。</li>
+<li><strong>纵轴用「累计净值倍数」</strong>（相对各自本金，1×=本金）而不是绝对金额——这样一只暴涨（如冲到 5×）不会把另一只（在 1× 附近）压扁成看不见的细线，两只都清晰可比。具体金额仍在上方的两张信息卡里显示。</li>
+<li><strong>两张信息卡</strong>（A/B 各一张）实时显示日期、市值、涨跌额/涨幅、投入、区间最高。</li>
+<li><strong>领先提示条</strong>：按收益率比较，实时显示「🏆 当前领先：X，领先 Y 个百分点」。</li>
+<li><strong>时间按真实日期对齐</strong>：两只上市日不同时，较早的一只先画，较晚的那只在其上市日前显示「未上市」（不画）。</li>
+<li><strong>无里程碑暂停</strong>（两只的峰值/回撤点不同，暂停会打架），改为连续播放；速度/重开/键盘控制同单股。</li>
+</ul>
+<h2>什么时候读 references</h2>
+<p><code>references/data-sources.md</code> 记录了各行情接口的实测行为与坑。<strong>正常情况不用读</strong>——<code>fetch_kline.py</code> 已内置最优策略。只在以下情况读它：</p>
+<ul>
+<li><code>fetch_kline.py</code> 两平台都失败（输出 <code>!! 两平台均无数据</code>）→ 按 references「失败时」一节自主找新浪/网易/雅虎等替代源。</li>
+<li>用户问数据来源、复权口径、拆股处理细节。</li>
+<li>想理解某平台为什么限流/返回空。</li>
+</ul>
+<h2>关键决策与「为什么」</h2>
+<ul>
+<li><strong>不复权收盘价</strong>（而非前复权）：用户明确「只看走势、不记分红」。不复权最贴近「真实价格走势」。代价是分红除权日有小幅下跳——用户接受。</li>
+<li><strong>腾讯为主、东财为辅，但按市场分工</strong>（实测结论）：<!-- -->
+<ul>
+<li>腾讯最稳定但<strong>单次硬上限 640 条</strong>，长历史靠翻页（A股/港股可行）。</li>
+<li>东财<strong>一次拿全量</strong>，但①前复权对A股超长历史会算出负价(bug)，故用不复权 <code>fqt=0</code>；②短时多次会 HTTP 000 限流。</li>
+<li>美股腾讯只能拿到 2 个点（不可用），所以<strong>美股只能靠东财</strong>。</li>
+<li>因此 A股/美股「东财全量优先」，港股「腾讯分段优先」，详见 references。</li>
+</ul>
+</li>
+<li><strong>每次请求间隔 2 秒</strong>：用户要求，防平台封禁。</li>
+<li><strong>拆股修正</strong>（仅美股/港股）：raw 价在拆股日会假跳水（如苹果 4:1 拆股价从 $500 跳 $125），不修正会让「持有到现在」的曲线断裂、模拟失真。脚本检测接近 1/3、1/4、1/7… 的干净拆股比率并回溯缩放；刻意排除 1/2（与真实暴跌 -50% 无法区分，宁可漏判不误伤）。A股无拆股，跳过。</li>
+<li><strong>网页零依赖、自包含</strong>：纯 HTML+CSS+JS，不引 CDN，双击即开、可离线、无跨域问题。数据由脚本服务端抓取后嵌入 JSON。</li>
+</ul>
+<h2>项目文件夹位置（强调）</h2>
+<ul>
+<li>始终建在<strong>用户当前工作目录</strong>下（<code>pwd</code>），一股一个子文件夹。</li>
+<li>不要建在 <code>~/.claude/</code> 或 skill 自身目录下，不要建固定路径。</li>
+</ul>
+<h2>金额单位与显示</h2>
+<ul>
+<li>内部统一用「元」计算（如 100 万 = 1000000）。</li>
+<li>网页自动按 万/亿 缩写显示大数字。</li>
+<li>A股惯例 <strong>红涨绿跌</strong>（涨=红、跌=绿），网页已内置。</li>
+</ul>
+<h2>常见问题</h2>
+<ul>
+<li><strong>美股抓不到/有缺口</strong>：东财美股易限流。脚本会重试；若仍有缺口，网页会标注「⚠️ 部分区间数据获取受限」。可过几分钟重试，或参考 references 用雅虎/新浪补。</li>
+<li><strong>代码识别错市场</strong>：检查代码写法（见 references「市场与代码识别」）；北交所/特殊代码少见，必要时手动指定。</li>
+<li><strong>历史太短就一闪而过</strong>：正常，调慢速度（1x）或点重新开始。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>8</dd></div><div><dt>未压缩大小</dt><dd>82.1 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:31:51</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

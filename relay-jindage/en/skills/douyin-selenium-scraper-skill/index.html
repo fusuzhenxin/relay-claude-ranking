@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 抖音热门视频数据爬虫 Skill Details</title><meta name="description" content="抖音热门视频数据爬虫 v2.3（含电商带货榜 + 全网热搜）。优先用 Selenium 抓蝉妈妈 JS 渲染榜单， chromedriver 不可用时自动改用 Chrome --dump-dom 免驱动渲染；requests 抓百度实时热搜。 输出四段式报告 + CSV + 可选 JSON。触发关键词：抖音爬虫、Selenium 抓取、蝉妈妈数据、 热门视频榜、电商带货榜、douyin scraper、动态页面抓取、JS 渲染爬虫、视频级数据采集、带货视频排行。"><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 抖音热门视频数据爬虫 Skill Details"><meta property="og:description" content="抖音热门视频数据爬虫 v2.3（含电商带货榜 + 全网热搜）。优先用 Selenium 抓蝉妈妈 JS 渲染榜单， chromedriver 不可用时自动改用 Chrome --dump-dom 免驱动渲染；requests 抓百度实时热搜。 输出四段式报告 + CSV + 可选 JSON。触发关键词：抖音爬虫、Selenium 抓取、蝉妈妈数据、 热门视频榜、电商带货榜、douyin scraper、动态页面抓取、JS 渲染爬虫、视频级数据采集、带货视频排行。"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 抖音热门视频数据爬虫 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/douyin-selenium-scraper-skill/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/douyin-selenium-scraper-skill/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>No API key required</span></div><h1>抖音热门视频数据爬虫</h1><p>抖音热门视频数据爬虫 v2.3（含电商带货榜 + 全网热搜）。优先用 Selenium 抓蝉妈妈 JS 渲染榜单， chromedriver 不可用时自动改用 Chrome --dump-dom 免驱动渲染；requests 抓百度实时热搜。 输出四段式报告 + CSV + 可选 JSON。触发关键词：抖音爬虫、Selenium 抓取、蝉妈妈数据、 热门视频榜、电商带货榜、douyin scraper、动态页面抓取、JS 渲染爬虫、视频级数据采集、带货视频排行。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_ad45f167</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/douyin-selenium-scraper-skill/package/index.html" download="抖音热门视频数据爬虫.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>7.1K</dd></div><div><dt>Installs</dt><dd>0</dd></div><div><dt>Stars</dt><dd>17</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>douyin-selenium-scraper — 抖音数据爬虫 v2.3</h1>
+<blockquote>
+<p>一键抓取抖音热门视频 / 电商带货 / 全网热搜 TOP10，输出结构化报告 + CSV + JSON。
+渲染通道逐级降级：<strong>Selenium → Chrome --dump-dom → 仅热搜</strong>，任何一级可用就不会整轮失败。</p>
+</blockquote>
+<h2>目录</h2>
+<ul>
+<li><a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B">快速开始</a></li>
+<li><a href="#cli-%E5%8F%82%E6%95%B0">CLI 参数</a></li>
+<li><a href="#%E8%BE%93%E5%87%BA%E6%A8%A1%E6%9D%BF">输出模板</a></li>
+<li><a href="#%E4%BB%A3%E7%A0%81%E6%9E%B6%E6%9E%84">代码架构</a></li>
+<li><a href="#%E6%95%B0%E6%8D%AE%E6%BA%90%E4%B8%8Eurl">数据源与URL</a></li>
+<li><a href="#%E5%88%86%E7%B1%BB%E4%BD%93%E7%B3%BB">分类体系</a></li>
+<li><a href="#%E5%9C%A8-workbuddy-%E4%B8%AD%E8%B0%83%E7%94%A8">在 WorkBuddy 中调用</a></li>
+<li><a href="#%E9%9B%86%E6%88%90%E8%87%AA%E5%8A%A8%E5%8C%96">集成自动化</a></li>
+<li><a href="#%E6%8E%92%E9%9A%9C%E6%8C%87%E5%8D%97">排障指南</a></li>
+<li><a href="#%E4%BF%AE%E5%A4%8D%E8%AE%B0%E5%BD%95">修复记录</a></li>
+</ul>
+<hr>
+<h2>快速开始</h2>
+<h3>前置条件</h3>
+<p>| 条件 | 要求 |
+|------|------|
+| Python | 3.10+（推荐 3.13） |
+| Chrome / Edge | 已安装。<strong>Selenium 能用则用，不能用会自动走 --dump-dom，无需 chromedriver 版本匹配</strong> |
+| 虚拟环境 | Skill 目录下 <code>.venv/</code> |</p>
+<h3>安装（Skill 已自包含）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cd</span> ~/.workbuddy/skills/douyin-selenium-scraper
+python -m venv .venv
+.venv/Scripts/pip install -r requirements.txt
+</code></pre>
+<h3>运行</h3>
+<p><strong>方式一：一键启动器（跨平台，首次自动建 venv 并装依赖）</strong></p>
+<pre><code class="hljs language-bash">python run.py                      <span class="hljs-comment"># 全量抓取，产出到 ./reports/</span>
+python run.py --only search        <span class="hljs-comment"># 只抓热搜</span>
+python run.py --<span class="hljs-built_in">limit</span> 5 --json out.json
+</code></pre>
+<p>传给 <code>run.py</code> 的参数会原样透传给主脚本，结束后打印退出码含义。
+<code>.py</code> 是纯文本脚本，不会被那些「禁止上传可执行文件」的平台拦截
+（早期版本用的 <code>run.bat</code> 就会被判为<strong>不允许的文件类型</strong>，已移除）。</p>
+<p><strong>方式二：直接调 Python</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 全量抓取（热门 + 电商 + 热搜）</span>
+.venv/Scripts/python.exe douyin_scraper.py
+
+<span class="hljs-comment"># 只抓热搜（不需要浏览器，约 0.3s）</span>
+.venv/Scripts/python.exe douyin_scraper.py --only search
+</code></pre>
+<h3>目录结构</h3>
+<pre><code>douyin-selenium-scraper/
+├── SKILL.md                # 本文档
+├── _icon.png               # 图标 512×512（界面展示用）
+├── douyin_scraper.py       # 主脚本
+├── run.py                  # 一键入口（自动准备 .venv）
+├── categories.json         # 分类规则（可改，无需动代码）
+├── requirements.txt
+└── tests/test_scraper.py   # 回归测试（31 项）
+</code></pre>
+<p><strong>固定 7 个文件</strong>（含 1 个图标），无运行产物。<code>.venv/</code>（约 2,600 个文件 / 71MB）和 <code>reports/</code>
+都是运行产物，不随包分发，也<strong>不要提交到版本库</strong>：</p>
+<p>| 目录 | 产生方式 | 是否入库 |
+|------|----------|----------|
+| <code>.venv/</code> | 首次运行 <code>run.py</code> 自动创建 | ❌ 删掉可随时重建 |
+| <code>reports/</code> | 每次运行自动创建 | ❌ 输出目录 |
+| <code>__pycache__/</code> | Python 字节码缓存 | ❌ |</p>
+<p>需要分发包时，只压这 7 个文件，保持归档内文件数在个位数。</p>
+<h3>预期产出</h3>
+<pre><code>reports/
+├── douyin_report_20261029_120500.txt        # 四段式报告
+├── douyin_hot_videos_20261029_120500.csv    # 热门视频（UTF-8-BOM）
+├── douyin_ecommerce_20261029_120500.csv     # 电商带货（含销量/销售额）
+└── out.json                                 # 指定 --json 时额外生成
+</code></pre>
+<h3>实测基线（2026-10-29，Chrome 156 + driver 失效走 dump-dom）</h3>
+<p>| 场景 | 耗时 | 产出 |
+|------|------|------|
+| <code>--only search</code> | 2.1s（内部 0.2s） | 热搜 10 条 |
+| 全量（dump-dom） | <strong>19.5–27s</strong> | 10 + 10 + 10，退出码 0 |
+| 全量（Selenium 正常） | 约 15–25s | 同上 |
+| 全无浏览器 | 约 4s | 仅热搜，退出码 2 |</p>
+<hr>
+<h2>CLI 参数</h2>
+<pre><code>python douyin_scraper.py [options]
+
+--only {hot,ecommerce,search}   只抓哪些板块，逗号分隔（默认全部）
+--limit N                       每个榜单输出条数（默认 10）
+--outdir PATH                   输出目录（默认 ./reports）
+--json PATH                     额外输出 JSON，供下游自动化消费
+--headed                        有头模式，排查反爬时用
+--timeout N                     单页等待数据渲染超时秒数（默认 20）
+--keep-days N                   产物保留天数（默认 3，0=不清理）
+--no-cleanup                    跳过历史文件清理
+</code></pre>
+<h3>退出码</h3>
+<p>| 码 | 含义 | 自动化里该怎么处理 |
+|----|------|--------------------|
+| 0 | 所有请求板块都拿到数据（含 dump-dom 降级成功） | 正常 |
+| 2 | 部分板块失败（通常只剩热搜） | 可继续用，但要标注缺失板块 |
+| 1 | 所有板块都失败 / 参数错误 | 触发告警，走 WebSearch 兜底 |</p>
+<hr>
+<h2>输出模板</h2>
+<h3>报告文件 <code>.txt</code> 结构（四段式）</h3>
+<pre><code>ℹ️ 数据说明：chromedriver 不可用，已自动改用 Chrome --dump-dom 免驱动渲染完成抓取
+（不支持滚动交互，仅首屏 TOP10）。
+</code></pre>
+<p>首行提示分两档语气，由数据是否真的缺失决定：</p>
+<p>| 前缀 | 触发条件 | 含义 |
+|------|----------|------|
+| <code>ℹ️ 数据说明</code> | 板块齐全，仅取数通道切换 | 数据完整，可正常使用 |
+| <code>⚠️ 数据完整性提示</code> | 有板块缺失（<code>parts_fail</code> 非空） | 该板块当天没拿到，需人工关注 |</p>
+<pre><code>============================================================
+抖音热门视频 TOP 10
+============================================================
+
+🏆 Top 1 - {视频标题，超 42 字截断}
+达人：{作者名}
+热度：{点赞数}
+详情链接：https://www.douyin.com/video/{ID}
+
+🥈 Top 2 - ...
+...（共10条）
+
+============================================================
+全网热搜 TOP 10（来源：百度实时热搜）
+============================================================
+
+🏆 Top 1 - {热搜词}
+热度：{万级热度值}
+详情链接：https://www.douyin.com/search/{URL编码词}
+...（共10条）
+
+============================================================
+电商带货热榜视频 TOP 10
+============================================================
+
+🏆 Top 1 - {商品标题}
+达人：{作者名，未登录时为"未知"}
+热度：{点赞数}
+品类：{电商品类}
+周期内销量：{区间 估算值} · 销售额：{区间 估算值}
+详情链接：https://www.douyin.com/video/{ID}
+...（共10条）
+
+注：本榜按成交额口径排序；销量/销售额为蝉妈妈展示的区间与估算值；
+达人名为「未知」表示该榜单对未登录访客隐藏作者信息。
+
+============================================================
+趋势洞察
+============================================================
+
+赛道分布：情感(3条)、搞笑(1条)、社会热点(1条)...
+热搜特征：时政类；社会民生；财经商业
+超级爆款：{标题} 等 N 条视频突破 30 万点赞
+电商热品：家居日用(4条)、食品饮料(4条)...
+带货榜首：{标题}，周期内销售额 10w~25w（榜单按成交额排序）
+今日节点：体育赛事、教育考试、天气气候 相关内容占据主导
+黑马观察：{冷门内容}(@达人)等冷门赛道内容异军突起
+
+数据更新时间：YYYY年MM月DD日 HH:MM
+</code></pre>
+<h3>「未运行」和「未获取到」是两回事</h3>
+<p>用 <code>--only</code> 只抓部分板块时，报告里没抓的板块会标注：</p>
+<pre><code>（本次未运行热门视频板块，非抓取失败）     ← --only search 主动跳过
+（本次未获取到热门视频数据）               ← 真的跑了但抓不到
+</code></pre>
+<p>两者含义完全不同，排障时先看这句再决定要不要修。</p>
+<h3>CSV 字段</h3>
+<blockquote>
+<p>⚠️ 蝉妈妈榜单<strong>没有播放量字段</strong>。v2.1 曾把「转发数」当「播放量」写进 CSV，
+v2.3 起已移除该列，改为真实的转发数。</p>
+</blockquote>
+<p><strong>热门视频 CSV</strong>（<code>douyin_hot_videos_*.csv</code>，9 列）：</p>
+<p>| 字段 | 说明 | 示例 |
+|------|------|------|
+| 排名 | 榜单官方名次（排名列由 CSS 渲染，用行序兜底） | 1 |
+| 视频标题 | 完整标题（不截断，报告里才截断） | 应该没被发现吧 #抽象 #搞笑 |
+| 达人 | 已清理粉丝数与时间戳 | 闪现 |
+| 点赞数 | 格式化 | 23.6万 |
+| 转发数 | 真实转发数（v2.3 修复） | 48.9万 |
+| 评论数 | 0 显示为 <code>0</code> | 1.0万 |
+| 赛道分类 | 自动标注（18 类） | 搞笑 |
+| 视频链接 | douyin.com 原地址 | https://www.douyin.com/video/7701659781928389929 |
+| 一句话点评 | AI 增强时填充 | |</p>
+<p><strong>电商带货 CSV</strong>（<code>douyin_ecommerce_*.csv</code>，11 列）：在热门表基础上，分类列名为 <strong><code>商品品类</code></strong>，
+并多出两列：</p>
+<p>| 字段 | 说明 | 示例 |
+|------|------|------|
+| 商品品类 | 7 大电商品类 | 家居日用 |
+| 周期内销量 | 蝉妈妈展示的「区间 + 估算值」原样文本 | 5000~1w 1,912 |
+| 周期内销售额 | 同上 | 10w~25w 19,125 |</p>
+<h3>排名徽章</h3>
+<p>🏆 第1名 / 🥈 第2名 / 🥉 第3名 / 第4-10名 无徽章</p>
+<hr>
+<h2>代码架构</h2>
+<h3>渲染通道（v2.3 核心变化）</h3>
+<pre><code>create_driver() 成功?  ── 是 → Selenium（支持滚动、可点详情）
+        │
+        否 → 报 DriverUnavailable，找 Chrome 可执行文件
+                │
+                找到 → Chrome --dump-dom（免驱动，5s/页，仅首屏 TOP10）
+                        │
+                        失败 → 仅热搜模式 + 报告首行提示
+</code></pre>
+<p><strong>为什么要有 dump-dom</strong>：chromedriver 与 Chrome 版本不匹配时，整个 WebDriver 会话会返回
+<code>unhandled request</code>（连 <code>about:blank</code> 都导航不了），但 Chrome 本体仍能正常渲染。
+dump-dom 用 <code>--virtual-time-budget</code> 等 JS 执行完再输出 DOM，不需要任何驱动。</p>
+<h3>核心模块</h3>
+<pre><code>douyin_scraper.py
+│
+├── 分类规则
+│   ├── categories.json 加载（缺失/损坏自动回落内置默认值）
+│   ├── categorize_video()          → 17 赛道 + 其他
+│   └── _categorize_ecommerce()     → 7 大商品品类
+│
+├── 渲染
+│   ├── create_driver()             → Selenium Manager 启动 + about:blank 探活
+│   ├── fetch_page_selenium()       → 等到 ≥3 行真实数据，再兜底滚动 1 轮
+│   ├── find_chrome()               → 定位 Chrome/Edge
+│   └── fetch_page_chrome_dump()    → 免驱动渲染（临时 profile，不抢用户 Chrome）
+│
+├── 解析
+│   ├── parse_chanmama()            → 三策略降级：表格 → 卡片 → 正则
+│   ├── _build_col_map()            → ★按表头名建映射（不依赖列位）
+│   ├── _extract_from_cells()       → 表格行 → 字典（7 列/9 列通用）
+│   ├── _range_cell_text()          → 读「区间+估算值」单元格
+│   └── convert_ies_to_douyin()     → iesdouyin → 标准 douyin 地址
+│
+├── 清洗
+│   ├── _parse_number()             → "38.6万" → 386000
+│   ├── clean_author_name()         → 去粉丝数/时间戳/「查看」占位符
+│   ├── clean_title() / short_title() → 合并空白 / 报告内截断
+│   ├── one_line()                  → 异常信息压单行
+│   └── _deduplicate_and_rank()     → 去重 + 保留官方名次
+│
+├── 输出
+│   ├── save_to_csv()               → 分类器与追加列由调用方注入
+│   ├── save_report() / save_json()
+│   └── cleanup_stale_files()       → 清理 .tmp 与过期产物
+│
+├── 热搜
+│   ├── fetch_hot_search_top10()    → 主源百度（~0.3s）
+│   └── _fetch_hot_selenium()       → 备源
+│
+└── main() → Step1 渲染通道 → Step2 热门 → Step3 电商 → Step4 热搜 → 落盘 → 退出码
+</code></pre>
+<h3>表头映射（重要）</h3>
+<p>蝉妈妈两个榜单<strong>列数不一样</strong>，必须按表头名取值：</p>
+<p>| 榜单 | 表头（按页面顺序） | 列数 |
+|------|-------------------|------|
+| 热门视频 | 排名 / 视频 / 达人 / 点赞数 / 转发数 / 评论数 / 操作 | 7 |
+| 电商带货 | 排名 / 视频 / 达人 / 点赞数 / 转发数 / 评论数 / <strong>周期内销量</strong> / <strong>周期内销售额</strong> / 操作 | 9 |</p>
+<p>两个坑：</p>
+<ol>
+<li><strong>排名列文本为空</strong>（由 CSS <code>rank-icon</code> 渲染），所以用「行序」作为官方名次。</li>
+<li>电商榜多了两列，v2.1 的固定下标会把「转发数」当「播放量」、把「操作」当「转发数」。</li>
+</ol>
+<hr>
+<h2>数据源与 URL</h2>
+<p>| 数据源 | URL | 解析方式 | 数据量 | 实测 |
+|--------|-----|----------|--------|------|
+| <strong>蝉妈妈·热门视频</strong> | <code>https://chanmama.com/awemeRank/hotAweme</code> | 表格按表头解析 | TOP 10 | dump-dom 4.7s |
+| <strong>蝉妈妈·电商带货</strong> | <code>https://www.chanmama.com/awemeRank/promotionAweme/</code> | 同上（9 列） | TOP 10 | dump-dom 4.8s |
+| <strong>百度实时热搜</strong> | <code>https://top.baidu.com/board?tab=realtime</code> | JSON 正则 word+hotScore | TOP 10 | requests 0.28s |</p>
+<h3>URL 注意事项</h3>
+<ul>
+<li>电商带货榜正确地址含尾部斜杠 <code>/</code>，<code>productRank/*</code> 系列 URL 均返回 404</li>
+<li>蝉妈妈所有榜单页均为 SPA，requests 只拿到 ~4.8KB 空壳（<code>&lt;table&gt;</code> 数为 0）</li>
+<li>百度热搜是纯服务端渲染，可直接 requests 提取嵌入的 JSON</li>
+</ul>
+<h3>已知数据限制</h3>
+<p>| 限制 | 说明 | 应对 |
+|------|------|------|
+| 无播放量 | 蝉妈妈榜单不提供，CSV 不再伪造该列 | 需要播放量只能进详情页 |
+| 达人名"未知" | 电商榜对未登录访客隐藏作者，渲染成「查看」占位符 | 留空而非写"查看"，报告标注 |
+| 仅首屏 TOP10 | dump-dom 不支持滚动 | 榜单本身只要 TOP10，够用 |
+| 销量/销售额是区间 | 蝉妈妈展示为「5000~1w / 1,912」 | 原样保留文本，不做单位换算 |
+| 热搜非抖音站内 | 数据源是百度实时热搜 | 标题已标注来源 |</p>
+<hr>
+<h2>分类体系</h2>
+<h3>视频 17 赛道 + 其他（<code>categorize_video</code>）</h3>
+<p>规则在 <code>categories.json</code> 的 <code>video</code> 字段。<strong>词典顺序即优先级</strong>（同分取靠前）。</p>
+<p>| 赛道 | 关键词示例 |
+|------|-----------|
+| 剧情 | 剧情, 短剧, 演绎, 段子, 古装, 权谋, 历史剧 |
+| 搞笑 | 搞笑, 沙雕, 整蛊, 爆笑, 梗, 抽象 |
+| 明星娱乐 | 明星, 演员, 剧组, 路透, 综艺, 首映, 票房, 演唱会 |
+| 体育 | 篮球, 足球, NBA, 世界杯, 奥运, 健身 |
+| 音乐 | 唱歌, 翻唱, 演奏, 吉他, 说唱 |
+| 游戏 | 游戏, 王者, 原神, LOL, 手游, 排位, 抽卡 |
+| 美食 | 美食, 做饭, 吃播, 零食, 烧烤, 火锅, 探店 |
+| 创意 | 特效, 剪辑, AI, 动画, 手工, DIY, 设计, 庭院 |
+| 萌宠 | 猫, 狗, 宠物, 喵, 汪 |
+| 美妆时尚 | 化妆, 护肤, 穿搭, 变装, 口红, 美甲 |
+| 情感 | 情感, 恋爱, 分手, 催泪, 治愈, 励志, 夫妻, 幸福, 意难平 |
+| 社会热点 | 新闻, 事件, 热点, 通报, 民生, 英雄, 台风, 报警, 闯入 |
+| 二次元 | 动漫, cos, 番剧, 国漫, 手办 |
+| 汽车 | 汽车, 跑车, 特斯拉, 比亚迪, 名车, 车神 |
+| 教育科普 | 科普, 知识, 高考, 中考, 押题, 家长 |
+| 舞蹈 | 跳舞, 街舞, 古典舞, 编舞 |
+| 旅行 | 旅游, 景点, 打卡, 民宿, 露营 |
+| 其他 | 未匹配任何关键词 |</p>
+<p><strong>打分规则</strong>：正文命中 +1，话题标签（<code>#xxx</code>）命中 +2 —— 标签是作者主动标注的，信号强于正文。
+实测：修复前未命中率 67%，v2.3 用当日真实榜单实测 <strong>其他 仅 1/10</strong>。</p>
+<h3>商品 7 大品类（<code>_categorize_ecommerce</code>）</h3>
+<p>| 品类 | 关键词示例 |
+|------|-----------|
+| 美妆护肤 | 口红, 粉底, 面膜, 乳液, 胶原蛋白, 可复美 |
+| 服装鞋包 | 连衣裙, T恤, 女包, 童装, 套装 |
+| 食品饮料 | 零食, 奶茶, 酸辣粉, 面包, 奶糖, 抹茶 |
+| 家居日用 | 纸巾, 湿巾, 垃圾袋, 香薰, 盘香, 暖宝宝, 清洁 |
+| 数码家电 | 手机壳, 充电宝, 耳机, 空气炸锅, 按摩仪 |
+| 母婴亲子 | 尿不湿, 奶粉, 玩具, 辅食, 婴幼儿 |
+| 运动户外 | 瑜伽垫, 帐篷, 泳衣, 健身器材 |</p>
+<blockquote>
+<p>⚠️ 母婴亲子词典里<strong>不要放「宝宝」</strong> —— 会误命中「暖宝宝」，把暖贴判成母婴用品。</p>
+</blockquote>
+<hr>
+<h2>在 WorkBuddy 中调用</h2>
+<h3>当前注册状态</h3>
+<p>| 项 | 值 | 含义 |
+|---|---|---|
+| <code>disable</code> | <code>false</code> | 已启用，会出现在 skill 列表里 |
+| <code>disableModelInvocation</code> | <strong><code>true</code></strong> | <strong>只能由用户手动调用，模型不会自动触发</strong> |
+| 来源 | <code>userSettings</code> | 位于 <code>~/.workbuddy/skills/douyin-selenium-scraper/</code> |</p>
+<p>也就是说：你说「帮我抓个抖音热榜」时，模型<strong>不会</strong>自动加载这个 skill；
+必须你在输入框里显式指定。</p>
+<h3>三种调用方式</h3>
+<p><strong>1. 斜杠命令（最直接）</strong></p>
+<pre><code>/douyin-selenium-scraper 全量跑一次，结果放 reports/
+</code></pre>
+<p>输入 <code>/</code> 后也可搜「抖音」找到它（显示名：抖音Selenium爬虫(含电商)）。</p>
+<p><strong>2. 自然语言 + 显式点名</strong></p>
+<pre><code>用 douyin-selenium-scraper 这个 skill，抓热门、电商、热搜各 10 条
+</code></pre>
+<p><strong>3. 定时任务（无需人工触发）</strong></p>
+<p>在 WorkBuddy 里建每日 automation，prompt 见下方「Automation Prompt 模板」。
+定时任务不依赖模型自动调用，属于直接执行，不受上面的限制影响。</p>
+<h3>想让它自动触发怎么办</h3>
+<p>到 <strong>设置 → 技能</strong> 里找到该 skill，关掉「仅自己调用 / 允许模型调用」的开关，
+<code>settings.json</code> 中 <code>skillOverrides["douyin-selenium-scraper"]</code> 会随之移除，
+之后说「抓抖音热榜」即可自动命中。</p>
+<blockquote>
+<p>若暂时不想改全局设置，直接斜杠命令调用即可，功能完全一致。</p>
+</blockquote>
+<hr>
+<h2>集成自动化</h2>
+<h3>Automation Prompt 模板</h3>
+<pre><code class="hljs language-markdown">你是一个定时运行的抖音数据分析助手。
+
+<span class="hljs-section">#### Step 1：运行爬虫</span>
+cd ~/.workbuddy/skills/douyin-selenium-scraper
+.venv/Scripts/python.exe douyin<span class="hljs-emphasis">_scraper.py --json reports/latest.json
+
+#### Step 2：判断结果
+- 退出码 0：全部成功（含 dump-dom 降级），继续
+- 退出码 2：部分成功（通常只剩热搜）。报告首行有「数据完整性提示」，
+  最终输出中必须标注哪些板块缺失，不要假装数据完整
+- 退出码 1：全部失败，改用 WebSearch 兜底
+
+#### Step 3：读取数据
+优先读 --json 生成的 JSON（结构稳定），没有则读 reports/ 下最新 txt + CSV。
+
+#### Step 4：AI 增强
+- 为每条视频写一句话点评（爆火原因/传播点）
+- 与上一份 JSON 对比，标注排名变动（↑↓新）
+- 识别今日特别值得关注的内容
+
+#### Step 5：推送
+格式化为 Markdown，通过 mcp<span class="hljs-strong">__tencent-docs API 推送到腾讯文档。
+</span></span></code></pre>
+<h3>定时任务注意</h3>
+<ul>
+<li>蝉妈妈有反爬，建议每天 ≤3 次，避开整点高峰</li>
+<li>若日志里长期出现「降级为免驱动渲染」，说明 chromedriver 与 Chrome 不兼容，
+可升级 selenium 或改用 dump-dom 常态运行（数据一致，只是拿不到滚动后的内容）</li>
+</ul>
+<hr>
+<h2>排障指南</h2>
+<h3>常见问题</h3>
+<p>| 症状 | 原因 | 解决方案 |
+|------|------|----------|
+| <code>unhandled request</code> | chromedriver 与 Chrome 版本不兼容，整会话不可用 | <strong>v2.3 自动改走 dump-dom，无需干预</strong>；想修 Selenium 就升级 selenium / 换 Chrome |
+| 日志出现「降级为免驱动渲染」 | 同上 | 属正常降级，数据完整（仅首屏 TOP10），退出码仍为 0 |
+| <code>--dump-dom 返回空内容</code> | Chrome 启动失败或被策略拦截 | 检查 Chrome 能否手动 headless 打开；确认无企业策略禁 headless |
+| 达人名为「未知」 | 电商榜对未登录访客隐藏作者（渲染成"查看"） | 数据限制，非 bug；需要作者信息得登录蝉妈妈 |
+| 电商/热门数据列错位 | 蝉妈妈调整了表头顺序或新增列 | v2.3 按表头名取值，一般自愈；若报「不是榜单表格」，打印表头更新 <code>COLUMN_KEYS</code> |
+| 排名全是 1,2,3 但不像官方排名 | 排名列空文本 → 用行序兜底 | 行序即官方名次，正常 |
+| 所有策略均未提取到有效数据 | 蝉妈妈改版了 DOM 结构 | <code>--headed</code> 打开页面，打印关键 class 名，更新选择器 |
+| 百度热搜返回空列表 | 百度改版了 HTML 中的 JSON | 检查 <code>"word"</code> / <code>"hotScore"</code> 正则 |
+| 热搜热度值与词对不上 | word 与 hotScore 数量不一致 | 日志 <code>[百度热搜原始] word=x, hotScore=y</code> 不等即是改版信号 |
+| Permission denied 写 CSV | 上次文件仍被占用 | 已改为 <code>.tmp</code> + 原子替换 |
+| 反爬验证码 | 访问太频繁 | 每天 ≤3 次 |</p>
+<h3>关键技术决策记录</h3>
+<ol>
+<li><strong>iesdouyin → douyin 链接转换</strong>：蝉妈妈表格不含直链，但每行隐藏 <code>&lt;a&gt;</code> 有
+<code>iesdouyin.com/share/video/{ID}</code>。提取后转标准地址，实测 10/10 成功。</li>
+<li><strong>百度热搜双正则配对</strong>：<code>desc</code> 字段极长含引号，无法用单个 <code>[^}]*</code> 跨。
+解法：分别提取所有 <code>word</code> 和所有 <code>hotScore</code>，按下标配对；数量不一致会告警。</li>
+<li><strong>电商榜 URL</strong>：<code>productRank/*</code> 全线 404，正确地址从导航栏定位为 <code>awemeRank/promotionAweme/</code>。</li>
+<li><strong>电商榜必须保留官方名次</strong>：按成交额排序，用点赞重排会彻底改变榜单语义。</li>
+<li><strong>等待条件要等"真数据"</strong>：<code>[class*='item']</code> 几乎必然秒命中，等于没等；
+改为「≥3 行真实榜单数据」后单页可省 5~8s。</li>
+<li><strong>免驱动渲染兜底</strong>：chromedriver 挂了但 Chrome 好的情况很常见，
+<code>--dump-dom --virtual-time-budget</code> 能拿到同样的渲染结果，是性价比最高的兜底。</li>
+<li><strong>表头驱动解析</strong>：两个榜单列数不同（7 vs 9），任何固定下标方案都会在某次改版后静默错位。</li>
+</ol>
+<h3>Verification Checklist</h3>
+<p>运行成功标志：</p>
+<ul>
+<li>[ ] 日志：<code>✅ chanmama: 成功提取 10 条</code></li>
+<li>[ ] 日志：<code>✅ chanmama_ecommerce: 成功提取 10 条电商带货视频</code></li>
+<li>[ ] 日志：<code>✅ 热搜榜: 获取到 10 条</code></li>
+<li>[ ] 日志：<code>总耗时: xx s | 成功板块: 3/3</code></li>
+<li>[ ] 退出码 0</li>
+<li>[ ] <code>reports/douyin_report_*</code> 存在且 &gt; 2000 bytes</li>
+<li>[ ] 两个 CSV 存在（UTF-8-BOM），热门 9 列 / 电商 11 列</li>
+<li>[ ] 热门 CSV 的「转发数」有值（不是空）</li>
+<li>[ ] 电商 CSV 有「周期内销量」「周期内销售额」两列，且无重复拼接（<code>1,912</code> 只出现一次）</li>
+<li>[ ] 排名徽章是 🏆🥈🥉（不是 <code>Ἴ6</code>）</li>
+<li>[ ] 达人名没有 <code>.4w</code> 尾巴，也没有把「查看」当昵称</li>
+<li>[ ] 报告含四段，热搜段标题含「来源：百度实时热搜」</li>
+</ul>
+<h3>快速验证命令</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1) 回归测试（31 项，无需网络/浏览器）</span>
+.venv/Scripts/python.exe -m unittest discover -s tests -v
+
+<span class="hljs-comment"># 2) 只抓热搜，验证链路（最快，约 2s）</span>
+.venv/Scripts/python.exe douyin_scraper.py --only search
+
+<span class="hljs-comment"># 3) 检查最新产物</span>
+.venv/Scripts/python.exe -c <span class="hljs-string">"
+import csv, glob, os
+for pat, label in [('reports/douyin_hot_videos_*.csv','视频'),('reports/douyin_ecommerce_*.csv','电商')]:
+    fs = sorted(glob.glob(pat))
+    if fs:
+        rows = list(csv.DictReader(open(fs[-1], encoding='utf-8-sig')))
+        print(f'{label}: {len(rows)} 条 | 列: {list(rows[0].keys())}')
+txt = sorted(glob.glob('reports/douyin_report_*.txt'))
+if txt:
+    t = open(txt[-1], encoding='utf-8').read()
+    print(f'报告: {os.path.getsize(txt[-1])}B, 四段齐全={all(k in t for k in [\"抖音热门视频\",\"全网热搜\",\"电商带货\",\"趋势洞察\"])}')
+"</span>
+</code></pre>
+<hr>
+<h2>修复记录</h2>
+<h3>v2.3（2026-10-29，用当日真实榜单校验时发现）</h3>
+<p>| # | 问题 | 修复 |
+|---|------|------|
+| 1 | chromedriver 156 整会话不可用，热门/电商全丢 | 新增 <code>fetch_page_chrome_dump()</code> 免驱动渲染通道 |
+| 2 | 固定列位取值导致「播放量」列实际写入转发数 | 改为按表头名建映射 <code>_build_col_map()</code> |
+| 3 | 电商榜 9 列，第 6 列「周期内销量」被当成转发数 | 两榜列数分离适配，CSV 增加销量/销售额 |
+| 4 | 排名列 CSS 渲染为空 → 官方名次全丢 | 用行序兜底 <code>fallback_rank</code> |
+| 5 | 达人名「查看」占位符被当成人名 | 识别占位符返回空，报告标注「未知」 |
+| 6 | 「暖宝宝」被「宝宝」误判为母婴亲子 | 母婴词典去掉「宝宝」，改「婴幼儿」 |
+| 7 | 销量单元格嵌套 div 导致文本重复拼接 | <code>_range_cell_text()</code> 只取叶子节点 |
+| 8 | 空达人名渲染成 <code>(@)</code> | 无作者时省略该片段 |</p>
+<h3>v2.2（针对 2026-10-29 评测报告）</h3>
+<p>| # | 问题 | 修复 |
+|---|------|------|
+| 1 | Skill 不自包含 | 脚本、categories、requirements、tests 全部入包 |
+| 2 | webdriver-manager 每轮固定 12.2s | 移除，改用 Selenium Manager |
+| 3 | <code>\u1f3c6</code> 转义错误渲染成 <code>Ἴ6</code> | 改用 <code>\U0001F3C6</code> |
+| 4 | 达人名清不掉 <code>.4w</code> | 补正则，兼容 <code>.4w</code> / <code>粉丝10,505</code> / 时间戳 |
+| 5 | 电商 CSV 品类被视频赛道覆盖 | 分类器注入 + 列名区分 |
+| 6 | 电商榜按点赞重排 | <code>sort_by="official"</code> |
+| 7 | 写「抖音热榜」实为百度数据 | 标题标注真实来源 |
+| 8 | driver 失败直接 exit(1) | 探活 + 降级 + 退出码 0/2/1 |
+| 9 | 等待条件形同虚设 | 改等「≥3 行真实数据」，滚动 3→1 轮 |
+| 10 | 只能改源码切榜单 | CLI <code>--only/--limit/--outdir/--json</code> |
+| 11 | 标题不截断 | 报告内 42 字截断，CSV 全文 |
+| 12 | 分类 67% 落「其他」 | 打分制 + 标签加权 + 补词表 |
+| 13 | 无 JSON 输出 | <code>--json</code> |
+| 14 | <code>.tmp</code> 堆积 | 原子替换 + 定期清理 |
+| 15 | 0 值变空串 | <code>_format_num(zero=...)</code> |
+| 16 | 异常信息含换行 | <code>one_line()</code> |</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API key requirement</h2><p>This skill is marked as not requiring an API key. You can still check the skill introduction for optional environment variables or setup notes.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>2.0.1</dd></div><div><dt>Skill files</dt><dd>7</dd></div><div><dt>Uncompressed size</dt><dd>114.6 KB</dd></div><div><dt>Updated</dt><dd>2026-11-06 15:58:24</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Pair Trade Screener Skill 详情</title><meta name="description" content="统计套利工具，用于识别和分析配对交易机会。自动检测行业内协整股票对，分析价差行为，计算z分数，并为市场中性策略提供入场/出场建议。适用于用户请求配对交易机会、统计套利筛选、均值回归策略或市场中性组合构建。支持相关性分析、协整检验和价差回测。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Pair Trade Screener Skill 详情"><meta property="og:description" content="统计套利工具，用于识别和分析配对交易机会。自动检测行业内协整股票对，分析价差行为，计算z分数，并为市场中性策略提供入场/出场建议。适用于用户请求配对交易机会、统计套利筛选、均值回归策略或市场中性组合构建。支持相关性分析、协整检验和价差回测。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Pair Trade Screener Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/pair-trade-screener/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/pair-trade-screener/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>Pair Trade Screener</h1><p>统计套利工具，用于识别和分析配对交易机会。自动检测行业内协整股票对，分析价差行为，计算z分数，并为市场中性策略提供入场/出场建议。适用于用户请求配对交易机会、统计套利筛选、均值回归策略或市场中性组合构建。支持相关性分析、协整检验和价差回测。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/pair-trade-screener" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/pair-trade-screener/package/index.html" download="Pair Trade Screener.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3K</dd></div><div><dt>安装</dt><dd>425</dd></div><div><dt>星标</dt><dd>5</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Pair Trade Screener</h1>
+<h2>Overview</h2>
+<p>This skill identifies and analyzes statistical arbitrage opportunities through pair trading. Pair trading is a market-neutral strategy that profits from the relative price movements of two correlated securities, regardless of overall market direction. The skill uses rigorous statistical methods including correlation analysis and cointegration testing to find robust trading pairs.</p>
+<p><strong>Core Methodology:</strong></p>
+<ul>
+<li>Identify pairs of stocks with high correlation and similar sector/industry exposure</li>
+<li>Test for cointegration (long-term statistical relationship)</li>
+<li>Calculate spread z-scores to identify mean-reversion opportunities</li>
+<li>Generate entry/exit signals based on statistical thresholds</li>
+<li>Provide position sizing for market-neutral exposure</li>
+</ul>
+<p><strong>Key Advantages:</strong></p>
+<ul>
+<li>Market-neutral: Profits in up, down, or sideways markets</li>
+<li>Risk management: Limited exposure to broad market movements</li>
+<li>Statistical foundation: Data-driven, not discretionary</li>
+<li>Diversification: Uncorrelated to traditional long-only strategies</li>
+</ul>
+<h2>When to Use This Skill</h2>
+<p>Use this skill when:</p>
+<ul>
+<li>User asks for "pair trading opportunities"</li>
+<li>User wants "market-neutral strategies"</li>
+<li>User requests "statistical arbitrage screening"</li>
+<li>User asks "which stocks move together?"</li>
+<li>User wants to hedge sector exposure</li>
+<li>User requests mean-reversion trade ideas</li>
+<li>User asks about relative value trading</li>
+</ul>
+<p>Example user requests:</p>
+<ul>
+<li>"Find pair trading opportunities in the tech sector"</li>
+<li>"Which stocks are cointegrated?"</li>
+<li>"Screen for statistical arbitrage opportunities"</li>
+<li>"Find mean-reversion pairs"</li>
+<li>"What are good market-neutral trades right now?"</li>
+</ul>
+<h2>Analysis Workflow</h2>
+<h3>Step 1: Define Pair Universe</h3>
+<p><strong>Objective:</strong> Establish the pool of stocks to analyze for pair relationships.</p>
+<p><strong>Option A: Sector-Based Screening (Recommended)</strong></p>
+<p>Select a specific sector to screen:</p>
+<ul>
+<li>Technology</li>
+<li>Financials</li>
+<li>Healthcare</li>
+<li>Consumer Discretionary</li>
+<li>Industrials</li>
+<li>Energy</li>
+<li>Materials</li>
+<li>Consumer Staples</li>
+<li>Utilities</li>
+<li>Real Estate</li>
+<li>Communication Services</li>
+</ul>
+<p><strong>Option B: Custom Stock List</strong></p>
+<p>User provides specific tickers to analyze:</p>
+<pre><code>Example: ["AAPL", "MSFT", "GOOGL", "META", "NVDA"]
+</code></pre>
+<p><strong>Option C: Industry-Specific</strong></p>
+<p>Narrow focus to specific industry within sector:</p>
+<ul>
+<li>Example: "Software" within Technology sector</li>
+<li>Example: "Regional Banks" within Financials</li>
+</ul>
+<p><strong>Filtering Criteria:</strong></p>
+<ul>
+<li>Minimum market cap: $2B (mid-cap and above)</li>
+<li>Minimum average volume: 1M shares/day (liquidity requirement)</li>
+<li>Active trading: No delisted or inactive stocks</li>
+<li>Same exchange preference: Avoid cross-exchange complications</li>
+</ul>
+<h3>Step 2: Retrieve Historical Price Data</h3>
+<p><strong>Objective:</strong> Fetch price history for correlation and cointegration analysis.</p>
+<p><strong>Data Requirements:</strong></p>
+<ul>
+<li>Timeframe: 2 years (minimum 252 trading days)</li>
+<li>Frequency: Daily closing prices</li>
+<li>Adjustments: Adjusted for splits and dividends</li>
+<li>Clean data: No gaps or missing values</li>
+</ul>
+<p><strong>FMP API Endpoint:</strong></p>
+<pre><code>GET /v3/historical-price-full/{symbol}?apikey=YOUR_API_KEY
+</code></pre>
+<p><strong>Data Validation:</strong></p>
+<ul>
+<li>Verify consistent date ranges across all symbols</li>
+<li>Remove stocks with &gt;10% missing data</li>
+<li>Fill minor gaps with forward-fill method</li>
+<li>Log data quality issues</li>
+</ul>
+<p><strong>Script Execution:</strong></p>
+<pre><code class="hljs language-bash">python scripts/fetch_price_data.py --sector Technology --lookback 730
+</code></pre>
+<h3>Step 3: Calculate Correlation and Beta</h3>
+<p><strong>Objective:</strong> Identify candidate pairs with strong linear relationships.</p>
+<p><strong>Correlation Analysis:</strong></p>
+<p>For each pair of stocks (i, j) in the universe:</p>
+<ol>
+<li>Calculate Pearson correlation coefficient (ρ)</li>
+<li>Calculate rolling correlation (90-day window) for stability check</li>
+<li>Filter pairs with ρ &gt;= 0.70 (strong positive correlation)</li>
+</ol>
+<p><strong>Correlation Interpretation:</strong></p>
+<ul>
+<li>ρ &gt;= 0.90: Very strong correlation (best candidates)</li>
+<li>ρ 0.70-0.90: Strong correlation (good candidates)</li>
+<li>ρ 0.50-0.70: Moderate correlation (marginal)</li>
+<li>ρ &lt; 0.50: Weak correlation (exclude)</li>
+</ul>
+<p><strong>Beta Calculation:</strong></p>
+<p>For each candidate pair (Stock A, Stock B):</p>
+<pre><code>Beta = Covariance(A, B) / Variance(B)
+</code></pre>
+<p>Beta indicates the hedge ratio:</p>
+<ul>
+<li>Beta = 1.0: Equal dollar amounts</li>
+<li>Beta = 1.5: $1.50 of B for every $1.00 of A</li>
+<li>Beta = 0.8: $0.80 of B for every $1.00 of A</li>
+</ul>
+<p><strong>Correlation Stability Check:</strong></p>
+<ul>
+<li>Calculate correlation over multiple periods (6mo, 1yr, 2yr)</li>
+<li>Require correlation to be stable (not deteriorating)</li>
+<li>Flag pairs where recent correlation &lt; historical correlation by &gt;0.15</li>
+</ul>
+<h3>Step 4: Cointegration Testing</h3>
+<p><strong>Objective:</strong> Statistically validate long-term equilibrium relationship.</p>
+<p><strong>Why Cointegration Matters:</strong></p>
+<ul>
+<li>Correlation measures short-term co-movement</li>
+<li>Cointegration proves long-term equilibrium relationship</li>
+<li>Cointegrated pairs mean-revert predictably</li>
+<li>Non-cointegrated pairs may diverge permanently</li>
+</ul>
+<p><strong>Augmented Dickey-Fuller (ADF) Test:</strong></p>
+<p>For each correlated pair:</p>
+<ol>
+<li>Calculate spread: <code>Spread = Price_A - (Beta × Price_B)</code></li>
+<li>Run ADF test on spread series</li>
+<li>Check p-value: p &lt; 0.05 indicates cointegration (reject null hypothesis of unit root)</li>
+<li>Extract ADF statistic for strength ranking</li>
+</ol>
+<p><strong>Cointegration Interpretation:</strong></p>
+<ul>
+<li>p-value &lt; 0.01: Very strong cointegration (★★★)</li>
+<li>p-value 0.01-0.05: Moderate cointegration (★★)</li>
+<li>p-value &gt; 0.05: No cointegration (exclude)</li>
+</ul>
+<p><strong>Half-Life Calculation:</strong></p>
+<p>Estimate mean-reversion speed:</p>
+<pre><code>Half-Life = -log(2) / log(mean_reversion_coefficient)
+</code></pre>
+<ul>
+<li>Half-life &lt; 30 days: Fast mean-reversion (good for short-term trading)</li>
+<li>Half-life 30-60 days: Moderate speed (standard)</li>
+<li>Half-life &gt; 60 days: Slow mean-reversion (long holding periods)</li>
+</ul>
+<p><strong>Python Implementation:</strong></p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> statsmodels.tsa.stattools <span class="hljs-keyword">import</span> adfuller
+
+<span class="hljs-comment"># Calculate spread</span>
+spread = price_a - (beta * price_b)
+
+<span class="hljs-comment"># ADF test</span>
+result = adfuller(spread)
+adf_stat = result[<span class="hljs-number">0</span>]
+p_value = result[<span class="hljs-number">1</span>]
+
+<span class="hljs-comment"># Interpret</span>
+is_cointegrated = p_value &lt; <span class="hljs-number">0.05</span>
+</code></pre>
+<h3>Step 5: Spread Analysis and Z-Score Calculation</h3>
+<p><strong>Objective:</strong> Quantify current spread deviation from equilibrium.</p>
+<p><strong>Spread Calculation:</strong></p>
+<p>Two common methods:</p>
+<p><strong>Method 1: Price Difference (Additive)</strong></p>
+<pre><code>Spread = Price_A - (Beta × Price_B)
+</code></pre>
+<p>Best for: Stocks with similar price levels</p>
+<p><strong>Method 2: Price Ratio (Multiplicative)</strong></p>
+<pre><code>Spread = Price_A / Price_B
+</code></pre>
+<p>Best for: Stocks with different price levels, easier interpretation</p>
+<p><strong>Z-Score Calculation:</strong></p>
+<p>Measures how many standard deviations spread is from its mean:</p>
+<pre><code>Z-Score = (Current_Spread - Mean_Spread) / Std_Dev_Spread
+</code></pre>
+<p><strong>Z-Score Interpretation:</strong></p>
+<ul>
+<li>Z &gt; +2.0: Stock A expensive relative to B (short A, long B)</li>
+<li>Z &gt; +1.5: Moderately expensive (watch for entry)</li>
+<li>Z -1.5 to +1.5: Normal range (no trade)</li>
+<li>Z &lt; -1.5: Moderately cheap (watch for entry)</li>
+<li>Z &lt; -2.0: Stock A cheap relative to B (long A, short B)</li>
+</ul>
+<p><strong>Historical Spread Analysis:</strong></p>
+<ul>
+<li>Calculate mean and std dev over 90-day rolling window</li>
+<li>Plot historical z-score distribution</li>
+<li>Identify maximum historical z-score deviations</li>
+<li>Check for structural breaks (spread regime change)</li>
+</ul>
+<h3>Step 6: Generate Entry/Exit Recommendations</h3>
+<p><strong>Objective:</strong> Provide actionable trading signals with clear rules.</p>
+<p><strong>Entry Conditions:</strong></p>
+<p><strong>Conservative Approach (Z ≥ ±2.0):</strong></p>
+<pre><code>LONG Signal:
+- Z-score &lt; -2.0 (spread 2+ std devs below mean)
+- Spread is mean-reverting (cointegration p &lt; 0.05)
+- Half-life &lt; 60 days
+→ Action: Buy Stock A, Short Stock B (hedge ratio = beta)
+
+SHORT Signal:
+- Z-score &gt; +2.0 (spread 2+ std devs above mean)
+- Spread is mean-reverting (cointegration p &lt; 0.05)
+- Half-life &lt; 60 days
+→ Action: Short Stock A, Buy Stock B (hedge ratio = beta)
+</code></pre>
+<p><strong>Aggressive Approach (Z ≥ ±1.5):</strong></p>
+<ul>
+<li>Lower threshold for more frequent trades</li>
+<li>Higher win rate but smaller avg profit per trade</li>
+<li>Requires tighter risk management</li>
+</ul>
+<p><strong>Exit Conditions:</strong></p>
+<p><strong>Primary Exit: Mean Reversion (Z = 0)</strong></p>
+<pre><code>Exit when spread returns to mean (z-score crosses 0)
+→ Close both legs simultaneously
+</code></pre>
+<p><strong>Secondary Exit: Partial Profit Take</strong></p>
+<pre><code>Exit 50% when z-score reaches ±1.0
+Exit remaining 50% at z-score = 0
+</code></pre>
+<p><strong>Stop Loss:</strong></p>
+<pre><code>Exit if z-score extends beyond ±3.0 (extreme divergence)
+Risk: Possible structural break in relationship
+</code></pre>
+<p><strong>Time-Based Exit:</strong></p>
+<pre><code>Exit after 90 days if no mean-reversion
+Prevents holding broken pairs indefinitely
+</code></pre>
+<h3>Step 7: Position Sizing and Risk Management</h3>
+<p><strong>Objective:</strong> Determine dollar amounts for market-neutral exposure.</p>
+<p><strong>Market Neutral Sizing:</strong></p>
+<p>For a pair (Stock A, Stock B) with beta = β:</p>
+<p><strong>Equal Dollar Exposure:</strong></p>
+<pre><code>If portfolio size = $10,000 allocated to this pair:
+- Long $5,000 of Stock A
+- Short $5,000 × β of Stock B
+
+Example (β = 1.2):
+- Long $5,000 Stock A
+- Short $6,000 Stock B
+→ Market neutral, beta = 0
+</code></pre>
+<p><strong>Position Sizing Considerations:</strong></p>
+<ul>
+<li>Total pair allocation: 10-20% of portfolio per pair</li>
+<li>Maximum pairs: 5-8 active pairs for diversification</li>
+<li>Correlation across pairs: Avoid highly correlated pairs</li>
+</ul>
+<p><strong>Risk Metrics:</strong></p>
+<ul>
+<li>Maximum loss per pair: 2-3% of total portfolio</li>
+<li>Stop loss trigger: Z-score &gt; ±3.0 or -5% loss on spread</li>
+<li>Portfolio-level risk: Sum of all pair risks ≤ 10%</li>
+</ul>
+<h3>Step 8: Generate Pair Analysis Report</h3>
+<p><strong>Objective:</strong> Create structured markdown report with findings and recommendations.</p>
+<p><strong>Report Sections:</strong></p>
+<ol>
+<li>
+<p><strong>Executive Summary</strong></p>
+<ul>
+<li>Total pairs analyzed</li>
+<li>Number of cointegrated pairs found</li>
+<li>Top 5 opportunities ranked by statistical strength</li>
+</ul>
+</li>
+<li>
+<p><strong>Cointegrated Pairs Table</strong></p>
+<ul>
+<li>Pair name (Stock A / Stock B)</li>
+<li>Correlation coefficient</li>
+<li>Cointegration p-value</li>
+<li>Current z-score</li>
+<li>Trade signal (Long/Short/None)</li>
+<li>Half-life</li>
+</ul>
+</li>
+<li>
+<p><strong>Detailed Analysis (Top 10 Pairs)</strong></p>
+<ul>
+<li>Pair description</li>
+<li>Statistical metrics</li>
+<li>Current spread position</li>
+<li>Entry/exit recommendations</li>
+<li>Position sizing</li>
+<li>Risk assessment</li>
+</ul>
+</li>
+<li>
+<p><strong>Spread Charts (Text-Based)</strong></p>
+<ul>
+<li>Historical z-score plot (ASCII art)</li>
+<li>Entry/exit levels marked</li>
+<li>Current position indicator</li>
+</ul>
+</li>
+<li>
+<p><strong>Risk Warnings</strong></p>
+<ul>
+<li>Pairs with deteriorating correlation</li>
+<li>Structural breaks detected</li>
+<li>Low liquidity warnings</li>
+</ul>
+</li>
+</ol>
+<p><strong>File Naming Convention:</strong></p>
+<pre><code>pair_trade_analysis_[SECTOR]_[YYYY-MM-DD].md
+</code></pre>
+<p>Example: <code>pair_trade_analysis_Technology_2025-11-08.md</code></p>
+<h2>Quality Standards</h2>
+<h3>Statistical Rigor</h3>
+<p><strong>Minimum Requirements for Valid Pair:</strong></p>
+<ul>
+<li>✓ Correlation ≥ 0.70 over 2-year period</li>
+<li>✓ Cointegration p-value &lt; 0.05 (ADF test)</li>
+<li>✓ Spread stationarity confirmed</li>
+<li>✓ Half-life &lt; 90 days</li>
+<li>✓ No structural breaks in recent 6 months</li>
+</ul>
+<p><strong>Red Flags (Exclude Pair):</strong></p>
+<ul>
+<li>Correlation dropped &gt;0.20 in recent 6 months</li>
+<li>Cointegration p-value &gt; 0.05</li>
+<li>Half-life increasing over time (mean-reversion weakening)</li>
+<li>Significant corporate events (merger, spin-off, bankruptcy risk)</li>
+<li>Liquidity concerns (avg volume &lt; 500K shares/day)</li>
+</ul>
+<h3>Practical Considerations</h3>
+<p><strong>Transaction Costs:</strong></p>
+<ul>
+<li>Assume 0.1% round-trip cost per leg</li>
+<li>Total cost per pair = 0.4% (entry + exit, both legs)</li>
+<li>Minimum z-score threshold should exceed transaction costs</li>
+</ul>
+<p><strong>Short Selling:</strong></p>
+<ul>
+<li>Verify stock is shortable (not hard-to-borrow)</li>
+<li>Factor in short interest costs (borrow fees)</li>
+<li>Monitor short squeeze risk</li>
+</ul>
+<p><strong>Execution:</strong></p>
+<ul>
+<li>Enter/exit both legs simultaneously (avoid leg risk)</li>
+<li>Use limit orders to control slippage</li>
+<li>Pre-locate shorts before entry</li>
+</ul>
+<h2>Available Scripts</h2>
+<h3>scripts/find_pairs.py</h3>
+<p><strong>Purpose:</strong> Screen for cointegrated pairs within a sector or custom list.</p>
+<p><strong>Usage:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Sector-based screening</span>
+python scripts/find_pairs.py --sector Technology --min-correlation 0.70
+
+<span class="hljs-comment"># Custom stock list</span>
+python scripts/find_pairs.py --symbols AAPL,MSFT,GOOGL,META --min-correlation 0.75
+
+<span class="hljs-comment"># Full options</span>
+python scripts/find_pairs.py \
+  --sector Financials \
+  --min-correlation 0.70 \
+  --min-market-cap 2000000000 \
+  --lookback-days 730 \
+  --output pairs_analysis.json
+</code></pre>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li><code>--sector</code>: Sector name (Technology, Financials, etc.)</li>
+<li><code>--symbols</code>: Comma-separated list of tickers (alternative to sector)</li>
+<li><code>--min-correlation</code>: Minimum correlation threshold (default: 0.70)</li>
+<li><code>--min-market-cap</code>: Minimum market cap filter (default: $2B)</li>
+<li><code>--lookback-days</code>: Historical data period (default: 730 days)</li>
+<li><code>--output</code>: Output JSON file (default: stdout)</li>
+<li><code>--api-key</code>: FMP API key (or set FMP_API_KEY env var)</li>
+</ul>
+<p><strong>Output:</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">[</span>
+  <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"pair"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"AAPL/MSFT"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"stock_a"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"AAPL"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"stock_b"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"MSFT"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"correlation"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0.87</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"beta"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1.15</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"cointegration_pvalue"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0.012</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"adf_statistic"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">-3.45</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"half_life_days"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">42</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"current_zscore"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">-2.3</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"signal"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"LONG"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"strength"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Strong"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">]</span>
+</code></pre>
+<h3>scripts/analyze_spread.py</h3>
+<p><strong>Purpose:</strong> Analyze a specific pair's spread behavior and generate trading signals.</p>
+<p><strong>Usage:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Analyze specific pair</span>
+python scripts/analyze_spread.py --stock-a AAPL --stock-b MSFT
+
+<span class="hljs-comment"># Custom lookback period</span>
+python scripts/analyze_spread.py \
+  --stock-a JPM \
+  --stock-b BAC \
+  --lookback-days 365 \
+  --entry-zscore 2.0 \
+  --exit-zscore 0.5
+</code></pre>
+<p><strong>Parameters:</strong></p>
+<ul>
+<li><code>--stock-a</code>: First stock ticker</li>
+<li><code>--stock-b</code>: Second stock ticker</li>
+<li><code>--lookback-days</code>: Analysis period (default: 365)</li>
+<li><code>--entry-zscore</code>: Z-score threshold for entry (default: 2.0)</li>
+<li><code>--exit-zscore</code>: Z-score threshold for exit (default: 0.0)</li>
+<li><code>--api-key</code>: FMP API key</li>
+</ul>
+<p><strong>Output:</strong></p>
+<ul>
+<li>Current spread analysis</li>
+<li>Z-score calculation</li>
+<li>Entry/exit recommendations</li>
+<li>Position sizing</li>
+<li>Historical z-score chart (text)</li>
+</ul>
+<h2>Reference Documentation</h2>
+<h3>references/methodology.md</h3>
+<p>Comprehensive guide to statistical arbitrage and pair trading:</p>
+<ul>
+<li><strong>Pair Selection Criteria</strong>: How to identify good pair candidates</li>
+<li><strong>Statistical Tests</strong>: Correlation, cointegration, stationarity</li>
+<li><strong>Spread Construction</strong>: Price difference vs price ratio approaches</li>
+<li><strong>Mean Reversion</strong>: Half-life calculation and interpretation</li>
+<li><strong>Risk Management</strong>: Position sizing, stop losses, diversification</li>
+<li><strong>Common Pitfalls</strong>: Survivorship bias, look-ahead bias, overfitting</li>
+</ul>
+<h3>references/cointegration_guide.md</h3>
+<p>Deep dive into cointegration testing:</p>
+<ul>
+<li><strong>What is Cointegration?</strong>: Intuitive explanation</li>
+<li><strong>ADF Test</strong>: Step-by-step procedure</li>
+<li><strong>P-Value Interpretation</strong>: Statistical significance thresholds</li>
+<li><strong>Half-Life Estimation</strong>: AR(1) model approach</li>
+<li><strong>Structural Breaks</strong>: Testing for regime changes</li>
+<li><strong>Practical Examples</strong>: Case studies with real pairs</li>
+</ul>
+<h2>Integration with Other Skills</h2>
+<p><strong>Sector Analyst Integration:</strong></p>
+<ul>
+<li>Use Sector Analyst to identify sectors in rotation</li>
+<li>Screen for pairs within outperforming sectors</li>
+<li>Pairs in leading sectors may have stronger trends</li>
+</ul>
+<p><strong>Technical Analyst Integration:</strong></p>
+<ul>
+<li>Confirm pair entry/exit with individual stock technicals</li>
+<li>Check support/resistance levels before entry</li>
+<li>Validate trend direction aligns with spread signal</li>
+</ul>
+<p><strong>Backtest Expert Integration:</strong></p>
+<ul>
+<li>Feed pair candidates to Backtest Expert for validation</li>
+<li>Test historical z-score entry/exit rules</li>
+<li>Optimize threshold parameters (entry z-score, stop loss)</li>
+<li>Walk-forward analysis for robustness</li>
+</ul>
+<p><strong>Market Environment Analysis Integration:</strong></p>
+<ul>
+<li>Avoid pair trading during extreme volatility (VIX &gt; 30)</li>
+<li>Correlations break down in crisis periods</li>
+<li>Prefer pair trading in sideways/range-bound markets</li>
+</ul>
+<p><strong>Portfolio Manager Integration:</strong></p>
+<ul>
+<li>Track multiple pair positions</li>
+<li>Monitor overall market-neutral exposure</li>
+<li>Calculate portfolio-level pair trading P/L</li>
+<li>Rebalance hedge ratios periodically</li>
+</ul>
+<h2>Important Notes</h2>
+<ul>
+<li><strong>All analysis and output in English</strong></li>
+<li><strong>Statistical foundation</strong>: No discretionary interpretation</li>
+<li><strong>Market neutral focus</strong>: Minimize directional beta exposure</li>
+<li><strong>Data quality critical</strong>: Garbage in, garbage out</li>
+<li><strong>Requires FMP API key</strong>: Free tier sufficient for basic screening</li>
+<li><strong>Python dependencies</strong>: pandas, numpy, scipy, statsmodels</li>
+</ul>
+<h2>Common Use Cases</h2>
+<p><strong>Use Case 1: Technology Sector Pairs</strong></p>
+<pre><code>User: "Find pair trading opportunities in tech stocks"
+
+Workflow:
+1. Screen Technology sector for stocks with market cap &gt; $10B
+2. Calculate all pairwise correlations
+3. Filter pairs with correlation ≥ 0.75
+4. Run cointegration tests
+5. Identify current z-score extremes (|z| &gt; 2.0)
+6. Generate top 10 pairs report
+</code></pre>
+<p><strong>Use Case 2: Specific Pair Analysis</strong></p>
+<pre><code>User: "Analyze AAPL and MSFT as a pair trade"
+
+Workflow:
+1. Fetch 2-year price history for AAPL and MSFT
+2. Calculate correlation and beta
+3. Test for cointegration
+4. Calculate current spread and z-score
+5. Generate entry/exit recommendation
+6. Provide position sizing guidance
+</code></pre>
+<p><strong>Use Case 3: Regional Bank Pairs</strong></p>
+<pre><code>User: "Screen for pairs among regional banks"
+
+Workflow:
+1. Filter Financials sector for industry = "Regional Banks"
+2. Exclude banks with &lt;$5B market cap
+3. Calculate pairwise statistics
+4. Rank by cointegration strength
+5. Focus on pairs with half-life &lt; 45 days
+6. Report top 5 mean-reverting pairs
+</code></pre>
+<h2>Troubleshooting</h2>
+<p><strong>Problem: No cointegrated pairs found</strong></p>
+<p>Solutions:</p>
+<ul>
+<li>Expand universe (lower market cap threshold)</li>
+<li>Relax cointegration p-value to 0.10</li>
+<li>Try different sectors (Utilities often cointegrate well)</li>
+<li>Increase lookback period to 3 years</li>
+</ul>
+<p><strong>Problem: All z-scores near zero (no trade signals)</strong></p>
+<p>Solutions:</p>
+<ul>
+<li>Normal market condition (pairs in equilibrium)</li>
+<li>Check back later or expand universe</li>
+<li>Lower entry threshold to ±1.5 instead of ±2.0</li>
+</ul>
+<p><strong>Problem: Pair correlation broke down</strong></p>
+<p>Solutions:</p>
+<ul>
+<li>Check for corporate events (earnings, guidance changes)</li>
+<li>Verify no M&amp;A activity or restructuring</li>
+<li>Remove pair from watchlist if structural break confirmed</li>
+<li>Monitor for 30 days before re-entering</li>
+</ul>
+<h2>API Requirements</h2>
+<ul>
+<li><strong>Required</strong>: FMP API key (free tier sufficient)</li>
+<li><strong>Rate Limits</strong>: ~250 requests/day on free tier</li>
+<li><strong>Data Usage</strong>: ~2 requests per symbol for 2-year history</li>
+<li><strong>Upgrade</strong>: Professional plan ($29/mo) recommended for frequent screening</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><strong>FMP Historical Price API</strong>: https://site.financialmodelingprep.com/developer/docs/historical-price-full</li>
+<li><strong>Stock Screener API</strong>: https://site.financialmodelingprep.com/developer/docs/stock-screener-api</li>
+<li><strong>Statsmodels Documentation</strong>: https://www.statsmodels.org/stable/index.html</li>
+<li><strong>Cointegration Paper</strong>: Engle &amp; Granger (1987) - "Co-Integration and Error Correction"</li>
+</ul>
+<hr>
+<p><strong>Version</strong>: 1.0
+<strong>Last Updated</strong>: 2025-11-08
+<strong>Dependencies</strong>: Python 3.8+, pandas, numpy, scipy, statsmodels, requests</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>7</dd></div><div><dt>未压缩大小</dt><dd>99.6 KB</dd></div><div><dt>更新于</dt><dd>2026-06-12 14:24:52</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

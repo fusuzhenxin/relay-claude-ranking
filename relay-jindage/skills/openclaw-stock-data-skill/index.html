@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 股票数据API Skill 详情</title><meta name="description" content="使用 data.diemeng.chat 提供的接口查询股票日线、分钟线、财务指标等数据，支持 A 股等市场。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 股票数据API Skill 详情"><meta property="og:description" content="使用 data.diemeng.chat 提供的接口查询股票日线、分钟线、财务指标等数据，支持 A 股等市场。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 股票数据API Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/openclaw-stock-data-skill/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/openclaw-stock-data-skill/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>股票数据API</h1><p>使用 data.diemeng.chat 提供的接口查询股票日线、分钟线、财务指标等数据，支持 A 股等市场。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->1018466411</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/1018466411/openclaw-stock-data-skill" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/openclaw-stock-data-skill/package/index.html" download="股票数据API.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>32.8K</dd></div><div><dt>安装</dt><dd>2.8K</dd></div><div><dt>星标</dt><dd>9</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><p>本技能教会代理如何使用你自建的股票数据服务（线上域名 <code>https://data.diemeng.chat</code>），通过 <strong>API Key</strong> 进行鉴权，查询股票的日线、分钟线、财务指标等数据。</p>
+<blockquote>
+<p>⚙️ <strong>API Key 配置约定</strong></p>
+<ul>
+<li>OpenClaw 会按照 <a href="https://docs.openclaw.ai/tools/skills-config"><code>skills.entries.&lt;key&gt;</code> 配置</a> 把 API Key 和自定义配置注入到进程环境变量中。</li>
+<li>本技能约定使用环境变量 <strong><code>STOCK_API_KEY</code></strong> 作为主密钥，并在 <code>metadata.openclaw.primaryEnv</code> 中声明，以便通过 <code>skills.entries.openclaw-stock-skill.apiKey</code> 统一配置。</li>
+<li>推荐的 OpenClaw 配置示例（<code>~/.openclaw/openclaw.json</code>）：</li>
+</ul>
+<pre><code class="hljs language-json5">{
+  skills: {
+    entries: {
+      "openclaw-stock-skill": {
+        enabled: true,
+        // 建议在 OpenClaw UI 的 Skill 参数面板里填写 apiKey，
+        // Gateway 会自动将其写入 STOCK_API_KEY 环境变量
+        apiKey: { source: "env", provider: "default", id: "STOCK_API_KEY" },
+        env: {
+          // 可在这里直接写死，或通过系统环境变量覆盖
+          STOCK_API_KEY: "YOUR_REAL_STOCK_API_KEY"
+        },
+        config: {
+          // 可选：覆盖默认域名
+          baseUrl: "https://data.diemeng.chat"
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<p>参考文档：<a href="https://docs.openclaw.ai/tools/skills-config">Skills Config</a>、<a href="https://docs.openclaw.ai/tools/skills">Skills</a></p>
+</blockquote>
+<h2>总体说明</h2>
+<ul>
+<li><strong>基础域名</strong>：默认使用 <code>https://data.diemeng.chat</code>，如存在 <code>skills.entries.openclaw-stock-skill.config.baseUrl</code> 则优先使用配置中的 <code>baseUrl</code>。</li>
+<li><strong>鉴权方式</strong>：所有需要权限的接口都必须带上 API Key：<!-- -->
+<ul>
+<li>首选 HTTP Header：<code>apiKey: &lt;STOCK_API_KEY&gt;</code>（推荐）</li>
+<li>兼容 Header：<code>X-API-Key: &lt;STOCK_API_KEY&gt;</code></li>
+<li>后端也支持在 JSON body 中携带 <code>apiKey</code> 字段，但为了安全与规范，本技能<strong>统一通过 Header 传递</strong>。</li>
+</ul>
+</li>
+<li><strong>返回结构</strong>：<!-- -->
+<ul>
+<li>大多数接口返回：<code>{ "code": 200, "msg": "成功", "data": { ... } }</code></li>
+<li>少数列表类接口直接返回数组或简单结构，实际响应以 JSON 为准。</li>
+</ul>
+</li>
+<li><strong>限流与黑名单</strong>：<!-- -->
+<ul>
+<li>API Key 及 IP 都有严格限流与黑名单逻辑：<!-- -->
+<ul>
+<li>无效 API Key 多次尝试会触发封禁（参见后端 <code>DataAccessVerifier</code> 实现）。</li>
+<li>需优先缓存和复用同一 API Key，不要在循环中频繁切换。</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2>能力概览（建议的工具意图）</h2>
+<p>代理应将本技能视作一组 HTTP 能力，而不是单一接口：</p>
+<ul>
+<li><strong>get_stock_daily_bars</strong>：查询指定股票在某一时间区间内的日线 K 线数据。</li>
+<li><strong>get_stock_intraday_bars</strong>：查询分钟级（1/5/15/30/60 分钟）历史数据。</li>
+<li><strong>get_stock_finance_factors</strong>：查询日度财务因子（PE、PB、换手率等）。</li>
+<li><strong>get_stock_list</strong>：查询股票基础信息列表，用于代码／名称搜索。</li>
+<li><strong>get_stock_valuation</strong>：查询估值列表和详细估值信息。</li>
+<li><strong>get_stock_calendar_and_snapshot</strong>：查询交易日历和当日快照。</li>
+</ul>
+<p>代理在规划调用时，应根据用户自然语言意图，选择以上能力并组合使用。</p>
+<h2>接口详情与调用规范</h2>
+<h3>1. 日线数据：<code>POST /api/stock/daily</code></h3>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/stock/daily</code></li>
+<li><strong>方法</strong>：<code>POST</code></li>
+<li><strong>Headers</strong>：<!-- -->
+<ul>
+<li><code>Content-Type: application/json</code></li>
+<li><code>apiKey: &lt;STOCK_API_KEY&gt;</code></li>
+</ul>
+</li>
+<li><strong>请求体 JSON</strong>（后端 <code>DailyDataRequest</code>）：</li>
+</ul>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"stock_code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"000001.SZ"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"start_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-01-01"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"end_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-01-31"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page_size"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1000</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<ul>
+<li>说明：<!-- -->
+<ul>
+<li><code>stock_code</code> 可以是单个字符串，也可以是字符串数组。</li>
+<li><code>start_time</code>、<code>end_time</code> 格式为 <code>YYYY-MM-DD</code>。</li>
+<li>支持分页，<code>page</code> 从 0 开始。</li>
+</ul>
+</li>
+<li>响应主体（简化）：<!-- -->
+<ul>
+<li><code>data.total</code>：总记录数</li>
+<li><code>data.list</code>：每条记录包含 <code>stock_code</code>, <code>trade_date</code>, <code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>, <code>vol</code>, <code>amount</code> 等字段，价格与成交量已在后端统一保留 2 位小数。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>代理在需要“某股某段时间的日 K 线”时，应优先选择该接口。</p>
+</blockquote>
+<h3>2. 分钟级历史数据：<code>POST /api/stock/history</code></h3>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/stock/history</code></li>
+<li><strong>方法</strong>：<code>POST</code></li>
+<li><strong>Headers</strong>：同上</li>
+<li><strong>请求体 JSON</strong>（后端 <code>HistoryDataRequest</code>）：</li>
+</ul>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"stock_code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"000001.SZ"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"level"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"5min"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"start_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-01-01 09:30:00"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"end_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-01-01 15:00:00"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page_size"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1000</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<ul>
+<li>字段说明：<!-- -->
+<ul>
+<li><code>level</code>：<code>"1min" | "5min" | "15min" | "30min" | "60min"</code></li>
+<li><code>start_time</code> / <code>end_time</code>：<!-- -->
+<ul>
+<li>允许仅日期（自动补全 00:00:00 和 23:59:59）</li>
+<li>或完整时间戳 <code>YYYY-MM-DD HH:MM:SS</code></li>
+</ul>
+</li>
+</ul>
+</li>
+<li>响应主体（简化）：<!-- -->
+<ul>
+<li><code>data.list</code> 中每条包含：<code>stock_code</code>, <code>trade_time</code>, <code>open</code>, <code>high</code>, <code>low</code>, <code>close</code>, <code>vol</code>, <code>amount</code>。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>用于用户询问“某天/某段时间内的分钟级行情、分时数据”等场景。</p>
+</blockquote>
+<h3>3. 财务与因子（行情因子）：<code>POST /api/stock/finance</code></h3>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/stock/finance</code></li>
+<li><strong>方法</strong>：<code>POST</code></li>
+<li><strong>请求体 JSON</strong>（后端 <code>FinanceDataRequest</code>）：</li>
+</ul>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"stock_code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"000001.SZ"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"start_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-01-01"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"end_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-03-31"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page_size"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1000</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<ul>
+<li>主要返回字段（列表中每条）：<!-- -->
+<ul>
+<li><code>trade_date</code>, <code>close</code>, <code>turnover_rate</code>, <code>turnover_rate_f</code>, <code>volume_ratio</code>, <code>pe</code>, <code>pe_ttm</code>, <code>pb</code>, <code>ps</code>, <code>ps_ttm</code>, <code>dv_ratio</code>, <code>dv_ttm</code>, <code>total_share</code>, <code>float_share</code>, <code>free_share</code>, <code>total_mv</code>, <code>circ_mv</code> 等。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>适合估值分析、换手率、成交金额、市值等相关问题。</p>
+</blockquote>
+<h3>4. 股票基础信息列表：<code>GET /api/stock/list</code></h3>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/stock/list</code></li>
+<li><strong>方法</strong>：<code>GET</code></li>
+<li><strong>Query 参数</strong>：<!-- -->
+<ul>
+<li><code>stock_code</code>（可选）：精确股票代码筛选</li>
+<li><code>page</code>：默认 0</li>
+<li><code>page_size</code>：默认 20000</li>
+</ul>
+</li>
+<li>响应（封装在统一 <code>success</code> 结构中）：<!-- -->
+<ul>
+<li><code>data.total</code></li>
+<li><code>data.list</code>：包含 <code>stock_code</code>, <code>name</code>, <code>area</code>, <code>industry</code>, <code>list_date</code>, <code>symbol</code>, <code>list_status</code>, <code>delist_date</code>, <code>is_hs</code> 等。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>当用户只给出股票名称、地区、行业等描述时，可先通过该接口获取匹配列表，再提示用户选择具体代码。</p>
+</blockquote>
+<h3>5. 估值列表与详细估值：<code>GET /api/stock/valuation</code> &amp; <code>GET /api/stock/valuation/list</code></h3>
+<h4>5.1 综合估值列表：<code>GET /api/stock/valuation</code></h4>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/stock/valuation</code></li>
+<li><strong>方法</strong>：<code>GET</code></li>
+<li><strong>说明</strong>：<!-- -->
+<ul>
+<li>无需请求体，通过 API Key 权限控制访问。</li>
+<li>内部会聚合 <code>stock_finance_daily</code>, <code>stock_industry</code>, <code>stock_ten_year_growth</code> 等多张表，返回 <code>StockValuationItem</code> 列表。</li>
+</ul>
+</li>
+<li>典型字段：<!-- -->
+<ul>
+<li><code>stock_code</code>, <code>stock_name</code>, <code>level1_name</code>, <code>level2_name</code>, <code>level3_name</code></li>
+<li><code>pe_ttm</code>, <code>pe_percentile</code>, <code>latest_price</code>, <code>dividend_yield_ttm</code></li>
+<li>行业相关：<code>industry_avg_pe</code>, <code>industry_pe_rank</code>, <code>sector_pe_median</code>, <code>sector_pe_rank</code></li>
+<li>成长与财务：<code>eps</code>, <code>roe</code>, <code>roa</code>, <code>eps_growth_10y</code>, <code>roe_growth_10y</code>, <code>avg_dividend_10y</code> 等。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>当用户提问如“某只股票在行业内估值水平如何”“给我按市盈率从低到高列出某行业股票”时应优先考虑调用该接口。</p>
+</blockquote>
+<h4>5.2 简化估值列表：<code>GET /api/stock/valuation/list</code></h4>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/stock/valuation/list</code></li>
+<li><strong>方法</strong>：<code>GET</code></li>
+<li><strong>Query 参数</strong>：<!-- -->
+<ul>
+<li><code>sort_by</code>：<code>pe_ttm | pe_percentile | dividend_yield_ttm | industry_pe_rank</code>（默认 <code>pe_ttm</code>）</li>
+<li><code>sort_order</code>：<code>asc | desc</code>（默认 <code>asc</code>）</li>
+<li><code>industry</code>（可选）</li>
+<li><code>limit</code>（默认 100）</li>
+<li><code>offset</code>（默认 0）</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>适合只需要“按某个指标排序的前 N 个股票”的场景。</p>
+</blockquote>
+<h3>6. 交易日历与快照：<code>GET /api/basic/calendar</code> &amp; <code>GET /api/basic/snapshot</code></h3>
+<h4>6.1 交易日历：<code>GET /api/basic/calendar</code></h4>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/basic/calendar</code></li>
+<li><strong>方法</strong>：<code>GET</code></li>
+<li><strong>Query 参数</strong>：<!-- -->
+<ul>
+<li><code>start_time</code>: <code>YYYY-MM-DD</code></li>
+<li><code>end_time</code>: <code>YYYY-MM-DD</code></li>
+</ul>
+</li>
+<li>响应：<!-- -->
+<ul>
+<li><code>data</code> 为数组，每条含 <code>date</code>, <code>is_open</code>（1 为交易日，0 为休市）。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>当用户问“某段时间哪些是交易日”“下一个交易日是什么时候”等，可使用此接口。</p>
+</blockquote>
+<h4>6.2 快照：<code>GET /api/basic/snapshot</code></h4>
+<ul>
+<li><strong>URL</strong>：<code>{baseUrl}/api/basic/snapshot</code></li>
+<li><strong>方法</strong>：<code>GET</code></li>
+<li><strong>Query 参数</strong>：<!-- -->
+<ul>
+<li><code>stock_code</code>（可选）</li>
+<li><code>page</code>, <code>page_size</code></li>
+</ul>
+</li>
+<li>返回最新一笔集合竞价数据的汇总，字段包括价格、成交量、买卖盘等。</li>
+</ul>
+<blockquote>
+<p>当用户需要“当前（最近一次）盘口快照”或大盘扫描时，可使用此接口。</p>
+</blockquote>
+<h2>调用策略与最佳实践</h2>
+<ol>
+<li>
+<p><strong>API Key 获取与使用</strong></p>
+<ul>
+<li>优先从环境变量 <code>STOCK_API_KEY</code> 读取（由 OpenClaw 按 <code>skills.entries.openclaw-stock-skill.apiKey</code> 注入）。</li>
+<li>若环境变量缺失，可根据用户在 Skill 配置面板中输入的值（通常同样会映射到该环境变量）进行调用。</li>
+<li>不要在 URL Query 中传递 <code>apiKey</code> 或 <code>api_key</code>，后端会视为安全风险。</li>
+</ul>
+</li>
+<li>
+<p><strong>错误处理</strong></p>
+<ul>
+<li><code>code = 401</code>：API Key 无效或缺失，应提示用户检查在 OpenClaw Skill 配置中的 API Key。</li>
+<li><code>code = 403</code>：权限不足或下载次数/访问次数限制，应向用户说明权限/限流约束。</li>
+<li><code>code = 429</code>：请求过于频繁，需减少调用频率或提示用户稍后再试。</li>
+</ul>
+</li>
+<li>
+<p><strong>分页与大数据量</strong></p>
+<ul>
+<li>若 <code>data.total</code> 很大，代理应分批分页请求，并在回答中做汇总，而不是一次性获取全部数据。</li>
+<li>对于分钟级或 tick 级大数据量，应在对话中与用户确认时间范围和精度，避免无谓的海量下载。</li>
+</ul>
+</li>
+<li>
+<p><strong>单位与精度</strong></p>
+<ul>
+<li>价格、成交量等字段在后端已经统一保留 2 位小数；如需展示给用户，可直接使用或再格式化。</li>
+<li>分红相关字段在估值接口中已做 10 年平均等处理，解释时注意说明口径（年化、近 10 年等）。</li>
+</ul>
+</li>
+</ol>
+<h2>使用示例（给代理的思路）</h2>
+<ul>
+<li>
+<p>当用户说：<strong>“帮我查一下 000001.SZ 在 2024 年 1 月份的日 K 线”</strong></p>
+<ol>
+<li>调用 <code>POST /api/stock/daily</code>，<code>stock_code = "000001.SZ"</code>，时间区间为 <code>2024-01-01</code> 至 <code>2024-01-31</code>。</li>
+<li>对返回的 <code>data.list</code> 进行整理，总结涨跌幅、最大回撤、平均成交额等。</li>
+</ol>
+</li>
+<li>
+<p>当用户说：<strong>“按市盈率从低到高列出券商行业的前 20 只股票”</strong></p>
+<ol>
+<li>调用 <code>GET /api/stock/valuation/list</code>，设置 <code>industry = "证券"</code>（或其它后端行业名称）、<code>sort_by = "pe_ttm"</code>, <code>sort_order = "asc"</code>, <code>limit = 20</code>。</li>
+<li>将结果按表格形式展示，并简要点评估值分布。</li>
+</ol>
+</li>
+<li>
+<p>当用户说：<strong>“这周哪些天是交易日？”</strong></p>
+<ol>
+<li>根据当前日期计算一周范围，调用 <code>GET /api/basic/calendar</code>。</li>
+<li>将 <code>is_open = 1</code> 的日期列出，说明哪些是交易日。</li>
+</ol>
+</li>
+</ul>
+<p>本技能不包含额外可执行脚本，完全通过指导代理调用现有 HTTP 接口工作。所有请求都应优先使用 <code>STOCK_API_KEY</code> 环境变量，并遵守上述限流与安全约定。</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>9</dd></div><div><dt>未压缩大小</dt><dd>79.1 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:57:44</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

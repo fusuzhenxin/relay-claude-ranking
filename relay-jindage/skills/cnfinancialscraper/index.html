@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 全能金融爬虫 Skill 详情</title><meta name="description" content='中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）：
+编排：gather_info() 一次跑完"路由→抓取→去占位→质量分→能力边界→回执→打包"，
+8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。
+诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。
+交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞，
+批量下载单条失败不中断整批，失败清单可直接只重下那几条。
+登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。
+
+何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、
+交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 全能金融爬虫 Skill 详情"><meta property="og:description" content='中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）：
+编排：gather_info() 一次跑完"路由→抓取→去占位→质量分→能力边界→回执→打包"，
+8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。
+诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。
+交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞，
+批量下载单条失败不中断整批，失败清单可直接只重下那几条。
+登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。
+
+何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、
+交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 全能金融爬虫 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cnfinancialscraper/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cnfinancialscraper/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>全能金融爬虫</h1><p>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 / 登录）：
+编排：gather_info() 一次跑完"路由→抓取→去占位→质量分→能力边界→回执→打包"，
+8 类意图各带问法、输入输出、典型耗时与 not_for（说清哪件事做不了）。
+诚实：反爬占位条目一律剔除并记账，空结果报 E_SOURCE_EMPTY，不把假数据判成 B 级成功。
+交付：包内自带 manifest.json（逐文件 sha256），verify 查得出改动/缺失/多塞，
+批量下载单条失败不中断整批，失败清单可直接只重下那几条。
+登录：Cookie 由用户导出或扫码接管，档案化 + 健康度四档，对外输出全脱敏（值永不回显）。
+
+何时触发：爬取机构、舆情爬取、东方财富、公告下载、实时行情、技术指标、统一查询、
+交付包、批量重下、我已经登录了、登录态还有效吗（完整触发词见下方 auto_trigger）。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_9d5a2a39</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/cnfinancialscraper/package/index.html" download="全能金融爬虫.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>833.3K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>289</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>cn-financial-scraper v12.1.0</h1>
+<blockquote>
+<p>中国大陆金融数据爬取与分析综合工具 v12.1.0 — 2334 家机构 / 43 大类 / 60+ 商业财经媒体源 / <strong>115 MCP 工具 + 10 Resource + 14 Prompt</strong>
+🆕 v12.1.0 三线强化（数据获取缓存/陈旧兜底/批量 · 统计严谨性分析 · 流式确定性打包与失败重下）
+v12.0.0 四条线（信息获取编排 / 打包下载自证 / 数据分析诚实性 / 登录态接管）仍全部保留</p>
+</blockquote>
+<h2>🆕 v12.0.0 信息获取编排 + 交付包自证 + 登录态接管</h2>
+<p>针对四个老问题：<strong>"链路要人手动衔接"</strong>（选源→抓取→去重→分析→打包各自一个工具，中间步骤靠人记）、
+<strong>"下载完了证明不了齐不齐"</strong>（zip 里少一个文件、传坏了、被改了都看不出来）、
+<strong>"登录后的站点只能干瞪眼"</strong>（要么放弃，要么把 Cookie 明文抄来抄去）、
+<strong>"把没抓到说成抓到了"</strong>（反爬留下的 <code>[未能直接抓取]</code> 占位条目被当成正经记录计入成功数）。
+新增三条线全部纯标准库（零 pip 依赖），PDF/浏览器相关能力按需降级。</p>
+<h3>A. 信息获取编排（<code>scripts/pipeline_runner.py</code>）</h3>
+<p><code>gather_info()</code> 是一次调用跑完整条链的编排入口：<strong>路由 → 采集 → 去占位 → 质量分 → 能力边界 → 分析/证据融合 → 交付包</strong>，
+并把每一步的真实执行状态写回 <code>plan</code>。8 类 intent（<code>sentiment</code>/<code>web</code>/<code>search_crawl</code>/<code>institution</code>/<code>market</code>/<code>announcement</code>/<code>document</code>/<code>login_page</code>）
+各自带问法示例、输入输出契约、典型耗时与 <code>not_for</code>（明确写"这类请求本技能做不了"）。</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.pipeline_runner <span class="hljs-keyword">import</span> (gather_info, render_pipeline_markdown, route,
+                                     list_intents, plan_for, describe,
+                                     quality_score, answer_ability, self_check)
+
+<span class="hljs-comment"># 1) 不知道问法属于哪一类：先看路由，再只看计划（一个请求都不发）</span>
+route(<span class="hljs-string">"我已经登录了，用我的会话抓这一页"</span>)     <span class="hljs-comment"># → {'intent': 'login_page', 'confidence': 'high', …}</span>
+gather_info(topic=<span class="hljs-string">"贵州茅台最近7天负面舆情"</span>, dry_run=<span class="hljs-literal">True</span>)
+
+<span class="hljs-comment"># 2) 实跑：舆情 + 证据融合 + 分析 + 交付包</span>
+res = gather_info(topic=<span class="hljs-string">"贵州茅台最近7天负面舆情"</span>, days=<span class="hljs-number">7</span>, limit=<span class="hljs-number">60</span>,
+                  analyze=<span class="hljs-literal">True</span>, fuse=<span class="hljs-literal">True</span>, package=<span class="hljs-literal">True</span>, out_dir=<span class="hljs-string">r"D:\out"</span>)
+res[<span class="hljs-string">"ok"</span>] / res[<span class="hljs-string">"errors"</span>] / res[<span class="hljs-string">"gaps"</span>] / res[<span class="hljs-string">"next_step"</span>]   <span class="hljs-comment"># 失败与缺口都结构化</span>
+<span class="hljs-built_in">print</span>(render_pipeline_markdown(res))                          <span class="hljs-comment"># 人读回执</span>
+
+<span class="hljs-comment"># 3) 已有数据再分析（跳过采集，离线可跑）</span>
+res = gather_info(topic=<span class="hljs-string">"贵州茅台"</span>, intent=<span class="hljs-string">"sentiment"</span>, records=my_records)
+</code></pre>
+<p>回执长这样（真实输出，样本为演示数据）：</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># 信息获取回执 · 机构舆情 / 新闻</span>
+<span class="hljs-bullet">-</span> 主题：贵州茅台 负面舆情
+<span class="hljs-bullet">-</span> 路由：intent=<span class="hljs-code">`sentiment`</span>（置信度 explicit）
+<span class="hljs-bullet">-</span> 采集：10 条 / 2 个来源 / 2 个唯一链接
+<span class="hljs-bullet">-</span> 质量分：<span class="hljs-strong">**72.0（B）**</span> — 样本 12.0 / 填充 25.0 / 来源分散 10.0 / 新鲜度 25.0
+
+<span class="hljs-section">## 这批数据的边界</span>
+<span class="hljs-bullet">-</span> 能回答：机构舆情 / 新闻的清单与条目枚举（当前 10 条）；按时间桶的趋势与峰值时段；…
+<span class="hljs-bullet">-</span> 不能回答：盘中实时行情（用 intent=market）；因果结论（本技能只做检索与统计，不做归因推断）
+<span class="hljs-bullet">-</span> 不支持场景：盘中实时行情（用 intent=market）；付费墙正文；需要登录才可见的社区帖（先建登录档案）；投资建议
+<span class="hljs-bullet">-</span> 结论置信度：medium
+
+<span class="hljs-section">## 跨源共识事件</span>
+<span class="hljs-bullet">-</span> 贵州茅台批价走弱引发渠道库存担忧（来源 财联社；negative；置信 0.45；缺口：仅单一来源，未获交叉验证）
+
+<span class="hljs-section">## 统计概览</span>
+<span class="hljs-bullet">-</span> 进入分析：2 条（采集 10 条，days=7 时间过滤）
+<span class="hljs-bullet">-</span> 情感分布：negative 1、positive 1
+<span class="hljs-bullet">-</span> 来源分布：财联社 1、东方财富 1
+
+<span class="hljs-section">## 执行轨迹</span>
+<span class="hljs-bullet">-</span> 1. search<span class="hljs-emphasis">_media_</span>sources（internal）→ skipped(input records)
+<span class="hljs-bullet">-</span> 4. fuse<span class="hljs-emphasis">_evidence（evidence_</span>fusion.fusion<span class="hljs-emphasis">_aggregate）→ done
+- 6. export（crawl_</span>packager.CrawlPackager）→ skipped(no out<span class="hljs-emphasis">_dir)
+
+&gt; 下一步：需要交付物就加 package=True；只要文本结论用 render_</span>pipeline<span class="hljs-emphasis">_markdown()
+</span></code></pre>
+<p>9 个错误码（<code>PIPELINE_ERRORS</code>）每个都带 <code>cause</code> + <code>next_step</code>：<code>E_TOPIC_EMPTY</code>、<code>E_SOURCE_EMPTY</code>、
+<code>E_SOURCE_TIMEOUT</code>、<code>E_FETCH_FAILED</code>、<code>E_ROUTE_NOT_FOUND</code>、<code>E_DEP_MISSING</code>、<code>E_SAMPLE_TOO_SMALL</code>、
+<code>E_PACKAGE_FAILED</code>、<code>E_LOGIN_REQUIRED</code>。时间窗过滤后没样本不算错误，走 <code>gaps</code>（kind=<code>time_window</code>）
+报"采集到 N 条但 days=X 过滤后为空"，并提示放大 days 或设 0 全量分析。
+CLI：<code>python scripts/pipeline_runner.py "你的原话" --dry-run</code>
+（<code>--route-only</code> / <code>--package</code> / <code>--json</code> / <code>--self-check</code>；空结果回 exit 1）。</p>
+<h3>B. 交付包自证（<code>scripts/crawl_packager.py</code>）</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.crawl_packager <span class="hljs-keyword">import</span> build_delivery_package, verify_delivery_package, package_remote_files
+
+build_delivery_package([json_path, md_path], zip_name=<span class="hljs-string">"maotai_2026q3"</span>,
+                       manifest_payload={<span class="hljs-string">"topic"</span>: <span class="hljs-string">"贵州茅台"</span>, <span class="hljs-string">"records"</span>: <span class="hljs-number">42</span>})
+verify_delivery_package(<span class="hljs-string">"maotai_2026q3.zip"</span>)
+package_remote_files([<span class="hljs-string">"https://…/1.pdf|茅台公告1.pdf"</span>, <span class="hljs-string">"https://…/2.pdf"</span>], retries=<span class="hljs-number">2</span>)
+</code></pre>
+<p>包内三件套：<code>data/&lt;文件…&gt;</code> + <code>manifest.json</code> + <code>README.md</code>。manifest 逐条记录 <code>arcname / sha256 / bytes</code>，
+并把上游 <code>failed</code> 与打包时 <code>skipped</code>（源文件不存在）一起写进去，接收方不必相信你，自己就能验：</p>
+<pre><code class="hljs language-python">{<span class="hljs-string">"ok"</span>: <span class="hljs-literal">True</span>, <span class="hljs-string">"checked"</span>: <span class="hljs-number">2</span>, <span class="hljs-string">"mismatched"</span>: [], <span class="hljs-string">"missing"</span>: [], <span class="hljs-string">"extra"</span>: [],
+ <span class="hljs-string">"package_name"</span>: <span class="hljs-string">"maotai_2026q3.zip"</span>, <span class="hljs-string">"created_at"</span>: <span class="hljs-string">"2026-10-26 15:05:57"</span>, <span class="hljs-string">"error"</span>: <span class="hljs-string">""</span>}
+</code></pre>
+<ul>
+<li><code>mismatched</code>＝内容被改；<code>missing</code>＝清单有而包里没有；<code>extra</code>＝包里有而清单没有（多塞文件同样能查出来）</li>
+<li><code>package_remote_files</code>：单条失败自动重试（退避 0.5s/1.0s）且不中断整批，最终失败项写进 <code>manifest.failed</code>，
+下一轮只重下那几条；<code>.part</code> 断点续传 + <code>os.replace</code> 原子落盘（复用 v7.7 的 <code>download_file</code>）</li>
+<li>CLI：<code>python scripts/crawl_packager.py deliver "f1,f2" 包名</code> / <code>verify 包名.zip</code>（校验不通过 exit 2）</li>
+</ul>
+<h3>C. 登录态接管（<code>scripts/login_session.py</code>）</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.login_session <span class="hljs-keyword">import</span> (add_profile, list_profiles, update_profile, remove_profile,
+                                   check_login, login_status_report, cookies_for, cookie_header,
+                                   apply_to_session, storage_state, write_storage_state,
+                                   wait_for_manual_login, self_check)
+
+add_profile(<span class="hljs-string">"eastmoney"</span>, <span class="hljs-string">"quote.eastmoney.com"</span>, cookie_file=<span class="hljs-string">r"C:\netscape_cookies.txt"</span>)
+check_login(<span class="hljs-string">"eastmoney"</span>)             <span class="hljs-comment"># {'logged_in', 'verdict', 'health', 'evidence', 'next_step'}</span>
+n = apply_to_session(my_http_session, <span class="hljs-string">"quote.eastmoney.com"</span>)   <span class="hljs-comment"># 注入后照常爬</span>
+write_storage_state(<span class="hljs-string">"eastmoney"</span>, out_path=<span class="hljs-string">r"D:\outside\state.json"</span>)   <span class="hljs-comment"># 给 Playwright 用</span>
+wait_for_manual_login(<span class="hljs-string">"xueqiu"</span>, <span class="hljs-string">"https://xueqiu.com"</span>)          <span class="hljs-comment"># 扫码完成后自动收会话</span>
+</code></pre>
+<ul>
+<li><strong>四种 Cookie 来源自动识别</strong>：<code>storage_state</code> JSON / JSON 数组 / Netscape <code>cookies.txt</code> / 请求头串</li>
+<li><strong>健康度四档</strong>：<code>fresh</code>（&gt;2 天）/ <code>expiring</code>（≤2 天）/ <code>expired</code> / <code>session_only</code>（只有会话级 Cookie，关浏览器即失效）；
+取所有关键 Cookie 中<strong>最早</strong>的过期时间——一条到期就判不可靠</li>
+<li><strong>判定顺序不猜</strong>：档案已过期直接给结论（不发请求）→ 带 Cookie 抓探测页 → 命中 <code>success_markers</code> 判已登录 →
+只命中登录墙判未登录 → 网络失败或词表都没命中回 <code>unknown</code> + HTTP 诊断</li>
+<li><strong>脱敏是红线</strong>：<code>summary()</code> / <code>list_profiles()</code> / <code>login_status_report()</code> / 交付清单一律只给 Cookie 条数与
+<strong>名称</strong>（用于判断可信度），值永不出现在任何对外输出；档案文件落盘即收紧权限（<code>_harden_file</code>）</li>
+<li>档案默认在 <code>data/login_profiles/</code>，可用 <code>CNFS_LOGIN_DIR</code> 改道到包外；交付前由 <code>clean.py</code> 整目录删除</li>
+<li><strong>明确不做</strong>：托管账号密码自动登录、破解验证码、代打第三方付费接口、违反站点服务条款的批量抓取</li>
+</ul>
+<h3>D. MCP 工具 96 → 110（新增 14 个）</h3>
+<p>| 工具 | 什么时候用 |
+|---|---|
+| <code>list_info_intents</code> | 问法几十上百个，先跑它拿路由结论与备选；<code>intent=</code> 取某类完整契约 |
+| <code>gather_info</code> | 信息获取主入口：一次跑完采集→质量→分析→融合→（可选）交付包；<code>dry_run</code> 只看计划 |
+| <code>render_info_receipt</code> | 把编排结果渲染成 Markdown 回执，回答"爬取结果长什么样" |
+| <code>package_delivery</code> | 已落盘文件 → 含 sha256 清单的交付包 |
+| <code>verify_package</code> | 交付包完整性复验（改动/缺失/多塞分别列出） |
+| <code>package_remote_files</code> | URL 清单批量下载并打包，单条失败自动重下 |
+| <code>add_login_profile</code> | 用户自备 Cookie 建登录档案（返回脱敏摘要） |
+| <code>list_login_profiles</code> | 档案清单 + 健康度分布（"我登着的那些站还能用吗"） |
+| <code>update_login_profile</code> | 改探测页/备注/判定词/域名（不接受直接改 Cookie 值） |
+| <code>remove_login_profile</code> | 删除档案（连同落盘文件） |
+| <code>check_login_status</code> | 探测"现在到底还登着吗"，给结论+证据+下一步 |
+| <code>export_login_storage_state</code> | 导出 Playwright <code>storage_state</code>（只回路径与条数，不回显内容） |
+| <code>wait_for_login</code> | 起可见浏览器等用户扫码登录，成功后自动收会话（需 Playwright） |
+| <code>capability_self_check</code> | 离线自检编排/登录/交付三条线，现场 build+verify 一个包证明链路可用 |</p>
+<p>调用约定：登录与编排出错时返回 <code>{"ok": false, "code", "cause/reason", "next_step"}</code> 而不是压成一行文本，
+错误契约与 <code>pipeline_runner</code> 一致；打包/下载内部的 <code>print</code> 在 MCP 通道里统一改道 stderr，
+stdio 的 stdout 只留协议帧（<code>tests/test_v1200_mcp_stdio.py</code> 用真子进程逐帧验证，脏行数必须为 0）。</p>
+<h3>变更与不兼容</h3>
+<p>| 变更 | 影响 | 替代 |
+|---|---|---|
+| <code>[未能直接抓取]</code> 占位条目不再计入成功记录 | 以前全是被拦的站点也会返回 <code>ok=True</code> + B 级质量分，现在直接 <code>E_SOURCE_EMPTY</code> | 看 <code>meta.placeholders_dropped</code> 里记录的来源，换 intent 或放宽 <code>days</code> 重试；实跑前先 <code>dry_run=True</code> |
+| <code>plan</code> 每步状态改为真实执行值（<code>done(采集链)</code>/<code>empty(采集链)</code>/<code>skipped(input records)</code>/<code>failed</code>） | 依赖旧 <code>done</code>/<code>planned</code> 字符串的脚本需调整 | 判断用 <code>startswith("done")</code> 或直接看 <code>result["ok"]</code> |
+| 统计概览由 dict dump 改为中文化字段并跳过空值 | 解析回执文本的脚本字段名变了 | 取结构化数据请用 <code>gather_info()</code> 返回值，不要解析 Markdown |
+| MCP 工具 96 → 110；<code>pipeline_runner.py</code> 新增 CLI | 无破坏（只增不减） | — |
+| MCP 工具 110 → 115（v12.1 新增批量取数/分析/包清单/解包/失败重下）；交付包可流式确定性构建 | 无破坏（只增不减） | 旧行为传 deterministic=False, dedupe=False |
+| 交付包 <code>manifest.json</code> schema（v12.0 为 <code>"1.0"</code>，v12.1 起 <code>"1.1"</code>） | 新文件，旧 <code>package_files</code> 行为不变；v12.1 的 <code>verify</code> 同时认 1.0/1.1 | 需要可自证的包就改用 <code>package_delivery</code> / <code>build_delivery_package</code> |</p>
+<h3>测试</h3>
+<p><code>tests/test_v1200_pipeline.py</code>（编排/路由/诚实性/CLI）、<code>tests/test_v1200_delivery.py</code>（交付包构建与校验、
+注入 downloader 桩离线跑重下）、<code>tests/test_v1200_login_session.py</code>（档案/四种格式解析/健康度/脱敏/<code>apply_to_session</code>）、
+<code>tests/test_v1200_mcp_stdio.py</code>（<strong>真子进程 stdio 端到端</strong>：115 工具发现、14 个 v12 工具调用、stdout 纯净性、
+Cookie 值零外泄、交付包 build→verify→多塞文件被检出）、
+<code>tests/test_v1200_publish_gate.py</code>（发布闸：市场解析形状复现 + 文档数字反查 + 交付配额）、
+<code>tests/test_v1210_acquisition.py</code>（缓存/陈旧兜底/熔断退避/批量/健康度落盘）、
+<code>tests/test_v1210_analysis_engine.py</code>（Wilson 区间/Mann-Kendall/Sen 斜率/稳健 z/结论分级）、
+<code>tests/test_v1210_download.py</code>（确定性/去重/流式/解包防逃逸/失败重下/并发下载）、
+<code>tests/test_v1210_integration.py</code>（三线接进编排层 + 版本与文档一致）。
+全部离线；测试产物一律写进 <code>tempfile.mkdtemp()</code>（Windows 下 Git Bash 的 <code>/tmp</code> 传给原生 Python
+会变成 <code>D:\tmp</code>，所以只用 <code>Path(tempfile.gettempdir())</code> 系路径，不手写 <code>/tmp</code>）。</p>
+<h3>交付闸门（<code>clean.py</code>）</h3>
+<p>平台不会在上传前告诉你体积阈值，超限的表现也不是报错而是<strong>内容被截断</strong>——
+落到市场侧就是「SKILL.md 正文缺失或无法解析」。因此 <code>clean.py</code> 把下面几条做成闸门而不是提示：
+自设上限 <strong>200 个文件 / 解压 ≤10 MB / 根级必须有 SKILL.md</strong>，另设 3 MB 严线提醒
+（v11.0.0 曾以 211 个文件发布成功，200 是留余量的自设值而非平台公示的硬限；
+3 MB 是另一条上传通道实测拒绝过的体积，超过时 <code>--check</code> 会打印差额）。</p>
+<p>| 命令 | 作用 |
+|---|---|
+| <code>python clean.py --dry-run</code> | 列出将被删除的二进制/缓存/运行时目录 + 当前交付配额占用 |
+| <code>python clean.py --full</code> | 真删（含 <code>data/login_profiles/</code>：登录档案带真实 Cookie，绝不进包）并紧凑化 <code>data/*.json</code> |
+| <code>python clean.py --check</code> | 只体检不改文件；不合规退出码 1 |
+| <code>python clean.py --zip</code> | 按白名单打包到<strong>技能目录之外</strong>，打完再以 zip 内容复验一次配额 |</p>
+<p>白名单会排除：<code>tests/</code>、<code>runtests.py</code>、<code>pytest.ini</code>（开发副本）、三级以上嵌套、任何二进制与 <code>.pyc</code>。
+注意：<strong>直接选目录上传</strong>时，<code>tests/</code> 这些开发副本同样会被平台计入文件数（上限 200）——
+所以 <code>--check</code> 会同时打印「交付白名单」与「整目录」两个数字，两者都要合规。
+当前占用由 <code>--check</code> 反查，文档里不写死数字。frontmatter 与 SKILL.md 正文体积同样有上限约束
+（<code>tests/test_v1200_publish_gate.py</code>），因为 v11 的 12 KB frontmatter + 36 KB 正文正是被判无法解析的对象。</p>
+<hr>
+<h2>🆕 v12.1.0 数据获取 / 分析 / 打包下载三线强化</h2>
+<p>针对 TRACE 评测里的四条扣分点：<strong>"拿到的数据不知道新不新"</strong>（缓存命中与旧数据无法区分）、
+<strong>"实时源一挂整批空"</strong>（没有陈旧兜底，也不报每个源试过什么）、<strong>"分析只给计数不给口径"</strong>
+（样本 8 条也敢说占比）、<strong>"打包下载不可复现、失败只能整批重来"</strong>（整文件读进内存、
+zip 时间戳每次不同、下载失败清单要手工挑）。三处升级仍全部零 pip 依赖。</p>
+<h3>A. 数据获取（<code>scripts/financial_data_mcp.py</code>）</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.financial_data_mcp <span class="hljs-keyword">import</span> get_router
+r = get_router()
+
+res = r.query(<span class="hljs-string">"stock_quote"</span>, code=<span class="hljs-string">"600519"</span>, cache_ttl=<span class="hljs-number">5</span>, deadline_ms=<span class="hljs-number">8000</span>)
+res.source      <span class="hljs-comment"># 这条数据到底哪个源给的</span>
+res.as_of       <span class="hljs-comment"># 数据时点（能从返回里识别就填，识别不到回落到查询时间）</span>
+res.fresh       <span class="hljs-comment"># 是否新鲜</span>
+res.stale       <span class="hljs-comment"># True = 实时源全失败，这是旧缓存（不冒充新数据）</span>
+res.cache_hit   <span class="hljs-comment"># 是否命中本地缓存</span>
+res.attempts    <span class="hljs-comment"># 逐源轨迹：[{"source": "AKSHARE", "status": "ok", "latency_ms": 812} ...]</span>
+res.quality     <span class="hljs-comment"># {"items": 1, "fields": 9, "non_null": 9, "completeness": 1.0}</span>
+
+batch = r.query_many([{<span class="hljs-string">"query_type"</span>: <span class="hljs-string">"stock_quote"</span>, <span class="hljs-string">"params"</span>: {<span class="hljs-string">"code"</span>: <span class="hljs-string">"600519"</span>}},
+                      {<span class="hljs-string">"query_type"</span>: <span class="hljs-string">"fund_nav"</span>, <span class="hljs-string">"params"</span>: {<span class="hljs-string">"code"</span>: <span class="hljs-string">"000001"</span>}}], workers=<span class="hljs-number">4</span>)
+batch[<span class="hljs-string">"summary"</span>]   <span class="hljs-comment"># total / ok / failed / stale / cache_hits / elapsed_ms / by_source</span>
+</code></pre>
+<p>| 能力 | 行为 |
+|---|---|
+| 结果信封 | <code>as_of / fresh / stale / cache_hit / error_code / attempts / quality</code> 八个字段，回答"哪来的、多新、哪步降级了" |
+| TTL 缓存 | 按查询类型分档（实时行情 5s、净值 60s、龙虎榜 300s、宏观 1h，其余 120s），<code>cache_ttl</code> 可覆盖，<code>use_cache=False</code> 强制穿透 |
+| 陈旧兜底 | 实时源全失败时返回旧缓存并标 <code>stale=True / fresh=False / error_code=E_STALE_FALLBACK</code>，调用方不会再拿旧价当新价 |
+| 熔断退避 | 连续失败 3 次起冷却 30s，之后 60s→120s→…→600s，冷却期满自动半开放行 |
+| 预算控制 | <code>deadline_ms</code> 到点即停，剩余源在 <code>attempts</code> 里记 <code>skipped(deadline)</code>，不再无限等 |
+| 批量查询 | <code>query_many(requests, workers=4)</code> 保序返回逐条结果 + summary，一条失败不影响其他条 |
+| 健康度落盘 | <code>save_health(path)</code> / <code>_load_health(path)</code> 往返，重启后仍知道哪个源常挂 |</p>
+<h3>B. 分析（新增 <code>scripts/analysis_engine.py</code>）</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.analysis_engine <span class="hljs-keyword">import</span> analyze_records, render_analysis_markdown
+
+r = analyze_records(records, days=<span class="hljs-number">7</span>, min_sample=<span class="hljs-number">10</span>)
+r[<span class="hljs-string">"quality"</span>]        <span class="hljs-comment"># 样本量/去重数/来源分散/字段填充率/时间跨度 + A-D 分档</span>
+r[<span class="hljs-string">"distribution"</span>]   <span class="hljs-comment"># 情感占比 + Wilson 95% 置信区间（不再是裸百分比）</span>
+r[<span class="hljs-string">"trend"</span>]          <span class="hljs-comment"># 按天分桶 + Mann-Kendall 检验 + Sen 斜率（趋势是否显著）</span>
+r[<span class="hljs-string">"anomalies"</span>]      <span class="hljs-comment"># 日计数稳健 z（MAD）&gt;= 3.5 的异常日</span>
+r[<span class="hljs-string">"conclusions"</span>]    <span class="hljs-comment"># [{"statement", "confidence", "method", "n", "evidence", "caveats"}]</span>
+r[<span class="hljs-string">"cannot_conclude"</span>]<span class="hljs-comment"># 样本不足 / 单源时明确禁止：比例、排名、跨源一致性</span>
+<span class="hljs-built_in">print</span>(render_analysis_markdown(r))
+</code></pre>
+<p>口径写进返回值而不是藏在实现里：每条结论都带 <code>method</code> 与 <code>n</code>；样本 &lt; <code>min_sample</code>
+只给 <code>confidence=low</code>，<code>cannot_conclude</code> 明说"这条样本撑不起比例/排名结论"；
+趋势桶 &lt;4 时直接给 <code>insufficient_data</code>，不外推。</p>
+<p>统计原语可单独用：<code>wilson_interval</code> / <code>mann_kendall</code> / <code>sen_slope</code> /
+<code>robust_zscores</code> / <code>two_proportion_z_test</code>（全部标准库）。</p>
+<h3>C. 打包下载（<code>scripts/crawl_packager.py</code>）</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.crawl_packager <span class="hljs-keyword">import</span> (build_delivery_package, list_delivery_package,
+                                    extract_delivery_package, retry_failed_downloads,
+                                    package_remote_files)
+
+build_delivery_package(files, zip_name=<span class="hljs-string">"q3"</span>, deterministic=<span class="hljs-literal">True</span>, dedupe=<span class="hljs-literal">True</span>)
+<span class="hljs-comment"># 流式哈希+写入（不整文件入内存）；同输入两次打包 zip 字节一致；同内容自动去重</span>
+list_delivery_package(<span class="hljs-string">"q3.zip"</span>)                 <span class="hljs-comment"># 不解压看清单：路径/字节/sha256</span>
+extract_delivery_package(<span class="hljs-string">"q3.zip"</span>, <span class="hljs-string">r"D:\out"</span>)    <span class="hljs-comment"># 默认先验后解；防 zip-slip / zip-bomb</span>
+retry_failed_downloads(previous_zip=<span class="hljs-string">"q3.zip"</span>)   <span class="hljs-comment"># 只重下 manifest.failed，旧成功文件复用</span>
+package_remote_files(urls, workers=<span class="hljs-number">4</span>, resume=<span class="hljs-literal">True</span>,
+                     expected_sha256={<span class="hljs-string">"https://...pdf"</span>: <span class="hljs-string">"ab12..."</span>})
+</code></pre>
+<p>| 能力 | 行为 |
+|---|---|
+| 流式打包 | 1 MiB 分块计算 sha256 并写入 zip，2 GB 的 PDF 也不会把内存打满；超 <code>max_file_bytes</code> 直接 <code>E_FILE_TOO_LARGE</code> |
+| 确定性 | 固定条目时间戳 (1980-01-01) + 按路径排序，相同输入 → 相同 zip 字节（可复现构建） |
+| 内容去重 | 同 sha256 文件只入包一次，其余名字记进 <code>manifest.duplicates</code> |
+| 包清单 | <code>list_delivery_package</code> 不解压返回 schema/文件数/逐文件 sha256；坏包 <code>E_ZIP_UNREADABLE</code> |
+| 安全解包 | <code>extract_delivery_package</code> 默认先 <code>verify</code> 再写；绝对路径、<code>../</code> 越界、符号链接一律 <code>E_ZIP_SLIP</code>；超限 <code>E_ZIP_BOMB</code> |
+| 失败重下 | <code>retry_failed_downloads</code> 读旧包 <code>manifest.failed</code>，旧成功文件保留、只补失败项，返回 <code>recovered/still_failed</code> |
+| 并发与续跑 | <code>package_remote_files</code> 支持 <code>workers</code> 并发（保序）、<code>resume</code> 跳过已存在、<code>backoff_base/cap</code> 指数退避、<code>expected_sha256</code> 校验 |</p>
+<p>CLI：<code>python scripts/crawl_packager.py list &lt;zip&gt;</code> / <code>extract &lt;zip&gt; &lt;dir&gt;</code> /
+<code>retry &lt;zip&gt;</code>（<code>deliver/verify</code> 行为与退出码不变）。</p>
+<h3>D. 对齐 TRACE 评测（可自证，不靠自夸）</h3>
+<p>| 维度 | 本版的具体保证 | 怎么验 |
+|---|---|---|
+| <strong>Trust 可信</strong> | 交付包逐文件 sha256；解包默认先验后解并拒绝路径逃逸；Cookie 值永不回显 | <code>verify_package</code> / <code>extract_package</code> / <code>check_login_status</code> |
+| <strong>Reliability 可靠</strong> | 实时源全挂返回旧缓存并标 <code>stale</code>；连续失败指数退避；批量单条失败不中断；下载失败可只重下失败项 | <code>query()</code> / <code>query_many()</code> / <code>retry_failed_downloads()</code> |
+| <strong>Adaptability 适用</strong> | 8 类意图各带 not_for；分析用 <code>cannot_conclude</code> 明说这批数据撑不起什么结论 | <code>list_info_intents()</code> / <code>analyze_dataset()</code> |
+| <strong>Convention 规范</strong> | 错误码统一 <code>E_*</code>；新能力只增不改；发布闸反查文档数字与代码一致 | <code>python runtests.py</code> / <code>clean.py --check</code> |
+| <strong>Effectiveness 有效</strong> | 一次 <code>gather_info(package=True, verify=True)</code> 产出回执 + 分析 + 可校验交付包，无需人工衔接 | <code>gather_info</code> 的 <code>trace</code> / <code>verdict</code> / <code>artifacts.package_verify</code> |</p>
+<h3>变更与不兼容（v12.1）</h3>
+<p>| 变更 | 影响 | 替代 |
+|---|---|---|
+| MCP 工具 110 → 115（新增 <code>query_financial_batch</code> / <code>analyze_dataset</code> / <code>list_package</code> / <code>extract_package</code> / <code>retry_failed_downloads</code>） | 无破坏（只增不减） | — |
+| 交付包 <code>manifest.schema_version</code> 升到 1.1（增加 <code>capabilities</code> / <code>duplicates</code>） | 旧 1.0 包仍可 <code>verify</code>；只读 <code>files</code> 字段的脚本不受影响 | 需要包清单请用 <code>list_delivery_package</code> |
+| <code>gather_info</code> 新增 <code>verdict</code> / <code>trace</code> / <code>artifacts.package_verify</code>（<code>verify=True</code> 时） | 只增字段，旧调用方不受影响 | 看"统计严谨性结论"与"耗时明细"两节 |
+| 打包默认确定性 + 去重 | 同一批文件打出的 zip 字节与旧版不同 | 需要旧行为传 <code>deterministic=False, dedupe=False</code> |</p>
+<h2>🆕 v11.0.0 实时数据中枢 + 技术指标引擎 + 多源证据融合</h2>
+<p>针对三个老问题：<strong>"爬到的行情是死的"</strong>（HTTP 缓存 30 分钟 + 单源挂了整批空）、<strong>"算出的指标不可信"</strong>（样本不够也照样给数）、
+<strong>"多源汇总一锅炖"</strong>（同一条新闻抓三次算三个证据、跨源数字打架没人报）。三条都是零 pip 依赖（纯标准库）。</p>
+<h3>A. 实时数据中枢（<code>scripts/realtime_data_hub.py</code>）</h3>
+<p>| 组件 | 关键能力 |
+|------|---------|
+| <strong>三源逐只降级</strong> | 腾讯 → 新浪 → 东财；某源只答上一半时，剩下的一半由下一个源补齐，不是整批重取 |
+| <strong><code>attempts</code> / <code>missing</code> 双字段</strong> | <code>["tencent:2", "sina:EMPTY"]</code> 记录谁命中谁空；<code>missing</code> 只列三源都没答上的代码——<strong>死源与静默源分开报</strong> |
+| <strong>停牌不是缺失</strong> | 停牌行没有价格，但"今天停牌"本身就是有效答案，带 <code>suspended=True</code> 落进结果，不再被当成抓失败 |
+| <strong>MarketClock 交易时钟</strong> | 集合竞价/早盘/午盘/收盘时段判定（北交所到 15:30）；休市既看可选的 <code>data/trading_calendar.json</code> 节假日表，也看行情时间戳本身——工作日却发现最新成交仍是旧一天，同样判休市 |
+| <strong>BarStore 滚动仓</strong> | 快照按 <code>symbol</code> 累积成分钟序列（默认 600 根截断），指标引擎直接消费 |
+| <strong>Watchlist + <code>poll</code> / <code>stream</code></strong> | 订阅表持久化到 <code>data/realtime/</code>；<code>stream(seconds=30, interval=5)</code> 是<strong>有界轮询</strong>（上限 120 秒 / 400 帧），跑满即返回，绝不死循环 |
+| <strong>K 线 / 板块 / 基金估值</strong> | 东财日/周/月与 1-60 分钟线（支持前复权）、行业板块涨跌前排、基金盘中估值 |
+| <strong>强制绕缓存</strong> | 实时取数一律 <code>use_cache=False</code>——<code>http_get</code> 默认 30 分钟缓存会让"实时"变成"半小时前的快照" |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.realtime_data_hub <span class="hljs-keyword">import</span> get_hub
+hub = get_hub()
+res = hub.quotes([<span class="hljs-string">"600519"</span>, <span class="hljs-string">"宁德时代"</span>, <span class="hljs-string">"上证指数"</span>])
+<span class="hljs-built_in">print</span>(res.attempts, res.missing)                  <span class="hljs-comment"># 谁给了、谁没给</span>
+<span class="hljs-built_in">print</span>(hub.market_overview()[<span class="hljs-string">"clock"</span>])             <span class="hljs-comment"># "现在市场怎么样" 一次拿齐</span>
+bars = hub.bars(<span class="hljs-string">"510300"</span>, period=<span class="hljs-string">"1min"</span>, count=<span class="hljs-number">60</span>, adjust=<span class="hljs-string">"qfq"</span>)
+hub.subscribe([<span class="hljs-string">"600519"</span>], name=<span class="hljs-string">"持仓"</span>)            <span class="hljs-comment"># 持久化订阅表</span>
+hub.poll(); hub.stream([<span class="hljs-string">"600519"</span>], seconds=<span class="hljs-number">30</span>, interval=<span class="hljs-number">5</span>)
+</code></pre>
+<h3>B. 技术指标与分析引擎（<code>scripts/indicator_engine.py</code>）</h3>
+<p>| 组件 | 关键能力 |
+|------|---------|
+| <strong>24 指标注册表</strong> | MACD / KDJ / RSI / BOLL / ADX / ATR / OBV / VWAP / MFI / CCI / Williams %R / Stochastic / Donchian / SMA·EMA·WMA·HMA / ROC / Volume Ratio / 年化波动 / 最大回撤 / Sharpe·Sortino·Calmar，元数据声明 <code>min_len</code> |
+| <strong>样本不足就报错</strong> | <code>compute()</code> 少于 <code>min_len</code> 抛 <code>InsufficientData</code>；<code>compute_last()</code> 返回 <code>None</code>。<strong>宁可当场报错，也不造出无法回溯的"事实"</strong> |
+| <strong>信号合成</strong> | 均线位置 / RSI 超买超卖 / MACD 金叉死叉 / 波动 / 量能 → <code>composite_score()</code> 给方向 + 置信度，而不是罗列 24 个数字 |
+| <strong>五法异常检测</strong> | <code>zscore</code> / <code>iqr</code> / <code>ewma</code>（RiskMetrics 波动锥）/ <code>robust</code>（MAD 修正 z，默认）/ <code>vote</code>（四法投票 ≥2 票才报）；平基线（停牌、固定净值、刚建仓）有退化兜底，不会因为"除以 0"就静默放行 |
+| <strong>基准对比</strong> | 相对基准的 Pearson / Spearman / beta / 跟踪误差 / 相关滞后（<code>best_lag</code>），滚动相关一律用收益率而非价格水平 |
+| <strong><code>analyze_bars</code> 一站式</strong> | 指标 + 信号 + 异常 + 综合分 (+ 基准) 一次出，可直接喂给报告层 |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.indicator_engine <span class="hljs-keyword">import</span> analyze_bars, compute_last, available_indicators
+<span class="hljs-built_in">print</span>(available_indicators())                  <span class="hljs-comment"># 指标清单 + 参数 + min_len</span>
+snap = analyze_bars(bars, benchmark=bench_bars)
+<span class="hljs-built_in">print</span>(snap[<span class="hljs-string">"signals"</span>][<span class="hljs-string">"direction"</span>], snap[<span class="hljs-string">"signals"</span>][<span class="hljs-string">"confidence"</span>])   <span class="hljs-comment"># 综合方向与置信度</span>
+<span class="hljs-built_in">print</span>(snap[<span class="hljs-string">"summary"</span>][<span class="hljs-string">"max_drawdown_pct"</span>], <span class="hljs-built_in">len</span>(snap[<span class="hljs-string">"anomalies"</span>]))
+compute_last(<span class="hljs-string">"rsi14"</span>, closes)                  <span class="hljs-comment"># 样本不够 → None</span>
+</code></pre>
+<h3>C. 多源证据融合（<code>scripts/evidence_fusion.py</code>）</h3>
+<p>| 组件 | 关键能力 |
+|------|---------|
+| <strong>字段归一 + 口径分桶</strong> | <code>营业收入 1200 亿元</code> → <code>revenue</code>，<code>同比增长 12.5%</code> → <code>change_pct</code>；没标签的金额只进 <code>amount_unlabeled</code> 计数，<strong>不参与共识</strong> |
+| <strong>"同一件事" ≠ "同一条记录"</strong> | <code>story_hash</code>（标题+实体+到日）判同一事件，<code>record_id</code>（再带 URL）判同一条；<strong>同一 URL 重抓不灌观测数</strong>，<code>unique_sources</code> 不再虚高 |
+| <strong>事件聚类</strong> | 48 小时窗口 + 相似度阈值聚类；同事件多源合并，异事件不硬拼 |
+| <strong>加权共识</strong> | 权威度 × 新鲜度（72h 半衰减）× 多源数；单源封顶 0.45，来源不明按 0.5 |
+| <strong>冲突台账</strong> | 跨源分歧（默认 15% 阈值）写 <code>data/conflicts/</code>，可 <code>resolve(key, resolution=...)</code> 人工结案，重复议别不重复开账 |
+| <strong>旧闻识别</strong> | <code>HistoryIndex</code> 跨批次账本，<code>split_new()</code> 只留新内容 |
+| <strong>引用包</strong> | 每个证据带编号引用（标题/来源/时间/URL），<code>render_evidence_markdown</code> / <code>render_digest</code> 直出可读结论（共识值 + 分歧 + 缺口 + 出处） |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.evidence_fusion <span class="hljs-keyword">import</span> (fusion_aggregate, render_evidence_markdown,
+                                     HistoryIndex, ConflictLedger)
+res = fusion_aggregate(records, top=<span class="hljs-number">5</span>)                       <span class="hljs-comment"># 只读，不写盘</span>
+res = fusion_aggregate(records, history=HistoryIndex(), use_history=<span class="hljs-literal">True</span>,
+                       ledger=ConflictLedger(), use_ledger=<span class="hljs-literal">True</span>)   <span class="hljs-comment"># 记账：旧闻 + 冲突</span>
+<span class="hljs-built_in">print</span>(res[<span class="hljs-string">"input_records"</span>], res[<span class="hljs-string">"clusters"</span>], res[<span class="hljs-string">"unique_sources"</span>])
+<span class="hljs-keyword">for</span> b <span class="hljs-keyword">in</span> res[<span class="hljs-string">"top_evidence"</span>]:
+    <span class="hljs-built_in">print</span>(render_evidence_markdown(b))
+</code></pre>
+<h3>D. MCP 工具 79 → 96（新增 17 个）</h3>
+<p>| 工具 | 功能 |
+|------|------|
+| <code>rt_realtime_quote</code> | 实时快照（三源逐只降级 + attempts/missing + 交易时钟） |
+| <code>rt_realtime_kline</code> | K 线（day/week/month/1-60min，前复权） |
+| <code>rt_market_overview</code> | 宽基指数 + 板块前排 + 涨跌家数 + 时钟 |
+| <code>rt_sector_board</code> | 行业/概念板块涨跌榜 |
+| <code>rt_fund_valuation</code> | 基金盘中估值与净值 |
+| <code>rt_watchlist</code> | 订阅表增删查 + 一次轮询 |
+| <code>rt_live_stream</code> | 有界轮询流（跑满秒数即返回） |
+| <code>rt_technical_snapshot</code> | 行情 + K 线 + 指标 + 信号一次出 |
+| <code>indicator_catalog</code> / <code>indicator_compute</code> | 指标目录 / 单指标计算（样本不足明确报错） |
+| <code>series_diagnose</code> / <code>series_anomalies</code> | 序列体检 / 异常点定位 |
+| <code>fuse_multi_source</code> / <code>fuse_evidence_report</code> | 多源融合汇总 / 单个证据包可读报告 |
+| <code>conflict_ledger</code> | 冲突台账查看与结案 |
+| <code>news_deep_analysis</code> / <code>peer_benchmark</code> | 舆情深度分析 / 同业对标 |</p>
+<p>新增 <strong>Resource</strong>：<code>cnfs://realtime-status</code>、<code>cnfs://indicator-catalog</code>（共 10 个）；
+新增 <strong>Prompt</strong>：<code>realtime_market_brief</code>、<code>technical_snapshot</code>、<code>evidence_first_summary</code>、
+<code>conflict_reconciliation</code>（共 14 个）。</p>
+<h3>测试</h3>
+<ul>
+<li><code>tests/test_v1100_realtime_analysis.py</code> — 129 用例（三源降级/停牌/时钟/滚动仓/订阅轮询、
+24 指标与 min_len 契约、信号与异常退化兜底、基准对比、口径分桶、去重聚类、共识与分歧、
+冲突台账与历史账本、引用包渲染）</li>
+<li>全部离线：网络走注入的 <code>fetcher</code>，MCP 侧用 AST 抽取源码校验，不发真实请求</li>
+</ul>
+<hr>
+<h2>⚡ 快速上手（30 秒开始）</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 安装（自动使用国内镜像）</span>
+python setup_env.py --recommended
+
+<span class="hljs-comment"># 交互式对话（推荐）</span>
+python run_sentiment.py
+
+<span class="hljs-comment"># 命令行直接用</span>
+python run_sentiment.py <span class="hljs-string">"贵州茅台最近7天的舆情"</span>
+python run_sentiment.py <span class="hljs-string">"工银瑞信基金最近3天的负面新闻"</span> --<span class="hljs-built_in">export</span> excel
+</code></pre>
+<p><strong>Windows 用户</strong>：<code>python run_sentiment.py</code> 一键启动（交互式对话）。</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Python API</span>
+<span class="hljs-keyword">from</span> scripts <span class="hljs-keyword">import</span> parse_financial_product
+result = parse_financial_product(<span class="hljs-string">"https://fund.eastmoney.com/000001.html"</span>, <span class="hljs-string">"fund"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"基金名称: <span class="hljs-subst">{result[<span class="hljs-string">'product_name'</span>]}</span>"</span>)
+</code></pre>
+<hr>
+<h2>🆕 v8.0.0 反爬深度增强 + 数据分析深度增强</h2>
+<p>针对"爬虫容易被识别封禁 IP"与"爬到的内容堆在一起无法直接用"两个老问题，
+v8.0.0 推出两个新模块：<code>scripts/anti_block_enhanced.py</code> 与 <code>scripts/analysis_enhanced.py</code>。</p>
+<h3>A. 反爬深度增强（<code>scripts/anti_block_enhanced.py</code>）</h3>
+<p>| 组件 | 关键能力 |
+|------|---------|
+| <strong>ProxyPool 代理池</strong> | 多代理轮换（轮询/加权随机/三种策略）+ 健康评分（成功率+延迟+连失惩罚）+ 故障自动剔除 + 手动批量恢复 + 可选持久化 |
+| <strong>RequestBehaviorProfile 行为画像</strong> | 模拟人类阅读停顿（1.5-6s 随机 + 8% 长停顿 15-45s + 鼠标节律抖动）+ Referer 链路（搜索引擎/同域/上次页 三态分布）|
+| <strong>TLSClientFactory TLS 指纹工厂</strong> | 按依赖优先级 curl_cffi → scrapling → stdlib 自动选最优（最佳 JA3 模拟）|
+| <strong>CrawlBudgetController 预算控制</strong> | 每日/每小时每域请求预算，到达自动暂停并返回 <code>wait_seconds_until_available</code>，窗口结束自动续期 |
+| <strong>IPReputationTracker IP 信誉</strong> | 按代理/出口维度记录成功率；连续失败指数退避（带 ±30% 抖动），而非固定冷却 |
+| <strong>CaptchaDetector 验证码识别</strong> | 识别 reCAPTCHA / hCaptcha / GeeTest / 易盾 / 阿里云滑块 / 腾讯防水墙 / 同盾 / 短信验证 / 2FA 等 10 种 |
+| <strong>SessionWarmer 会话预热</strong> | 首次访问目标域前先访问首页/列表页建立可信 Cookie 与 Referer（30 分钟 TTL）|
+| <strong>AntiBlockPipeline 一站式</strong> | <code>before_request</code> / <code>after_request</code> 一行接线 8 个能力，决策信息含 <code>proxy / delay / referer / warm_ok / budget_ok</code> |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.anti_block_enhanced <span class="hljs-keyword">import</span> (
+    ProxyPool, RequestBehaviorProfile, CrawlBudgetController,
+    IPReputationTracker, CaptchaDetector, SessionWarmer,
+    AntiBlockPipeline, TLSClientFactory,
+)
+
+<span class="hljs-comment"># 代理池（多代理轮换 + 加权评分 + 故障自动剔除）</span>
+pool = ProxyPool([<span class="hljs-string">"http://1.1.1.1:8080"</span>, <span class="hljs-string">"socks5://2.2.2.2:1080"</span>],
+                 file_path=<span class="hljs-string">"data/proxies.json"</span>, strategy=<span class="hljs-string">"weighted"</span>)
+proxy = pool.pick()
+<span class="hljs-keyword">try</span>:
+    resp = http_get(url, proxy=proxy, timeout=<span class="hljs-number">30</span>)
+    pool.report(proxy, success=<span class="hljs-literal">True</span>, latency_ms=<span class="hljs-number">120</span>)
+<span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+    pool.report(proxy, success=<span class="hljs-literal">False</span>, error=<span class="hljs-built_in">str</span>(e))
+
+<span class="hljs-comment"># 行为画像（模拟阅读停顿 + Referer 链路）</span>
+beh = RequestBehaviorProfile()
+delay = beh.next_delay()                          <span class="hljs-comment"># 1.5-6s 随机 + 长停顿概率 8%</span>
+referer = beh.next_referer(url, query=<span class="hljs-string">"贵州茅台"</span>)    <span class="hljs-comment"># 来自搜索引擎/同域/上次页</span>
+
+<span class="hljs-comment"># TLS 指纹工厂（按依赖自动选最优）</span>
+name, get_fn = TLSClientFactory.pick()             <span class="hljs-comment"># curl_cffi &gt; scrapling &gt; stdlib</span>
+
+<span class="hljs-comment"># 预算控制（每日/每小时每域）</span>
+budget = CrawlBudgetController({
+    <span class="hljs-string">"cls.cn"</span>:     {<span class="hljs-string">"daily"</span>: <span class="hljs-number">5000</span>, <span class="hljs-string">"hourly"</span>: <span class="hljs-number">500</span>},
+    <span class="hljs-string">"jisilu.cn"</span>:  {<span class="hljs-string">"daily"</span>: <span class="hljs-number">1000</span>, <span class="hljs-string">"hourly"</span>: <span class="hljs-number">100</span>},
+    <span class="hljs-string">"default"</span>:    {<span class="hljs-string">"daily"</span>: <span class="hljs-number">10000</span>, <span class="hljs-string">"hourly"</span>: <span class="hljs-number">1500</span>},
+})
+<span class="hljs-keyword">if</span> budget.allow(<span class="hljs-string">"cls.cn"</span>):
+    make_request(); budget.consume(<span class="hljs-string">"cls.cn"</span>)
+<span class="hljs-keyword">else</span>:
+    time.sleep(budget.wait_seconds_until_available(<span class="hljs-string">"cls.cn"</span>))
+
+<span class="hljs-comment"># IP 信誉（指数退避 + 抖动）</span>
+ip = IPReputationTracker(file_path=<span class="hljs-string">"data/ip_rep.json"</span>, base_backoff=<span class="hljs-number">30</span>, max_backoff=<span class="hljs-number">1800</span>)
+<span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> ip.allow(<span class="hljs-string">"proxy-A"</span>):
+    time.sleep(ip.wait_seconds(<span class="hljs-string">"proxy-A"</span>))
+
+<span class="hljs-comment"># 验证码识别</span>
+html = http_get(url).text
+<span class="hljs-keyword">if</span> (sig := detect_captcha(html)):
+    log.warning(<span class="hljs-string">f"检测到 <span class="hljs-subst">{sig.kind}</span>: <span class="hljs-subst">{sig.advice}</span>"</span>)
+
+<span class="hljs-comment"># 会话预热（首次访问前先建可信 Cookie / Referer）</span>
+SessionWarmer().warm(url, fetcher=<span class="hljs-keyword">lambda</span> u: http_get(u))
+
+<span class="hljs-comment"># 一站式管道（推荐）</span>
+pipeline = AntiBlockPipeline(proxies=[...], budgets={...})
+decision = pipeline.before_request(url)
+<span class="hljs-comment"># ... 用 decision["proxy"] + decision["delay"] + decision["referer"] 发起请求 ...</span>
+result = pipeline.after_request(decision, resp, elapsed_ms=<span class="hljs-number">120</span>)
+<span class="hljs-built_in">print</span>(pipeline.status())   <span class="hljs-comment"># 全部子模块状态</span>
+</code></pre>
+<h3>B. 数据分析深度增强（<code>scripts/analysis_enhanced.py</code>）</h3>
+<p>| 组件 | 关键能力 |
+|------|---------|
+| <strong>KeywordExtractor 关键词与实体</strong> | 中文 2-gram/3-gram 滑动窗口；抽取 A 股代码 / 基金代码 / 金额 / 百分比；凝固度算法自动发现新词 |
+| <strong>CrossSourceVerifier 跨源验证</strong> | 编辑距离 + Jaccard 混合相似度聚类事件；可信度（多源 × 权威度 × 频次）；冲突检测（不同来源情感不一致）|
+| <strong>TrendAnalyzer 趋势与异常</strong> | 时间桶（hour/day/week）；移动平均；WoW 周环比；z-score 异常检测；线性外推预测；定性标签（上升/下降/平稳）|
+| <strong>PeerBenchmark 同业对标</strong> | 按 group_key 分组；百分位排名；均值/中位数对比；偏离度（百分比偏离）；同维度排名 |
+| <strong>InsightGenerator 洞察生成</strong> | 把统计/趋势/验证/关键词综合成可读洞察；按 risk &gt; warn &gt; opportunity &gt; info 分级排序；每条含证据链 |
+| <strong>TimeBucketAggregator 时间分桶</strong> | 按任意粒度聚合任意字段（含 sentiment_split），用于绘制热力图与堆叠图 |
+| <strong>enhanced_aggregate 一站式</strong> | 一次调用得到全部分析结果（与 <code>data_aggregator.aggregate_snapshots</code> 平级）|</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.analysis_enhanced <span class="hljs-keyword">import</span> (
+    extract_keywords, verify_cross_source, analyze_trend,
+    benchmark_against_peers, generate_insights,
+    aggregate_by_time_bucket, enhanced_aggregate,
+)
+
+<span class="hljs-comment"># 关键词与实体</span>
+kw = extract_keywords(articles)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">"热门股票:"</span>, kw.stock_codes[:<span class="hljs-number">5</span>])
+<span class="hljs-built_in">print</span>(<span class="hljs-string">"高频金额:"</span>, kw.amounts[:<span class="hljs-number">3</span>])
+<span class="hljs-built_in">print</span>(<span class="hljs-string">"新词:"</span>, kw.new_words[:<span class="hljs-number">5</span>])
+
+<span class="hljs-comment"># 跨源交叉验证</span>
+events = verify_cross_source(articles, similarity_threshold=<span class="hljs-number">0.55</span>)
+<span class="hljs-keyword">for</span> ev <span class="hljs-keyword">in</span> events[:<span class="hljs-number">5</span>]:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"<span class="hljs-subst">{ev.title_canonical}</span> (<span class="hljs-subst">{ev.mention_count}</span> 次, <span class="hljs-subst">{<span class="hljs-built_in">len</span>(ev.sources)}</span> 源, "</span>
+          <span class="hljs-string">f"置信度 <span class="hljs-subst">{ev.confidence}</span>, <span class="hljs-subst">{<span class="hljs-string">'冲突'</span> <span class="hljs-keyword">if</span> ev.conflict <span class="hljs-keyword">else</span> <span class="hljs-string">'一致'</span>}</span>)"</span>)
+
+<span class="hljs-comment"># 趋势与异常</span>
+trend = analyze_trend(articles, granularity=<span class="hljs-string">"day"</span>, ma_window=<span class="hljs-number">7</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"趋势: <span class="hljs-subst">{trend.trend_label}</span>（峰值 <span class="hljs-subst">{trend.peak_bucket}</span>=<span class="hljs-subst">{trend.peak_value}</span>）"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"异常: <span class="hljs-subst">{trend.anomalies}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"预测: <span class="hljs-subst">{trend.forecast}</span>"</span>)
+
+<span class="hljs-comment"># 同业对标</span>
+peer = benchmark_against_peers(
+    <span class="hljs-string">"贵州茅台"</span>,
+    metrics_by_target={
+        <span class="hljs-string">"贵州茅台"</span>: {<span class="hljs-string">"annual_return"</span>: <span class="hljs-number">0.25</span>, <span class="hljs-string">"volatility"</span>: <span class="hljs-number">0.15</span>, <span class="hljs-string">"max_drawdown"</span>: -<span class="hljs-number">0.12</span>},
+        <span class="hljs-string">"五粮液"</span>:   {<span class="hljs-string">"annual_return"</span>: <span class="hljs-number">0.18</span>, <span class="hljs-string">"volatility"</span>: <span class="hljs-number">0.18</span>, <span class="hljs-string">"max_drawdown"</span>: -<span class="hljs-number">0.15</span>},
+        <span class="hljs-string">"泸州老窖"</span>: {<span class="hljs-string">"annual_return"</span>: <span class="hljs-number">0.22</span>, <span class="hljs-string">"volatility"</span>: <span class="hljs-number">0.16</span>, <span class="hljs-string">"max_drawdown"</span>: -<span class="hljs-number">0.13</span>},
+    },
+    group_key=<span class="hljs-string">"白酒"</span>,
+)
+<span class="hljs-built_in">print</span>(peer.percentile, peer.rank)
+
+<span class="hljs-comment"># 洞察生成</span>
+insights = generate_insights(
+    stats, trend=trend, verified=events, keywords=kw, top_n=<span class="hljs-number">8</span>)
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> insights:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"[<span class="hljs-subst">{i.level}</span>] <span class="hljs-subst">{i.title}</span> — <span class="hljs-subst">{i.detail}</span>"</span>)
+
+<span class="hljs-comment"># 一站式聚合</span>
+result = enhanced_aggregate(articles, days=<span class="hljs-number">7</span>)
+<span class="hljs-comment"># → {"statistics", "keywords", "verified_events", "trend",</span>
+<span class="hljs-comment">#    "by_time_bucket", "insights"}</span>
+</code></pre>
+<h3>v8.0 与既有能力的协同</h3>
+<p>| 已有能力 | v8.0 增强点 |
+|---------|-------------|
+| <code>domain_rate_limiter</code>（域级限速） | <code>CrawlBudgetController</code> 增加"每日上限"维度，跨域统一管理 |
+| <code>block_detector</code>（软拦截文本检测） | <code>CaptchaDetector</code> 识别具体验证码种类并给出建议 |
+| <code>domain_health_tracker</code>（域健康度） | <code>IPReputationTracker</code> 在 IP/出口维度跟踪，指数退避抖动 |
+| <code>url_deduplicator</code>（URL 去重） | 无变化；可与 ProxyPool 一起持久化 |
+| <code>tls_fingerprint_client</code>（JA3 单客户端） | <code>TLSClientFactory</code> 自动按依赖优先级选最优客户端 |
+| <code>data_aggregator</code>（基础聚合） | <code>analysis_enhanced.enhanced_aggregate</code> 一站式增强聚合 |
+| <code>analyzer.calculate_risk_metrics</code> | 无变化；与 <code>TrendAnalyzer</code> 并存，分别做基金风险与舆情趋势 |</p>
+<h3>测试</h3>
+<ul>
+<li><code>tests/test_v800_anti_block_enhanced.py</code> — 70+ 用例（ProxyPool/Behavior/Budget/IP/Captcha/Warmer/Pipeline）</li>
+<li><code>tests/test_v800_analysis_enhanced.py</code> — 35+ 用例（Keyword/Verifier/Trend/Peer/Insight/Bucket）</li>
+<li>全部离线、纯函数/monkeypatch、不发网络请求；运行 <code>python runtests.py</code> 验证</li>
+</ul>
+<hr>
+<h2>🆕 v7.7.0 新增：四模块全面优化（爬取 / 语音 / 下载 / 分析）</h2>
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>自适应爬取</strong> | <code>AdaptiveCrawlPolicy</code>：失败早停风控止损 / 连续失败降并发 / 全域沦陷提前终止 / 死域快速跳过 / 耗时统计；<code>batch_smart_crawl(..., adaptive=True)</code> | <code>crawl_enhancer.py</code> |
+| <strong>知识库语音指令</strong> | 「总结到知识库 / 同步到 ima / 负面总结进 dify / 总结茅台到知识库 / 查一下知识库里的XX / 用知识库校对」语音直达；「命令」播报清单；TTS 数字归一化 | <code>voice_interface.py</code> |
+| <strong>下载断点续传</strong> | <code>download_file</code>：Range 206 续传（.part 残文件）、已存在跳过、sha256 校验、min_bytes 拒收、原子落盘 | <code>http_utils.py</code> |
+| <strong>批量下载</strong> | <code>batch_download(urls, concurrency=3)</code> 并发批量带统计（ok/failed/elapsed），单个失败不阻断 | <code>http_utils.py</code> |
+| <strong>分析指标扩展</strong> | <code>calculate_risk_metrics</code> 新增 Sortino / 胜率 / 单日最佳最差 + 结果缓存（同序列重复计算命中） | <code>analyzer.py</code> |
+| <strong>趋势分析</strong> | <code>nav_trend_analysis(nav)</code>：区间收益 / 回归斜率年化 / 距峰值回撤 / 近期波动比 → 强上行/缓步上行/震荡/下行四档 | <code>analyzer.py</code> |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts <span class="hljs-keyword">import</span> batch_smart_crawl, batch_download, nav_trend_analysis
+<span class="hljs-keyword">from</span> scripts.http_utils <span class="hljs-keyword">import</span> download_file
+
+stats = batch_smart_crawl(urls, concurrency=<span class="hljs-number">4</span>, adaptive=<span class="hljs-literal">True</span>)[<span class="hljs-string">"stats"</span>]     <span class="hljs-comment"># 早停/降级/耗时</span>
+download_file(url, save_dir=<span class="hljs-string">"data"</span>, expect_sha256=digest, min_bytes=<span class="hljs-number">1024</span>)  <span class="hljs-comment"># 续传 + 校验</span>
+batch_download(pdf_urls, save_dir=<span class="hljs-string">"data/ann"</span>, concurrency=<span class="hljs-number">3</span>)               <span class="hljs-comment"># 并发批量</span>
+trend = nav_trend_analysis(nav_series)   <span class="hljs-comment"># {"trend": "强上行", "off_peak": 0.0, ...}</span>
+</code></pre>
+<hr>
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 v7.6.0 知识库总结同步与校对（`knowledge_sync.py` / `run_knowledge.py`）&lt;/summary&gt;<!-- -->
+<p>把爬取/汇总的数据<strong>按需求总结</strong>进主流知识库，并可从知识库<strong>反向校对</strong>爬取结果。</p>
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>按需总结</strong> | <code>summarize_to_notes(mode=overall/target/negative, requirement=...)</code> 聚合→去重→统计→Markdown 笔记（含 frontmatter/来源链接） | <code>knowledge_sync.py</code> |
+| <strong>IMA 适配</strong> | OpenAPI：创建笔记（import_doc）→关联知识库（add_knowledge）→检索（search_knowledge） | <code>ImaAdapter</code> |
+| <strong>Dify 适配</strong> | Knowledge API：自动定位/创建 dataset、create-by-text 写入、同名文档 update-by-text、retrieve 语义检索 | <code>DifyAdapter</code> |
+| <strong>Obsidian 适配</strong> | 直写 Vault 目录 Markdown + YAML frontmatter（Obsidian 自动索引） | <code>ObsidianAdapter</code> |
+| <strong>本地兜底</strong> | <code>data/knowledge_base/</code> + <code>_index.json</code>，无凭证即可用；同内容摘要幂等跳过 | <code>LocalKnowledgeAdapter</code> |
+| <strong>知识库校对</strong> | 检索→标题相似匹配→「标签+数字」事实比对，输出 verified / conflict / no_match | <code>verify_against_knowledge_base</code> |
+| <strong>同步日志</strong> | 每次推送写入 <code>data/knowledge_sync_log.json</code>（保留最近 200 条） | <code>sync_to_knowledge_base</code> |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts <span class="hljs-keyword">import</span> sync_to_knowledge_base, verify_against_knowledge_base, get_adapter
+
+<span class="hljs-comment"># 按需求总结并推送到 IMA（凭证：IMA_OPENAPI_CLIENTID / IMA_OPENAPI_APIKEY 或 ~/.config/ima/）</span>
+sync_to_knowledge_base(target=<span class="hljs-string">"ima"</span>, mode=<span class="hljs-string">"overall"</span>, requirement=<span class="hljs-string">"重点关注处罚与业绩"</span>)
+<span class="hljs-comment"># 从知识库反向校对爬取数据（数字/事实冲突检测）</span>
+verify_against_knowledge_base(articles, adapter=get_adapter(<span class="hljs-string">"dify"</span>))   <span class="hljs-comment"># DIFY_API_KEY</span>
+</code></pre>
+<pre><code class="hljs language-bash">python run_knowledge.py --target <span class="hljs-built_in">local</span> --mode overall          <span class="hljs-comment"># 本地兜底库同步</span>
+python run_knowledge.py --target obsidian --mode target --target-name 招商银行 \
+    --requirement <span class="hljs-string">"重点关注处罚与业绩"</span> --output preview.md      <span class="hljs-comment"># 仅预览不推送</span>
+python run_knowledge.py --verify data/crawled.json --target dify  <span class="hljs-comment"># 校对</span>
+python run_knowledge.py --search <span class="hljs-string">"招商银行 处罚"</span> --target <span class="hljs-built_in">local</span>   <span class="hljs-comment"># 检索</span>
+</code></pre>
+<!-- -->&lt;/details&gt;<!-- -->
+<hr>
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 v7.5.0 编码修复与爬取强化&lt;/summary&gt;<!-- -->
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>编码修复</strong> | 六级编码检测链（BOM→域名记忆→Content-Type 归一化+严格验证→meta charset 字节级→chardet→中文启发式）；gb2312/gbk 统一 gb18030；声明编码不符自动纠错；GBK JSON API 兼容 | <code>http_utils.py</code> |
+| <strong>下载加固</strong> | 走多策略重试链 + 同源 Referer 注入 + GBK Content-Disposition 文件名乱码修复 + 反爬 HTML 页不落盘为文档 + 文本文件自动转码 UTF-8 | <code>http_utils.py</code> <code>announcement_scraper.py</code> |
+| <strong>爬取强化</strong> | SSL 证书失败自动 https→http 降级重试；200 空响应自动重试；域名编码记忆复用 | <code>http_utils.py</code> |
+| <strong>机构名单扩充</strong> | 2301 → 2334 家；6 类精选名录 +33 家（支付/券商资管/地方 AMC/互联网小贷/基金销售/征信）；修复 <code>load_curated</code> 路径回归；无 requests 环境公告下载标准库兜底 | <code>institution_expander.py</code> <code>data/curated.json</code> |</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.http_utils <span class="hljs-keyword">import</span> http_get, download_file
+<span class="hljs-comment"># 下载加固：重试链 + Referer + 反爬校验 + 文本转码，乱码/失败双修复</span>
+download_file(url, save_dir=<span class="hljs-string">"data/downloads"</span>)
+</code></pre>
+<!-- -->&lt;/details&gt;<!-- -->
+<hr>
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 v7.3.0 五大增强（上一版本）&lt;/summary&gt;<!-- -->
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>机构名单完善</strong> | 2270 → 2301 家 / 33 → 43 大类；新增 11 类持牌名录（地方 AMC/支付/评级/征信商查/相互保险/养老金/券商资管/金融基础设施/互联网小贷/证券咨询/第三方销售），同时清理历史重复行；修复扩充引擎边迭代边删除的潜在缺陷 | <code>institution_expander.py</code> <code>data/curated.json</code> |
+| <strong>智能多级爬取</strong> | <code>SmartFetcher</code> 三级降级链（API 直连→HTTP→浏览器兜底）+ 软拦截自动识别；<code>batch_smart_crawl</code> 批量并发 + 持久化去重 + 成功率/分域统计 | <code>crawl_enhancer.py</code> |
+| <strong>网页内容识别</strong> | 零依赖识别引擎：表格/键值块/文章条目/分页/金融数字抽取 + 页面类型判别（list/data/article/home）+ <code>smart_extract</code> 一站式；<code>browser_pro.smart_page_extract</code> 浏览器接线 | <code>web_recognizer.py</code> <code>browser_pro.py</code> |
+| <strong>数据分析汇总</strong> | 快照聚合 + 模糊去重（Jaccard×包含度）+ 情感/来源/时间分布 + 机构截面 + 机构简报 + Markdown/JSON 导出 | <code>data_aggregator.py</code> |
+| <strong>语音交互</strong> | 说一句话→语音识别→舆情引擎→语音播报；Windows SAPI 零依赖（PowerShell 5.1），可选 vosk/pyttsx3 升级；STT 不可用自动降级文本输入 | <code>voice_interface.py</code> <code>run_voice.py</code> |
+| <strong>MCP 工具 64→67</strong> | <code>smart_crawl_batch</code> / <code>recognize_webpage</code> / <code>aggregate_sentiment</code> | <code>mcp_server.py</code> |</p>
+<pre><code class="hljs language-bash">python run_voice.py                        <span class="hljs-comment"># 语音交互模式（v7.3.0）</span>
+</code></pre>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.crawl_enhancer <span class="hljs-keyword">import</span> batch_smart_crawl      <span class="hljs-comment"># 智能批量爬取</span>
+<span class="hljs-keyword">from</span> scripts.web_recognizer <span class="hljs-keyword">import</span> smart_extract          <span class="hljs-comment"># 网页内容识别</span>
+<span class="hljs-keyword">from</span> scripts.data_aggregator <span class="hljs-keyword">import</span> aggregate_snapshots, export_markdown  <span class="hljs-comment"># 汇总分析</span>
+</code></pre>
+<!-- -->&lt;/details&gt;<!-- -->
+<hr>
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 v7.2.0 爬取硬化与 bug 修复（上一版本）&lt;/summary&gt;<!-- -->
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>软拦截检测接线</strong> | 200 反爬页（验证码/访问被拒等短 HTML）自动识别为失败并多策略重试，避免脏数据入库 | <code>http_utils.py</code> <code>anti_block_utils.py</code> |
+| <strong>Retry-After 遵从</strong> | 429/503 重试等待优先取服务端 Retry-After 声明（限幅 60s） | <code>http_utils.py</code> |
+| <strong>URL 去重器</strong> | 批量爬取去重：归一化（host 小写/默认端口/fragment/尾斜杠）+ 跨进程 JSON 持久化 + 按域名统计 | <code>anti_block_utils.py</code> <code>UrlDeduplicator</code> |
+| <strong>7 处 bug 修复</strong> | 空 POST 退化为 GET；download_file 保存 4xx/5xx 错误页；HTTPError url property 冲突致 raise_for_status 崩溃；熔断 sleep 持全局锁阻塞其他域名；裸域名 reset 失效；过期 cookie 误保留 | 同上 |</p>
+<!-- -->&lt;/details&gt;<!-- -->
+<hr>
+<h2>🆕 v7.1.0 新增：定期报告分析解读</h2>
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>财报自动解读</strong> | 自动拉取东财 RPT_LICO_FN_CPD 财务数据（含同比/环比增速字段），规则引擎生成自然语言解读：业绩概览、盈利能力（ROE/毛利率）、现金流质量、✅亮点信号、⚠️风险提示、综合评分(0-100)与评级 | <code>report_interpreter.py</code> |
+| <strong>多路输入</strong> | <code>interpret_stock</code>（股票代码直连）/ <code>interpret_data</code>（任意财务 dict，中英文字段兼容）/ 离线多期序列 | 同上 |
+| <strong>纯规则零依赖</strong> | 阈值引擎 + 模板评语，无 LLM 依赖、无 pip 依赖，可嵌入批量巡检 | 同上 |
+| <strong>MCP 工具</strong> | <code>interpret_financial_report</code>（64 个工具） | <code>mcp_server.py</code> |</p>
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 v7.0.0 核心升级（上一版本）&lt;/summary&gt;<!-- -->
+<h2>v7.0.0 核心升级（上一版本）</h2>
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>机构名单完成</strong> | 1330 → 2270 家 / 33 大类；live 名录直连（基金 167/期货 181）+ 精选数据 + list 文件反向吸收；新增民营银行 19、外资法人银行 41、AMC 5、村镇银行 60、保险经纪 48、保险公估 36 等类型；名单数字口径与实际数据一致 | <code>institution_expander.py</code> <code>data/curated.json</code> |
+| <strong>网络拦截 / API 挖掘</strong> | 监听页面 XHR/fetch，自动捕获背后 JSON 接口 + 分页规律 → <code>data/api_registry.json</code> 去重累积，接口可 HTTP 直连复用 | <code>browser_pro.py</code> <code>discover_api</code> |
+| <strong>操作宏</strong> | JSON 操作序列录制（注入 JS 捕获真实交互）与 {{参数}} 回放；goto/click/fill/upload/download/drag/extract 等 15+ 动作 | <code>browser_pro.py</code> <code>MacroPlayer</code> |
+| <strong>文件上传/下载/拖拽</strong> | set_input_files / expect_download 落盘 / 类人拖拽 / contenteditable 富文本 / 键盘组合键 | <code>browser_pro.py</code> |
+| <strong>异步并发标签池</strong> | async_playwright + semaphore 多页并发批量抓取，sync 模式不变 | <code>browser_pro.py</code> <code>AsyncBrowserPool</code> |
+| <strong>gzip 自动解压</strong> | urllib 响应自动解压 gzip/deflate/br（此前压缩流导致 json() 乱码） | <code>http_utils.py</code> |
+| <strong>A股名单双源容灾</strong> | 东财 push2 多镜像轮换 + 新浪 Market_Center 兜底，5542 只入库（含北交所 335） | <code>stock_list_updater.py</code> |
+| <strong>宏观零依赖直连</strong> | CPI/PPI/PMI/GDP/M2 纯 HTTP 序列（akshare 缺失也可用），消除"新浪宏观待上线" | <code>market_data_scraper.py</code> |
+| <strong>官网批量补全</strong> | 多引擎搜索 + 可达性验证回填 URL，聚合域/政务域过滤，断点续跑 | <code>url_completer.py</code> |
+| <strong>MCP 工具 55→63</strong> | discover_api / play_macro / browser_upload / browser_download / async_batch_fetch / expand_institutions / complete_institution_urls / update_stock_list | <code>mcp_server.py</code> |</p>
+<!-- -->&lt;/details&gt;<!-- -->
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 v6.0.0 核心升级（上一版本）&lt;/summary&gt;<!-- -->
+<h2>🆕 v6.0.0 核心升级</h2>
+<p>| 特性 | 说明 | 模块 |
+|------|------|------|
+| <strong>数据源商业化</strong> | 监管资讯改由东财/新浪/巨潮商业 API 提供；移除政府网站与官方媒体源（含 gov.cn 域名全项目清除） | <code>regulatory_scraper.py</code> <code>scrapable_registry.py</code> |
+| <strong>媒体源扩充</strong> | 新增和讯/金融界/凤凰财经/汇通/英为财情/智通/界面/蓝鲸/富途/阿思达克/上海有色等 12 家商业财经媒体 | <code>data/sentiment_sources.json</code> |
+| <strong>浏览器深度类人化</strong> | 阅读停顿(2-8s) / 4 种滚动模式 / iframe 合并 / 会话保持 / 验证码人工接管 / 随机悬停 / 多标签切换 / 粘贴式输入 / 崩溃自愈 | <code>browser_scraper.py</code> |
+| <strong>反爬升级</strong> | 封禁特征词库 20+ 中文/英文文案；UA 池与 Sec-CH-UA 更新至 Chrome 133 | <code>anti_block_utils.py</code> <code>http_utils.py</code> |
+| <strong>解析智能</strong> | readability 风格正文抽取 <code>extract_main_content</code>；JSON-LD 文章类型；选择器缓存置信度衰减重学 | <code>web_parser.py</code> |
+| <strong>真实 PDF 导出</strong> | Playwright 渲染 HTML → 真实 PDF（修复此前"仅提示手动转换"）；新增 HTML 网页版报告 | <code>report_exporter.py</code> |
+| <strong>zip 批量下载增强</strong> | 并行爬取 / 进度回调 / 失败重试清单 failed.json / 增量去重打包 <code>package_incremental</code> | <code>crawl_packager.py</code> |
+| <strong>测试</strong> | 脱敏回归断言（gov.cn 零残留）+ 新增浏览器/导出/zip 测试 | <code>tests/</code> |</p>
+<!-- -->&lt;/details&gt;<!-- -->
+<!-- -->&lt;details&gt;
+&lt;summary&gt;📜 历史版本更新（v4.0 ~ v5.0）&lt;/summary&gt;<!-- -->
+<h3>v5.0 — 媒体源扩充与结构化数据</h3>
+<ul>
+<li>媒体源 48 → 81 站点（后 v6.0 调整为 60+ 商业源）；结构化数据（期货/宏观/Shibor/港股美股）；浏览器 proxy/并发标签页；真实风险指标；新 MCP 工具 51→55</li>
+</ul>
+<h3>v4.9 — 应对数据源被封</h3>
+<ul>
+<li>akshare 兜底适配器 + RSS 数据源 + 反爬增强工具集（域限速/Cookie/错误码/TLS指纹/指数退避）</li>
+</ul>
+<h3>v4.7 — 8类数据 + 对比回测</h3>
+<ul>
+<li>新增两融余额/大宗交易/ETF资金流/龙虎榜席位/股东增减持/LPR/国债收益率曲线/北交所</li>
+<li>同类数据横向对比与回测（4 维质量评分）+ 监管政策文件下载 + 浏览器类人爬取加固</li>
+</ul>
+<h3>v4.3 — 全网舆情爬虫（对话式）</h3>
+<ul>
+<li>对话式 NLU 入口 + 4 类 60+ 商业财经媒体源 + 11 类目标机构 + 情感分类 + 多格式导出 + 定时任务</li>
+</ul>
+<h3>v4.2 — 浏览器自动化</h3>
+<ul>
+<li>Playwright 集成 + STEALTH_JS 反检测 + 类人操作</li>
+</ul>
+<h3>v4.1 — 海外机构 + 术语翻译</h3>
+<ul>
+<li>9 大类 210 家全球金融机构 + 600+ 金融术语词典 + 腾讯云 TMT 翻译</li>
+</ul>
+<h3>v4.0 — 定时/打包/压缩/报告</h3>
+<ul>
+<li>定期自动爬取 + 批量 ZIP + 内容智能压缩 + 增强文件解析 + 金融写作引擎 + 6 套报告模板 + 研究报告全流程生成</li>
+</ul>
+<!-- -->&lt;/details&gt;<!-- -->
+<h2>安装（三层依赖，按需选择）</h2>
+<pre><code class="hljs language-bash">python setup_env.py                <span class="hljs-comment"># 核心层（零 pip 依赖，舆情/HTTP 可用）</span>
+python setup_env.py --recommended  <span class="hljs-comment"># 推荐层 + bs4/lxml/docx/openpyxl（解析+导出）</span>
+python setup_env.py --full         <span class="hljs-comment"># 全功能 + scrapling/playwright/mcp/akshare</span>
+</code></pre>
+<p>| 你想做什么 | 需要的依赖层级 | 安装命令 |
+|---|---|---|
+| 舆情监控、机构查询、HTTP 爬取、行情数据 | 核心层 | <code>python setup_env.py</code> |
+| PDF/Word/Excel 解析、报告导出 | 推荐层 | <code>python setup_env.py --recommended</code> |
+| 动态页面爬取、浏览器自动化、类人操作 | Playwright | <code>pip install playwright &amp;&amp; playwright install chromium</code> |
+| 期货/宏观/Shibor/港股美股结构化数据 | akshare | <code>pip install akshare</code> |
+| 全部功能 | 全功能 | <code>python setup_env.py --full</code> |</p>
+<h3>安装验证</h3>
+<pre><code class="hljs language-bash">python -c <span class="hljs-string">"from scripts import search_institution; print('安装成功！')"</span>
+</code></pre>
+<h2>MCP 工具</h2>
+<p>通过 MCP 协议暴露 <strong>96 个工具</strong>，可直接在 Claude Code 中调用：</p>
+<p>| 工具 | 功能 |
+|------|------|
+| <code>query_institution</code> | 查询机构名单（按类型/关键词） |
+| <code>smart_crawl_batch</code> | 🆕 智能批量爬取（API→HTTP→浏览器降级 + 去重 + 成功率统计） |
+| <code>recognize_webpage</code> | 🆕 网页内容识别（表格/键值/条目/分页/数字/页面类型） |
+| <code>aggregate_sentiment</code> | 🆕 舆情快照汇总分析（去重/统计/截面，可导出 Markdown） |
+| <code>discover_api</code> | 🆕 网络拦截挖掘页面背后 JSON 接口（含分页规律） |
+| <code>play_macro</code> | 🆕 回放网页操作宏（{{参数}} 替换） |
+| <code>browser_upload</code> | 🆕 文件上传（选择器+提交） |
+| <code>browser_download</code> | 🆕 文件下载落盘到 data/downloads/ |
+| <code>async_batch_fetch</code> | 🆕 异步并发批量抓取（多标签页池） |
+| <code>expand_institutions</code> | 🆕 机构名单扩充（live+精选+list 三路合并） |
+| <code>complete_institution_urls</code> | 🆕 机构官网批量补全（断点续跑） |
+| <code>update_stock_list</code> | 🆕 A股全量名单更新（双源容灾） |
+| <code>interpret_financial_report</code> | 🆕 定期报告分析解读（业绩/盈利/现金流/亮点/风险/评分评级） |
+| <code>scrape_webpage</code> | 爬取指定 URL |
+| <code>scrape_institution</code> | 按机构名爬取官网 |
+| <code>parse_financial_product</code> | 解析基金/ETF/股票/债券页面 |
+| <code>crawl_financial_news</code> | 最新金融新闻 |
+| <code>search_announcements</code> | 搜索公告 |
+| <code>download_announcement</code> | 下载公告 PDF |
+| <code>query_broker_reports</code> | 券商研报查询 |
+| <code>get_company_reports</code> | 上市公司综合报告 |
+| <code>parse_document</code> | PDF/Word/Excel 解析 |
+| <code>export_stock_report</code> | 导出 PPT/PDF/Word/Excel |
+| <code>batch_crawl_institutions</code> | 批量爬取机构 |
+| <code>search_report_index</code> | 全量报告索引搜索 |
+| <code>analyze_document</code> | 深度分析金融文档 |
+| <code>organize_documents</code> | 批量整理文档目录 |
+| <code>compare_documents</code> | 多文档并排对比 |
+| <code>get_stock_realtime</code> | A 股实时行情 |
+| <code>get_fund_nav_history</code> | 基金历史净值 |
+| <code>crawl_cls_telegraph</code> | 财联社 7x24 电报 |
+| <code>get_convertible_bond_data</code> | 可转债数据 |
+| 🆕 <code>schedule_crawl_task</code> | 创建定期自动爬取任务 (v4.3 扩展支持 <code>crawl_sentiment</code> / <code>crawl_sentiment_export</code>) |
+| 🆕 <code>list_scheduled_tasks</code> | 查看所有定时任务及状态 |
+| 🆕 <code>cancel_scheduled_task</code> | 取消/暂停/恢复定时任务 |
+| 🆕 <code>batch_crawl_and_package</code> | 批量爬取+自动打包 ZIP |
+| 🆕 <code>compress_crawl_results</code> | 分析压缩爬取结果为 2-3 页摘要 |
+| 🆕 <code>parse_file_enhanced</code> | 增强文件解析（PPT/HTML/Markdown） |
+| 🆕 <code>analyze_file_deep</code> | 深度文件分析（主题/财务/风险） |
+| 🆕 <code>generate_research_report</code> | 生成图文并茂的研究报告 |
+| 🆕 <code>export_research_report</code> | 导出报告为 Word/PPT/HTML/PDF |
+| 🆕 <code>quick_crawl_summary</code> | 一键快速爬取+压缩摘要 |
+| 🆕 <code>crawl_global_sentiment</code> | <strong>v4.3</strong> 一键全网舆情爬取（单/多机构 + 多媒体 + 情感筛选） |
+| 🆕 <code>export_sentiment_report</code> | <strong>v4.3</strong> 导出舆情快照为 Word/Excel/CSV/JSON |
+| 🆕 <code>list_sentiment_targets</code> | <strong>v4.3</strong> 查看 12 大类目标机构库 |
+| 🆕 <code>list_sentiment_sources</code> | <strong>v4.3</strong> 查看媒体源（4 类商业财经媒体） |
+| 🆕 <code>add_sentiment_target</code> | <strong>v4.3</strong> 新增自定义舆情目标 |
+| 🆕 <code>analyze_risk_metrics</code> | <strong>v5.0</strong> 真实风险指标分析（年化/波动/回撤/夏普/卡玛） |
+| 🆕 <code>analyze_product</code> | <strong>v5.0</strong> 产品综合分析（风格/组合复刻/相似推荐） |
+| 🆕 <code>analyze_portfolio_replication</code> | <strong>v5.0</strong> 组合复刻分析 |
+| 🆕 <code>get_structured_data</code> | <strong>v5.0</strong> 结构化市场数据（期货/宏观/Shibor/港股美股） |</p>
+<h2>项目结构</h2>
+<h3>核心模块（必装）</h3>
+<pre><code>cn-financial-scraper/
+├── SKILL.md                      # Skill 完整说明（含FAQ和场景演示）
+├── README.md                     # 本文件
+├── setup_env.py                  # 一键安装脚本
+├── mcp_server.py                 # MCP 服务器（96 个工具）
+├── requirements.txt              # Python 依赖
+├── _meta.json                    # 元数据
+│
+├── scripts/                      # 核心脚本
+│   ├── __init__.py              # 包初始化
+│   ├── http_utils.py            # HTTP 公共基础设施（限流/重试/缓存）
+│   ├── scraper.py               # 基础爬虫（三级降级+自动重试）
+│   ├── web_parser.py            # 网页解析（基金/ETF/FOF/股票）
+│   ├── institution_scraper.py   # 机构爬虫
+│   ├── announcement_scraper.py  # 公告爬取
+│   └── data_validator.py        # 数据完整性验证
+│
+└── data/                         # 数据文件
+    ├── institution_registry.json # 2334 家机构注册表（43 大类）
+    └── *_list.json              # 各类机构名单（43类）
+</code></pre>
+<h3>扩展模块（按需使用）</h3>
+<pre><code>scripts/
+├── research_report_scraper.py    # 券商研报（评级/分析师/目标价）
+├── comprehensive_report_scraper.py # 综合报告统一入口
+├── company_report_scraper.py     # 上市公司年报/半年报/季报
+├── news_scraper.py               # 新闻爬取（东方财富/同花顺）
+├── document_parser.py            # 文档解析（PDF/Word/Excel）
+├── document_analyzer.py          # 文档分析整理（深度分析+批量整理+对比）
+├── report_exporter.py            # 报告导出（PPT/PDF/Word/Excel）
+├── batch_institution_crawler.py  # 批量爬取（并发+断点续爬）
+├── report_indexer.py             # 全量报告索引（SQLite+断点续扫）
+├── analyzer.py                   # 产品分析（风险指标+投资风格）
+├── visualization_reporter.py     # 可视化报告（ASCII图表）
+├── realtime_monitor.py           # 实时监控（动态页面检测）
+├── full_institution_crawler.py   # 全量爬虫（从监管机构获取）
+├── institution_updater.py        # 季度自动更新
+├── scrapable_registry.py         # 可爬取机构注册表
+
+# 🆕 v4.0 新增模块
+├── crawl_scheduler.py            # 定期自动爬取调度引擎
+├── crawl_packager.py             # 批量爬取结果 ZIP 打包
+├── content_compressor.py         # 内容智能压缩（2-3页精华摘要）
+├── enhanced_parser.py            # 增强文件解析（PPT/HTML/Markdown/CSV）
+├── financial_writer.py           # 金融分析写作引擎 + ChartBuilder
+├── report_templates.py           # 6套金融报告模板库
+├── research_report_generator.py  # 研究报告全流程生成器
+├── sentiment_chat.py             # 对话式舆情 NLU 入口
+├── sentiment_crawler.py          # 全网舆情爬虫（60+ 商业财经媒体源）
+├── sentiment_exporter.py         # 舆情报告导出
+├── search_engine.py              # 百度/搜狗/DDG 多引擎搜索
+├── structured_market_data.py     # 结构化市场数据（期货/宏观/Shibor）
+├── analyzer.py                   # 真实风险指标分析（v5.0 重写）
+├── browser_scraper.py            # 浏览器类人爬取（v5.0 增强）
+├── akshare_fallback.py           # akshare 兜底适配器
+└── http_utils.py                 # HTTP 公共基础设施（限流/重试/缓存）
+
+# 🆕 v7.3.0 新增模块
+├── crawl_enhancer.py             # 智能多级爬取（API→HTTP→浏览器降级链 + 批量统计）
+├── web_recognizer.py             # 网页内容识别（表格/键值/条目/分页/数字）
+├── data_aggregator.py            # 数据分析汇总（快照聚合/去重/截面/导出）
+└── voice_interface.py            # 语音交互（Windows SAPI 零依赖，可选 vosk）
+# 入口：run_voice.py（语音循环）
+</code></pre>
+<h3>模块功能速查</h3>
+<p>| 需求 | 使用模块 | 示例 |
+|------|----------|------|
+| 查询机构名单 | <code>institution_scraper.py</code> | <code>search_institution("华夏基金")</code> |
+| 解析基金/股票 | <code>web_parser.py</code> | <code>parse_financial_product(url, "fund")</code> |
+| 下载公告 | <code>announcement_scraper.py</code> | <code>AnnouncementManager().search("贵州茅台")</code> |
+| 查询研报 | <code>research_report_scraper.py</code> | <code>BrokerReportManager().query("600519")</code> |
+| 批量爬取 | <code>batch_institution_crawler.py</code> | <code>BatchInstitutionCrawler().crawl_by_type("基金")</code> |
+| 生成报告 | <code>report_exporter.py</code> | <code>ReportExporter().export_to_ppt(data)</code> |
+| 文档分析 | <code>document_analyzer.py</code> | <code>DocumentAnalyzer().analyze("report.pdf")</code> |
+| 数据验证 | <code>data_validator.py</code> | <code>python scripts/data_validator.py</code> |
+| 🆕 定期自动爬取 | <code>crawl_scheduler.py</code> | <code>create_scheduled_task("每日新闻", "daily")</code> |
+| 🆕 批量打包ZIP | <code>crawl_packager.py</code> | <code>batch_crawl_and_package(names="华夏基金")</code> |
+| 🆕 内容压缩摘要 | <code>content_compressor.py</code> | <code>compress_content(source, focus="财务")</code> |
+| 🆕 增强文件解析 | <code>enhanced_parser.py</code> | <code>parse_file_enhanced("slides.pptx")</code> |
+| 🆕 金融写作 | <code>financial_writer.py</code> | <code>generate_report(data, template_id="stock_research")</code> |
+| 🆕 报告模板 | <code>report_templates.py</code> | <code>render_template("fund_evaluation", data)</code> |
+| 🆕 研究报告生成 | <code>research_report_generator.py</code> | <code>generate_research_report("600519", "stock_research")</code> |</p>
+<h2>全量金融机构名单（2334 家 / 43 大类）</h2>
+<p>| 文件 | 内容 | 数量 |
+|------|------|------|
+| <code>data/institution_registry.json</code> | 统一注册表（含 URL） | 2334 家 |
+| <code>data/state_owned_bank_list.json</code> | 国有大型商业银行 | 6 家 |
+| <code>data/joint_stock_bank_list.json</code> | 股份制商业银行 | 12 家 |
+| <code>data/policy_bank_list.json</code> | 政策性银行 | 3 家 |
+| <code>data/city_commercial_bank_list.json</code> | 城市商业银行 | 154 家 |
+| <code>data/rural_commercial_bank_list.json</code> | 农村商业银行 | 158 家 |
+| <code>data/private_bank_list.json</code> | 🆕 民营银行 | 19 家 |
+| <code>data/foreign_bank_list.json</code> | 🆕 外资法人银行 | 41 家 |
+| <code>data/fund_company_list.json</code> | 基金管理公司 | 167 家 |
+| <code>data/securities_list.json</code> | 证券公司 | 131 家 |
+| <code>data/insurance_list.json</code> | 保险公司 | 181 家 |
+| <code>data/trust_company_list.json</code> | 信托公司 | 65 家 |
+| <code>data/private_fund_list.json</code> | 私募基金管理公司 | 64 家 |
+| <code>data/foreign_institution_list.json</code> | 外资金融机构 | 60 家 |
+| <code>data/futures_list.json</code> | 期货公司 | 181 家 |
+| <code>data/futures_risk_mgmt_list.json</code> | 期货风险管理子公司 | 94 家 |
+| <code>data/finance_company_list.json</code> | 企业集团财务公司 | 201 家 |
+| <code>data/insurance_asset_list.json</code> | 保险资产管理公司 | 34 家 |
+| <code>data/consumer_finance_list.json</code> | 消费金融公司 | 40 家 |
+| <code>data/financing_guarantee_list.json</code> | 融资担保公司 | 30 家 |
+| <code>data/financial_lease_list.json</code> | 金融租赁公司 | 94 家 |
+| <code>data/auto_finance_list.json</code> | 汽车金融公司 | 41 家 |
+| <code>data/wealth_management_list.json</code> | 银行理财子公司 | 33 家 |
+| <code>data/fund_subsidiary_list.json</code> | 基金子公司 | 41 家 |
+| <code>data/financial_holding_list.json</code> | 金融控股公司 | 63 家 |
+| <code>data/third_party_list.json</code> | 第三方销售机构 | 49 家 |
+| <code>data/reinsurance_list.json</code> | 再保险公司 | 10 家 |
+| <code>data/money_broker_list.json</code> | 货币经纪公司 | 6 家 |
+| <code>data/aic_list.json</code> | 金融资产投资公司(AIC) | 5 家 |
+| <code>data/amc_list.json</code> | 🆕 金融资产管理公司 | 5 家 |
+| <code>data/village_bank_list.json</code> | 🆕 村镇银行 | 60 家 |
+| <code>data/insurance_broker_list.json</code> | 🆕 保险经纪公司 | 48 家 |
+| <code>data/insurance_assessor_list.json</code> | 🆕 保险公估公司 | 36 家 |
+| <code>data/city_investment_list.json</code> | 城投机构 | 100 家 |
+| <code>data/local_amc_list.json</code> | 🆕 地方资产管理公司 | 22 家 |
+| <code>data/payment_list.json</code> | 🆕 支付机构 | 24 家 |
+| <code>data/credit_rating_list.json</code> | 🆕 信用评级机构 | 11 家 |
+| <code>data/credit_service_list.json</code> | 🆕 征信与商查机构 | 6 家 |
+| <code>data/mutual_insurance_list.json</code> | 🆕 相互保险组织 | 4 家 |
+| <code>data/pension_mgmt_list.json</code> | 🆕 养老金管理公司 | 8 家 |
+| <code>data/wm_subsidiary_list.json</code> | 🆕 券商资管子公司 | 12 家 |
+| <code>data/financial_infra_list.json</code> | 🆕 金融基础设施机构 | 7 家 |
+| <code>data/internet_loan_list.json</code> | 🆕 互联网小贷公司 | 7 家 |
+| <code>data/securities_consulting_list.json</code> | 🆕 证券投资咨询机构 | 1 家 |</p>
+<blockquote>
+<p>口径说明：v7.0.0 起名单数字 = 实际 JSON 数据条数（此前部分类型 count 字段为宣称值，已修正）。
+扩充引擎 <code>scripts/institution_expander.py</code> 支持 live 名录直连（基金/期货）、
+curated 精选数据（<code>data/curated.json</code>，28 类合并单文件）与 list 文件反向吸收三路合并去重。</p>
+</blockquote>
+<pre><code class="hljs language-bash">python -m scripts.scrapable_registry <span class="hljs-built_in">stat</span>          <span class="hljs-comment"># 统计</span>
+python -m scripts.scrapable_registry list 基金管理公司  <span class="hljs-comment"># 按类列出</span>
+python -m scripts.scrapable_registry search 华夏     <span class="hljs-comment"># 关键词搜索</span>
+</code></pre>
+<h2>🆕 v4.3 全网舆情爬虫 — 实战场景</h2>
+<h3>场景 A — 单机构 + 单一情感（对话式）</h3>
+<blockquote>
+<p>"帮我爬一下贵州茅台最近7天的舆情"</p>
+</blockquote>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts <span class="hljs-keyword">import</span> chat_handle
+<span class="hljs-built_in">print</span>(chat_handle(<span class="hljs-string">"帮我爬一下贵州茅台最近7天的舆情"</span>)[<span class="hljs-string">"reply"</span>])
+</code></pre>
+<p>对话式触发后，引擎自动完成：</p>
+<ol>
+<li>抽取目标：贵州茅台（listed_company）</li>
+<li>媒体默认：authoritative + financial_vertical</li>
+<li>时间窗：7 天</li>
+<li>情感：负面优先（用户用了"舆情" 一词）</li>
+<li>输出：对话提示 + data/sentiment_snapshots/<!-- -->&lt;id&gt;<!-- -->.json</li>
+</ol>
+<h3>场景 B — 多机构 + 负面新闻 + 多格式导出</h3>
+<blockquote>
+<p>"看下华夏基金、招商银行、中国人寿过去3天的负面新闻，并导出 Excel/Word"</p>
+</blockquote>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts <span class="hljs-keyword">import</span> crawl_sentiment, export_sentiment
+snap = crawl_sentiment(
+    targets=[<span class="hljs-string">"华夏基金"</span>, <span class="hljs-string">"招商银行"</span>, <span class="hljs-string">"中国人寿"</span>],
+    days=<span class="hljs-number">3</span>, negative_only=<span class="hljs-literal">True</span>,
+    source_categories=[<span class="hljs-string">"authoritative"</span>, <span class="hljs-string">"financial_vertical"</span>],
+)
+outputs = export_sentiment(snap, fmt=<span class="hljs-string">"all"</span>)
+<span class="hljs-keyword">for</span> k, v <span class="hljs-keyword">in</span> outputs.items():
+    <span class="hljs-built_in">print</span>(k, v)
+</code></pre>
+<h3>场景 C — 定时任务</h3>
+<blockquote>
+<p>"每天早上 9 点爬一下银行的舆情并导出全部格式"</p>
+</blockquote>
+<pre><code class="hljs language-python">schedule_crawl_task(
+    name=<span class="hljs-string">"每日银行舆情"</span>,
+    frequency=<span class="hljs-string">"daily"</span>,
+    action=<span class="hljs-string">"crawl_sentiment_export"</span>,
+    sentiment_categories=[<span class="hljs-string">"commercial_bank"</span>],
+    sentiment_source_categories=[<span class="hljs-string">"authoritative"</span>, <span class="hljs-string">"financial_vertical"</span>],
+    sentiment_negative_only=<span class="hljs-literal">True</span>,
+    sentiment_export_format=<span class="hljs-string">"all"</span>,
+)
+</code></pre>
+<h3>场景 D — 类别查看 / 自定义目标</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts <span class="hljs-keyword">import</span> list_sentiment_targets, add_custom_sentiment_target
+<span class="hljs-built_in">print</span>(list_sentiment_targets())
+add_custom_sentiment_target(<span class="hljs-string">"custom"</span>, <span class="hljs-string">"恒生电子"</span>)
+</code></pre>
+<h3>CLI 调试</h3>
+<pre><code class="hljs language-bash">python -m scripts.sentiment_crawler --stats
+python -m scripts.sentiment_crawler --list-sources
+python -m scripts.sentiment_crawler --list-targets
+python -m scripts.sentiment_crawler     --categories fund_company,listed_company     --source-categories authoritative,financial_vertical     --days 7 --negative-only --max 30
+</code></pre>
+<h3>严重度阈值</h3>
+<p>| 严重度（正面） | 阈值（情感分数） |
+|----------------|------------------|
+| 低度利好 | 6 – 14 |
+| 中度利好 | 15 – 29 |
+| 重大利好 | ≥ 30 |</p>
+<p>| 严重度（负面） | 阈值 |
+|----------------|------|
+| 低度关注 | 6 – 11 |
+| 中度舆情 | 12 – 24 |
+| 高危舆情 | ≥ 25 |</p>
+<h2>能力边界</h2>
+<p>| 类别 | 说明 |
+|------|------|
+| ✅ <strong>完全支持</strong> | 机构名单查询、基金/ETF/FOF/股票产品解析、A股公告搜索下载、券商研报、新闻资讯、舆情监控、批量爬取（断点续爬）、文档解析（PDF/Word/Excel/PPT/HTML）、报告导出（Word/PPT/Excel）、风险指标分析、结构化市场数据（期货/宏观/Shibor） |
+| ❌ <strong>不支持</strong> | 需登录的页面（如微信公众号后台、券商内部系统）、付费墙内容（如 Wind 终端数据）、实时 WebSocket 推送、移动端 APP 内嵌页面、验证码自动破解（需第三方打码服务） |
+| ⚠️ <strong>部分支持</strong> | 动态渲染页面（需 Playwright，用 <code>mode="realtime"</code>）、反爬极严的网站（如某些银行官网，成功率 30-50%）、大批量爬取（需控并发 ≤5 + 断点续爬）、海外网站（需代理，部分有地域限制） |</p>
+<p><strong>预期成功率</strong>：天天基金 95%+ / 东方财富 90%+ / 同花顺 85%+ / 基金公司官网 70-90% / 银行官网 30-50% / 反爬严格的网站 20-40%。</p>
+<blockquote>
+<p>💡 <strong>提示</strong>：如果你的目标网站反爬严格，建议先用 <code>mode="realtime"</code> 走浏览器，配合 proxy 和低频率（≥3 秒/请求）。</p>
+</blockquote>
+<h2>数据验证</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 验证数据完整性</span>
+python scripts/data_validator.py
+
+<span class="hljs-comment"># 验证结果示例</span>
+<span class="hljs-comment"># ✅ institution_registry.json: 验证通过，共 1330 家机构</span>
+<span class="hljs-comment"># ✅ fund_company_list.json: 验证通过，共 160 家机构</span>
+<span class="hljs-comment"># ...</span>
+<span class="hljs-comment"># 📈 汇总: 28/28 通过</span>
+</code></pre>
+<h2>❓ 常见问题（FAQ）</h2>
+<blockquote>
+<p>📘 更多故障排查见 <a href="../../skills/TROUBLESHOOTING.md/index.html">TROUBLESHOOTING.md</a>（9 个章节 / 30+ 个解法 / 错误码速查表）
+🔒 安全审计与漏洞披露见 <a href="../../skills/SECURITY.md/index.html">SECURITY.md</a></p>
+</blockquote>
+<h3>🔥 高频问题</h3>
+<p>| 问题 | 解决方案 |
+|------|----------|
+| 舆情爬取返回空 | 1）检查目标名称（<code>list_sentiment_targets</code>）；2）扩大时间范围（<code>days=7</code>）；3）增加媒体源类别 |
+| 结构化数据返回 None | 需安装 akshare：<code>pip install akshare</code>，未装时自动返回 None 不报错 |
+| 动态页面爬不到内容 | 默认 <code>mode="static"</code> 只走 HTTP，SPA 页面需 <code>mode="realtime"</code>（需 Playwright） |
+| 银行官网成功率低 | 银行反爬严格（30-50%），建议：浏览器模式 + proxy + 低频率（≥3秒/请求） |
+| pip 安装很慢 | 国内镜像：<code>pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt</code> |
+| <code>ModuleNotFoundError: playwright</code> | <code>pip install playwright &amp;&amp; playwright install chromium</code> |</p>
+<h3>安装问题</h3>
+<p>| 问题 | 解决方案 |
+|------|----------|
+| playwright 安装失败 | 运行 <code>playwright install --with-deps chromium</code>，或设置镜像 <code>set PLAYWRIGHT_DOWNLOAD_HOST=https://npmmirror.com/mirrors/playwright</code> |
+| 模块找不到 | 运行 <code>pip install -r requirements.txt</code> |
+| 多 Python 环境冲突 | 详见 <a href="../../skills/TROUBLESHOOTING.md/index.html#14-%E4%B8%8D%E5%90%8C-python-%E8%A7%A3%E9%87%8A%E5%99%A8%E6%B7%B7%E4%B9%B1">TROUBLESHOOTING.md §1.4</a> |</p>
+<h3>爬取问题</h3>
+<p>| 问题 | 解决方案 |
+|------|----------|
+| 返回空数据 | 使用动态渲染：<code>mode="realtime"</code> |
+| 频繁超时 | 增加超时时间：<code>timeout=60</code> |
+| 验证码拦截 | 降低爬取频率，稍后重试；或接入第三方打码服务 |
+| IP 被封 403 | 暂停 5-10 分钟 + 切换代理 + 降频（详见 <a href="../../skills/TROUBLESHOOTING.md/index.html#31-ip-%E8%A2%AB%E5%B0%81--%E4%B8%80%E7%9B%B4-403">TROUBLESHOOTING.md §3.1</a>） |
+| 中文乱码 | 用 <code>decode_response()</code> 自动嗅探编码（详见 <a href="../../skills/TROUBLESHOOTING.md/index.html#41-%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81--unicodedecodeerror">TROUBLESHOOTING.md §4.1</a>） |</p>
+<h2>支持的数据源</h2>
+<p>| 类型 | 平台 |
+|------|------|
+| 实时行情 | 🆕 新浪财经 (hq.sinajs.cn) |
+| 快讯电报 | 🆕 财联社 (cls.cn) |
+| 深度分析 | 🆕 华尔街见闻 (wallstreetcn.com) |
+| 可转债 | 🆕 集思录 (jisilu.cn) |
+| 官方公告 | 上交所/深交所 (sse.com.cn/szse.cn) |
+| 基金 | 天天基金、东方财富、各基金公司官网 |
+| ETF | 各大交易所、天天基金 |
+| 公告 | 天天基金、巨潮资讯 |
+| 研报 | 东方财富研报中心 |
+| 新闻 | 东方财富、同花顺、财联社 |
+| 行情 | 雪球 (xueqiu.com) |
+| 组合 | 且慢、蛋卷基金、雪球 |
+| 宏观 | 🆕 CPI/PPI/PMI/GDP/M2 零依赖 HTTP 直连（东财 datacenter）+ akshare 兜底 |</p>
+<h2>许可证</h2>
+<p>MIT License</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.52</dd></div><div><dt>Skill 文件</dt><dd>149</dd></div><div><dt>未压缩大小</dt><dd>3,365.8 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:58:24</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a><a href="../../skills/public-opinion-monitoring/index.html"><span>u_5c028db6</span><strong>罗斯蒙德定向舆情监测</strong><small>【罗斯蒙德定向舆情监测】南京罗斯蒙德基于已交付项目沉淀的定向舆情监测场景：用户指定监测目标与数据源，经网站定向抓取与搜索引擎双通道采集，脚本化完成去重、情感/风险/热点分析与 HTML 舆情看板展示，一套骨架参数化适配多行业。Trigger on: 舆情监测/舆情监控/定向舆情/指定网站舆情/行业舆情/舆情看板/指定来源采集/搜索引擎舆情采集/public opinion monitoring/o…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

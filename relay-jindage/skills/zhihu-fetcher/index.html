@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 知乎数据获取 | Zhihu Data Fetcher Skill 详情</title><meta name="description" content="知乎数据获取 - 极简设计，支持三级认证降级（Browser Profile → File Cookie → Fallback），确保数据可靠获取 Zhihu Data Fetcher - Minimalist design with three-level auth fallback (Browser Prof..."><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 知乎数据获取 | Zhihu Data Fetcher Skill 详情"><meta property="og:description" content="知乎数据获取 - 极简设计，支持三级认证降级（Browser Profile → File Cookie → Fallback），确保数据可靠获取 Zhihu Data Fetcher - Minimalist design with three-level auth fallback (Browser Prof..."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 知乎数据获取 | Zhihu Data Fetcher Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/zhihu-fetcher/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/zhihu-fetcher/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>知乎数据获取 | Zhihu Data Fetcher</h1><p>知乎数据获取 - 极简设计，支持三级认证降级（Browser Profile → File Cookie → Fallback），确保数据可靠获取 Zhihu Data Fetcher - Minimalist design with three-level auth fallback (Browser Prof...</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->noah-1106</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/noah-1106/zhihu-fetcher" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/zhihu-fetcher/package/index.html" download="知乎数据获取 - Zhihu Data Fetcher.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3.8K</dd></div><div><dt>安装</dt><dd>287</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>知乎数据获取 | Zhihu Data Fetcher</h1>
+<p>极简设计的知乎数据抓取工具，支持<strong>三级认证降级</strong>，确保在各种环境下都能获取数据。
+A minimalist Zhihu data fetching tool with <strong>three-level authentication fallback</strong>, ensuring reliable data retrieval in any environment.</p>
+<hr>
+<h2>三级认证机制 | Three-Level Auth Mechanism</h2>
+<pre><code>优先级1: Browser Profile / 浏览器配置
+    使用 OpenClaw browser 已登录的状态 / Use OpenClaw browser logged-in state
+    ↓ 失败/无登录态 / Fail or no login state
+优先级2: File Cookie / 文件 Cookie
+    使用配置文件中固化的 Cookie / Use cookie固化 in config file
+    ↓ 失败/无配置 / Fail or no config
+优先级3: Fallback Source / 备用源
+    使用无需认证的备用数据源 / Use unauthenticated fallback data source
+</code></pre>
+<hr>
+<h2>快速开始 | Quick Start</h2>
+<h3>方式1: Browser Profile（推荐）| Method 1: Browser Profile (Recommended)</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 登录知乎 / Login to Zhihu</span>
+browser open https://www.zhihu.com
+<span class="hljs-comment"># 完成登录 / Complete login</span>
+
+<span class="hljs-comment"># 2. 获取数据并保存到数据库 / Fetch data and save to database</span>
+<span class="hljs-built_in">cd</span> scripts
+python3 save_to_db.py 50
+</code></pre>
+<h3>方式2: 固化 Cookie | Method 2: File Cookie</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 编辑配置文件，填入 Cookie / Edit config file and fill in cookies</span>
+vim config/fallback-sources.json
+
+<span class="hljs-comment"># 2. 直接运行（无需 browser）/ Run directly (no browser needed)</span>
+python3 scripts/save_to_db.py 50
+</code></pre>
+<h3>方式3: 仅使用备用源 | Method 3: Fallback Source Only</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 无需任何认证 / No authentication required</span>
+python3 scripts/save_to_db.py
+<span class="hljs-comment"># 会自动降级到 fallback source / Auto-downgrade to fallback source</span>
+</code></pre>
+<hr>
+<h2>数据库使用 | Database Usage</h2>
+<h3>初始化数据库 | Initialize Database</h3>
+<pre><code class="hljs language-bash">python3 scripts/init_db.py
+</code></pre>
+<h3>采集并保存 | Collect and Save</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 采集50条热榜并保存到数据库 / Collect 50 hot items and save to database</span>
+python3 scripts/save_to_db.py 50
+
+<span class="hljs-comment"># 显示结果 / Display results:</span>
+<span class="hljs-comment"># ✅ 完成! / Complete!</span>
+<span class="hljs-comment">#    发现 / Found: 50 条</span>
+<span class="hljs-comment">#    新增 / New: 50 条</span>
+<span class="hljs-comment">#    更新 / Updated: 0 条</span>
+</code></pre>
+<h3>查询数据 | Query Data</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 查看今天的热榜 / View today's hot list</span>
+python3 scripts/query.py today
+
+<span class="hljs-comment"># 查看指定日期 / View specific date</span>
+python3 scripts/query.py <span class="hljs-built_in">date</span> 2026-03-15
+
+<span class="hljs-comment"># 查看最近7天统计 / View last 7 days stats</span>
+python3 scripts/query.py stats 7
+
+<span class="hljs-comment"># 查看抓取日志 / View fetch logs</span>
+python3 scripts/query.py logs
+</code></pre>
+<h3>数据库结构 | Database Schema</h3>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- 文章表 / Articles table</span>
+<span class="hljs-keyword">CREATE TABLE</span> articles (
+    id TEXT <span class="hljs-keyword">PRIMARY KEY</span>,              <span class="hljs-comment">-- 文章ID (URL的SHA256) / Article ID (URL SHA256)</span>
+    platform TEXT <span class="hljs-keyword">DEFAULT</span> <span class="hljs-string">'zhihu'</span>,    <span class="hljs-comment">-- 平台标识 / Platform identifier</span>
+    article_type TEXT <span class="hljs-keyword">DEFAULT</span> <span class="hljs-string">'hot'</span>,  <span class="hljs-comment">-- 类型: hot/search / Type: hot/search</span>
+    rank <span class="hljs-type">INTEGER</span>,                     <span class="hljs-comment">-- 排名 / Ranking</span>
+    title TEXT <span class="hljs-keyword">NOT NULL</span>,              <span class="hljs-comment">-- 标题 / Title</span>
+    url TEXT <span class="hljs-keyword">NOT NULL</span>,                <span class="hljs-comment">-- 链接 / Link</span>
+    heat <span class="hljs-type">INTEGER</span>,                     <span class="hljs-comment">-- 热度值 / Heat value</span>
+    author TEXT,                      <span class="hljs-comment">-- 作者 / Author</span>
+    summary TEXT,                     <span class="hljs-comment">-- 摘要 / Summary</span>
+    published_at <span class="hljs-type">INTEGER</span>,             <span class="hljs-comment">-- 发布时间 / Published time</span>
+    fetched_at <span class="hljs-type">INTEGER</span>,               <span class="hljs-comment">-- 抓取时间 / Fetched time</span>
+    fetch_date TEXT,                  <span class="hljs-comment">-- 抓取日期 (YYYY-MM-DD) / Fetch date</span>
+    raw_data TEXT,                    <span class="hljs-comment">-- 原始JSON / Raw JSON</span>
+    <span class="hljs-keyword">UNIQUE</span>(url, fetch_date)           <span class="hljs-comment">-- 同一天同一URL只存一次 / Unique per URL per day</span>
+);
+
+<span class="hljs-comment">-- 抓取日志表 / Fetch logs table</span>
+<span class="hljs-keyword">CREATE TABLE</span> fetch_logs (...);
+</code></pre>
+<hr>
+<h2>Cookie 配置 | Cookie Configuration</h2>
+<p>编辑 <code>config/fallback-sources.json</code> / Edit <code>config/fallback-sources.json</code>：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"cookie"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"zhihu_session"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"你的_session值 / your_session_value"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"z_c0"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"你的_z_c0值 / your_z_c0_value"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"_xsrf"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"你的_xsrf值 / your_xsrf_value"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"_zap"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"d_c0"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>获取 Cookie 方法 / How to get cookies：</strong></p>
+<ol>
+<li>浏览器打开 https://www.zhihu.com 并登录 / Open browser and login</li>
+<li>按 F12 打开开发者工具 → Application/Storage → Cookies / Press F12 → Application/Storage → Cookies</li>
+<li>复制对应字段的值 / Copy the corresponding field values</li>
+</ol>
+<hr>
+<h2>使用示例 | Usage Examples</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 获取30条热榜 / Get 30 hot items</span>
+node snippets/fetch-hot.js 30
+
+<span class="hljs-comment"># 保存到文件 / Save to file</span>
+node snippets/fetch-hot.js 50 ./zhihu-hot.json
+
+<span class="hljs-comment"># 自定义频率限制（5秒/次）/ Custom rate limit (5 seconds per request)</span>
+RATE_LIMIT=5000 node snippets/fetch-hot.js
+</code></pre>
+<hr>
+<h2>在报告中使用 | Use in Reports</h2>
+<pre><code class="hljs language-javascript"><span class="hljs-keyword">const</span> { fetchWithFallback } = <span class="hljs-built_in">require</span>(<span class="hljs-string">'./snippets/fetch-hot.js'</span>);
+
+<span class="hljs-keyword">const</span> data = <span class="hljs-keyword">await</span> <span class="hljs-title function_">fetchWithFallback</span>({
+  <span class="hljs-attr">limit</span>: <span class="hljs-number">30</span>,
+  <span class="hljs-attr">rateLimitMs</span>: <span class="hljs-number">2000</span>
+});
+
+<span class="hljs-comment">// 自动选择最佳认证方式 / Auto-select best auth method</span>
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">'认证方式 / Auth method:'</span>, data.<span class="hljs-property">meta</span>.<span class="hljs-property">auth_method</span>);
+<span class="hljs-comment">// browser_profile | file_cookie | fallback_source</span>
+
+report.<span class="hljs-property">zhihu</span> = data.<span class="hljs-property">data</span>;
+</code></pre>
+<hr>
+<h2>文件结构 | File Structure</h2>
+<pre><code>zhihu-fetcher/
+├── SKILL.md                    # 本文档 / This document
+├── config/
+│   └── fallback-sources.json   # 配置：cookie + 备用源 / Config: cookie + fallback
+├── data/
+│   ├── zhihu.db                # SQLite数据库 (自动创建) / SQLite DB (auto-created)
+│   └── index.html              # HTML可视化报告 (自动生成) / HTML report (auto-generated)
+├── scripts/
+│   ├── init_db.py              # 数据库初始化 / DB initialization
+│   ├── db.py                   # 数据库操作模块 / DB operations module
+│   ├── save_to_db.py           # 采集并保存到数据库 / Collection &amp; save
+│   ├── query.py                # 数据查询工具 / Data query tool
+│   └── generate_html.py        # HTML可视化报告生成 / HTML report generation
+└── snippets/
+    ├── hot.js                  # 浏览器提取代码 / Browser extraction
+    ├── search.js               # 搜索提取代码 / Search extraction
+    ├── rate-limiter.js         # 频率限制器 / Rate limiter
+    ├── cookie-manager.js       # Cookie 管理 / Cookie manager
+    ├── fallback.js             # 备用源获取 / Fallback source
+    ├── fetch-hot.js            # 完整热榜获取（三级认证）/ Full hot list (3-level auth)
+    └── test-simple.js          # 测试脚本 / Test script
+</code></pre>
+<hr>
+<h2>数据输出 | Data Output</h2>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"meta"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"source"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"zhihu"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"fetch_time"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2026-03-15T08:30:00.000Z"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"mode"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"hot"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"auth_method"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"file_cookie"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"rate_limited"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"count"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">30</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"rank"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"heat"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">4030000</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<hr>
+<h2>生成HTML可视化报告 | Generate HTML Visualization Report</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 生成可视化HTML报告 / Generate visual HTML report</span>
+python3 scripts/generate_html.py
+
+<span class="hljs-comment"># 打开查看 / Open to view</span>
+open data/index.html
+</code></pre>
+<p><strong>HTML报告功能 / HTML Report Features：</strong></p>
+<ul>
+<li>📅 <strong>日期筛选 / Date Filter</strong> - 选择具体日期或日期范围 | Select specific date or range</li>
+<li>🔍 <strong>关键词搜索 / Keyword Search</strong> - 实时搜索标题 | Real-time title search</li>
+<li>🔥 <strong>热度筛选 / Heat Filter</strong> - 按最小热度值筛选 | Filter by minimum heat value</li>
+<li>🏆 <strong>排名标识 / Ranking Display</strong> - Top 3 特殊颜色标识 | Top 3 special color marking</li>
+<li>📊 <strong>数据统计 / Data Stats</strong> - 实时显示筛选结果数量 | Real-time filtered results count</li>
+</ul>
+<hr>
+<h2>直接查询数据库 | Direct Database Query</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 进入数据库 / Enter database</span>
+sqlite3 data/zhihu.db
+
+<span class="hljs-comment"># 查看今天的数据 / View today's data</span>
+SELECT rank, title, heat FROM articles 
+WHERE fetch_date = <span class="hljs-built_in">date</span>(<span class="hljs-string">'now'</span>) 
+ORDER BY rank LIMIT 10;
+
+<span class="hljs-comment"># 查看最近7天每天采集多少条 / View daily count for last 7 days</span>
+SELECT fetch_date, COUNT(*) FROM articles 
+WHERE fetch_date &gt;= <span class="hljs-built_in">date</span>(<span class="hljs-string">'now'</span>, <span class="hljs-string">'-7 days'</span>) 
+GROUP BY fetch_date ORDER BY fetch_date DESC;
+
+<span class="hljs-comment"># 查看抓取日志 / View fetch logs</span>
+SELECT * FROM fetch_logs ORDER BY started_at DESC LIMIT 5;
+</code></pre>
+<hr>
+<h2>扩展备用源 | Extend Fallback Sources</h2>
+<p>编辑 <code>config/fallback-sources.json</code> / Edit <code>config/fallback-sources.json</code>：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"fallbacks"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"zhihu-hot-hub"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"markdown"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"priority"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span>
+    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"another-api"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://api.example.com/zhihu-hot.json"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"json"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"priority"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<hr>
+<h2>认证优先级配置 | Auth Priority Configuration</h2>
+<p>如需调整认证顺序，编辑配置 / To adjust auth priority, edit config：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"auth"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"priority"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+      <span class="hljs-string">"file_cookie"</span><span class="hljs-punctuation">,</span>        <span class="hljs-comment">// 优先使用固化 cookie / Prefer file cookie</span>
+      <span class="hljs-string">"browser_profile"</span><span class="hljs-punctuation">,</span>    <span class="hljs-comment">// 其次使用 browser / Then browser</span>
+      <span class="hljs-string">"fallback_source"</span>     <span class="hljs-comment">// 最后使用备用源 / Finally fallback</span>
+    <span class="hljs-punctuation">]</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<hr>
+<h2>测试状态 | Test Status</h2>
+<p>✅ <strong>已通过测试 / Tested</strong></p>
+<ul>
+<li>Browser Profile: 需要手动登录 / Requires manual login</li>
+<li>File Cookie: 需配置后测试 / Requires configuration</li>
+<li>Fallback Source: ✅ 成功获取 26 条数据 / Successfully fetched 26 items</li>
+</ul>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 测试备用源 / Test fallback</span>
+node snippets/test-simple.js
+</code></pre>
+<hr>
+<h2>注意事项 | Notes</h2>
+<ol>
+<li><strong>Cookie 有效期 / Cookie Expiration</strong> - 固化 cookie 可能过期，需定期更新 / File cookies may expire, update regularly</li>
+<li><strong>频率限制 / Rate Limiting</strong> - 默认 2 秒/次，避免触发反爬 / Default 2 sec/request, avoid anti-crawl</li>
+<li><strong>备用源延迟 / Fallback Delay</strong> - GitHub 源可能有 1 小时延迟 / GitHub source may have 1-hour delay</li>
+<li><strong>安全性 / Security</strong> - cookie 配置文件中不要提交到 Git / Don't commit cookie config to Git</li>
+</ol>
+<hr>
+<h2>适用场景 | Use Cases</h2>
+<p>| 场景 / Scenario | 推荐方式 / Recommended | 原因 / Reason |
+|----------------|---------------------|--------------|
+| 日常开发 / Daily dev | Browser Profile | 最稳定、数据最全 / Most stable, complete data |
+| CI/CD 自动化 / Automation | File Cookie | 无需交互、可固化 / No interaction, reproducible |
+| 应急备用 / Emergency | Fallback Source | 无需任何认证 / No auth required |</p>
+<hr>
+<h2>设计对比 | Design Comparison</h2>
+<p>| 方案 / Solution | 复杂度 / Complexity | 可靠性 / Reliability | 适用场景 / Use Case |
+|----------------|---------------------|---------------------|---------------------|
+| <strong>本方案 / This solution</strong> | 低 / Low | 高（三级降级）/ High (3-level) | 调研数据获取 / Research data |
+| 小红书式 / XHS-style | 高 / High | 高 / High | 运营自动化 / Ops automation |
+| 纯 API / Pure API | 中 / Medium | 中 / Medium | 生产环境 / Production |</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.1.0</dd></div><div><dt>Skill 文件</dt><dd>25</dd></div><div><dt>未压缩大小</dt><dd>100.5 KB</dd></div><div><dt>更新于</dt><dd>2026-10-26 15:29:02</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://github.com/user-attachments/assets/39adbeac-1f43-4a31-bb9b-d6f65e905295"><link rel="preload" as="image" href="scripts/assets/toolkit-better.gif"><link rel="preload" as="image" href="https://img.shields.io/npm/v/@cloudbase/cloudbase-mcp?color=3B82F6&amp;label=npm&amp;logo=npm&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/npm/dw/@cloudbase/cloudbase-mcp?color=10B981&amp;label=downloads&amp;logo=npm&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/github/stars/TencentCloudBase/CloudBase-AI-ToolKit?color=F59E0B&amp;label=stars&amp;logo=github&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/github/forks/TencentCloudBase/CloudBase-AI-ToolKit?color=8B5CF6&amp;label=forks&amp;logo=github&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/github/issues/TencentCloudBase/CloudBase-AI-ToolKit?color=EC4899&amp;label=issues&amp;logo=github&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/badge/license-MIT-6366F1?logo=github&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/github/contributors/TencentCloudBase/CloudBase-AI-ToolKit?color=06B6D4&amp;label=contributors&amp;logo=github&amp;style=flat-square"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><link rel="preload" as="image" href="https://img.shields.io/badge/CNB-CloudBase--AI--ToolKit-3B82F6?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIHZpZXdCb3g9IjAgMCAxMiAxMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIHJ4PSIyIiBmaWxsPSIjM0I4MkY2Ii8+PHBhdGggZD0iTTUgM0g3VjVINSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNNSA3SDdWOUg1IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIvPjwvc3ZnPg==&amp;style=flat-square"><link rel="preload" as="image" href="https://deepwiki.com/badge.svg"><link rel="preload" as="image" href="https://lobehub.com/badge/mcp/tencentcloudbase-cloudbase-ai-toolkit"><link rel="preload" as="image" href="https://img.shields.io/badge/-share%20on%20x-black?labelColor=black&amp;logo=x&amp;logoColor=white&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/badge/-share%20on%20telegram-black?labelColor=black&amp;logo=telegram&amp;logoColor=white&amp;style=flat-square"><link rel="preload" as="image" href="https://img.shields.io/badge/-share%20on%20weibo-black?labelColor=black&amp;logo=sinaweibo&amp;logoColor=white&amp;style=flat-square"><link rel="preload" as="image" href="https://github.com/user-attachments/assets/86294f88-632e-46b5-958f-94d8c8b85070"><link rel="preload" as="image" href="https://img.shields.io/github/stars/TencentCloudBase/CloudBase-AI-ToolKit?style=social"><link rel="preload" as="image" href="https://github.com/user-attachments/assets/f769beb7-5710-4397-8854-af2b7e452f70"><link rel="preload" as="image" href="scripts/assets/cloudbase-mcp-card-01.png"><link rel="preload" as="image" href="scripts/assets/cloudbase-mcp-card-02.png"><link rel="preload" as="image" href="scripts/assets/cloudbase-mcp-card-03.png"><link rel="preload" as="image" href="scripts/assets/cloudbase-mcp-card-04.png"><link rel="preload" as="image" href="scripts/assets/cloudbase-mcp-card-05.png"><link rel="preload" as="image" href="scripts/assets/cloudbase-mcp-card-06.png"><link rel="preload" as="image" href="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-001.png"><link rel="preload" as="image" href="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-004.png"><link rel="preload" as="image" href="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-005.png"><link rel="preload" as="image" href="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-009.png"><link rel="preload" as="image" href="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/mcp/toolkit-qrcode.png"><link rel="preload" as="image" href="https://api.star-history.com/svg?repos=TencentCloudBase/CloudBase-AI-ToolKit&amp;type=Timeline"><link rel="preload" as="image" href="../../ext/contrib.rocks/image_380b500f.svg"><title>金大哥 - 云开发MCP MCP 详情</title><meta name="description" content="云开发 CloudBase 是专为 AI Coding 提供的 AI 原生后端服务，通过 MCP 可以获得数据库、登录认证、云函数、容器托管、网站托管等一站式的后端集成和部署"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 云开发MCP MCP 详情"><meta property="og:description" content="云开发 CloudBase 是专为 AI Coding 提供的 AI 原生后端服务，通过 MCP 可以获得数据库、登录认证、云函数、容器托管、网站托管等一站式的后端集成和部署"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 云开发MCP MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/cloudbase-ai-toolkit/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/cloudbase-ai-toolkit/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>云开发MCP</h1><p>云开发 CloudBase 是专为 AI Coding 提供的 AI 原生后端服务，通过 MCP 可以获得数据库、登录认证、云函数、容器托管、网站托管等一站式的后端集成和部署</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>—</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><div align="center"><a name="user-content-readme-top"></a>
+<p><a href="https://tencentcloudbase.github.io/CloudBase-MCP/2025/"><img width="3094" height="654" alt="banner" src="../../assets/letters/e9d71f5ee7c9.png"></a></p>
+<p><img src="../../assets/letters/02aa629c8b16.png" alt=""></p>
+<h1>CloudBase MCP</h1>
+<p><strong>🪐 AI 编程，一键上线</strong><br>
+连接 AI IDE 与腾讯云 CloudBase 的部署桥梁，让你的 AI 应用即刻上线</p>
+<p><a href="../../mcp/README-EN.md/index.html">English</a> · <strong>简体中文</strong> · <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/">文档</a> · <a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/releases">更新日志</a> · <a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/issues">反馈问题</a></p>
+<!-- -->
+<p><a href="https://www.npmjs.com/package/@cloudbase/cloudbase-mcp"><img src="../../ext/img.shields.io/npm/v/@cloudbase/cloudbase-mcp_ad7d61a4.svg" alt=""></a>
+<a href="https://www.npmjs.com/package/@cloudbase/cloudbase-mcp"><img src="../../ext/img.shields.io/npm/dw/@cloudbase/cloudbase-mcp_229a881d.svg" alt=""></a>
+<a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/stargazers"><img src="../../ext/img.shields.io/github/stars/TencentCloudBase/CloudBase-AI-ToolKit_2ff460cc.svg" alt=""></a>
+<a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/network/members"><img src="../../ext/img.shields.io/github/forks/TencentCloudBase/CloudBase-AI-ToolKit_1f4221a3.svg" alt=""></a>
+<a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/issues"><img src="../../ext/img.shields.io/github/issues/TencentCloudBase/CloudBase-AI-ToolKit_7cc43d2c.svg" alt=""></a>
+<img src="../../ext/img.shields.io/badge/license-MIT-6366F1_31986433.svg" alt="">
+<img src="../../ext/img.shields.io/github/contributors/TencentCloudBase/CloudBase-AI-ToolKit_1d3ee325.svg" alt="">
+<a href="https://cnb.cool/tencent/cloud/cloudbase/CloudBase-AI-ToolKit"><img src="../../ext/img.shields.io/badge/CNB-CloudBase--AI--ToolKit-3B82F6_8061ef01.svg" alt=""></a>
+<a href="https://deepwiki.com/TencentCloudBase/CloudBase-AI-ToolKit"><img src="../../assets/letters/02aa629c8b16.png" alt=""></a>
+<a href="https://lobehub.com/mcp/tencentcloudbase-cloudbase-ai-toolkit"><img src="../../assets/letters/c63ae6dd4fc9.png" alt="MCP Badge"></a></p>
+<p><strong>发现了一个让 AI 编程一键上线的神器，推荐给正在用 AI 编程的朋友</strong></p>
+<p><a href="https://x.com/intent/tweet?hashtags=cloudbase,ai,devtools&amp;text=AI%20%E7%BC%96%E7%A8%8B%2C%20%E4%B8%80%E9%94%AE%E4%B8%8A%E7%BA%BF%EF%BC%81%E5%91%8A%E5%88%AB%E7%B9%81%E7%90%90%E7%9A%84%20DevOps%20%E9%85%8D%E7%BD%AE%2C%20%E4%BB%8E%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%88%B0%E5%BA%94%E7%94%A8%E4%B8%8A%E7%BA%BF%E7%9A%84%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84%20%F0%9F%9A%80&amp;url=https://github.com/TencentCloudBase/CloudBase-AI-ToolKit"><img src="../../ext/img.shields.io/badge/-share%20on%20x-black_5effd54a.svg" alt=""></a>
+<a href="https://t.me/share/url?url=https://github.com/TencentCloudBase/CloudBase-AI-ToolKit&amp;text=AI%20%E7%BC%96%E7%A8%8B%2C%20%E4%B8%80%E9%94%AE%E4%B8%8A%E7%BA%BF%EF%BC%81%E5%91%8A%E5%88%AB%E7%B9%81%E7%90%90%E7%9A%84%20DevOps%20%E9%85%8D%E7%BD%AE%2C%20%E4%BB%8E%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%88%B0%E5%BA%94%E7%94%A8%E4%B8%8A%E7%BA%BF%E7%9A%84%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84%20%F0%9F%9A%80"><img src="../../ext/img.shields.io/badge/-share%20on%20telegram-black_351d00ac.svg" alt=""></a>
+<a href="http://service.weibo.com/share/share.php?sharesource=weibo&amp;title=AI%20%E7%BC%96%E7%A8%8B%2C%20%E4%B8%80%E9%94%AE%E4%B8%8A%E7%BA%BF%EF%BC%81%E5%91%8A%E5%88%AB%E7%B9%81%E7%90%90%E7%9A%84%20DevOps%20%E9%85%8D%E7%BD%AE%2C%20%E4%BB%8E%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%88%B0%E5%BA%94%E7%94%A8%E4%B8%8A%E7%BA%BF%E7%9A%84%E6%9C%80%E7%9F%AD%E8%B7%AF%E5%BE%84%20%F0%9F%9A%80&amp;url=https://github.com/TencentCloudBase/CloudBase-AI-ToolKit"><img src="../../ext/img.shields.io/badge/-share%20on%20weibo-black_04886d38.svg" alt=""></a></p>
+<p><sup>从 AI 提示词到应用上线的最短路径</sup></p>
+<img width="1148" height="389" alt="Clipboard_Screenshot_1764660604" src="../../assets/letters/32096c2e0eff.png">
+<p><a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit"><img src="../../ext/img.shields.io/github/stars/TencentCloudBase/CloudBase-AI-ToolKit_42b47dfa.svg" alt=""></a></p>
+<p><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/tutorials"><img width="791" height="592" alt="Clipboard_Screenshot_1763724670" src="../../assets/letters/32096c2e0eff.png"></a></p>
+</div>
+<h2>为什么你需要 CloudBase MCP？</h2>
+<p>AI 编程工具（如 Cursor、CodeBuddy）解决了<strong>代码生成</strong>的难题。</p>
+<p>但是，从"生成代码"到"应用上线"（部署、配置数据库、CDN、域名），依然存在一条鸿沟。</p>
+<p><strong>CloudBase MCP</strong>（原 CloudBase AI ToolKit）填补了这条鸿沟。</p>
+<p>你不再需要：</p>
+<ul>
+<li>❌ 繁琐的 DevOps 配置和 YAML 文件</li>
+<li>❌ 手动设置云函数和数据库</li>
+<li>❌ 在 IDE 和云控制台之间反复横跳</li>
+</ul>
+<p>你只需要在 AI IDE 中，用自然语言完成从"想法"到"上线"的全过程。</p>
+<details>
+<summary><kbd>目录</kbd></summary>
+<ul>
+<li><a href="#-%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B">🚀 快速开始</a></li>
+<li><a href="#-%E6%A0%B8%E5%BF%83%E7%89%B9%E6%80%A7">✨ 核心特性</a></li>
+<li><a href="#-%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE">📦 安装配置</a></li>
+<li><a href="#-%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B">🎯 使用案例</a></li>
+<li><a href="#-mcp-%E5%B7%A5%E5%85%B7">🧩 MCP 工具</a></li>
+<li><a href="#-%E6%9B%B4%E5%A4%9A%E8%B5%84%E6%BA%90">📚 更多资源</a></li>
+</ul>
+</details>
+<h2>🚀 快速开始</h2>
+<h3>一行配置，立即使用</h3>
+<p>在支持 MCP 的 AI IDE 中（Cursor、WindSurf、CodeBuddy 等）添加下方任一配置即可。连接方式有两种：</p>
+<hr>
+<h4>方式一：本地模式（推荐）</h4>
+<p><strong>含义</strong>：MCP 服务在你本机通过 <code>npx</code> 启动，与 IDE 同机运行。<br>
+<strong>优点</strong>：功能最全（包含上传/下载、模板安装等依赖本地文件系统的能力）。<br>
+<strong>要求</strong>：本机已安装 Node.js，且能执行 <code>npx</code>。</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"cloudbase"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"@cloudbase/cloudbase-mcp@latest"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<hr>
+<h4>方式二：托管模式</h4>
+<p><strong>含义</strong>：MCP 服务运行在腾讯云上，IDE 通过 HTTP 连接云端服务，无需在本地安装或运行 Node。<br>
+<strong>优点</strong>：不依赖本机环境，配置好密钥即可使用。<br>
+<strong>限制</strong>：部分依赖本地文件系统的能力不可用（如本地文件上传、模板下载到本机等）。</p>
+<p>将下面配置中的 <code>&lt;env_id&gt;</code>、<code>&lt;腾讯云 Secret ID&gt;</code>、<code>&lt;腾讯云 Secret Key&gt;</code> 替换为你的环境 ID 和腾讯云 API 密钥：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"cloudbase"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://tcb-api.cloud.tencent.com/mcp/v1?env_id=&lt;env_id&gt;"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"headers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"X-TencentCloud-SecretId"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"&lt;腾讯云 Secret ID&gt;"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"X-TencentCloud-SecretKey"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"&lt;腾讯云 Secret Key&gt;"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>托管模式可选：通过 URL 控制启用哪些插件</strong></p>
+<p>在 <code>url</code> 里加上 query 参数可禁用指定插件，例如禁用 <code>rag</code> 和 <code>env</code>：</p>
+<pre><code>https://tcb-api.cloud.tencent.com/mcp/v1?env_id=YOUR_ENV_ID&amp;disable_plugins=rag&amp;disable_plugins=env
+</code></pre>
+<p>当前可配置的插件名：<code>env</code>, <code>database</code>, <code>functions</code>, <code>hosting</code>, <code>storage</code>, <code>setup</code>, <code>interactive</code>, <code>rag</code>, <code>cloudrun</code>, <code>gateway</code>, <code>download</code>, <code>security-rule</code>, <code>invite-code</code>, <code>capi</code>。</p>
+<blockquote>
+<p>[!TIP]
+<strong>推荐使用 CloudBase AI CLI</strong></p>
+<p>一键安装，自动配置，支持多种 AI 编程工具：</p>
+<pre><code class="hljs language-bash">npm install @cloudbase/cli@latest -g
+</code></pre>
+<p>安装后运行 <code>tcb ai</code> 即可开始使用</p>
+<p><a href="https://docs.cloudbase.net/cli-v1/ai/introduce">查看完整文档</a> | <a href="https://docs.cloudbase.net/practices/ai-cli-mini-program">详细案例教程</a></p>
+</blockquote>
+<h3>首次使用</h3>
+<ol>
+<li>
+<p><strong>登录云开发</strong></p>
+<pre><code>登录云开发
+</code></pre>
+<p>AI 会自动打开登录界面并引导环境选择</p>
+</li>
+<li>
+<p><strong>开始开发</strong></p>
+<pre><code>做一个双人在线对战五子棋网站，支持联机对战，最后进行部署
+</code></pre>
+<p>AI 会自动生成代码、部署到云端并返回访问链接</p>
+</li>
+</ol>
+<h3>支持的 AI IDE</h3>
+<p>| 工具 | 支持平台 | 查看指引 |
+|------|----------|----------|
+| <a href="https://docs.cloudbase.net/cli-v1/ai/introduce">CloudBase AI CLI</a> | 命令行工具 | <a href="https://docs.cloudbase.net/cli-v1/ai/introduce">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/cursor">Cursor</a> | 独立 IDE| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/cursor">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/windsurf">WindSurf</a> | 独立 IDE, VSCode、JetBrains 插件 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/windsurf">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/codebuddy">CodeBuddy</a> | 独立 IDE（已内置 CloudBase），VS Code、JetBrains、微信开发者工具| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/codebuddy">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/cline">CLINE</a> | VS Code 插件 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/cline">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/github-copilot">GitHub Copilot</a> | VS Code 插件 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/github-copilot">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/trae">Trae</a> | 独立 IDE | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/trae">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/tongyi-lingma">通义灵码</a> | 独立 IDE，VS Code、 JetBrains插件 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/tongyi-lingma">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/roocode">RooCode</a> | VS Code插件 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/roocode">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/baidu-comate">文心快码</a> | VS Code、JetBrains插件| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/baidu-comate">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/augment-code">Augment Code</a> | VS Code、JetBrains 插件 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/augment-code">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/claude-code">Claude Code</a> | 命令行工具 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/claude-code">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/gemini-cli">Gemini CLI</a> | 命令行工具 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/gemini-cli">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/openai-codex-cli">OpenAI Codex CLI</a> | 命令行工具 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/openai-codex-cli">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/opencode">OpenCode</a> | 命令行工具 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/opencode">查看指引</a> |
+| <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/qwen-code">Qwen Code</a> | 命令行工具 | <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/qwen-code">查看指引</a> |</p>
+<h2>✨ 如何实现 AI 编程"一键上线"？</h2>
+<h3>1. AI 原生（AI-Native）</h3>
+<p>我们不是简单的"胶水代码"。内置的规则库专为 AI 编程设计，能让 AI 直接生成"可部署"的 CloudBase 最佳实践代码。</p>
+<pre><code class="hljs language-markdown">提示词：生成一个用户登录功能
+<span class="hljs-bullet">-</span> AI 自动生成符合云开发规范的代码
+<span class="hljs-bullet">-</span> 自动配置数据库、云函数、安全规则
+<span class="hljs-bullet">-</span> 一键部署到云端
+</code></pre>
+<img width="1200" alt="AI Native" src="../../assets/letters/6dcd4ce23d88.png">
+<h3>2. 一键部署（One-Click Deploy）</h3>
+<p>AI 自动化的 MCP 部署流，AI 帮你搞定从云函数、数据库到静态网站的<strong>所有</strong>云上资源配置。</p>
+<pre><code class="hljs language-markdown">提示词：部署当前项目到云开发
+<span class="hljs-bullet">-</span> 自动检测项目类型（Web/小程序/后端）
+<span class="hljs-bullet">-</span> 智能配置部署参数
+<span class="hljs-bullet">-</span> 实时显示部署进度
+<span class="hljs-bullet">-</span> 自动返回访问链接
+</code></pre>
+<img width="1200" alt="One-Click Deploy" src="../../assets/letters/08a914cde050.png">
+<h3>3. 智能调试（Smart Debugging）</h3>
+<p>部署出错？不用怕。AI 会自动读取日志，帮你分析并修复问题，真正实现<strong>开发-部署-调试</strong>的闭环。</p>
+<pre><code class="hljs language-markdown">提示词：报错了，错误是 xxxx
+<span class="hljs-bullet">-</span> AI 自动查看云函数日志
+<span class="hljs-bullet">-</span> 分析错误原因
+<span class="hljs-bullet">-</span> 生成修复代码
+<span class="hljs-bullet">-</span> 自动重新部署
+</code></pre>
+<img width="1200" alt="Smart Debugging" src="../../assets/letters/02aa629c8b16.png">
+<h3>4. 全栈支持（Full-Stack Ready）</h3>
+<p>无论是 Web 应用、小程序还是后端服务，AI 都能为你处理，你只需专注业务逻辑。</p>
+<p>| 应用类型 | 技术栈 | 部署方式 |
+|---------|--------|---------|
+| <strong>Web 应用</strong> | React/Vue/Next.js | 静态托管 + CDN |
+| <strong>微信小程序</strong> | 原生/UniApp | 小程序发布 |
+| <strong>后端服务</strong> | Node.js/Python | 云函数/云托管 |</p>
+<img width="1200" alt="Full-Stack Ready" src="../../assets/letters/e69f20e9f683.png">
+<h3>5. 知识检索（Knowledge Search）</h3>
+<p>内置云开发、微信小程序等专业知识库的智能向量检索，让 AI 更懂云开发。</p>
+<pre><code class="hljs language-markdown">提示词：如何使用云数据库实现实时数据同步？
+<span class="hljs-bullet">-</span> 智能检索云开发知识库
+<span class="hljs-bullet">-</span> 返回相关文档和最佳实践
+<span class="hljs-bullet">-</span> 提供代码示例
+</code></pre>
+<img width="1200" alt="Knowledge Search" src="../../assets/letters/a7ee38bb7be4.png">
+<h3>6. 灵活工作流（Flexible Workflow）</h3>
+<p>支持 /spec 和 /no_spec 命令，根据任务复杂度智能选择。</p>
+<pre><code class="hljs language-markdown">/spec - 完整工作流（需求→设计→任务→实现）
+/no<span class="hljs-emphasis">_spec - 快速迭代（直接实现）
+</span></code></pre>
+<img width="1200" alt="Flexible Workflow" src="../../assets/letters/e69f20e9f683.png">
+<h2>📦 安装配置</h2>
+<h3>前置条件</h3>
+<ul>
+<li>✅ Node.js v18.15.0 及以上版本</li>
+<li>✅ 已开通 <a href="https://tcb.cloud.tencent.com/dev">腾讯云开发环境</a></li>
+<li>✅ 安装支持 MCP 的 AI IDE（<a href="#%E6%94%AF%E6%8C%81%E7%9A%84-ai-ide">查看支持的 IDE</a>）</li>
+</ul>
+<h3>配置方式</h3>
+<h4>方式一：CloudBase AI CLI（推荐）</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 安装</span>
+npm install @cloudbase/cli@latest -g
+
+<span class="hljs-comment"># 使用</span>
+tcb ai
+</code></pre>
+<h4>方式二：手动配置 MCP</h4>
+<p>根据你使用的 AI IDE，添加 MCP 配置：</p>
+<details>
+<summary><b>Cursor</b></summary>
+<p>在 <code>.cursor/mcp.json</code> 中添加：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"cloudbase"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"@cloudbase/cloudbase-mcp@latest"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+</details>
+<details>
+<summary><b>WindSurf</b></summary>
+<p>在 <code>.windsurf/settings.json</code> 中添加：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"cloudbase"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"@cloudbase/cloudbase-mcp@latest"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+</details>
+<details>
+<summary><b>CodeBuddy</b></summary>
+<p>CodeBuddy 已内置 CloudBase MCP，无需配置即可使用。</p>
+</details>
+<details>
+<summary><b>其他 IDE</b></summary>
+<p>查看 <a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/">完整配置指南</a> 了解其他 IDE 的配置方式。</p>
+</details>
+<h2>🎯 使用案例</h2>
+<h3>案例 1：双人在线对战五子棋</h3>
+<p><strong>开发过程：</strong></p>
+<ol>
+<li>输入需求："做个双人在线对战五子棋网站，支持联机对战"</li>
+<li>AI 生成：Web 应用 + 云数据库 + 实时数据推送</li>
+<li>自动部署并获得访问链接</li>
+</ol>
+<p><strong>体验地址：</strong> <a href="https://cloud1-5g39elugeec5ba0f-1300855855.tcloudbaseapp.com/gobang/#/">五子棋游戏</a></p>
+<details>
+<summary>查看开发截图</summary>
+<p>| 开发过程 | 最终效果 |
+|---------|---------|
+| <img src="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-001.png" alt=""> | <img src="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-004.png" alt=""> |</p>
+</details>
+<h3>案例 2：AI 宠物养成小程序</h3>
+<p><strong>开发过程：</strong></p>
+<ol>
+<li>输入："开发一个宠物小精灵养成小程序，使用 AI 增强互动"</li>
+<li>AI 生成：小程序 + 云数据库 + AI 云函数</li>
+<li>导入微信开发者工具即可发布</li>
+</ol>
+<details>
+<summary>查看开发截图与小程序预览</summary>
+<p><img src="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-005.png" alt=""></p>
+</details>
+<h3>案例 3：智能问题诊断</h3>
+<p>当应用出现问题时，AI 自动查看日志、分析错误并生成修复代码。</p>
+<details>
+<summary>查看智能诊断过程</summary>
+<p><img src="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/turbo-deploy/turbo-deploy-009.png" alt=""></p>
+</details>
+<h2>🧩 MCP 工具</h2>
+<p>覆盖环境管理、数据库、云函数、静态托管、小程序发布等核心功能。</p>
+<p>| 分类 | 工具 | 核心功能 |
+|------|------|----------|
+| <strong>环境</strong> | 4 个 | 登录认证、环境查询、域名管理 |
+| <strong>数据库</strong> | 11 个 | 集合管理、文档 CRUD、索引、数据模型 |
+| <strong>云函数</strong> | 9 个 | 创建、更新、调用、日志、触发器 |
+| <strong>静态托管</strong> | 5 个 | 文件上传、域名配置、网站部署 |
+| <strong>小程序</strong> | 7 个 | 上传、预览、构建、配置、调试 |
+| <strong>工具支持</strong> | 4 个 | 模板、知识库搜索、联网搜索、交互对话 |</p>
+<p><a href="../../mcp/doc/mcp-tools.md/index.html">查看完整工具文档</a> | <a href="scripts/tools.json">工具规格 JSON</a></p>
+<h2>📚 更多资源</h2>
+<h3>文档</h3>
+<ul>
+<li><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/getting-started">快速开始</a></li>
+<li><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/ide-setup/">IDE 配置指南</a></li>
+<li><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/templates">项目模板</a></li>
+<li><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/development">开发指南</a></li>
+<li><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/plugins">插件系统</a></li>
+<li><a href="https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/faq">常见问题</a></li>
+</ul>
+<h2>💬 社区</h2>
+<h3>微信交流群</h3>
+<div align="center">
+<img src="../../ext/7463-tcb-advanced-a656fc-1257967285.tcb.qcloud.la/mcp/toolkit-qrcode.png" width="200" alt="微信群二维码">
+<br>
+<i>扫码加入微信技术交流群</i>
+</div>
+<h3>其他交流方式</h3>
+<p>| 平台 | 链接 | 说明 |
+|------|------|------|
+| <strong>官方文档</strong> | <a href="https://docs.cloudbase.net/">查看文档</a> | 完整的云开发文档 |
+| <strong>Issue 反馈</strong> | <a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/issues">提交问题</a> | Bug 反馈和功能请求 |</p>
+<h2>Star History</h2>
+<p><a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit"><img src="../../assets/letters/02aa629c8b16.png" alt="Star History Chart"></a></p>
+<h2>Contributors</h2>
+<p>感谢所有为 CloudBase MCP 做出贡献的开发者！</p>
+<p><a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/graphs/contributors"><img src="../../ext/contrib.rocks/image_380b500f.svg" alt="Contributors"></a></p>
+<hr>
+<div align="center">
+<p><strong>如果这个项目对你有帮助，请给我们一个 Star！</strong></p>
+<p><a href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit/stargazers"><img src="../../ext/img.shields.io/github/stars/TencentCloudBase/CloudBase-AI-ToolKit_2ff460cc.svg" alt=""></a></p>
+<p><a href="../../mcp/LICENSE/index.html">MIT</a> © TencentCloudBase</p>
+</div>
+<!-- -->
+<!-- -->
+<!-- -->
+<!-- -->
+</article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>TencentCloudBase</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/TencentCloudBase/CloudBase-AI-ToolKit" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-11-10 00:00:53</em></span><span><strong>ID</strong><em>cloudbase-ai-toolkit</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label><label for="mcp-env-schema-tab" role="tab">env_schema</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "mcp_params": [
+    {
+      "isHeader": false,
+      "required": true,
+      "fieldName": "TENCENTCLOUD_SECRETID",
+      "fieldType": "",
+      "placeholder": "请输入腾讯云 SecretId",
+      "userVisible": true,
+      "defaultValue": ""
+    },
+    {
+      "isHeader": false,
+      "required": true,
+      "fieldName": "TENCENTCLOUD_SECRETKEY",
+      "fieldType": "",
+      "placeholder": "请输入腾讯云 SecretKey",
+      "userVisible": true,
+      "defaultValue": ""
+    },
+    {
+      "isHeader": false,
+      "required": false,
+      "fieldName": "TENCENTCLOUD_SESSIONTOKEN",
+      "fieldType": "",
+      "placeholder": "腾讯云临时密钥Token，如果使用临时密钥才需要传入",
+      "userVisible": true,
+      "defaultValue": ""
+    },
+    {
+      "isHeader": false,
+      "required": true,
+      "fieldName": "CLOUDBASE_ENV_ID",
+      "fieldType": "",
+      "placeholder": "请输入云开发环境 ID",
+      "userVisible": true,
+      "defaultValue": ""
+    }
+  ],
+  "source_site": "github",
+  "sample_prompts": [
+    "检查我的云开发数据库中是否存在名为'users'的集合",
+    "在云开发数据库中创建一个名为'orders'的新集合",
+    "查询云开发数据库中'products'集合的前10条记录"
+  ]
+}</code></pre></div><div class="mcp-config-pane env-schema"><div class="mcp-config-toolbar"><span>env_schema</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>[
+  {
+    "isHeader": false,
+    "required": true,
+    "fieldName": "TENCENTCLOUD_SECRETID",
+    "fieldType": "",
+    "placeholder": "请输入腾讯云 SecretId",
+    "userVisible": true,
+    "defaultValue": ""
+  },
+  {
+    "isHeader": false,
+    "required": true,
+    "fieldName": "TENCENTCLOUD_SECRETKEY",
+    "fieldType": "",
+    "placeholder": "请输入腾讯云 SecretKey",
+    "userVisible": true,
+    "defaultValue": ""
+  },
+  {
+    "isHeader": false,
+    "required": false,
+    "fieldName": "TENCENTCLOUD_SESSIONTOKEN",
+    "fieldType": "",
+    "placeholder": "腾讯云临时密钥Token，如果使用临时密钥才需要传入",
+    "userVisible": true,
+    "defaultValue": ""
+  },
+  {
+    "isHeader": false,
+    "required": true,
+    "fieldName": "CLOUDBASE_ENV_ID",
+    "fieldType": "",
+    "placeholder": "请输入云开发环境 ID",
+    "userVisible": true,
+    "defaultValue": ""
+  }
+]</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span class="mcp-empty-chip">该区块暂无内容</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span class="mcp-empty-chip">该区块暂无内容</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

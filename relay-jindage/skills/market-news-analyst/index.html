@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Market News Analyst Skill 详情</title><meta name="description" content="用于分析近期的市场热点新闻及其对股票和商品市场的影响。当用户要求分析过去10天的重大财经新闻、解读货币政策（如FOMC、ECB、BOJ）的市场反应、评估地缘政治事件对商品的影响，或回顾大盘股财报时，应使用此技能。该技能自动收集新闻并生成按影响力排序的分析报告，所有分析与输出均使用英语。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Market News Analyst Skill 详情"><meta property="og:description" content="用于分析近期的市场热点新闻及其对股票和商品市场的影响。当用户要求分析过去10天的重大财经新闻、解读货币政策（如FOMC、ECB、BOJ）的市场反应、评估地缘政治事件对商品的影响，或回顾大盘股财报时，应使用此技能。该技能自动收集新闻并生成按影响力排序的分析报告，所有分析与输出均使用英语。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Market News Analyst Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/market-news-analyst/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/market-news-analyst/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Market News Analyst</h1><p>用于分析近期的市场热点新闻及其对股票和商品市场的影响。当用户要求分析过去10天的重大财经新闻、解读货币政策（如FOMC、ECB、BOJ）的市场反应、评估地缘政治事件对商品的影响，或回顾大盘股财报时，应使用此技能。该技能自动收集新闻并生成按影响力排序的分析报告，所有分析与输出均使用英语。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/market-news-analyst" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/market-news-analyst/package/index.html" download="Market News Analyst.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>12K</dd></div><div><dt>安装</dt><dd>2.9K</dd></div><div><dt>星标</dt><dd>31</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Market News Analyst</h1>
+<h2>Overview</h2>
+<p>This skill enables comprehensive analysis of market-moving news events from the past 10 days, focusing on their impact on US equity markets and commodities. The skill automatically collects news from trusted sources using WebSearch and WebFetch tools, evaluates market impact magnitude, analyzes actual market reactions, and produces structured English reports ranked by market impact significance.</p>
+<h2>When to Use This Skill</h2>
+<p>Use this skill when:</p>
+<ul>
+<li>User requests analysis of recent major market news (past 10 days)</li>
+<li>User wants to understand market reactions to specific events (FOMC decisions, earnings, geopolitical)</li>
+<li>User needs comprehensive market news summary with impact assessment</li>
+<li>User asks about correlations between news events and commodity price movements</li>
+<li>User requests analysis of how central bank policy announcements affected markets</li>
+</ul>
+<p>Example user requests:</p>
+<ul>
+<li>"Analyze the major market news from the past 10 days"</li>
+<li>"How did the latest FOMC decision impact the market?"</li>
+<li>"What were the most important market-moving events this week?"</li>
+<li>"Analyze recent geopolitical news and commodity price reactions"</li>
+<li>"Review mega-cap tech earnings and their market impact"</li>
+</ul>
+<h2>Analysis Workflow</h2>
+<p>Follow this structured 6-step workflow when analyzing market news:</p>
+<h3>Step 1: News Collection via WebSearch/WebFetch</h3>
+<p><strong>Objective:</strong> Gather comprehensive news from the past 10 days covering major market-moving events.</p>
+<p><strong>Search Strategy:</strong></p>
+<p>Execute parallel WebSearch queries covering different news categories:</p>
+<p><strong>Monetary Policy:</strong></p>
+<ul>
+<li>Search: "FOMC meeting past 10 days", "Federal Reserve interest rate", "ECB policy decision", "Bank of Japan"</li>
+<li>Target: Central bank decisions, forward guidance changes, inflation commentary</li>
+</ul>
+<p><strong>Inflation/Economic Data:</strong></p>
+<ul>
+<li>Search: "CPI inflation report [current month]", "jobs report NFP", "GDP data", "PPI producer prices"</li>
+<li>Target: Major economic data releases and surprises</li>
+</ul>
+<p><strong>Mega-Cap Earnings:</strong></p>
+<ul>
+<li>Search: "Apple earnings [current quarter]", "Microsoft earnings", "NVIDIA earnings", "Amazon earnings", "Tesla earnings", "Meta earnings", "Google earnings"</li>
+<li>Target: Results, guidance, market reactions for largest companies</li>
+</ul>
+<p><strong>Geopolitical Events:</strong></p>
+<ul>
+<li>Search: "Middle East conflict oil prices", "Ukraine war", "US China tensions", "trade war tariffs"</li>
+<li>Target: Conflicts, sanctions, trade disputes affecting markets</li>
+</ul>
+<p><strong>Commodity Markets:</strong></p>
+<ul>
+<li>Search: "oil prices news past week", "gold prices", "OPEC meeting", "natural gas prices", "copper prices"</li>
+<li>Target: Supply disruptions, demand shifts, price movements</li>
+</ul>
+<p><strong>Corporate News:</strong></p>
+<ul>
+<li>Search: "major M&amp;A announcement", "bank earnings", "tech sector news", "bankruptcy", "credit rating downgrade"</li>
+<li>Target: Large corporate events beyond mega-caps</li>
+</ul>
+<p><strong>Recommended News Sources (Priority Order):</strong></p>
+<ol>
+<li>Official sources: FederalReserve.gov, SEC.gov (EDGAR), Treasury.gov, BLS.gov</li>
+<li>Tier 1 financial news: Bloomberg, Reuters, Wall Street Journal, Financial Times</li>
+<li>Specialized: CNBC (real-time), MarketWatch (summaries), S&amp;P Global Platts (commodities)</li>
+</ol>
+<p><strong>Search Execution:</strong></p>
+<ul>
+<li>Use WebSearch for broad topic searches</li>
+<li>Use WebFetch for specific URLs from official sources or major news outlets</li>
+<li>Collect publication dates to ensure news is within 10-day window</li>
+<li>Capture: Event date, source, headline, key details, market context (pre-market, trading hours, after-hours)</li>
+</ul>
+<p><strong>Filtering Criteria:</strong></p>
+<ul>
+<li>Focus on Tier 1 market-moving events (see references/market_event_patterns.md)</li>
+<li>Prioritize news with clear market impact (price moves, volume spikes)</li>
+<li>Exclude: Stock-specific small-cap news, minor product updates, routine filings</li>
+</ul>
+<p>Think in English throughout collection process. Document each significant news item with:</p>
+<ul>
+<li>Date and time</li>
+<li>Event type (monetary policy, earnings, geopolitical, etc.)</li>
+<li>Source reliability tier</li>
+<li>Initial market reaction (if observable)</li>
+</ul>
+<h3>Step 2: Load Knowledge Base References</h3>
+<p><strong>Objective:</strong> Access domain expertise to inform impact assessment.</p>
+<p>Load relevant reference files based on collected news types:</p>
+<p><strong>Always Load:</strong></p>
+<ul>
+<li><code>references/market_event_patterns.md</code> - Comprehensive patterns for all major event types</li>
+<li><code>references/trusted_news_sources.md</code> - Source credibility assessment</li>
+</ul>
+<p><strong>Conditionally Load (Based on News Collected):</strong></p>
+<p>If <strong>monetary policy news</strong> found:</p>
+<ul>
+<li>Focus on: market_event_patterns.md → Central Bank Monetary Policy Events section</li>
+<li>Key frameworks: Interest rate hike/cut reactions, QE/QT impacts, hawkish/dovish tone</li>
+</ul>
+<p>If <strong>geopolitical events</strong> found:</p>
+<ul>
+<li>Load: <code>references/geopolitical_commodity_correlations.md</code></li>
+<li>Focus on: Energy Commodities, Precious Metals, regional frameworks matching event</li>
+</ul>
+<p>If <strong>mega-cap earnings</strong> found:</p>
+<ul>
+<li>Load: <code>references/corporate_news_impact.md</code></li>
+<li>Focus on: Specific company sections, sector contagion patterns</li>
+</ul>
+<p>If <strong>commodity news</strong> found:</p>
+<ul>
+<li>Load: <code>references/geopolitical_commodity_correlations.md</code></li>
+<li>Focus on: Specific commodity sections (Oil, Gold, Copper, etc.)</li>
+</ul>
+<p><strong>Knowledge Integration:</strong>
+Compare collected news against historical patterns to:</p>
+<ul>
+<li>Predict expected market reactions</li>
+<li>Identify anomalies (market reacted differently than historical pattern)</li>
+<li>Assess whether reaction was typical magnitude or outsized</li>
+<li>Determine if contagion occurred as expected</li>
+</ul>
+<h3>Step 3: Impact Magnitude Assessment</h3>
+<p><strong>Objective:</strong> Rank each news event by market impact significance.</p>
+<p><strong>Impact Assessment Framework:</strong></p>
+<p>For each news item, evaluate across three dimensions:</p>
+<p><strong>1. Asset Price Impact (Primary Factor):</strong></p>
+<p>Measure actual or estimated price movements:</p>
+<p><strong>Equity Markets:</strong></p>
+<ul>
+<li>
+<p>Index-level: S&amp;P 500, Nasdaq 100, Dow Jones</p>
+<ul>
+<li>Severe: ±2%+ in day</li>
+<li>Major: ±1-2%</li>
+<li>Moderate: ±0.5-1%</li>
+<li>Minor: ±0.2-0.5%</li>
+<li>Negligible: &lt;0.2%</li>
+</ul>
+</li>
+<li>
+<p>Sector-level: Specific sector ETFs</p>
+<ul>
+<li>Severe: ±5%+</li>
+<li>Major: ±3-5%</li>
+<li>Moderate: ±1-3%</li>
+<li>Minor: &lt;1%</li>
+</ul>
+</li>
+<li>
+<p>Stock-specific: Individual mega-caps</p>
+<ul>
+<li>Severe: ±10%+ (and index weight causes index move)</li>
+<li>Major: ±5-10%</li>
+<li>Moderate: ±2-5%</li>
+</ul>
+</li>
+</ul>
+<p><strong>Commodity Markets:</strong></p>
+<ul>
+<li>
+<p>Oil (WTI/Brent):</p>
+<ul>
+<li>Severe: ±5%+</li>
+<li>Major: ±3-5%</li>
+<li>Moderate: ±1-3%</li>
+</ul>
+</li>
+<li>
+<p>Gold:</p>
+<ul>
+<li>Severe: ±3%+</li>
+<li>Major: ±1.5-3%</li>
+<li>Moderate: ±0.5-1.5%</li>
+</ul>
+</li>
+<li>
+<p>Base Metals (Copper, etc.):</p>
+<ul>
+<li>Severe: ±4%+</li>
+<li>Major: ±2-4%</li>
+<li>Moderate: ±1-2%</li>
+</ul>
+</li>
+</ul>
+<p><strong>Bond Markets:</strong></p>
+<ul>
+<li>10-Year Treasury Yield:<!-- -->
+<ul>
+<li>Severe: ±20bps+ in day</li>
+<li>Major: ±10-20bps</li>
+<li>Moderate: ±5-10bps</li>
+</ul>
+</li>
+</ul>
+<p><strong>Currency Markets:</strong></p>
+<ul>
+<li>USD Index (DXY):<!-- -->
+<ul>
+<li>Severe: ±1.5%+</li>
+<li>Major: ±0.75-1.5%</li>
+<li>Moderate: ±0.3-0.75%</li>
+</ul>
+</li>
+</ul>
+<p><strong>2. Breadth of Impact (Multiplier):</strong></p>
+<p>Assess how many markets/sectors affected:</p>
+<ul>
+<li>
+<p><strong>Systemic (3x multiplier):</strong> Multiple asset classes, global markets</p>
+<ul>
+<li>Examples: FOMC surprise, banking crisis, major war outbreak</li>
+</ul>
+</li>
+<li>
+<p><strong>Cross-Asset (2x multiplier):</strong> Equities + commodities, or equities + bonds</p>
+<ul>
+<li>Examples: Inflation surprise, geopolitical supply shock</li>
+</ul>
+</li>
+<li>
+<p><strong>Sector-Wide (1.5x multiplier):</strong> Entire sector or related sectors</p>
+<ul>
+<li>Examples: Tech earnings cluster, energy policy announcement</li>
+</ul>
+</li>
+<li>
+<p><strong>Stock-Specific (1x multiplier):</strong> Single company (unless mega-cap with index impact)</p>
+<ul>
+<li>Examples: Individual company earnings, M&amp;A</li>
+</ul>
+</li>
+</ul>
+<p><strong>3. Forward-Looking Significance (Modifier):</strong></p>
+<p>Consider future implications:</p>
+<ul>
+<li>
+<p><strong>Regime Change (+50%):</strong> Fundamental market structure shift</p>
+<ul>
+<li>Examples: Fed pivot from hiking to cutting, major geopolitical realignment</li>
+</ul>
+</li>
+<li>
+<p><strong>Trend Confirmation (+25%):</strong> Reinforces existing trajectory</p>
+<ul>
+<li>Examples: Consecutive strong inflation prints, sustained earnings beats</li>
+</ul>
+</li>
+<li>
+<p><strong>Isolated Event (0%):</strong> One-off with limited forward signal</p>
+<ul>
+<li>Examples: Single data point within range, company-specific issue</li>
+</ul>
+</li>
+<li>
+<p><strong>Contrary Signal (-25%):</strong> Contradicts prevailing narrative</p>
+<ul>
+<li>Examples: Good news ignored by market, bad news rallied</li>
+</ul>
+</li>
+</ul>
+<p><strong>Impact Score Calculation:</strong></p>
+<pre><code>Impact Score = (Price Impact Score × Breadth Multiplier) + Forward-Looking Modifier
+
+Price Impact Score:
+- Severe: 10 points
+- Major: 7 points
+- Moderate: 4 points
+- Minor: 2 points
+- Negligible: 1 point
+</code></pre>
+<p><strong>Example Calculations:</strong></p>
+<p><strong>FOMC 75bps Rate Hike (hawkish tone):</strong></p>
+<ul>
+<li>Price Impact: S&amp;P 500 -2.5% (Severe = 10 points)</li>
+<li>Breadth: Systemic (equities, bonds, USD, commodities all moved) = 3x</li>
+<li>Forward: Trend confirmation (ongoing tightening) = +25%</li>
+<li><strong>Score: (10 × 3) × 1.25 = 37.5</strong></li>
+</ul>
+<p><strong>NVIDIA Earnings Beat:</strong></p>
+<ul>
+<li>Price Impact: NVDA +15%, Nasdaq +1.5% (Severe = 10 points)</li>
+<li>Breadth: Sector-wide (semis, tech broadly) = 1.5x</li>
+<li>Forward: Trend confirmation (AI demand) = +25%</li>
+<li><strong>Score: (10 × 1.5) × 1.25 = 18.75</strong></li>
+</ul>
+<p><strong>Geopolitical Flare-up (Middle East):</strong></p>
+<ul>
+<li>Price Impact: Oil +8%, S&amp;P -1.2% (Severe = 10 points)</li>
+<li>Breadth: Cross-asset (oil, equities, gold) = 2x</li>
+<li>Forward: Isolated event (no escalation) = 0%</li>
+<li><strong>Score: (10 × 2) × 1.0 = 20</strong></li>
+</ul>
+<p><strong>Single Stock Earnings (Non-Mega-Cap):</strong></p>
+<ul>
+<li>Price Impact: Stock +12%, no index impact (Major = 7 points)</li>
+<li>Breadth: Stock-specific = 1x</li>
+<li>Forward: Isolated = 0%</li>
+<li><strong>Score: (7 × 1) × 1.0 = 7</strong></li>
+</ul>
+<p><strong>Ranking:</strong>
+After scoring all news items, rank from highest to lowest impact score. This determines report ordering.</p>
+<h3>Step 4: Market Reaction Analysis</h3>
+<p><strong>Objective:</strong> Analyze how markets actually responded to each event.</p>
+<p>For each significant news item (Impact Score &gt;5), conduct detailed reaction analysis:</p>
+<p><strong>Immediate Reaction (Intraday):</strong></p>
+<ul>
+<li>Direction: Positive, negative, mixed</li>
+<li>Magnitude: Align with price impact categories</li>
+<li>Timing: Pre-market, during trading, after-hours</li>
+<li>Volatility: VIX movement, bid-ask spreads</li>
+</ul>
+<p><strong>Multi-Asset Response:</strong></p>
+<p><strong>Equities:</strong></p>
+<ul>
+<li>Index performance (S&amp;P 500, Nasdaq, Dow, Russell 2000)</li>
+<li>Sector rotation (which sectors outperformed/underperformed)</li>
+<li>Individual stock moves (mega-caps, relevant companies)</li>
+<li>Growth vs Value, Large vs Small Cap divergences</li>
+</ul>
+<p><strong>Fixed Income:</strong></p>
+<ul>
+<li>Treasury yields (2Y, 10Y, 30Y)</li>
+<li>Yield curve shape (steepening, flattening, inversion)</li>
+<li>Credit spreads (IG, HY)</li>
+<li>TIPS breakevens (inflation expectations)</li>
+</ul>
+<p><strong>Commodities:</strong></p>
+<ul>
+<li>Energy: Oil (WTI, Brent), Natural Gas</li>
+<li>Precious Metals: Gold, Silver</li>
+<li>Base Metals: Copper, Aluminum (if relevant)</li>
+<li>Agricultural: Wheat, Corn, Soybeans (if relevant)</li>
+</ul>
+<p><strong>Currencies:</strong></p>
+<ul>
+<li>USD Index (DXY)</li>
+<li>EUR/USD, USD/JPY, GBP/USD</li>
+<li>Emerging market currencies</li>
+<li>Safe havens (JPY, CHF)</li>
+</ul>
+<p><strong>Derivatives:</strong></p>
+<ul>
+<li>VIX (volatility index)</li>
+<li>Options activity (put/call ratio, unusual volume)</li>
+<li>Futures positioning</li>
+</ul>
+<p><strong>Pattern Comparison:</strong></p>
+<p>Compare observed reaction against expected pattern from knowledge base:</p>
+<ul>
+<li>
+<p><strong>Consistent:</strong> Reaction matched historical pattern</p>
+<ul>
+<li>Example: Fed hike → Tech stocks down, USD up (as expected)</li>
+</ul>
+</li>
+<li>
+<p><strong>Amplified:</strong> Reaction exceeded typical pattern</p>
+<ul>
+<li>Example: Inflation print +0.3% above consensus → Selloff 2x typical</li>
+<li>Investigate: Positioning, sentiment, cumulative factors</li>
+</ul>
+</li>
+<li>
+<p><strong>Dampened:</strong> Reaction less than historical pattern</p>
+<ul>
+<li>Example: Geopolitical event → Oil barely moved</li>
+<li>Investigate: Already priced in, other offsetting factors</li>
+</ul>
+</li>
+<li>
+<p><strong>Inverse:</strong> Reaction opposite of historical pattern</p>
+<ul>
+<li>Example: Good news ignored, bad news rallied</li>
+<li>Investigate: "Good news is bad news" dynamics, Fed pivot hopes</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anomaly Identification:</strong></p>
+<p>Flag reactions that deviate significantly from patterns:</p>
+<ul>
+<li>Market shrugged off typically market-moving news</li>
+<li>Overreaction to typically minor news</li>
+<li>Contagion failed to spread as expected</li>
+<li>Safe havens didn't work (correlations broke)</li>
+</ul>
+<p><strong>Sentiment Indicators:</strong></p>
+<ul>
+<li>Risk-On vs Risk-Off: Which regime dominated</li>
+<li>Positioning: Evidence of crowded trades unwinding</li>
+<li>Momentum: Follow-through in subsequent sessions or reversal</li>
+</ul>
+<h3>Step 5: Correlation and Causation Assessment</h3>
+<p><strong>Objective:</strong> Distinguish direct impacts from coincidental timing.</p>
+<p><strong>Multi-Event Analysis:</strong></p>
+<p>When multiple significant events occurred in the 10-day period, assess interactions:</p>
+<p><strong>Reinforcing Events:</strong></p>
+<ul>
+<li>Same directional impact</li>
+<li>Example: Hawkish FOMC + hot CPI → Both bearish for equities, amplified move</li>
+<li>Combined impact often non-linear (greater than sum of parts)</li>
+</ul>
+<p><strong>Offsetting Events:</strong></p>
+<ul>
+<li>Opposite directional impacts</li>
+<li>Example: Strong earnings (positive) + geopolitical tensions (negative) → Muted net reaction</li>
+<li>Identify which factor dominated</li>
+</ul>
+<p><strong>Sequential Events:</strong></p>
+<ul>
+<li>One event set up reaction to next</li>
+<li>Example: First rate hike modest reaction, second rate hike severe (cumulative tightening concerns)</li>
+<li>Path dependence matters</li>
+</ul>
+<p><strong>Coincidental Timing:</strong></p>
+<ul>
+<li>Events unrelated but occurred simultaneously</li>
+<li>Difficult to isolate individual impacts</li>
+<li>Note uncertainty in attribution</li>
+</ul>
+<p><strong>Geopolitical-Commodity Correlations:</strong></p>
+<p>For geopolitical events, specifically analyze commodity market reactions using geopolitical_commodity_correlations.md:</p>
+<p><strong>Energy:</strong></p>
+<ul>
+<li>Map conflict/sanction to supply disruption risk</li>
+<li>Assess actual vs feared supply impact</li>
+<li>Duration: Temporary spike vs sustained elevation</li>
+</ul>
+<p><strong>Precious Metals:</strong></p>
+<ul>
+<li>Safe-haven flows vs real rate drivers</li>
+<li>Gold response to risk-off events</li>
+<li>Central bank buying implications</li>
+</ul>
+<p><strong>Industrial Metals:</strong></p>
+<ul>
+<li>Demand destruction from economic slowdown fears</li>
+<li>Supply chain disruptions</li>
+<li>China factor in copper, aluminum</li>
+</ul>
+<p><strong>Agriculture:</strong></p>
+<ul>
+<li>Black Sea grain exports (Russia-Ukraine)</li>
+<li>Weather overlays</li>
+<li>Food security policy responses</li>
+</ul>
+<p><strong>Transmission Mechanisms:</strong></p>
+<p>Trace how news impacts flowed through markets:</p>
+<p><strong>Direct Channel:</strong></p>
+<ul>
+<li>News → Immediate asset price reaction</li>
+<li>Example: OPEC cuts → Oil prices up immediately</li>
+</ul>
+<p><strong>Indirect Channels:</strong></p>
+<ul>
+<li>News → Economic impact → Asset prices</li>
+<li>Example: Rate hike → Mortgage rates up → Housing slows → Homebuilder stocks down</li>
+</ul>
+<p><strong>Sentiment Channel:</strong></p>
+<ul>
+<li>News → Risk appetite shift → Broad asset reallocation</li>
+<li>Example: Banking crisis → Flight to quality → Treasuries rally, stocks sell</li>
+</ul>
+<p><strong>Feedback Loops:</strong></p>
+<ul>
+<li>Initial reaction creates secondary effects</li>
+<li>Example: Stock selloff → Margin calls → Forced selling → Deeper selloff</li>
+</ul>
+<h3>Step 6: Report Generation</h3>
+<p><strong>Objective:</strong> Create structured English Markdown report ranked by market impact.</p>
+<p><strong>Report Structure:</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># Market News Analysis Report - [Date Range]</span>
+
+<span class="hljs-section">## Executive Summary</span>
+
+[3-4 sentences covering:]
+<span class="hljs-bullet">-</span> Period analyzed (specific dates)
+<span class="hljs-bullet">-</span> Number of significant events identified
+<span class="hljs-bullet">-</span> Dominant market theme/regime (risk-on/risk-off, sector rotation)
+<span class="hljs-bullet">-</span> Top 1-2 highest-impact events
+
+<span class="hljs-section">## Market Impact Rankings</span>
+
+[Table format, sorted by Impact Score descending]
+
+| Rank | Event | Date | Impact Score | Asset Classes Affected | Market Reaction |
+|------|-------|------|--------------|------------------------|-----------------|
+| 1 | [Event] | [Date] | [Score] | [Equities, Commodities, etc.] | [Brief reaction] |
+| 2 | ... | ... | ... | ... | ... |
+
+---
+
+<span class="hljs-section">## Detailed Event Analysis</span>
+
+[For each event in rank order, provide comprehensive analysis]
+
+<span class="hljs-section">### [Rank]. [Event Name] (Impact Score: [X])</span>
+
+<span class="hljs-strong">**Event Date:**</span> [Date, Time]
+<span class="hljs-strong">**Event Type:**</span> [Monetary Policy / Earnings / Geopolitical / Economic Data / Corporate]
+<span class="hljs-strong">**News Source:**</span> [Source, with credibility tier]
+
+<span class="hljs-section">#### Event Summary</span>
+[3-4 sentences describing what happened]
+<span class="hljs-bullet">-</span> Key details (e.g., rate decision, earnings beat/miss magnitude, conflict developments)
+<span class="hljs-bullet">-</span> Context (was this expected, surprise factor)
+<span class="hljs-bullet">-</span> Forward guidance or implications stated
+
+<span class="hljs-section">#### Market Reaction</span>
+
+<span class="hljs-strong">**Immediate (Day-of):**</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Equities:**</span> S&amp;P 500 [+/-X%], Nasdaq [+/-X%], Sector rotation [details]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Bonds:**</span> 10Y yield [change], credit spreads [movement]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Commodities:**</span> Oil [+/-X%], Gold [+/-X%], Copper [+/-X%] (if relevant)
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Currencies:**</span> USD [+/-X%], [other relevant pairs]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Volatility:**</span> VIX [level/change]
+
+<span class="hljs-strong">**Follow-Through (Subsequent Sessions):**</span>
+<span class="hljs-bullet">-</span> [Direction: sustained, reversed, or consolidated]
+<span class="hljs-bullet">-</span> [Additional price action details if significant]
+
+<span class="hljs-strong">**Pattern Comparison:**</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Expected Reaction:**</span> [Based on historical patterns from knowledge base]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Actual vs Expected:**</span> [Consistent / Amplified / Dampened / Inverse]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Explanation of Deviation:**</span> [If applicable, why reaction differed]
+
+<span class="hljs-section">#### Impact Assessment Detail</span>
+
+<span class="hljs-strong">**Asset Price Impact:**</span> [Severe/Major/Moderate/Minor] - [Justification]
+<span class="hljs-strong">**Breadth:**</span> [Systemic/Cross-Asset/Sector/Stock-Specific] - [Affected markets]
+<span class="hljs-strong">**Forward Significance:**</span> [Regime Change/Trend Confirmation/Isolated/Contrary] - [Rationale]
+
+<span class="hljs-strong">**Calculated Score:**</span> ([Price Score] × [Breadth Multiplier]) × [Forward Modifier] = [Total]
+
+<span class="hljs-section">#### Sector-Specific Impacts</span>
+
+[If relevant, detail which sectors/industries were most affected]
+<span class="hljs-bullet">-</span> [Sector 1]: [Impact and reason]
+<span class="hljs-bullet">-</span> [Sector 2]: [Impact and reason]
+<span class="hljs-bullet">-</span> [Example: Technology -3% (rate sensitivity), Energy +5% (oil price spillover)]
+
+<span class="hljs-section">#### Geopolitical-Commodity Correlation Analysis</span>
+
+[Include this section only for geopolitical events]
+<span class="hljs-bullet">-</span> [Specific commodity affected]: [Price movement]
+<span class="hljs-bullet">-</span> [Supply/demand mechanism]: [Explanation]
+<span class="hljs-bullet">-</span> [Historical precedent]: [Comparison to similar past events]
+<span class="hljs-bullet">-</span> [Expected duration]: [Temporary shock vs sustained impact]
+
+[Repeat detailed analysis for each ranked event]
+
+---
+
+<span class="hljs-section">## Thematic Synthesis</span>
+
+<span class="hljs-section">### Dominant Market Narrative</span>
+[Identify overarching theme across the 10-day period]
+<span class="hljs-bullet">-</span> [E.g., "Persistent inflation concerns dominated despite mixed economic data"]
+<span class="hljs-bullet">-</span> [E.g., "Tech sector strength drove markets higher despite geopolitical headwinds"]
+
+<span class="hljs-section">### Interconnected Events</span>
+[Analyze how events related or compounded]
+<span class="hljs-bullet">-</span> [Event A] + [Event B] → [Combined impact analysis]
+<span class="hljs-bullet">-</span> [Sequential causation if applicable]
+
+<span class="hljs-section">### Market Regime Assessment</span>
+<span class="hljs-strong">**Risk Appetite:**</span> [Risk-On / Risk-Off / Mixed]
+<span class="hljs-strong">**Evidence:**</span>
+<span class="hljs-bullet">-</span> [Supporting indicators: sector performance, safe haven flows, credit spreads, VIX]
+
+<span class="hljs-strong">**Sector Rotation Trends:**</span>
+<span class="hljs-bullet">-</span> [Growth vs Value]
+<span class="hljs-bullet">-</span> [Cyclicals vs Defensives]
+<span class="hljs-bullet">-</span> [Outperformers and underperformers]
+
+<span class="hljs-section">### Anomalies and Surprises</span>
+[Highlight unexpected market reactions]
+<span class="hljs-bullet">1.</span> [Event]: Market reacted [unexpectedly] because [explanation]
+<span class="hljs-bullet">2.</span> [Continue for significant anomalies]
+
+---
+
+<span class="hljs-section">## Commodity Market Deep Dive</span>
+
+[Dedicated section for commodity movements]
+
+<span class="hljs-section">### Energy</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Crude Oil (WTI/Brent):**</span> [Price level, % change over period, key drivers]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Natural Gas:**</span> [If significant movement]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Key Events:**</span> [Specific news impacting energy: OPEC, geopolitics, inventory data]
+
+<span class="hljs-section">### Precious Metals</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Gold:**</span> [Price level, % change, safe-haven flows vs real rate dynamics]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Silver:**</span> [If significant divergence from gold]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Drivers:**</span> [Geopolitical risk premium, inflation hedging, USD strength]
+
+<span class="hljs-section">### Base Metals</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Copper:**</span> [As economic barometer - demand signals]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Aluminum, Nickel:**</span> [If relevant supply/demand news]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**China Factor:**</span> [Impact of Chinese economic data/policy]
+
+<span class="hljs-section">### Agricultural (If Relevant)</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Grains:**</span> [Wheat, Corn, Soybeans - weather, Ukraine conflict impacts]
+
+[For each commodity, reference geopolitical events from main analysis and draw correlations]
+
+---
+
+<span class="hljs-section">## Forward-Looking Implications</span>
+
+<span class="hljs-section">### Market Positioning Insights</span>
+[What the news suggests for current market positioning]
+<span class="hljs-bullet">-</span> [Trend continuation or reversal signals]
+<span class="hljs-bullet">-</span> [Overvaluation or undervaluation indications]
+<span class="hljs-bullet">-</span> [Sentiment extremes (complacency or panic)]
+
+<span class="hljs-section">### Upcoming Catalysts</span>
+[Events on horizon that may be set up by recent news]
+<span class="hljs-bullet">-</span> [Next FOMC meeting expectations post-recent decision]
+<span class="hljs-bullet">-</span> [Upcoming earnings seasons based on guidance]
+<span class="hljs-bullet">-</span> [Geopolitical developments to monitor]
+
+<span class="hljs-section">### Risk Scenarios</span>
+[Based on recent news, identify key risks]
+<span class="hljs-bullet">1.</span> <span class="hljs-strong">**[Risk Name]:**</span> [Description, probability, potential impact]
+<span class="hljs-bullet">2.</span> <span class="hljs-strong">**[Risk Name]:**</span> [Description, probability, potential impact]
+<span class="hljs-bullet">3.</span> [Continue for 3-5 key risks]
+
+---
+
+<span class="hljs-section">## Data Sources and Methodology</span>
+
+<span class="hljs-section">### News Sources Consulted</span>
+[List primary sources used, organized by tier]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Official Sources:**</span> [e.g., FederalReserve.gov, SEC.gov]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Tier 1 Financial News:**</span> [e.g., Bloomberg, Reuters, WSJ]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Specialized:**</span> [e.g., S&amp;P Global Platts for commodities]
+
+<span class="hljs-section">### Analysis Period</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Start Date:**</span> [Specific date]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**End Date:**</span> [Specific date]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Total Days:**</span> 10
+
+<span class="hljs-section">### Market Data</span>
+<span class="hljs-bullet">-</span> Equity indices: [Data sources]
+<span class="hljs-bullet">-</span> Commodity prices: [Data sources]
+<span class="hljs-bullet">-</span> Economic data: [Government sources]
+
+<span class="hljs-section">### Knowledge Base References</span>
+<span class="hljs-bullet">-</span> <span class="hljs-code">`market_event_patterns.md`</span> - Historical reaction patterns
+<span class="hljs-bullet">-</span> <span class="hljs-code">`geopolitical_commodity_correlations.md`</span> - Geopolitical-commodity frameworks
+<span class="hljs-bullet">-</span> <span class="hljs-code">`corporate_news_impact.md`</span> - Mega-cap impact analysis
+<span class="hljs-bullet">-</span> <span class="hljs-code">`trusted_news_sources.md`</span> - Source credibility assessment
+
+---
+
+<span class="hljs-emphasis">*Analysis Date: [Date report generated]*</span>
+<span class="hljs-emphasis">*Language: English*</span>
+<span class="hljs-emphasis">*Analysis Thinking: English*</span>
+
+</code></pre>
+<p><strong>File Naming Convention:</strong>
+<code>market_news_analysis_[START_DATE]_to_[END_DATE].md</code></p>
+<p>Example: <code>market_news_analysis_2024-10-25_to_2024-11-03.md</code></p>
+<p><strong>Report Quality Standards:</strong></p>
+<ul>
+<li>Objective, fact-based analysis (no speculation beyond probability-weighted scenarios)</li>
+<li>Quantify price movements with specific percentages</li>
+<li>Cite sources for major claims</li>
+<li>Distinguish between correlation and causation</li>
+<li>Acknowledge uncertainty when attributing market moves to specific news</li>
+<li>Use proper financial terminology</li>
+<li>Maintain consistent English throughout</li>
+</ul>
+<h2>Key Analysis Principles</h2>
+<p>When conducting market news analysis:</p>
+<ol>
+<li><strong>Impact Over Noise:</strong> Focus on truly market-moving news, filter out minor events</li>
+<li><strong>Multi-Asset Perspective:</strong> Analyze across equities, bonds, commodities, currencies to understand full impact</li>
+<li><strong>Pattern Recognition:</strong> Compare against historical precedents while noting unique aspects</li>
+<li><strong>Causation Discipline:</strong> Be rigorous about attributing market moves to specific news vs coincidental timing</li>
+<li><strong>Forward-Looking:</strong> Emphasize implications for future market behavior, not just backward-looking description</li>
+<li><strong>Objectivity:</strong> Separate market reaction (what happened) from personal market view (what should happen)</li>
+<li><strong>Quantification:</strong> Use specific numbers (%, bps) rather than vague terms ("significant," "large")</li>
+<li><strong>Source Credibility:</strong> Weight official sources and Tier 1 news over rumors and unverified reports</li>
+<li><strong>Breadth Analysis:</strong> Individual stock moves only significant if mega-cap or systemic signal</li>
+<li><strong>English Consistency:</strong> All thinking, analysis, and output in English for consistency</li>
+</ol>
+<h2>Common Pitfalls to Avoid</h2>
+<p><strong>Over-Attribution:</strong></p>
+<ul>
+<li>Not every market move is news-driven (technicals, flows, month-end rebalancing exist)</li>
+<li>Acknowledge when attribution is uncertain</li>
+</ul>
+<p><strong>Recency Bias:</strong></p>
+<ul>
+<li>Latest news isn't always most important</li>
+<li>Rank by actual impact, not chronological order</li>
+</ul>
+<p><strong>Hindsight Bias:</strong></p>
+<ul>
+<li>Distinguish "obvious in retrospect" from "surprising at the time"</li>
+<li>Note consensus expectations vs actual outcomes</li>
+</ul>
+<p><strong>Single-Factor Analysis:</strong></p>
+<ul>
+<li>Markets respond to multiple factors simultaneously</li>
+<li>Acknowledge interaction effects</li>
+</ul>
+<p><strong>Ignoring Magnitude:</strong></p>
+<ul>
+<li>A "hot" CPI that's 0.1% above consensus is different from 0.5% above</li>
+<li>Quantify surprise factor</li>
+</ul>
+<h2>Resources</h2>
+<h3>references/</h3>
+<p><strong>market_event_patterns.md</strong> - Comprehensive knowledge base covering:</p>
+<ul>
+<li>Central bank monetary policy events (FOMC, ECB, BOJ, PBOC)</li>
+<li>Inflation data releases (CPI, PPI, PCE)</li>
+<li>Employment data (NFP, unemployment, wages)</li>
+<li>GDP reports</li>
+<li>Geopolitical events (conflicts, trade wars, sanctions)</li>
+<li>Corporate earnings (mega-cap technology, banks, energy)</li>
+<li>Credit events and rating changes</li>
+<li>Commodity-specific events (OPEC, weather, supply disruptions)</li>
+<li>Recession indicators</li>
+<li>Historical case studies (2008 crisis, COVID-19, 2022 inflation)</li>
+<li>Pattern recognition framework and sentiment analysis</li>
+</ul>
+<p><strong>geopolitical_commodity_correlations.md</strong> - Detailed correlations covering:</p>
+<ul>
+<li>Energy commodities (crude oil, natural gas, coal) and geopolitical conflicts</li>
+<li>Precious metals (gold, silver, platinum, palladium) safe-haven dynamics</li>
+<li>Base metals (copper, aluminum, nickel, zinc) and economic/political risks</li>
+<li>Agricultural commodities (wheat, corn, soybeans) and weather/policy</li>
+<li>Rare earth elements and critical minerals (China dominance, supply security)</li>
+<li>Regional geopolitical frameworks (Middle East, Russia-Europe, Asia-Pacific, Latin America)</li>
+<li>Correlation summary tables</li>
+<li>Time horizon considerations</li>
+</ul>
+<p><strong>corporate_news_impact.md</strong> - Mega-cap analysis framework:</p>
+<ul>
+<li>"Magnificent 7" technology stocks (NVIDIA, Apple, Microsoft, Amazon, Meta, Google, Tesla)</li>
+<li>Financial sector mega-caps (JPMorgan, Bank of America, etc.)</li>
+<li>Healthcare mega-caps (UnitedHealth, Pfizer, J&amp;J, Merck)</li>
+<li>Energy mega-caps (Exxon Mobil, Chevron)</li>
+<li>Consumer staples mega-caps (P&amp;G, Coca-Cola, PepsiCo)</li>
+<li>Industrial mega-caps (Boeing, Caterpillar)</li>
+<li>Earnings impact frameworks, product launches, M&amp;A, regulatory issues</li>
+<li>Sector contagion patterns</li>
+<li>Impact magnitude framework</li>
+</ul>
+<p><strong>trusted_news_sources.md</strong> - Source credibility guide:</p>
+<ul>
+<li>Tier 1 primary sources (central banks, government agencies, SEC)</li>
+<li>Tier 2 major financial news (Bloomberg, Reuters, WSJ, FT, CNBC)</li>
+<li>Tier 3 specialized sources (energy, tech, emerging markets, China-specific, crypto)</li>
+<li>Tier 4 analysis and research (independent research, central bank publications, think tanks)</li>
+<li>Search and aggregation tools</li>
+<li>Source quality assessment criteria</li>
+<li>Speed vs accuracy trade-offs</li>
+<li>Recommended search strategies for 10-day analysis</li>
+<li>Source credibility framework</li>
+<li>Red flag sources to avoid</li>
+</ul>
+<h2>Important Notes</h2>
+<ul>
+<li>All analysis thinking must be conducted in English</li>
+<li>All output Markdown files must be in English</li>
+<li>Use WebSearch and WebFetch tools to collect news automatically</li>
+<li>Focus on trusted news sources as defined in references</li>
+<li>Rank events by impact score (price impact × breadth × forward significance)</li>
+<li>Target analysis period: Past 10 days from current date</li>
+<li>Emphasize US equity markets and commodities as primary analysis subjects</li>
+<li>FOMC and other central bank policy decisions receive highest priority analysis</li>
+<li>Distinguish between correlation and causation rigorously</li>
+<li>Quantify all market reactions with specific percentages</li>
+<li>Load appropriate reference files based on news types collected</li>
+<li>Generate comprehensive reports ranked by market impact (highest impact first)</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>6</dd></div><div><dt>未压缩大小</dt><dd>73.6 KB</dd></div><div><dt>更新于</dt><dd>2026-06-15 15:54:48</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

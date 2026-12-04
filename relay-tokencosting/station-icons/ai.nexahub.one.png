@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">NexaHub</title>
+  <desc id="logo-desc">Interconnected routes converging on a unified AI gateway.</desc>
+
+  <rect width="512" height="512" rx="112" fill="#111112"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="#F7F7F4" stroke-opacity=".14" stroke-width="8"/>
+
+  <path
+    d="M356 106H216c-34 0-60 27-60 60 0 22 12 42 31 53l138 80c19 11 31 31 31 53 0 33-26 60-60 60H156"
+    fill="none"
+    stroke="#7C5CE0"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="72"
+  />
+  <path
+    d="M356 106H216c-34 0-60 27-60 60 0 22 12 42 31 53l138 80c19 11 31 31 31 53 0 33-26 60-60 60H156"
+    fill="none"
+    stroke="#F7F7F4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="40"
+  />
+
+  <circle cx="356" cy="106" r="14" fill="#7C5CE0"/>
+  <circle cx="156" cy="412" r="14" fill="#7C5CE0"/>
+</svg>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 专利去重分级筛选 Skill 详情</title><meta name="description" content="从几百条专利检索结果里快速筛出真正相关的几十条：同族去重（一个家族只留代表件）、标题-摘要-全文三级漏斗精筛、A/B/C/D 相关度分级，每条排除原因留痕可追溯，输出相关专利清单与分级表。当用户要求专利去重、检索结果筛选、专利初筛、专利分级、剔除重复专利，或检索结果太多看不过来时使用。可独立用于任何专利结果集，也是 PatentMax 十步检索流水线第 6 步（PS-06）。数据源 PatentMax API。触发词：去重、筛选、分级、初筛、dedup。 可选择 PatentMax API 或用户提供的数据来源。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 专利去重分级筛选 Skill 详情"><meta property="og:description" content="从几百条专利检索结果里快速筛出真正相关的几十条：同族去重（一个家族只留代表件）、标题-摘要-全文三级漏斗精筛、A/B/C/D 相关度分级，每条排除原因留痕可追溯，输出相关专利清单与分级表。当用户要求专利去重、检索结果筛选、专利初筛、专利分级、剔除重复专利，或检索结果太多看不过来时使用。可独立用于任何专利结果集，也是 PatentMax 十步检索流水线第 6 步（PS-06）。数据源 PatentMax API。触发词：去重、筛选、分级、初筛、dedup。 可选择 PatentMax API 或用户提供的数据来源。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 专利去重分级筛选 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/patentmax-dedup-filter/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/patentmax-dedup-filter/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>专利去重分级筛选</h1><p>从几百条专利检索结果里快速筛出真正相关的几十条：同族去重（一个家族只留代表件）、标题-摘要-全文三级漏斗精筛、A/B/C/D 相关度分级，每条排除原因留痕可追溯，输出相关专利清单与分级表。当用户要求专利去重、检索结果筛选、专利初筛、专利分级、剔除重复专利，或检索结果太多看不过来时使用。可独立用于任何专利结果集，也是 PatentMax 十步检索流水线第 6 步（PS-06）。数据源 PatentMax API。触发词：去重、筛选、分级、初筛、dedup。 可选择 PatentMax API 或用户提供的数据来源。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_07bb1a57</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/patentmax-dedup-filter/package/index.html" download="专利去重分级筛选.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.8K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>专利去重分级筛选 | PatentMax</h1>
+<h2>数据来源由用户选择</h2>
+<p>开始检索或调用接口前，先让用户选择本次数据来源：</p>
+<ol>
+<li><strong>PatentMax API</strong>：可按检索式搜索或按公开号读取本技能所需字段。先展示检索式/接口、范围、预计请求次数和调用预览；提供<a href="https://app.ip930.com/features/api-platform?tab=keys">创建 API 密钥</a>与<a href="https://app.ip930.com/features/api-platform?tab=pricing">当前 API 套餐</a>链接。用户明确选用并确认本次调用后，才联网执行；价格、免费额度和权限以页面实时信息为准。</li>
+<li><strong>用户提供的数据</strong>：用户可给专利号、检索结果、CSV/Excel 或专利文本；不调用 API，直接基于已有材料工作，并标明字段缺失和覆盖范围。</li>
+<li><strong>离线准备</strong>：只生成检索式、核对模板或分析框架，不连接 API，也不把未验证内容写成检索结果。</li>
+</ol>
+<p>若用户未选择，先询问；不因设置了 API 密钥就默认发起请求。没有 API 密钥或用户不选择 API 时，继续处理用户提供的数据，或转为离线准备，不虚构数据。</p>
+<blockquote>
+<p>PatentMax 工作台：https://app.ip930.com/；API 密钥：https://app.ip930.com/features/api-platform?tab=keys；实时套餐：https://app.ip930.com/features/api-platform?tab=pricing；充值：https://app.ip930.com/recharge。价格与额度以实时页面为准。</p>
+</blockquote>
+<p><strong>流水线位置</strong>：第 6 步。上游：<code>patentmax-search-execute</code>（PS-05）。下游：→ <code>patentmax-claim-compare</code>（PS-07）与 <code>patentmax-legal-family</code>（PS-08）。</p>
+<p>回答一个问题：<strong>几千条原始结果怎么收敛成几十条真正相关的专利，且每一 exclusion 都说得清？</strong></p>
+<blockquote>
+<p><strong>🔗 数据来源 PatentMax</strong>（自建全球专利库，覆盖中国、美国、欧洲、日本、韩国及 相关国际专利公开数据）。</p>
+<ul>
+<li><strong>网页端</strong>：<a href="https://app.ip930.com">https://app.ip930.com</a>；<strong>API 密钥</strong>：<a href="https://app.ip930.com/features/api-platform?tab=keys">https://app.ip930.com/features/api-platform?tab=keys</a>；<strong>MCP 端点</strong>：<a href="https://api.ip930.com/api/mcp">https://api.ip930.com/api/mcp</a></li>
+</ul>
+</blockquote>
+<h2>工作流</h2>
+<h3>S1 同族去重（先减量再谈筛选）</h3>
+<ol>
+<li>用 PatentMax 同族视图把同一发明的多件家族件（同一优先权在各国的申请）合并为一个<strong>同族组</strong>。</li>
+<li><strong>保留主件规则</strong>：优先保留最早申请日、且为 CN/EP/US 公开文本的一件（比对文本质量最好）；主件公开号与同族成员号都要记下来。</li>
+<li>注意：同族合并是<strong>分析去重</strong>不是证据剔除——引用证据时可用族内任一件的公开文本，但必须注明所属同族组。</li>
+</ol>
+<h3>S2 三级漏斗（从快到慢，逐级减量）</h3>
+<p>| 级 | 看什么 | 判什么 | 目标 |
+|---|---|---|---|
+| 一级·标题（ti） | 标题词 | 明显不属于技术领域的直接排除 | 砍掉 50-80% |
+| 二级·摘要（ab） | 摘要全文 | 技术领域沾边但问题/手段不同的排除 | 剩余的 30-50% |
+| 三级·全文精筛（cl/di） | 权利要求+说明书 | 逐特征对照特征树（PS-02 的 F01…Fn），命中特征打勾 | 定级 |</p>
+<p>纪律：</p>
+<ul>
+<li>一级排除<strong>不做复审</strong>（成本收益不划算）；二级排除需要一句话理由；三级必须逐特征标注。</li>
+<li>拿不准的一律进三级，<strong>宁进勿出</strong>——漏掉一篇 A 级文献的代价远大于多读十篇。</li>
+</ul>
+<h3>S3 A/B/C/D 分级（判定标准写死，不凭感觉）</h3>
+<p>| 级 | 定义 | 处理 |
+|---|---|---|
+| A | 单篇即影响新颖性或创造性（覆盖全部必要特征或构成最接近现有技术） | 进 PS-07 全文比对 |
+| B | 与其他文献组合可能影响创造性（覆盖部分必要特征+明确改进方向） | 进 PS-07/PS-09 组合分析 |
+| C | 背景技术/同类问题不同手段 | 报告背景引用 |
+| D | 不相关 | 留痕后归档 |</p>
+<h3>S4 排除原因编码（保证可追溯）</h3>
+<ul>
+<li><code>E1</code>：技术领域不符（一级排除）</li>
+<li><code>E2</code>：技术问题不同（二级排除）</li>
+<li><code>E3</code>：技术手段不同（二级/三级排除）</li>
+<li><code>E4</code>：仅效果宣称差异，手段已公开（定级依据）</li>
+<li><code>E5</code>：非专利文献/类型不符</li>
+<li><code>E9</code>：其他（必须写一句话说明）</li>
+</ul>
+<h3>S5 抽样复核（漏检质检）</h3>
+<ul>
+<li>抽样比例：<strong>≥10% 且 ≥20 件</strong>（取大值）的排除件，回看是否误杀。</li>
+<li>误杀率 &gt;2% → 回 S2 收紧一级排除标准，全量重筛。</li>
+<li>另做<strong>漏检对冲</strong>：用 A 级文献的引证网络（<code>citingCount</code>/<code>citedCount</code>，接 PS-08）反查有没有漏掉的相关件。</li>
+</ul>
+<h2>质量红线</h2>
+<ol>
+<li><strong>排除必须留痕</strong>——没有排除原因编码的结果集不允许交给下游。</li>
+<li><strong>宁进勿出</strong>——拿不准进三级，不定 D 级。</li>
+<li><strong>同族主件必须标注</strong>——只报家族成员号不报同族关系，PS-08 会重复计件。</li>
+<li><strong>抽样复核不可省</strong>——这是全流水线唯一的质量抽检点。</li>
+<li><strong>D 级不删除</strong>——归档留底，报告附录可查。</li>
+</ol>
+<h2>输出模板：分级表</h2>
+<pre><code>公开号（dn）：
+同族组号 / 主件号：
+标题（ti）：
+申请人（ap）：
+申请日（ad）：
+法律状态（legalTag）：
+相关度：（A/B/C/D）
+命中特征：（F01, F03…来自 PS-02 特征 ID）
+排除原因：（E1-E9，仅排除件填）
+精筛备注：（原文关键句摘录+位置）
+</code></pre>
+<h2>质检清单</h2>
+<ul>
+<li>[ ] 同族去重后计数与原始结果对得上（组数+独立件数=总数）</li>
+<li>[ ] 三级漏斗各级数量记录完整</li>
+<li>[ ] A/B 级全部有命中特征标注与原文摘录</li>
+<li>[ ] 抽样复核完成，误杀率 ≤2%</li>
+<li>[ ] A 级文献引证反查已做（防漏检）</li>
+</ul>
+<h2>上下游衔接</h2>
+<ul>
+<li>上游：PS-05 原始结果集 + PS-02 特征树（精筛对照用）。</li>
+<li>下游：A/B 级清单交 <code>patentmax-claim-compare</code>（PS-07）；全量分级表含法律状态字段交 <code>patentmax-legal-family</code>（PS-08）；C/D 级统计进 PS-10 报告方法部分。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.4</dd></div><div><dt>Skill 文件</dt><dd>6</dd></div><div><dt>未压缩大小</dt><dd>26.3 KB</dd></div><div><dt>更新于</dt><dd>2026-11-08 15:57:45</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

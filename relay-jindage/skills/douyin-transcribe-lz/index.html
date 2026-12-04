@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 抖音视频提取文案 Skill 详情</title><meta name="description" content='抖音视频文案提取 / 视频转文字 / 语音转文本。
+当用户分享抖音链接（v.douyin.com、douyin.com、iesdouyin.com 等）并提出以下任一意图时，必须使用此技能：
+- 提取文案 / 提取文字 / 提取字幕 / 提取内容 / 提取文本
+- 视频转文字 / 视频转文本 / 语音转录 / 音频转文字
+- "这个视频说了什么" / "帮我看看这个视频讲什么" / "总结这个抖音视频"
+- 复制打开抖音的分享口令（含链接的整段分享文案）
+同时适用于用户粘贴完整抖音分享文本（如"0.23 复制打开抖音，看看..."）中自动提取链接的场景。
+底层使用 Playwright 绕过登录墙捕获视频，Whisper medium 模型本地转录中文，无需云端 API，全程本地化，隐私零风险。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 抖音视频提取文案 Skill 详情"><meta property="og:description" content='抖音视频文案提取 / 视频转文字 / 语音转文本。
+当用户分享抖音链接（v.douyin.com、douyin.com、iesdouyin.com 等）并提出以下任一意图时，必须使用此技能：
+- 提取文案 / 提取文字 / 提取字幕 / 提取内容 / 提取文本
+- 视频转文字 / 视频转文本 / 语音转录 / 音频转文字
+- "这个视频说了什么" / "帮我看看这个视频讲什么" / "总结这个抖音视频"
+- 复制打开抖音的分享口令（含链接的整段分享文案）
+同时适用于用户粘贴完整抖音分享文本（如"0.23 复制打开抖音，看看..."）中自动提取链接的场景。
+底层使用 Playwright 绕过登录墙捕获视频，Whisper medium 模型本地转录中文，无需云端 API，全程本地化，隐私零风险。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 抖音视频提取文案 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/douyin-transcribe-lz/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/douyin-transcribe-lz/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>抖音视频提取文案</h1><p>抖音视频文案提取 / 视频转文字 / 语音转文本。
+当用户分享抖音链接（v.douyin.com、douyin.com、iesdouyin.com 等）并提出以下任一意图时，必须使用此技能：
+- 提取文案 / 提取文字 / 提取字幕 / 提取内容 / 提取文本
+- 视频转文字 / 视频转文本 / 语音转录 / 音频转文字
+- "这个视频说了什么" / "帮我看看这个视频讲什么" / "总结这个抖音视频"
+- 复制打开抖音的分享口令（含链接的整段分享文案）
+同时适用于用户粘贴完整抖音分享文本（如"0.23 复制打开抖音，看看..."）中自动提取链接的场景。
+底层使用 Playwright 绕过登录墙捕获视频，Whisper medium 模型本地转录中文，无需云端 API，全程本地化，隐私零风险。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_6a36b82b</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/douyin-transcribe-lz/package/index.html" download="抖音视频提取文案.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>27.9K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>6</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>抖音视频文案提取 &amp; 本地音视频转录</h1>
+<h2>一句话定位</h2>
+<p>从抖音链接或本地媒体文件提取语音 → Whisper 本地转录为中文文本 → agent 整理纠错 → 输出可读 Markdown。</p>
+<h2>触发场景（满足任一即命中）</h2>
+<h3>抖音链接场景</h3>
+<p>| 用户输入特征 | 示例 |
+|-------------|------|
+| 抖音链接 + "提取文案/文字/字幕/内容/文本" | "帮我把这个抖音视频的文案提取出来" |
+| 抖音链接 + "转文字/转录/转文本" | "这个抖音视频转成文字" |
+| 抖音链接 + "说了什么/讲什么/总结" | "这个视频说了什么？帮我看看" |
+| 抖音完整分享口令文本（含链接） | "0.23 复制打开抖音，看看… https://v.douyin.com/xxx" |
+| 任何含 douyin.com 域名且意图是从视频中获取文本 | "帮我听一下这个视频在讲什么" |</p>
+<h3>本地媒体文件场景</h3>
+<p>| 用户输入特征 | 示例 |
+|-------------|------|
+| 提供视频文件路径 + "转文字/转录" | "把 D:/videos/talk.mp4 转成文字" |
+| 提供音频文件路径 + "转文字/转录" | "帮我听一下这个录音 /path/to/meeting.mp3" |
+| 媒体文件 + "字幕" 意图 | "帮我给这个视频加字幕" / "提取视频字幕" |
+| 媒体文件 + "逐字稿/听写/语音识别" 意图 | "帮我把这段录音做成逐字稿" / "语音识别这个文件" |
+| "提取这个文件里的语音内容" | "这个录屏里说了什么，提取出来" |
+| 任意媒体文件 + 提取文本意图 | "把这段采访音频转成文本" |</p>
+<blockquote>
+<p><strong>关键判断逻辑</strong>：用户消息中同时出现「抖音链接/分享文本」或「本地媒体文件路径」+「获取文本内容」的意图时触发。
+文件路径可以是绝对路径（如 <code>D:\videos\test.mp4</code>）、相对路径（如 <code>./recording.wav</code>），或 WorkBuddy 的 <code>@"..."</code> 附件引用语法。</p>
+</blockquote>
+<hr>
+<h2>Agent 执行指引</h2>
+<blockquote>
+<p><strong>跨机器迁移注意</strong>：<code>.env_config.json</code> 由 <code>setup_env.py</code> 自动生成，包含机器特定路径。
+迁移到新机器后必须重新运行 <code>python scripts/setup_env.py</code>，不能直接复制配置文件。</p>
+</blockquote>
+<p>执行此技能时，agent 必须按以下顺序确定 Python 解释器：</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> json, os
+<span class="hljs-keyword">from</span> pathlib <span class="hljs-keyword">import</span> Path
+
+SKILL_DIR = Path(<span class="hljs-string">"{skill_install_dir}"</span>)  <span class="hljs-comment"># 运行时替换为实际安装路径</span>
+config_file = SKILL_DIR / <span class="hljs-string">".env_config.json"</span>
+
+<span class="hljs-keyword">if</span> config_file.exists():
+    config = json.loads(config_file.read_text())
+    PYTHON_EXE = config[<span class="hljs-string">"venv_python"</span>]    <span class="hljs-comment"># 如 /path/to/venv/bin/python</span>
+<span class="hljs-keyword">else</span>:
+    <span class="hljs-comment"># 环境未配置，提示用户运行 setup_env.py</span>
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">"请先运行: python scripts/setup_env.py"</span>)
+    sys.exit(<span class="hljs-number">1</span>)
+</code></pre>
+<p><strong>所有脚本必须用 <code>PYTHON_EXE</code> 运行</strong>，不得使用系统默认 <code>python</code>。</p>
+<hr>
+<h2>快速开始</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 首次使用：配置环境（仅需一次）</span>
+python scripts/setup_env.py
+
+<span class="hljs-comment"># 2a. 抖音链接 → 转录</span>
+python scripts/fetch_douyin_video.py &lt;抖音短链接&gt;
+
+<span class="hljs-comment"># 2b. 抖音链接 → 转录（指定输出目录）</span>
+python scripts/fetch_douyin_video.py &lt;抖音短链接&gt; --output ./result
+
+<span class="hljs-comment"># 2c. 本地文件 → 转录</span>
+python scripts/transcribe_local.py &lt;视频或音频文件路径&gt;
+
+<span class="hljs-comment"># 2d. 本地文件 → 转录（指定输出目录）</span>
+python scripts/transcribe_local.py audio.mp3 --output ./result
+</code></pre>
+<hr>
+<h2>首次配置</h2>
+<p><code>scripts/setup_env.py</code> 自动完成以下全部步骤：</p>
+<ol>
+<li><strong>检测兼容的 Python</strong>（需要 3.10–3.12，不兼容 3.13）</li>
+<li><strong>创建独立 venv</strong>（位于 <code>{skill_dir}/venv/</code>）</li>
+<li><strong>按正确顺序安装依赖</strong>：numpy&lt;2 → requests/imageio[ffmpeg] → playwright → openai-whisper</li>
+<li><strong>安装 Chromium 浏览器</strong>（Playwright 使用）</li>
+<li><strong>验证所有包可正常导入</strong></li>
+<li><strong>保存配置到 <code>.env_config.json</code></strong>（后续脚本自动读取）</li>
+</ol>
+<pre><code class="hljs language-bash">python scripts/setup_env.py
+python scripts/setup_env.py --force           <span class="hljs-comment"># 强制重建</span>
+python scripts/setup_env.py --mirror=pypi     <span class="hljs-comment"># 使用官方源</span>
+</code></pre>
+<h3>环境要求</h3>
+<p>| 需求 | 说明 |
+|------|------|
+| Python | 3.10–3.12（<strong>3.13 不兼容</strong>，greenlet DLL 加载失败） |
+| numpy | <strong>必须 &lt; 2.0</strong>（&gt;=2.0 会触发 <code>ImportError: cannot load module more than once</code>） |
+| VC++ Redist | Windows 下 torch 需要（<a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">下载</a>） |
+| 磁盘空间 | ~4GB（torch ~2GB + Whisper 模型 ~1.4GB + Chromium ~300MB） |</p>
+<h3>环境验证</h3>
+<pre><code class="hljs language-bash">python scripts/verify_env.py       <span class="hljs-comment"># 检查所有依赖</span>
+python scripts/verify_env.py --fix <span class="hljs-comment"># 检查并自动修复</span>
+python scripts/verify_env.py --json <span class="hljs-comment"># JSON 输出（供程序调用）</span>
+</code></pre>
+<hr>
+<h2>工作流程</h2>
+<h3>模式 A：抖音链接 → 转录</h3>
+<pre><code>抖音短链接 → Playwright 捕获视频 URL → 下载视频 → Whisper 转录 → agent 整理 → 保存 Markdown
+</code></pre>
+<h3>模式 B：本地文件 → 转录</h3>
+<pre><code>本地文件路径 → 格式验证 → Whisper 转录 → agent 整理 → 保存 Markdown
+</code></pre>
+<p>两种模式共用 <code>scripts/transcribe.py</code> 中的转录和 MD 写入逻辑。</p>
+<hr>
+<h3>步骤 1（仅抖音模式）：Playwright 捕获视频 URL</h3>
+<p>无需登录即可提取。Chrome 无头模式下打开短链接，首次等待 8 秒让 JS 填充 <code>video.src</code>，如果未捕获则自动增加等待时间（13 秒）重试一次。Playwright 失败时自动回退到 Douyin API 方案获取视频 URL。</p>
+<blockquote>
+<p><strong>为什么不用网络拦截？</strong> 登录模态框覆盖时网络拦截失效，但 DOM 中 <code>video.src</code> 已就绪。</p>
+</blockquote>
+<h3>步骤 2（仅抖音模式）：下载视频（文件名含时间戳）</h3>
+<p>所有产物共用同一个 <code>YYYYMMDD_HHMMSS</code> 时间戳，重复运行不会覆盖。</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> scripts.transcribe <span class="hljs-keyword">import</span> make_timestamp
+ts = make_timestamp()  <span class="hljs-comment"># "20260618_112500"</span>
+video_path = <span class="hljs-string">f"douyin_video_<span class="hljs-subst">{ts}</span>.mp4"</span>
+</code></pre>
+<h3>步骤 3：Whisper 转录</h3>
+<p>使用 <code>medium</code> 模型（~1.4GB，首次自动下载后缓存于 <code>~/.cache/whisper/</code>）。</p>
+<p>脚本内置<strong>模型缓存损坏自动修复</strong>：若检测到模型文件不完整或加载崩溃，自动删除缓存并重新下载。</p>
+<h3>步骤 4：整理纠错 → 保存 Markdown</h3>
+<p>脚本<strong>不调用外部 LLM</strong>。转录完成后输出原始文本，由 agent 自身完成整理：</p>
+<p>| 允许 | 禁止 |
+|------|------|
+| ✅ 添加标点符号 | ❌ 删减内容 |
+| ✅ 修正 ASR 错字 | ❌ 改写概括 |
+| ✅ 语义分段断句 | ❌ 添加总结评论 |</p>
+<p>agent 整理完毕后调用 <code>scripts/transcribe.py</code> 中的 <code>write_cleaned_md()</code> 写入 <code>.md</code> 文件。</p>
+<p><strong>Agent 调用方式</strong>（写入整理后的 MD）：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 抖音来源</span>
+<span class="hljs-built_in">cd</span> &lt;工作目录&gt; &amp;&amp; &lt;venv_python&gt; -c <span class="hljs-string">"
+import sys
+sys.path.insert(0, '&lt;skill_dir&gt;/scripts')
+from transcribe import write_cleaned_md
+
+md_path = write_cleaned_md(
+    cleaned_text='''&lt;整理后的文本&gt;''',
+    source='&lt;原始短链接&gt;',
+    source_type='douyin',
+    timestamp='&lt;时间戳&gt;',
+    output_dir='&lt;工作目录&gt;'
+)
+print(f'MD saved: {md_path}')
+"</span>
+
+<span class="hljs-comment"># 本地文件来源</span>
+<span class="hljs-built_in">cd</span> &lt;工作目录&gt; &amp;&amp; &lt;venv_python&gt; -c <span class="hljs-string">"
+import sys
+sys.path.insert(0, '&lt;skill_dir&gt;/scripts')
+from transcribe import write_cleaned_md
+
+md_path = write_cleaned_md(
+    cleaned_text='''&lt;整理后的文本&gt;''',
+    source='&lt;源文件名&gt;',
+    source_type='local',
+    timestamp='&lt;时间戳&gt;',
+    output_dir='&lt;工作目录&gt;'
+)
+print(f'MD saved: {md_path}')
+"</span>
+</code></pre>
+<hr>
+<h2>产物清单</h2>
+<p>| 文件 | 内容 | 适用模式 |
+|------|------|---------|
+| <code>douyin_video_{ts}.mp4</code> | 原始视频 | 仅抖音 |
+| <code>transcript_{ts}.txt</code> | Whisper 原始转录（含时间轴） | 两者 |
+| <code>transcript_{ts}.json</code> | Whisper 完整 JSON 输出 | 两者 |
+| <code>transcript_{ts}.md</code> | 整理后可读 Markdown | 两者 |</p>
+<p>所有文件存放在运行脚本时的当前目录。本地文件模式<strong>不会复制或移动</strong>原始媒体文件，直接读取源文件。</p>
+<hr>
+<h2>支持的媒体格式</h2>
+<h3>视频格式</h3>
+<p>| 格式 | 扩展名 |
+|------|--------|
+| MPEG-4 | <code>.mp4</code> <code>.m4v</code> |
+| AVI | <code>.avi</code> |
+| Matroska | <code>.mkv</code> |
+| QuickTime | <code>.mov</code> |
+| Windows Media | <code>.wmv</code> |
+| Flash Video | <code>.flv</code> |
+| WebM | <code>.webm</code> |
+| MPEG-TS | <code>.ts</code> |</p>
+<h3>音频格式</h3>
+<p>| 格式 | 扩展名 |
+|------|--------|
+| MP3 | <code>.mp3</code> |
+| WAV | <code>.wav</code> |
+| FLAC | <code>.flac</code> |
+| AAC/MP4 Audio | <code>.m4a</code> |
+| Ogg Vorbis | <code>.ogg</code> |
+| AAC | <code>.aac</code> |
+| Windows Media Audio | <code>.wma</code> |
+| Opus | <code>.opus</code> |</p>
+<hr>
+<h2>常见问题排查</h2>
+<p>| 症状 | 原因 | 修复 |
+|------|------|------|
+| <code>DLL load failed: c10.dll</code> | VC++ Redist 缺失 | 安装 <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe">vc_redist.x64.exe</a> |
+| <code>ImportError: greenlet</code> (Python 3.13) | greenlet 与 3.13 不兼容 | 使用 Python 3.10–3.12 |
+| <code>cannot load module more than once</code> | numpy &gt;= 2 冲突 | <code>pip install "numpy&lt;2" --force-reinstall</code> |
+| Whisper SIGABRT 崩溃 | 模型缓存损坏 | 删除 <code>~/.cache/whisper/medium.pt</code> 后重试 |
+| <code>pip install</code> 清华源 SSL 失败 | 清华源偶发故障 | 换用阿里云 <code>--mirror=aliyun</code> |
+| 视频 URL 为空（抖音模式） | 视频需要登录或 JS 未加载 | 脚本自动先 Playwright 再 API 备用；如仍失败，确认链接有效 |
+| Douyin API 返回乱码 | API 响应编码异常 | <code>_fix_douyin_text</code> 自动检测并修复 latin1 编码，无需手动干预 |
+| playwright 未安装 | 本地模式不需要，抖音模式自动走 API | 无影响，脚本自动降级到 API 方案 |
+| Whisper 模型下载慢 | 网络问题 | 手动下载 <a href="https://openaipublic.azureedge.net/main/whisper/models/345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1/medium.pt">medium.pt</a> 放到 <code>~/.cache/whisper/</code> |
+| <code>setup_env.py</code> <code>Invalid requirement</code> | pip 包名被多余引号包裹 | 检查 <code>packages_ordered</code> 列表中包名无多余引号，如 <code>'numpy&lt;2'</code> 而非 <code>'"numpy&lt;2"'</code> |
+| <code>setup_env.py</code> <code>AttributeError: module 'playwright' has no attribute '__version__'</code> | playwright 模块无 <code>__version__</code> 属性 | 使用 <code>getattr(playwright, '__version__', 'installed')</code> 安全获取 |
+| <code>setup_env.py</code> <code>UnicodeEncodeError</code> 含 emoji | Windows GBK 控制台无法编码 emoji | 避免在 <code>print()</code> 中使用 emoji，改用 ASCII 标识如 <code>[OK]</code> |
+| 本地文件 "不支持的格式" | 文件扩展名不在支持列表中 | 检查文件扩展名是否在支持列表中，或用 FFmpeg 转换为 MP4/MP3 |
+| 本地文件 "文件不存在" | 路径错误或文件已移动 | 使用绝对路径，确认文件存在 |
+| 本地模式 playwright 缺失 | 本地转录不需要 playwright | <code>setup_env.py</code> 会安装全套依赖，但 <code>check_dependencies(require_douyin=False)</code> 不检查 playwright |
+| 转录速度太慢（CPU） | 无 GPU 加速 | 安装 CUDA 版 torch 加速转录 |
+| 中英混合识别不准确 | Whisper 对混合语言识别较弱 | <code>initial_prompt</code> 默认已设中文提示；可自定义提示词如 <code>"这是一段关于AI和编程的技术视频"</code> |</p>
+<hr>
+<h2>技术要点</h2>
+<ol>
+<li><strong>登录墙绕过（抖音模式）</strong>：<code>video.src</code> 由 JS 在登录模态框出现前填充，直接 DOM 查询即可捕获</li>
+<li><strong>API 备用方案（抖音模式）</strong>：Playwright 捕获失败时，自动回退到 Douyin web aweme detail API 获取视频 URL，双重保障</li>
+<li><strong>Playwright 延迟导入（抖音模式）</strong>：playwright 不再硬导入，脚本在没有 playwright 时仍可运行（自动走 API 路径）</li>
+<li><strong>Playwright 重试机制（抖音模式）</strong>：首次捕获等待 8 秒，失败后自动增加等待时间（13 秒）重试一次</li>
+<li><strong>CDN URL 有效期（抖音模式）</strong>：抖音签名 URL（<code>v26-web.douyinvod.com/...</code>）有效约 24 小时，捕获后立即下载</li>
+<li><strong>Douyin API 编码修复</strong>：智能检测 API 返回的 latin1 编码问题，仅在确实存在乱码时才做二次解码，不破坏正常 UTF-8 文本</li>
+<li><strong>video ID 多格式提取</strong>：支持 <code>/video/</code>、<code>/note/</code>（图文笔记）、<code>/modal/</code>、<code>/share/video/</code>、<code>?modal_id=</code> 五种 URL 格式</li>
+<li><strong>本地文件零拷贝</strong>：<code>transcribe_local.py</code> 直接从源文件路径读取，不复制文件，节省磁盘空间</li>
+<li><strong>模型选择</strong>：硬编码 <code>medium</code>，中文最佳性价比（准确率与 <code>large</code> 差距小而速度快一倍）</li>
+<li><strong>FFmpeg 来源</strong>：<code>imageio[ffmpeg]</code> 自动提供，无需系统安装</li>
+<li><strong>环境隔离</strong>：所有依赖安装在 skill 目录下的独立 venv 中，不影响系统 Python</li>
+<li><strong>代码复用</strong>：转录和 MD 写入逻辑集中在 <code>scripts/transcribe.py</code>，两个入口脚本共享</li>
+<li><strong>GPU 加速</strong>：自动检测 CUDA，有 GPU 时使用 GPU 加速转录（速度提升 5-10 倍），无 GPU 时使用 CPU</li>
+<li><strong>initial_prompt</strong>：默认设置中文提示文本，提升中文+英文混合识别准确率</li>
+<li><strong>依赖分层</strong>：本地转录只需核心依赖（whisper、requests、ffmpeg），抖音模式额外需要 playwright</li>
+<li><strong>Windows UTF-8</strong>：脚本入口自动 <code>sys.stdout.reconfigure(encoding='utf-8')</code>，解决 GBK 控制台中文乱码</li>
+<li><strong>进度与预估</strong>：自动获取媒体时长，根据模型大小和 CPU/GPU 预估转录耗时；计时从模型加载完毕后开始（不含模型加载）；转录后输出实际耗时和速度倍率</li>
+</ol>
+<hr>
+<h2>文件结构</h2>
+<pre><code>douyin-transcribe-lz/
+├── SKILL.md                          # 本文件
+├── .env_config.json                  # 机器特定配置（setup_env.py 自动生成，勿手动编辑）
+├── scripts/
+│   ├── transcribe.py                 # 共享模块：转录 + MD 写入（核心逻辑）
+│   ├── fetch_douyin_video.py         # 抖音模式入口：捕获 → 下载 → 转录
+│   ├── transcribe_local.py           # 本地模式入口：格式验证 → 转录
+│   ├── setup_env.py                  # 环境自动配置（支持 Windows/macOS/Linux）
+│   └── verify_env.py                 # 环境快速检测（支持 --fix 自动修复）
+├── references/
+│   └── whisper_usage.md              # Whisper 参数详解
+└── venv/                             # 隔离 Python 环境（setup_env.py 自动创建，不提交到版本控制）
+    └── ...
+</code></pre>
+<blockquote>
+<p><code>.env_config.json</code> 和 <code>venv/</code> 是运行时生成的文件，跨机器迁移后需重新运行 <code>setup_env.py</code> 生成。</p>
+</blockquote></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.1.1</dd></div><div><dt>Skill 文件</dt><dd>8</dd></div><div><dt>未压缩大小</dt><dd>77.2 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:57:42</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

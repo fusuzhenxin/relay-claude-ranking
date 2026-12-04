@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - WorkBuddy 使用状态看板 Skill Details</title><meta name="description" content="离线可视化 WorkBuddy 本机使用数据，以 token 消耗为主指标、credit 为逐次实测精确值，涵盖思考效率、模型分布、成本与费率、单次提问成本、缓存命中率、日期区间筛选、错误监控、用量高峰探查，生成本地使用信息看板，并同步导出全量 CSV 与 xlsx。仅当用户**明确**想查看、生成或导出**自己 WorkBuddy 本机/本账号**的使用状态 / 使用统计 / 工作信息看板时调用；不用于其他产品或系统的用量统计，也不为任意数据生成通用看板。纯本地、全程零网络、可搬运；可选 --credit-xlsx 作参考补充，只在本地缺少逐次明细的日期上补入。 EN: Offline dashboard for WorkBuddy local usage analytics, with token as primary metric and credit measured per call, covering thinking efficiency, model distribution, model cost &amp; rates, costliest single prompts, cache hit rate, date-range filtering, error monitoring, usage-spike inspection; a full CSV and xlsx export is written on every run. Triggers only when the user explicitly wants to view, generate, or export their own WorkBuddy local/account usage status / stats / activity dashboard; not for other products' usage analytics, nor for building generic dashboards from arbitrary data. Fully local and zero-network; the optional --credit-xlsx serves as a reference supplement only, filling days that lack local per-call detail."><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - WorkBuddy 使用状态看板 Skill Details"><meta property="og:description" content="离线可视化 WorkBuddy 本机使用数据，以 token 消耗为主指标、credit 为逐次实测精确值，涵盖思考效率、模型分布、成本与费率、单次提问成本、缓存命中率、日期区间筛选、错误监控、用量高峰探查，生成本地使用信息看板，并同步导出全量 CSV 与 xlsx。仅当用户**明确**想查看、生成或导出**自己 WorkBuddy 本机/本账号**的使用状态 / 使用统计 / 工作信息看板时调用；不用于其他产品或系统的用量统计，也不为任意数据生成通用看板。纯本地、全程零网络、可搬运；可选 --credit-xlsx 作参考补充，只在本地缺少逐次明细的日期上补入。 EN: Offline dashboard for WorkBuddy local usage analytics, with token as primary metric and credit measured per call, covering thinking efficiency, model distribution, model cost &amp; rates, costliest single prompts, cache hit rate, date-range filtering, error monitoring, usage-spike inspection; a full CSV and xlsx export is written on every run. Triggers only when the user explicitly wants to view, generate, or export their own WorkBuddy local/account usage status / stats / activity dashboard; not for other products' usage analytics, nor for building generic dashboards from arbitrary data. Fully local and zero-network; the optional --credit-xlsx serves as a reference supplement only, filling days that lack local per-call detail."><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - WorkBuddy 使用状态看板 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/workbuddy-usage-status/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/workbuddy-usage-status/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>No API key required</span></div><h1>WorkBuddy 使用状态看板</h1><p>离线可视化 WorkBuddy 本机使用数据，以 token 消耗为主指标、credit 为逐次实测精确值，涵盖思考效率、模型分布、成本与费率、单次提问成本、缓存命中率、日期区间筛选、错误监控、用量高峰探查，生成本地使用信息看板，并同步导出全量 CSV 与 xlsx。仅当用户**明确**想查看、生成或导出**自己 WorkBuddy 本机/本账号**的使用状态 / 使用统计 / 工作信息看板时调用；不用于其他产品或系统的用量统计，也不为任意数据生成通用看板。纯本地、全程零网络、可搬运；可选 --credit-xlsx 作参考补充，只在本地缺少逐次明细的日期上补入。 EN: Offline dashboard for WorkBuddy local usage analytics, with token as primary metric and credit measured per call, covering thinking efficiency, model distribution, model cost &amp; rates, costliest single prompts, cache hit rate, date-range filtering, error monitoring, usage-spike inspection; a full CSV and xlsx export is written on every run. Triggers only when the user explicitly wants to view, generate, or export their own WorkBuddy local/account usage status / stats / activity dashboard; not for other products' usage analytics, nor for building generic dashboards from arbitrary data. Fully local and zero-network; the optional --credit-xlsx serves as a reference supplement only, filling days that lack local per-call detail.</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_e4ef2dfb</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/workbuddy-usage-status/package/index.html" download="WorkBuddy 使用状态看板.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>13.7K</dd></div><div><dt>Installs</dt><dd>0</dd></div><div><dt>Stars</dt><dd>4</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><blockquote>
+<p><strong>Skill Overview</strong></p>
+<p>WorkBuddy Usage Status turns WorkBuddy's own local usage data into an offline dashboard — token spend, thinking time, thinking efficiency, model distribution, error count, and credit consumption. It ranks model cost-performance and shows per-model rates so you can pick the cheapest model, and supports a date-range filter so you can zoom into any period. All model-share charts are limited to the top 10 models with the rest grouped as "Other". All data stays on your machine under <code>~/.workbuddy/</code>; <strong>default zero network, no external APIs</strong>. The generated dashboard is one HTML file plus a local Chart.js copy written into the same folder, so it renders offline with zero dependencies.</p>
+<p><strong>What it does</strong>: Offline dashboard for WorkBuddy's local usage data — token / credit consumption, thinking efficiency, model distribution &amp; cost-performance, date-range filtering, error monitoring, and usage-spike analysis.</p>
+<p><strong>Recent updates</strong>:</p>
+<ul>
+<li><strong>Per-call credit</strong> — credit now comes from every model call logged in local session files, attributed to the day the call happened. No more "all credit on the session's first day".</li>
+<li><strong>Model cost &amp; rates</strong> — one table, two groups of columns: cost reality shows calls, tokens, credit, and credit per million tokens; rate structure shows non-cached input, cached input, and output unit prices, plus off-peak discount. Both are back-calculated from local per-call detail.</li>
+<li><strong>Costliest single prompts</strong> — the 20 priciest prompts by credit, with concentration stats, so you can find the few calls that actually cost money.</li>
+<li><strong>Cache hit-rate panel</strong> — overall hit rate, a daily trend line, and a per-model ranking.</li>
+<li><strong>Full-dataset CSV and xlsx on every run</strong> — timestamped <code>usage-full-&lt;timestamp&gt;.csv</code> and <code>usage-full-&lt;timestamp&gt;.xlsx</code> are written next to the dashboard. The CSV carries all 14 sections in a single file; the xlsx puts each section in its own worksheet. Headers and section names follow your OS language.</li>
+<li><strong>Auto-archiving against WorkBuddy's 30-day trace cleanup</strong> — every run merges live traces with a local archive, so history keeps accumulating; a dashboard banner reminds you to run at least once every 30 days. An optional <code>--seed &lt;old snapshot&gt;</code> imports an older snapshot's daily totals.</li>
+<li><strong>Drill-down</strong> — top-10 sessions expand into per-turn tables with an optional masked prompt column; usage-peak cards expand into that day's session table and model Top 5.</li>
+</ul>
+<p><strong>How to install</strong></p>
+<pre><code>clawhub install workbuddy-usage-status
+</code></pre>
+<p><strong>How to use</strong></p>
+<ul>
+<li>
+<p><strong>Chat trigger:</strong> Describe what you want in plain English or Chinese. This skill applies when you ask to view, generate, or export <strong>your own</strong> WorkBuddy usage status / stats / activity dashboard. Examples:</p>
+<p>"generate a WorkBuddy usage dashboard" · "view my recent WorkBuddy usage status" · "show token / credit consumption and model distribution" · "which model is the most cost-effective" · "filter usage by date range" · "which day had the highest usage"</p>
+<p>Scope is limited to WorkBuddy's own local usage data.</p>
+<p><strong>Not triggered:</strong> This skill does <strong>not</strong> apply when you want usage/stats of <em>other products</em> such as Cursor, VS Code, Trae, or Claude; when you only say "export my data / make me a chart / build a dashboard" without specifying <em>WorkBuddy's local usage</em>; or when you want a generic visualization/report from arbitrary datasets.</p>
+</li>
+<li>
+<p><strong>CLI:</strong></p>
+<pre><code>python3 scripts/usage_extractor.py
+</code></pre>
+<p>Options: <code>--out ./report</code>, <code>--home /other/.workbuddy</code>, <code>--credit-xlsx &lt;file&gt;</code>, <code>--seed &lt;old snapshot&gt;</code>, <code>--no-archive</code>. Python 3.10+, standard library only. Windows users please replace <code>python3</code> with <code>python</code>.</p>
+</li>
+</ul>
+<p>⭐ If this dashboard helped you see your WorkBuddy usage clearly, please give it a Star to support independent development: <a href="https://github.com/clancy-feng/workbuddy-usage-status">github.com/clancy-feng/workbuddy-usage-status</a></p>
+<p>The full Chinese documentation is preserved below.</p>
+</blockquote>
+<hr>
+<blockquote>
+<p><strong>语言说明</strong>：本文档英文概览在上，中文正文在下，二者是同一份说明的双语呈现；技能的触发描述另见 <code>SKILL.md</code> 的 <code>description</code>。</p>
+</blockquote>
+<p>把 WorkBuddy 自己的本地使用数据，变成一份离线可查的 Dashboard。</p>
+<p>可以看到：token 消耗、思考用时、思考效率、模型分布、错误数、积分消耗、模型费率、单次提问成本。</p>
+<h2>✨ 核心功能特性</h2>
+<ul>
+<li>Token/Credit 全链路可视化：按模型、按日期、按会话统计，一眼定位"烧钱大户"</li>
+<li>用量高峰探查：按 token 列出最高的几天，单行显示 token、credit、请求数、会话数、错误率，点「明细」展开当天会话表与模型 Top5。</li>
+<li>模型成本与费率：同一张表并排两类信息。一类是实际发生的用量与花费，含调用数、token、积分、每百万 token 积分，按每次调用的真实模型名归属；另一类是从本地逐次明细反推出来的单价，含非缓存输入、缓存输入、输出三档单价与低谷折扣。</li>
+<li>单次提问成本榜：按积分列出最贵的 20 次提问，并给出集中度统计。</li>
+<li>思考效率量化：输出 token ÷ 思考秒数，即 tok/s，横向对比模型效率。</li>
+<li>错误集中监控：快速定位报错频繁的会话/模型，降低调试成本。</li>
+<li>离线运行：Chart.js 随 Skill 安装附带。</li>
+<li>缓存命中率面板：整体与按模型命中率趋势，看清"谁在帮你省钱"。</li>
+<li>三级细节显示：从 Top10 会话点「查看」，轮次表含时间 / 模型 / 状态 / Token / 输入 / 缓存命中 / 调用数 / 工具数 / 思考时长 / 错误；提问列默认隐藏，勾选「显示提问」展开；每轮再点「明细」显示事件摘要。</li>
+<li>全量数据双格式同步生成：每次运行自动产出 <code>usage-full-&lt;时间戳&gt;.csv</code> 与 <code>usage-full-&lt;时间戳&gt;.xlsx</code>，含逐笔调用明细与提问原文，分享前请先检查。</li>
+<li>自动归档合并：每次运行自动把历史运行数据并入本地归档 <code>~/.workbuddy/usage-archive/</code>，可用<code>--no-archive</code> 关闭。归档含三个文件：逐请求事实（时间、token 拆分、模型、错误文本，不含提问原文与 credit）、会话汇总（会话标题与 credit）、每日总量（纯数字）。</li>
+<li>只读无侵入：以只读模式访问 WorkBuddy 数据，不影响正在运行的程序。</li>
+<li>跨平台兼容：支持 Windows/macOS/Linux，Python 3.10+ 即可运行。</li>
+</ul>
+<hr>
+<h2>💖 支持这个项目</h2>
+<blockquote>
+<p>📊 已被 <strong>10000+</strong> WorkBuddy 用户下载使用，覆盖 SkillHub &amp; ClawHub 双平台。</p>
+</blockquote>
+<p>如果这个工具帮到了你，欢迎：</p>
+<ul>
+<li>⭐ 去 GitHub 点个 Star</li>
+<li>🐛 遇到问题提 Issue</li>
+<li>📢 分享给你的 WorkBuddy 用户朋友</li>
+</ul>
+<p><strong>GitHub</strong>：https://github.com/clancy-feng/workbuddy-usage-status</p>
+<p>🏆 SkillHub TRACE 评分 4.7/5.0 · ClawHub 搜索 "WorkBuddy" 排名第一</p>
+<hr>
+<h2>1. 能看到什么</h2>
+<ul>
+<li>从开始用 WorkBuddy 到现在一共花了多少 token / credit？思考了多久？</li>
+<li>哪个会话、哪个模型消耗最大？模型效率怎么样？</li>
+<li>哪天用量飙升？错误集中在哪些会话/模型？</li>
+<li>用作"使用监督 / 用量控制"的量化依据。</li>
+</ul>
+<hr>
+<h2>2. 如何安装</h2>
+<blockquote>
+<p>💡 安装引导：国内用户优先选 SkillHub 一键安装，全球用户/OpenClaw 生态用户优先选 ClawHub 安装。</p>
+</blockquote>
+<h3>方式一：通过 WorkBuddy 安装（国内推荐）</h3>
+<p>在 WorkBuddy 技能市场中搜索 <code>workbuddy-usage-status / workbuddy 使用状态看板</code>，点击「安装」即可。</p>
+<h3>方式二：通过 ClawHub 安装</h3>
+<pre><code>clawhub install workbuddy-usage-status
+</code></pre>
+<hr>
+<h2>3. 用法</h2>
+<p>装好 skill 并重启 WorkBuddy 后，有两种用法。</p>
+<h3>入口 A：对话触发</h3>
+<p>在 WorkBuddy 对话里用自然语言描述你的需求即可。本 skill 适用于查看、生成或导出<strong>你自己的</strong> WorkBuddy 本机使用状态与用量看板。例如：</p>
+<ul>
+<li>"生成一个 WorkBuddy 使用信息看板"</li>
+<li>"查看一下最近 WorkBuddy 的使用状态"</li>
+<li>"我想看看 WorkBuddy 的工作信息看板，包括 token 消耗和模型分布"</li>
+<li>"看一下 WorkBuddy 的使用数据"</li>
+</ul>
+<h3>入口 B：命令行直接跑</h3>
+<p>在任意目录执行。需要 Python 3.10+，仅标准库：</p>
+<pre><code># 生成到当前目录（默认）
+python3 scripts/usage_extractor.py
+
+# 生成到指定目录
+python3 scripts/usage_extractor.py --out ./report
+
+# 指定数据根，一般不用，默认 ~/.workbuddy
+python3 scripts/usage_extractor.py --home /other/.workbuddy
+
+# 可选：用用量导出 xlsx 作参考补充，只在本地缺少逐次明细的日期上补入
+# xlsx 来自 workbuddy.cn 用量页 → 选日期范围 → 导出，最多 1 个月
+python3 scripts/usage_extractor.py --credit-xlsx ~/Downloads/request-usage-2026-08-10.xlsx
+
+# 可选：用旧快照恢复已被 30 天清理的日期的每日总量
+# 旧快照可以是 usage-status.json 或历史 dashboard HTML
+# 导入一次即持久生效，存入本地归档 ~/.workbuddy/usage-archive/，无需重复传入
+python3 scripts/usage_extractor.py --seed ~/old/workbuddy-usage-status-dashboard-20260909-224125.html
+</code></pre>
+<p>Windows 用户请将上述命令中的 <code>python3</code> 替换为 <code>python</code>。</p>
+<h3>看结果</h3>
+<blockquote>
+<p>⚠ <strong>重要提示：30 天缓存期</strong>WorkBuddy 对本机 traces 只保留 <strong>30 天</strong>。本 skill 每次运行自动归档累积历史（<code>~/.workbuddy/usage-archive/</code>），看板始终是全量视图——<strong>但归档只在运行时发生</strong>：请至少每 30 天运行一次（建议配置每日定时自动化）；断档超 30 天期间的 trace 无法追溯，首次运行只能看到最近 30 天。</p>
+</blockquote>
+<p>脚本在「输出目录」，即你运行命令时所在目录或 <code>--out</code> 指定的目录，生成 6 个文件：</p>
+<p>| 文件                                            | 说明                                        |
+| --------------------------------------------- | ----------------------------------------- |
+| <code>workbuddy-usage-status-dashboard-&lt;时间戳&gt;.html</code> | 生成的报告文件，文件名带生成时间戳，每次生成独立文件，可保留多份对比        |
+| <code>usage-status.json</code>                           | 聚合后的原始数据，可二次处理                            |
+| <code>usage-status.js</code>                             | <code>window.USAGE_STATUS = {...}</code>，备用          |
+| <code>chart.umd.min.js</code>                            | 图表引擎文件，由脚本自动复制到输出目录，需与 HTML 同目录存放         |
+| <code>usage-full-&lt;时间戳&gt;.csv</code>                        | 全量数据 CSV，14 个分区写在同一个文件里，含模型费率全部阶段、单次提问集中度 |
+| <code>usage-full-&lt;时间戳&gt;.xlsx</code>                       | 全量数据 xlsx，与 CSV 同源，14 个分区对应 14 个工作表，首行冻结  |</p>
+<blockquote>
+<p>⚠ <strong>产物敏感性提醒</strong>：<code>usage-status.json</code> / <code>usage-status.js</code> / dashboard HTML / 全量 CSV 与 xlsx 中均含<strong>会话标题与用户提问原文摘要</strong>，提问最长 300 字，看板内展示默认脱敏，数据文件内为原文截断。分享或提交到仓库前请先检查敏感性。</p>
+</blockquote>
+<p>打开最新生成的 <code>workbuddy-usage-status-dashboard-*.html</code> 即可看到：KPI 卡 + 积分消耗图 + 思考用时图 + 各模型 Token 占比 + 模型效率 + 效率散点 + Top 10 Token消耗会话表 + 每日错误 + 模型成本与费率表 + 单次提问成本榜。Token、思考用时、错误数三张时序图的横轴会按所选日期范围的跨度自动在「日 / 周 / 月」之间切换，≤120 天按日，120–730 天按周，&gt;730 天按月；积分消耗图固定按日描点，横轴每七天标一个刻度。日期选择在修改起止日期后看板立即刷新。</p>
+<h3>credit 的来源与可选补充</h3>
+<p>每天、每个模型的 credit 来自本地会话文件里每一次模型调用的精确积分，按该次调用真正发生的时间归集到当日。</p>
+<blockquote>
+<p>⚠ <strong>1.5.0 之前生成的旧快照和旧归档，其 credit 不可再用。</strong> 旧快照里的 credit 是按会话首现日挂出来的旧口径，与现在的逐日实测值不在同一个口径上。本 skill 在应用历史快照时只取其中的 token 等总量字段，不再采用其 credit。</p>
+</blockquote>
+<h4>可选补充：用量导出 xlsx</h4>
+<ol>
+<li>打开 <code>https://www.workbuddy.cn/profile/plans-usage</code>，即用量明细表。</li>
+<li>选日期范围，最多 1 个月，点导出，得到 xlsx。</li>
+<li>运行：<code>python usage_extractor.py --credit-xlsx 路径/xxx.xlsx</code></li>
+</ol>
+<p><strong>补充逻辑</strong></p>
+<ul>
+<li>只补入<strong>本地没有逐次明细</strong>的日期。</li>
+<li>xlsx 最多含 1 个月；长期趋势以本地逐次明细为准。</li>
+</ul>
+<h4>无法归入每日趋势的部分</h4>
+<ul>
+<li><strong>本地无对话文件的历史会话</strong>：账本里记有 credit，但本地既无逐次明细也无请求记录，无法归到任何一天。看板会以提示条报出这类会话的数量与合计。</li>
+<li><strong>有 credit 但无 token 明细的日期</strong>：这些天的积分已按实际发生日计入趋势，数值正确；但它们的 token 明细已被 30 天清理机制删除，所以这些天只有积分、没有 token。看 token 曲线时，这几天的数值偏低甚至为 0 属于正常，不是数据出错。看板提示条会列出具体是哪几天。</li>
+</ul>
+<h2>4. 报告刷新</h2>
+<p>数据是静态快照，想更新就再跑一次脚本，重新打开 HTML：</p>
+<pre><code>python3 scripts/usage_extractor.py --out ./report
+</code></pre>
+<p>如想每天自动刷新，可用 WorkBuddy 的"自动化/定时任务"每天跑这条命令。</p>
+<hr>
+<h2>5. 指标来源及算法</h2>
+<p>每个指标的具体算法见 DATA-GUIDE.md。</p>
+<p>| 指标        | 算法                                                                                                                     | 数据来源                                   |
+| --------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| 思考用时      | 每条 trace 里 <code>type=generation</code> 的 span 时长之和                                                                               | <code>traces/</code>                              |
+| 思考效率      | 输出 token ÷ 思考秒数，即 tok/s                                                                                                | <code>traces/</code>                              |
+| token 消耗  | <code>totalTokens</code>（输入+输出+缓存）按会话/模型/天聚合                                                                                      | <code>traces/</code>                              |
+| 缓存命中率     | <code>totalCachedTokens ÷ totalInputTokens</code>，若实测 cached&gt;input 自动切换为 <code>cached/(in+cached)</code>；按天/模型聚合；模型排行仅收录调用数 ≥ 10             | <code>traces/</code>                              |
+| credit 消耗 | 逐次实测：每次模型调用的 <code>providerData.rawUsage.credit</code> 按调用时间归日，可再按模型拆分；本地无明细的会话回退账本并单独提示                                          | <code>projects/*/*.jsonl</code>，回退 <code>workbuddy.db</code> |
+| 模型成本与费率   | 成本实况＝该模型积分 ÷ 该模型 token × 100 万；费率结构＝按模型与月份做无截距三元最小二乘，月内再识别低谷时段。表内只列 token ≥ 最大模型的 1/100 的模型；费率进主表需调用数 ≥ 30 且 R² ≥ 0.95 | <code>projects/*/*.jsonl</code>                   |
+| 单次提问成本    | 按 <code>conversationRequestId</code> 汇总该次提问触发的全部模型调用积分，另给集中度统计                                                                    | <code>projects/*/*.jsonl</code>                   |
+| Top 会话    | 按 token 消耗降序取前 10 个会话，列出标题/token/思考时长/credit/错误数                                                                       | <code>traces/*</code> + <code>workbuddy.db</code>            |</p>
+<h2>7. 故障排查</h2>
+<p>| 现象                | 原因 / 处理                                                             |
+| ----------------- | ------------------------------------------------------------------- |
+| 打开 HTML 显示"数据未加载" | 脚本报错中断。重跑 <code>usage_extractor.py</code> 看 stderr                             |
+| 图表空白但数字在          | 若报错"缺少 chart.umd.min.js"，确认该文件与 usage_extractor.py 同在 scripts/ 下后重跑 |
+| 数据明显偏少            | 这台机器 traces 少或刚装；或 <code>--home</code> 指错了目录                                   |</p>
+<hr>
+<h2>❓ 常见问题</h2>
+<p><strong>Q：看板里的数字和 WorkBuddy 自己显示的对不上？</strong></p>
+<p>A：本看板只读取 <code>~/.workbuddy</code> 下的本地数据文件，与 WorkBuddy 自身统计口径可能不同——本工具只统计「有 token 消耗的请求」，排除零用量的工作流记账噪声。以本看板口径为准，详见 DATA-GUIDE.md。</p>
+<p><strong>Q：为什么某天的积分特别高？为什么某天有积分却没有 token？</strong></p>
+<p>A：积分按每一次模型调用真正发生的时间归日，所以某天高就是那天确实扣了这么多。若某天有积分数值却没有 token，是因为积分明细存在本地会话文件里，而请求级 token 明细放在 traces 目录、已被 WorkBuddy 的 30 天清理机制删除。这类日期会在看板提示条里明确列出，属于正常现象，不是数据出错。详见 <code>DATA-GUIDE.md</code> §4.1。</p>
+<p><strong>Q：跑完脚本数字很少，怀疑报告不完整？</strong></p>
+<p>A：脚本对损坏或无法解析的 trace 文件会跳过，并在结尾打印「⚠ 数据完整性提示」，看板顶部也会显示黄色提示条，列出被跳过的文件名。提示存在即说明这些 trace 已损坏、相关时段数据会缺失；可去 <code>~/.workbuddy/traces</code> 下核对对应文件。</p>
+<p><strong>Q：为什么不能实时刷新、一直挂着看？</strong></p>
+<p>A：看板是按需生成的静态 HTML，配套 chart.umd.min.js 需同目录存放，设计上零外网、不常驻进程。要定期更新，可用 WorkBuddy 的「自动化 / 定时任务」每天跑一次抽取命令，见第 4 节。</p>
+<p><strong>Q：第一次跑很慢？</strong></p>
+<p>A：全量解析 traces 可能涉及上千文件，只需一次，约 10–30 秒，之后每次都很快。见已知限制第 2 条。</p>
+<p><strong>Q：为什么看板只覆盖最近 30 天？更早的数据去哪了？</strong></p>
+<p>A：WorkBuddy 会自动清理 30 天前的本地 traces，已清理日期的对话本身不受影响，只是逐次调用的明细没了。本 skill 每次运行会先把数据归档到 <code>~/.workbuddy/usage-archive/</code>，之后被清理也不影响看板；但<strong>归档只在运行时发生</strong>——超过 30 天没运行，断档期间的明细无法追溯。补救：用清理前生成的历史快照执行 <code>--seed &lt;快照&gt;</code>，可恢复更早日期的每日总量；并建议配置每日定时自动化，避免再断档。</p>
+<p><strong>Q：对话里怎么说才能触发这个 skill？</strong></p>
+<p>A：用自然语言描述「查看 / 生成 WorkBuddy 使用状态」即可，无需记关键词。</p>
+<hr>
+<h2>8. 适用使用场景</h2>
+<ul>
+<li>AI 工具成本管控：监控 WorkBuddy 的 token/credit 消耗，避免预算超支</li>
+<li>模型性价比对比：通过模型费率与思考效率横向对比不同模型的实际表现</li>
+<li>项目用量统计：统计单个项目或会话的 AI 资源消耗，核算项目成本</li>
+<li>Agent 工作效率评估：量化 WorkBuddy 的思考时长、错误率，优化 Agent 配置</li>
+<li>本地数据可视化：数据不出本机，适合对数据外发有要求的场景</li>
+</ul>
+<hr>
+<h2>📝 更新日志</h2>
+<p>详细版本变更记录请查看 CHANGELOG.md。</p>
+<h2>当前最新版本：v1.6.2（2026-10-28）</h2>
+<h2>👤 关于作者</h2>
+<p>本技能由 WorkBuddy 深度用户开发，专注 AI 工具用量可视化方向。</p>
+<ul>
+<li>小红书：@AI监工老冯 - 分享 WorkBuddy 使用技巧与技能更新动态</li>
+<li>GitHub：clancy-feng</li>
+<li>SkillHub：workbuddy-usage-status</li>
+<li>ClawHub：workbuddy-usage-status</li>
+</ul>
+<hr></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API key requirement</h2><p>This skill is marked as not requiring an API key. You can still check the skill introduction for optional environment variables or setup notes.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>1.6.2</dd></div><div><dt>Skill files</dt><dd>8</dd></div><div><dt>Uncompressed size</dt><dd>418.7 KB</dd></div><div><dt>Updated</dt><dd>2026-11-07 15:58:22</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

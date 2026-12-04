@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - mcp-shipxy-api MCP 详情</title><meta name="description" content="Shipxy MCP Server是一个开源的、符合MCP协议的海事位置服务解决方案，提供实时船舶跟踪、港口数据、航线规划及海洋天气等API，支持开发者与AI代理集成。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - mcp-shipxy-api MCP 详情"><meta property="og:description" content="Shipxy MCP Server是一个开源的、符合MCP协议的海事位置服务解决方案，提供实时船舶跟踪、港口数据、航线规划及海洋天气等API，支持开发者与AI代理集成。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - mcp-shipxy-api MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/garrettxu-mcp-shipxy-api/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/garrettxu-mcp-shipxy-api/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>mcp-shipxy-api</h1><p>Shipxy MCP Server是一个开源的、符合MCP协议的海事位置服务解决方案，提供实时船舶跟踪、港口数据、航线规划及海洋天气等API，支持开发者与AI代理集成。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 shipxy-api-mcp</h2>
+<p><strong>Shipxy MCP Server</strong> 是一个完全符合 MCP 协议的开源海事场景位置服务（LBS）解决方案，为开发者和 AI 智能体提供了一套全面的船舶和港口 API 及工具。它可以让你的应用程序无缝集成实时船舶数据、航线规划、天气、潮汐等信息。</p>
+<h2>🚀 快速开始</h2>
+<h3>1. 获取 API 密钥</h3>
+<p>在 <a href="https://api.shipxy.com/v3/console/overview">Shipxy 开放平台</a> 注册并创建一个服务器端 API 密钥。<br>
+<strong>注意</strong>：所有请求都需要使用 API 密钥。</p>
+<h3>2. 安装</h3>
+<pre><code class="hljs language-bash">pip install -r requirements.txt
+</code></pre>
+<h3>3. 配置</h3>
+<p>在项目根目录下创建一个 <code>.env</code> 文件：</p>
+<pre><code>SHIPXY_API_KEY=your_api_key_here
+</code></pre>
+<h3>4. 启动服务器</h3>
+<p>建议：使用 <code>mcp.json</code> 配置文件，以便与 MCP CLI 和智能体平台轻松集成。示例如下：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"shipxy-api-mcp"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"python"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"/path/to/your/server.py"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"SHIPXY_API_KEY"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your_api_key_here"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>✨ 主要特性</h2>
+<ul>
+<li><strong>全面支持 MCP 协议</strong>：可与任何符合 MCP 协议的智能体、大语言模型或平台无缝集成。</li>
+<li><strong>丰富的海事数据</strong>：涵盖船舶、港口、航线、天气、潮汐等多方面数据。</li>
+<li><strong>实时与历史数据</strong>：提供实时船舶跟踪、航行历史和事件记录。</li>
+<li><strong>开源且可扩展</strong>：采用 MIT 许可证，易于定制和扩展。</li>
+</ul>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<p>以下是使用 <code>search_ship</code> API 进行船舶模糊搜索的示例：</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 这里可以添加调用 search_ship API 的示例代码</span>
+<span class="hljs-comment"># 假设使用 Python 的 requests 库</span>
+<span class="hljs-keyword">import</span> requests
+
+api_key = <span class="hljs-string">"your_api_key"</span>
+url = <span class="hljs-string">f"https://api.shipxy.com/v3/search_ship?api_key=<span class="hljs-subst">{api_key}</span>&amp;keyword=your_search_keyword"</span>
+response = requests.get(url)
+<span class="hljs-built_in">print</span>(response.json())
+</code></pre>
+<h3>高级用法</h3>
+<p>以下是使用 <code>plan_route_by_point</code> API 进行两点间航线规划的示例：</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 高级场景说明：根据给定的两个坐标点，规划船舶航线</span>
+<span class="hljs-keyword">import</span> requests
+
+api_key = <span class="hljs-string">"your_api_key"</span>
+start_point = <span class="hljs-string">"120.0,30.0"</span>
+end_point = <span class="hljs-string">"121.0,31.0"</span>
+url = <span class="hljs-string">f"https://api.shipxy.com/v3/plan_route_by_point?api_key=<span class="hljs-subst">{api_key}</span>&amp;start=<span class="hljs-subst">{start_point}</span>&amp;end=<span class="hljs-subst">{end_point}</span>"</span>
+response = requests.get(url)
+<span class="hljs-built_in">print</span>(response.json())
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>支持的 API</h3>
+<p>| 工具名称 | 描述 |
+| ---- | ---- |
+| search_ship | 通过 MMSI、IMO、名称或呼号模糊搜索船舶 |
+| get_single_ship | 通过 MMSI 查询单艘船舶的实时信息 |
+| get_many_ship | 通过 MMSI 列表查询多艘船舶的实时信息 |
+| get_fleet_ship | 查询船队中的所有船舶 |
+| get_surrounding_ship | 查询给定船舶 10 海里范围内的船舶 |
+| get_area_ship | 查询指定区域内的船舶 |
+| get_ship_registry | 查询船舶注册/国家信息 |
+| search_ship_particular | 通过 MMSI/IMO/呼号/名称查询船舶详细信息 |
+| search_port | 通过名称或代码模糊搜索港口 |
+| get_berth_ships | 查询当前在港口停泊的船舶 |
+| get_anchor_ships | 查询在港口锚泊的船舶 |
+| get_eta_ships | 查询预计到达港口的船舶 |
+| get_ship_track | 查询船舶的历史轨迹点 |
+| search_ship_approach | 查询船舶间的接近事件 |
+| get_port_of_call_by_ship | 查询船舶的港口停靠记录 |
+| get_port_of_call_by_port | 查询港口的船舶停靠记录 |
+| plan_route_by_point | 规划两个坐标点之间的航线 |
+| plan_route_by_port | 规划两个港口之间的航线 |
+| get_single_eta_precise | 获取船舶的预计到达时间和航行信息 |
+| get_weather_by_point | 通过坐标查询海洋天气 |
+| get_weather | 通过区域查询海洋天气 |
+| get_all_typhoon | 列出近期台风 |
+| get_single_typhoon | 查询特定台风的详细信息 |
+| get_tides | 列出潮汐站 |
+| get_tide_data | 查询潮汐站的潮汐数据 |</p>
+<h2>🌍 应用场景</h2>
+<ul>
+<li><strong>海事物流与船队管理</strong></li>
+<li><strong>船舶跟踪与监控</strong></li>
+<li><strong>港口运营与预计到达时间预测</strong></li>
+<li><strong>智能航运与航线优化</strong></li>
+<li><strong>海洋天气与安全应用</strong></li>
+</ul>
+<h2>🔧 技术细节</h2>
+<h3>项目结构</h3>
+<pre><code>.
+├── server.py           # MCP 服务器入口点
+├── ship_service.py     # Shipxy API 集成和业务逻辑
+├── requirements.txt    # Python 依赖项
+├── pyproject.toml      # 项目元数据
+└── README.md           # 本文件
+</code></pre>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证，© shipxy-api-mcp 贡献者</p>
+<h2>📞 联系我们</h2>
+<p>如需更多信息或商务咨询，请联系：
+<strong>电话</strong>：400 - 010 - 8558 / 010 - 8286 8599</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>garrettxu</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/garrettxu/mcp-shipxy-api" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 07:19:10</em></span><span><strong>ID</strong><em>garrettxu-mcp-shipxy-api</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "python",
+  "mcp_install": {
+    "mcpServers": {
+      "shipxy-api-mcp": {
+        "env": {
+          "SHIPXY_API_KEY": "your_api_key_here"
+        },
+        "args": [
+          "/path/to/your/server.py"
+        ],
+        "command": "python"
+      }
+    }
+  }
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>搜索与数据</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>船舶追踪</span><span>港口数据</span><span>航线规划</span><span>海洋天气</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

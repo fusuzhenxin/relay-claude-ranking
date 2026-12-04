@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-label="文章默认封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="0.55" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#ecfdf5"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="224" rx="24" fill="url(#bg)"/>
+  <circle cx="302" cy="42" r="44" fill="#dbeafe" opacity="0.8"/>
+  <circle cx="56" cy="184" r="50" fill="#d1fae5" opacity="0.72"/>
+  <rect x="58" y="56" width="244" height="112" rx="18" fill="#ffffff" opacity="0.78"/>
+  <rect x="82" y="84" width="122" height="10" rx="5" fill="url(#line)"/>
+  <rect x="82" y="108" width="196" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="82" y="130" width="154" height="8" rx="4" fill="#dbe3ef"/>
+  <path d="M256 78l22 22-22 22-10-10 12-12-12-12z" fill="#2563eb" opacity="0.72"/>
+</svg>

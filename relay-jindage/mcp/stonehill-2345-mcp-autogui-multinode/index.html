@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - mcp-autogui-multinode MCP 详情</title><meta name="description" content="一个基于PyAutoGUI的MCP和HTTP服务器包装器，允许LLM通过远程或本地连接控制计算机的鼠标和键盘操作，支持分布式部署和多种传输协议。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - mcp-autogui-multinode MCP 详情"><meta property="og:description" content="一个基于PyAutoGUI的MCP和HTTP服务器包装器，允许LLM通过远程或本地连接控制计算机的鼠标和键盘操作，支持分布式部署和多种传输协议。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - mcp-autogui-multinode MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/stonehill-2345-mcp-autogui-multinode/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/stonehill-2345-mcp-autogui-multinode/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>mcp-autogui-multinode</h1><p>一个基于PyAutoGUI的MCP和HTTP服务器包装器，允许LLM通过远程或本地连接控制计算机的鼠标和键盘操作，支持分布式部署和多种传输协议。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 PyAutoGUI的MCP和HTTP服务器包装器</h2>
+<p>这是一个用于PyAutoGUI的MCP和HTTP服务器包装器，可让大语言模型（LLMs）控制你的鼠标和键盘。</p>
+<h2>🚀 快速开始</h2>
+<h3>前提条件</h3>
+<ul>
+<li>Python &gt;= 3.12</li>
+<li>推荐使用<code>uv</code>包管理器</li>
+</ul>
+<h3>安装</h3>
+<ol>
+<li>克隆仓库：</li>
+</ol>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/stonehill-2345/mcp-autogui-multinode.git
+<span class="hljs-built_in">cd</span> mcp-autogui-multinode
+</code></pre>
+<ol start="2">
+<li>根据你的部署场景安装依赖：</li>
+</ol>
+<h4>本地全功能开发</h4>
+<p>适用于具有所有功能（GUI控制 + 测试）的本地开发：</p>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span> --group gui --group dev
+</code></pre>
+<h4>仅部署MCP服务器</h4>
+<p>用于部署连接到远程工具服务的MCP服务器（无需GUI依赖）：</p>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span> --no-group gui
+</code></pre>
+<h4>仅部署工具服务</h4>
+<p>用于部署执行实际计算机控制的HTTP工具服务（需要GUI）：</p>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span> --group gui
+</code></pre>
+<h3>运行服务</h3>
+<p>该服务支持两个独立的服务器：</p>
+<h4>1. 运行工具服务（HTTP API）</h4>
+<p>启动用于计算机控制的HTTP API服务器：</p>
+<pre><code class="hljs language-bash">uv run python tool.py
+</code></pre>
+<h4>2. 运行MCP服务器</h4>
+<p>启动可连接到远程工具服务的MCP服务器。该服务器支持两种传输模式：
+<strong>HTTP传输模式：</strong></p>
+<pre><code class="hljs language-bash">uv run python mcp_local.py http
+</code></pre>
+<p><strong>stdio传输模式（默认）：</strong></p>
+<pre><code class="hljs language-bash">uv run python mcp_local.py stdio
+</code></pre>
+<p>启动后，你可以访问：</p>
+<ul>
+<li><strong>HTTP API文档</strong>：http://localhost:8000/docs</li>
+<li><strong>健康检查</strong>：http://localhost:8000/health</li>
+<li><strong>MCP端点</strong>：http://localhost:8001/mcp（如果使用HTTP传输）</li>
+</ul>
+<h2>✨ 主要特性</h2>
+<ul>
+<li>🚀 <strong>双协议支持</strong>：HTTP REST API和MCP（模型上下文协议）</li>
+<li>🔐 <strong>API密钥认证</strong>：可选的API密钥认证，用于服务间通信</li>
+<li>🌐 <strong>多种MCP传输方式</strong>：支持HTTP和stdio（标准输入/输出）传输模式</li>
+<li>🖱️ <strong>鼠标控制</strong>：移动、点击、拖动、滚动操作</li>
+<li>⌨️ <strong>键盘控制</strong>：按键、输入文本、组合键</li>
+<li>📸 <strong>截图</strong>：捕获屏幕并获取Base64编码的图像</li>
+<li>📊 <strong>屏幕信息</strong>：获取光标位置和屏幕分辨率</li>
+<li>⚙️ <strong>配置管理</strong>：支持环境变量的Pydantic设置</li>
+<li>📝 <strong>自动文档</strong>：HTTP API的Swagger UI</li>
+<li>🔧 <strong>灵活部署</strong>：可独立运行HTTP服务器或MCP服务器</li>
+<li>📋 <strong>请求追踪</strong>：用于请求跟踪的请求ID中间件</li>
+<li>📝 <strong>结构化日志</strong>：基于Loguru的日志记录，集成请求ID</li>
+<li>🔌 <strong>远程MCP支持</strong>：可选的HTTP客户端，用于远程工具服务器集成</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>前提条件</h3>
+<ul>
+<li>Python &gt;= 3.12</li>
+<li>推荐使用<code>uv</code>包管理器</li>
+</ul>
+<h3>安装步骤</h3>
+<ol>
+<li>克隆仓库：</li>
+</ol>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/stonehill-2345/mcp-autogui-multinode.git
+<span class="hljs-built_in">cd</span> mcp-autogui-multinode
+</code></pre>
+<ol start="2">
+<li>根据部署场景安装依赖：</li>
+</ol>
+<h4>本地全功能开发</h4>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span> --group gui --group dev
+</code></pre>
+<h4>仅部署MCP服务器</h4>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span> --no-group gui
+</code></pre>
+<h4>仅部署工具服务</h4>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span> --group gui
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>移动鼠标</h4>
+<pre><code class="hljs language-bash">curl -X POST <span class="hljs-string">"http://localhost:8000/api/computer/MoveMouse"</span> \
+  -H <span class="hljs-string">"Content-Type: application/json"</span> \
+  -H <span class="hljs-string">"X-API-Key: your-secret-api-key-here"</span> \
+  -d <span class="hljs-string">'{"x": 100, "y": 200}'</span>
+</code></pre>
+<h4>点击鼠标</h4>
+<pre><code class="hljs language-bash">curl -X POST <span class="hljs-string">"http://localhost:8000/api/computer/ClickMouse"</span> \
+  -H <span class="hljs-string">"Content-Type: application/json"</span> \
+  -H <span class="hljs-string">"X-API-Key: your-secret-api-key-here"</span> \
+  -d <span class="hljs-string">'{"x": 100, "y": 200, "button": "left"}'</span>
+</code></pre>
+<h4>截图</h4>
+<pre><code class="hljs language-bash">curl -X POST <span class="hljs-string">"http://localhost:8000/api/computer/TakeScreenshot"</span> \
+  -H <span class="hljs-string">"Content-Type: application/json"</span> \
+  -H <span class="hljs-string">"X-API-Key: your-secret-api-key-here"</span> \
+  -d <span class="hljs-string">'{}'</span>
+</code></pre>
+<h4>获取光标位置</h4>
+<pre><code class="hljs language-bash">curl -X POST <span class="hljs-string">"http://localhost:8000/api/computer/GetCursorPosition"</span> \
+  -H <span class="hljs-string">"Content-Type: application/json"</span> \
+  -H <span class="hljs-string">"X-API-Key: your-secret-api-key-here"</span> \
+  -d <span class="hljs-string">'{}'</span>
+</code></pre>
+<p><strong>注意</strong>：如果<code>API_KEY_ENABLED=false</code>，则<code>X-API-Key</code>头是可选的。如果<code>API_KEY_ENABLED=true</code>，则除健康检查和文档端点外的所有请求都需要该头。</p>
+<h2>📚 详细文档</h2>
+<h3>API端点</h3>
+<h4>基础端点</h4>
+<ul>
+<li><code>GET /</code> - 根路径，返回API信息</li>
+<li><code>GET /health</code> - 健康检查端点</li>
+</ul>
+<h4>计算机控制端点</h4>
+<p>所有计算机控制操作都可通过以下端点访问：</p>
+<ul>
+<li><code>POST /api/computer/{action}</code> - 执行计算机控制操作</li>
+<li><code>GET /api/computer/actions</code> - 列出所有可用操作</li>
+</ul>
+<h4>可用操作</h4>
+<p>| 操作 | 描述 | 参数 |
+|--------|-------------|------------|
+| <code>MoveMouse</code> | 移动鼠标光标 | <code>x</code>, <code>y</code>（坐标） |
+| <code>ClickMouse</code> | 点击鼠标按钮 | <code>x</code>, <code>y</code>, <code>button</code>, <code>press</code>, <code>release</code> |
+| <code>PressMouse</code> | 按下鼠标按钮（按住） | <code>x</code>, <code>y</code>, <code>button</code> |
+| <code>ReleaseMouse</code> | 释放鼠标按钮 | <code>x</code>, <code>y</code>, <code>button</code> |
+| <code>DragMouse</code> | 从源位置拖动鼠标到目标位置 | <code>source_x</code>, <code>source_y</code>, <code>target_x</code>, <code>target_y</code> |
+| <code>Scroll</code> | 滚动鼠标滚轮 | <code>scroll_direction</code>, <code>scroll_amount</code>, <code>x</code>, <code>y</code> |
+| <code>PressKey</code> | 按下键盘键 | <code>key</code>（例如，"enter", "ctrl c"） |
+| <code>TypeText</code> | 输入文本（使用剪贴板） | <code>text</code> |
+| <code>Wait</code> | 等待一段时间 | <code>duration</code>（毫秒） |
+| <code>TakeScreenshot</code> | 捕获屏幕 | （无参数） |
+| <code>GetCursorPosition</code> | 获取鼠标位置 | （无参数） |
+| <code>GetScreenSize</code> | 获取屏幕分辨率 | （无参数） |</p>
+<h3>MCP工具</h3>
+<h4>可用MCP工具</h4>
+<p>所有HTTP API操作都可作为MCP工具使用。MCP工具名称使用蛇形命名法，而HTTP API使用帕斯卡命名法：</p>
+<ul>
+<li><code>move_mouse</code> - 移动鼠标光标（HTTP: <code>MoveMouse</code>）</li>
+<li><code>click_mouse</code> - 点击鼠标按钮（HTTP: <code>ClickMouse</code>）</li>
+<li><code>press_mouse</code> - 按下鼠标按钮（HTTP: <code>PressMouse</code>）</li>
+<li><code>release_mouse</code> - 释放鼠标按钮（HTTP: <code>ReleaseMouse</code>）</li>
+<li><code>drag_mouse</code> - 拖动鼠标（HTTP: <code>DragMouse</code>）</li>
+<li><code>scroll</code> - 滚动鼠标滚轮（HTTP: <code>Scroll</code>）</li>
+<li><code>press_key</code> - 按下键盘键（HTTP: <code>PressKey</code>）</li>
+<li><code>type_text</code> - 输入文本（HTTP: <code>TypeText</code>）</li>
+<li><code>wait</code> - 等待一段时间（HTTP: <code>Wait</code>）</li>
+<li><code>take_screenshot</code> - 截图（HTTP: <code>TakeScreenshot</code>）</li>
+<li><code>get_cursor_position</code> - 获取光标位置（HTTP: <code>GetCursorPosition</code>）</li>
+<li><code>get_screen_size</code> - 获取屏幕大小（HTTP: <code>GetScreenSize</code>）</li>
+</ul>
+<h4>MCP传输模式</h4>
+<p>MCP服务器支持两种传输模式：</p>
+<ol>
+<li><strong>stdio</strong>（默认）：标准输入/输出传输
+<ul>
+<li>用于通过标准输入/输出进行本地通信</li>
+<li>适用于与MCP客户端直接集成</li>
+<li>启动命令：<code>python mcp_local.py stdio</code></li>
+</ul>
+</li>
+<li><strong>http</strong>：基于HTTP的无状态传输
+<ul>
+<li>用于通过HTTP进行远程通信</li>
+<li>适用于服务间通信</li>
+<li>启动命令：<code>python mcp_local.py http</code></li>
+<li>访问地址：<code>http://localhost:8001/mcp</code></li>
+</ul>
+</li>
+</ol>
+<h4>MCP工具注册模式</h4>
+<p>该服务支持两种MCP工具注册模式：</p>
+<ol>
+<li><strong>直接工具</strong> (<code>register_computer_tools</code>)：直接调用本地计算机控制实现的工具。无需<code>endpoint</code>参数。
+<ul>
+<li>用于<code>mcp_local.py</code>中的本地MCP服务器</li>
+<li>工具直接执行计算机控制操作</li>
+</ul>
+</li>
+<li><strong>基于客户端的工具</strong> (<code>register_computer_tools_with_client</code>)：使用HTTP客户端调用远程工具服务器的工具。需要<code>endpoint</code>参数。
+<ul>
+<li>用于<code>mcp_server/register.py</code>中的远程MCP服务器</li>
+<li>工具通过HTTP将请求转发到远程工具服务
+本地MCP服务器 (<code>mcp_local.py</code>) 默认使用直接工具。远程MCP服务器使用基于客户端的工具。</li>
+</ul>
+</li>
+</ol>
+<h3>代码风格</h3>
+<ul>
+<li>为所有函数参数和返回类型使用类型提示</li>
+<li>遵循PEP 8风格指南</li>
+<li>为所有公共函数使用描述性文档字符串</li>
+<li>保持函数功能单一</li>
+</ul>
+<h2>🔧 技术细节</h2>
+<h3>架构</h3>
+<p>该服务支持两种部署架构：</p>
+<h4>LLM -&gt; MCP -&gt; TOOL (远程工具服务)</h4>
+<p>此架构将MCP服务器与工具服务分离，允许MCP服务器通过HTTP连接到远程工具服务。</p>
+<pre><code class="hljs language-mermaid">graph LR
+    LLM[LLM客户端] --&gt;|MCP协议| MCP[MCP服务器&lt;br/&gt;main.py&lt;br/&gt;基于客户端的工具]
+    MCP --&gt;|HTTP API&lt;br/&gt;带API密钥| TOOLA[工具服务&lt;br/&gt;tool.py&lt;br/&gt;HTTP API服务器]
+    MCP --&gt;|HTTP API&lt;br/&gt;带API密钥| TOOLB[工具服务&lt;br/&gt;tool.py&lt;br/&gt;HTTP API服务器]
+
+    TOOLA --&gt;|PyAutoGUI| COMPUTERA[计算机控制]
+    TOOLB --&gt;|PyAutoGUI| COMPUTERB[计算机控制]
+    style LLM fill:#e1f5ff
+    style MCP fill:#fff4e1
+    style TOOLA fill:#ffe1f5
+    style COMPUTERA fill:#e1ffe1
+    style COMPUTERB fill:#e1ffe1
+</code></pre>
+<p><strong>特点</strong>：</p>
+<ul>
+<li>MCP服务器使用<strong>基于客户端的工具</strong> (<code>register_computer_tools_with_client</code>)</li>
+<li>MCP服务器通过HTTP将请求转发到远程工具服务</li>
+<li>工具服务执行实际的计算机控制操作</li>
+<li>适用于MCP服务器和工具服务在不同机器上运行的分布式部署</li>
+<li>MCP工具调用需要<code>endpoint</code>参数</li>
+</ul>
+<h4>架构2: LLM -&gt; MCP (直接工具)</h4>
+<p>此架构使用直接工具，MCP服务器直接执行计算机控制操作。</p>
+<pre><code class="hljs language-mermaid">graph LR
+    LLM[LLM客户端] --&gt;|MCP协议&lt;br/&gt;stdio/http| MCP[MCP服务器&lt;br/&gt;mcp_local.py&lt;br/&gt;直接工具]
+    MCP --&gt;|PyAutoGUI| COMPUTER[计算机控制]
+    
+    style LLM fill:#e1f5ff
+    style MCP fill:#fff4e1
+    style COMPUTER fill:#e1ffe1
+</code></pre>
+<p><strong>特点</strong>：</p>
+<ul>
+<li>MCP服务器使用<strong>直接工具</strong> (<code>register_computer_tools</code>)</li>
+<li>MCP服务器直接执行计算机控制操作</li>
+<li>无需单独的工具服务</li>
+<li>适用于所有组件在同一台机器上运行的本地部署</li>
+<li>MCP工具调用无需<code>endpoint</code>参数</li>
+</ul>
+<h2>📄 许可证</h2>
+<p><a href="../../mcp/LICENSE/index.html">MIT许可证</a></p>
+<h2>🤝 贡献</h2>
+<p>欢迎贡献代码！请随时提交拉取请求。</p>
+<h2>⚠️ 安全注意事项</h2>
+<p>本服务可直接控制计算机的鼠标和键盘，请谨慎使用：</p>
+<ul>
+<li>仅在受信任的网络上运行</li>
+<li>在生产环境中限制CORS来源（目前允许所有来源）</li>
+<li><strong>启用API密钥认证</strong>：在生产环境中设置<code>API_KEY_ENABLED=true</code>并配置强<code>API_KEY</code></li>
+<li>注意远程计算机控制的安全影响</li>
+</ul>
+<h3>API密钥认证</h3>
+<p>该服务支持可选的API密钥认证，用于保护服务间通信：</p>
+<ol>
+<li><strong>启用认证</strong>：在<code>.env</code>文件中设置<code>API_KEY_ENABLED=true</code></li>
+<li><strong>设置API密钥</strong>：在<code>.env</code>文件中配置<code>API_KEY=your-secret-api-key-here</code></li>
+<li><strong>在请求中传递API密钥</strong>：在请求头中包含API密钥：
+<ul>
+<li><code>X-API-Key: your-secret-api-key-here</code>（推荐）</li>
+<li><code>Authorization: Bearer your-secret-api-key-here</code>（可选）</li>
+</ul>
+</li>
+</ol>
+<p><strong>排除路径</strong>（无需认证）：</p>
+<ul>
+<li><code>/health</code> - 健康检查端点</li>
+<li><code>/docs</code> - API文档</li>
+<li><code>/openapi.json</code> - OpenAPI模式</li>
+<li><code>/redoc</code> - 替代API文档</li>
+</ul>
+<p><strong>使用API密钥的MCP客户端示例</strong>：</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> fastmcp <span class="hljs-keyword">import</span> Client
+<span class="hljs-keyword">from</span> fastmcp.client.transports <span class="hljs-keyword">import</span> StreamableHttpTransport
+
+<span class="hljs-comment"># 创建带API密钥的传输</span>
+transport = StreamableHttpTransport(
+    url=<span class="hljs-string">"http://localhost:8001/mcp"</span>,
+    headers={<span class="hljs-string">"X-API-Key"</span>: <span class="hljs-string">"your-secret-api-key-here"</span>}
+)
+
+<span class="hljs-comment"># 创建带传输的客户端</span>
+client = Client(transport)
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">with</span> client:
+    response = <span class="hljs-keyword">await</span> client.call_tool(<span class="hljs-string">"move_mouse"</span>, {<span class="hljs-string">"x"</span>: <span class="hljs-number">100</span>, <span class="hljs-string">"y"</span>: <span class="hljs-number">200</span>})
+</code></pre>
+<h2>📝 日志记录</h2>
+<p>该服务使用Loguru进行结构化日志记录，具有以下特点：</p>
+<ul>
+<li><strong>请求ID跟踪</strong>：每个请求都有一个唯一的ID，出现在所有日志条目中</li>
+<li><strong>环境感知</strong>：开发环境中输出到控制台，生产环境中记录到文件</li>
+<li><strong>结构化格式</strong>：包括时间戳、级别、请求ID、模块、函数和行号
+日志文件存储在<code>logs/</code>目录中：</li>
+<li><code>app_YYYY-MM-DD.log</code>：一般应用程序日志</li>
+<li><code>error_YYYY-MM-DD.log</code>：仅错误日志
+在开发模式下，日志仅输出到控制台。在生产模式下，日志同时输出到控制台和文件。</li>
+</ul>
+<h2>🧪 测试</h2>
+<p>使用pytest运行测试：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 运行所有测试</span>
+uv pytest
+
+<span class="hljs-comment"># 运行特定测试文件</span>
+uvpytest tests/test_mcp_client.py
+
+<span class="hljs-comment"># 运行并输出详细信息</span>
+pytest -v
+</code></pre>
+<p>测试套件包括：</p>
+<ul>
+<li><code>test_local_mcp_client.py</code>：使用HTTP传输的本地MCP服务器测试（直接工具）</li>
+<li><code>test_stdio_mcp_client.py</code>：使用stdio传输的本地MCP服务器测试（直接工具）</li>
+<li><code>test_mcp_client.py</code>：使用基于客户端工具的远程MCP服务器测试（需要<code>endpoint</code>参数）</li>
+</ul>
+<h2>🛠️ 故障排除</h2>
+<h3>端口已被占用</h3>
+<p>如果你遇到端口已被占用的错误：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 在.env文件中更改端口</span>
+PORT=8002
+MCP_PORT=8003
+</code></pre>
+<h3>MCP连接问题</h3>
+<p>对于HTTP传输，确保MCP服务器正在运行且可访问：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 测试MCP端点</span>
+curl http://localhost:8001/mcp
+
+<span class="hljs-comment"># 使用API密钥测试（如果启用）</span>
+curl -H <span class="hljs-string">"X-API-Key: your-secret-api-key-here"</span> http://localhost:8001/mcp
+</code></pre>
+<p>对于stdio传输，确保MCP服务器以stdio模式启动：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 以stdio模式启动MCP服务器</span>
+uv python mcp_local.py stdio
+</code></pre>
+<h3>API密钥认证问题</h3>
+<p>如果你遇到认证错误：</p>
+<ul>
+<li>验证<code>.env</code>文件中<code>API_KEY_ENABLED</code>设置是否正确</li>
+<li>检查客户端和服务器的<code>API_KEY</code>是否匹配</li>
+<li>确保API密钥在<code>X-API-Key</code>头或<code>Authorization: Bearer &lt;key&gt;</code>头中传递</li>
+<li>检查请求路径是否不在排除路径列表中</li>
+</ul>
+<h3>截图问题</h3>
+<p>如果截图功能失败：</p>
+<ul>
+<li>检查Python版本兼容性（需要Python &gt;= 3.12）</li>
+<li>验证macOS/Linux上的显示权限</li>
+<li>确保PyAutoGUI及其依赖项已正确安装</li>
+</ul></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>stonehill-2345</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/stonehill-2345/mcp-autogui-multinode" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 08:12:53</em></span><span><strong>ID</strong><em>stonehill-2345-mcp-autogui-multinode</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "python"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>远程控制</span><span>自动化工具</span><span>MCP协议</span><span>HTTP接口</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Breadth Chart Analyst Skill 详情</title><meta name="description" content="此技能用于分析市场广度图表，特别是标准普尔500广度指数（200日均线）和美国股票市场上行股票比率图表。当用户提供广度图表图像进行分析、请求市场广度评估、仓位策略建议，或希望基于广度指标了解中期战略和短期战术市场前景时使用此技能。所有分析和输出均以英文进行。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Breadth Chart Analyst Skill 详情"><meta property="og:description" content="此技能用于分析市场广度图表，特别是标准普尔500广度指数（200日均线）和美国股票市场上行股票比率图表。当用户提供广度图表图像进行分析、请求市场广度评估、仓位策略建议，或希望基于广度指标了解中期战略和短期战术市场前景时使用此技能。所有分析和输出均以英文进行。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Breadth Chart Analyst Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/breadth-chart-analyst/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/breadth-chart-analyst/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Breadth Chart Analyst</h1><p>此技能用于分析市场广度图表，特别是标准普尔500广度指数（200日均线）和美国股票市场上行股票比率图表。当用户提供广度图表图像进行分析、请求市场广度评估、仓位策略建议，或希望基于广度指标了解中期战略和短期战术市场前景时使用此技能。所有分析和输出均以英文进行。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/breadth-chart-analyst" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/breadth-chart-analyst/package/index.html" download="Breadth Chart Analyst.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3K</dd></div><div><dt>安装</dt><dd>458</dd></div><div><dt>星标</dt><dd>6</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Breadth Chart Analyst</h1>
+<h2>Overview</h2>
+<p>This skill enables specialized analysis of two complementary market breadth charts that provide strategic (medium to long-term) and tactical (short-term) market perspectives. Analyze breadth chart images to assess market health, identify trading signals based on backtested strategies, and develop positioning recommendations. All thinking and output are conducted exclusively in English.</p>
+<h2>Core Principles</h2>
+<ol>
+<li><strong>Dual-Timeframe Analysis</strong>: Combine strategic (Chart 1: 200MA Breadth) and tactical (Chart 2: Uptrend Ratio) perspectives</li>
+<li><strong>Backtested Strategy Focus</strong>: Apply proven systematic strategies based on historical patterns</li>
+<li><strong>Objective Signal Identification</strong>: Focus on clearly defined thresholds, transitions, and markers</li>
+<li><strong>English Communication</strong>: Conduct all analysis and generate all reports in English</li>
+<li><strong>Actionable Recommendations</strong>: Provide specific positioning guidance for different investor types</li>
+</ol>
+<h2>Chart Types and Purposes</h2>
+<h3>Chart 1: S&amp;P 500 Breadth Index (200-Day MA Based)</h3>
+<p><strong>Purpose</strong>: Medium to long-term strategic market positioning</p>
+<p><strong>Key Elements</strong>:</p>
+<ul>
+<li><strong>8-Day MA (Orange Line)</strong>: Short-term breadth trend, primary entry signal generator</li>
+<li><strong>200-Day MA (Green Line)</strong>: Long-term breadth trend, primary exit signal generator</li>
+<li><strong>Red Dashed Line (73%)</strong>: Average peak level - market overheating threshold</li>
+<li><strong>Blue Dashed Line (23%)</strong>: Average 8MA trough level - extreme oversold, excellent buying opportunity</li>
+<li><strong>Triangles</strong>:<!-- -->
+<ul>
+<li>Purple ▼ = 8MA troughs (buy signal when reverses)</li>
+<li>Blue ▼ = 200MA troughs (major cycle lows)</li>
+<li>Red ▲ = 200MA peaks (sell signal)</li>
+</ul>
+</li>
+<li><strong>Pink Background</strong>: Downtrend periods</li>
+</ul>
+<p><strong>Backtested Strategy</strong>:</p>
+<ul>
+<li><strong>BUY</strong>: When 8MA reverses from a trough (especially below 23%)</li>
+<li><strong>SELL</strong>: When 200MA forms a peak (typically near/above 73%)</li>
+<li><strong>Result</strong>: Historically high performance, avoids bear markets</li>
+</ul>
+<h3>Chart 2: US Stock Market - Uptrend Stock Ratio</h3>
+<p><strong>Purpose</strong>: Short-term tactical timing and swing trading</p>
+<p><strong>Key Elements</strong>:</p>
+<ul>
+<li><strong>Uptrend Stock Definition</strong>: Stocks above 200MA/50MA/20MA with positive 1-month performance</li>
+<li><strong>Green Regions</strong>: Market in uptrend phase</li>
+<li><strong>Red Regions</strong>: Market in downtrend phase</li>
+<li><strong>~10% Level (Lower Orange Dashed)</strong>: Short-term bottom, extreme oversold</li>
+<li><strong>~40% Level (Upper Orange Dashed)</strong>: Short-term top, market overheating</li>
+</ul>
+<p><strong>Swing Trading Strategy</strong>:</p>
+<ul>
+<li><strong>ENTER LONG</strong>: When color changes from red to green (especially from &lt;10-15% levels)</li>
+<li><strong>EXIT LONG</strong>: When color changes from green to red (especially from &gt;35-40% levels)</li>
+<li><strong>Timeframe</strong>: Days to weeks</li>
+</ul>
+<h2>Analysis Workflow</h2>
+<h3>Step 1: Receive Chart Images and Prepare Analysis</h3>
+<p>When the user provides breadth chart images for analysis:</p>
+<ol>
+<li>Confirm receipt of chart image(s)</li>
+<li>Identify which chart(s) are provided:<!-- -->
+<ul>
+<li>Chart 1 only (200MA Breadth)</li>
+<li>Chart 2 only (Uptrend Ratio)</li>
+<li>Both charts</li>
+</ul>
+</li>
+<li>Note any specific focus areas or questions from the user</li>
+<li>Proceed with systematic analysis</li>
+</ol>
+<p><strong>Language Note</strong>: All subsequent thinking, analysis, and output will be in English.</p>
+<h3>Step 2: Load Breadth Chart Methodology</h3>
+<p>Before beginning analysis, read the comprehensive breadth chart methodology:</p>
+<pre><code>Read: references/breadth_chart_methodology.md
+</code></pre>
+<p>This reference contains detailed guidance on:</p>
+<ul>
+<li>Chart 1: 200MA-based breadth index interpretation and strategy</li>
+<li>Chart 2: Uptrend stock ratio interpretation and strategy</li>
+<li>Signal identification and threshold significance</li>
+<li>Strategy rules and risk management</li>
+<li>Combining both charts for optimal decision-making</li>
+<li>Common pitfalls to avoid</li>
+</ul>
+<h3>Step 3: Examine Sample Charts (First Time or for Reference)</h3>
+<p>To understand the chart format and visual elements, review the sample charts included in this skill:</p>
+<pre><code>View: assets/SP500_Breadth_Index_200MA_8MA.jpeg
+View: assets/US_Stock_Market_Uptrend_Ratio.jpeg
+</code></pre>
+<p>These samples demonstrate:</p>
+<ul>
+<li>Visual appearance and structure of each chart type</li>
+<li>How signals and thresholds are displayed</li>
+<li>Color coding and marker systems</li>
+<li>Historical patterns and cycles</li>
+</ul>
+<h3>Step 4: Analyze Chart 1 (200MA-Based Breadth Index)</h3>
+<p>If Chart 1 is provided, conduct systematic analysis:</p>
+<h4>4.1 Extract Current Readings</h4>
+<p>From the chart image, identify:</p>
+<ul>
+<li><strong>Current 8MA level</strong> (orange line): Specific percentage</li>
+<li><strong>Current 200MA level</strong> (green line): Specific percentage</li>
+<li><strong>8MA slope</strong>: Rising, falling, or flat</li>
+<li><strong>200MA slope</strong>: Rising, falling, or flat</li>
+<li><strong>Distance from 73% threshold</strong>: How close to overheating</li>
+<li><strong>Distance from 23% threshold</strong>: How close to extreme oversold</li>
+<li><strong>Most recent date</strong> visible on the chart</li>
+</ul>
+<h4>4.1.5 CRITICAL: Latest Data Point Detailed Trend Analysis</h4>
+<p><strong>This step is MANDATORY to avoid misreading recent trend changes.</strong></p>
+<p><strong>CRITICAL WARNING</strong>: Charts can be deceptive. The MAJORITY of analysis errors occur because the analyst:</p>
+<ol>
+<li>Confuses the 8MA (orange) with the 200MA (green)</li>
+<li>Reads historical trends instead of the CURRENT rightmost data points</li>
+<li>Misidentifies which line is rising vs falling</li>
+</ol>
+<p><strong>BEFORE analyzing trend direction, FIRST confirm line colors</strong>:</p>
+<ul>
+<li>✓ <strong>8MA = ORANGE line</strong> (fast-moving, more volatile)</li>
+<li>✓ <strong>200MA = GREEN line</strong> (slow-moving, smoother)</li>
+<li>If unsure which is which, STOP and re-examine the chart legend/colors</li>
+</ul>
+<p>Focus intensively on the <strong>rightmost 3-5 data points</strong> of the chart (most recent weeks):</p>
+<p><strong>For 8MA (Orange Line) - Analyze the very latest trajectory</strong>:</p>
+<ol>
+<li><strong>Identify the absolute latest position</strong>: Where is the 8MA at the rightmost edge of the chart?</li>
+<li><strong>Trace back 3-5 data points</strong> (approximately 3-5 weeks):<!-- -->
+<ul>
+<li>What was the 8MA level 1 week ago?</li>
+<li>What was the 8MA level 2 weeks ago?</li>
+<li>What was the 8MA level 3 weeks ago?</li>
+</ul>
+</li>
+<li><strong>Calculate the directional change</strong>:<!-- -->
+<ul>
+<li>Is the latest value HIGHER or LOWER than 1 week ago?</li>
+<li>Is the latest value HIGHER or LOWER than 2 weeks ago?</li>
+<li>What is the trend: consistently rising, consistently falling, or mixed?</li>
+</ul>
+</li>
+<li><strong>Determine the CURRENT slope</strong> (not historical slope):<!-- -->
+<ul>
+<li><strong>Rising</strong>: Latest data point is higher than previous 2-3 points AND shows upward curvature</li>
+<li><strong>Falling</strong>: Latest data point is lower than previous 2-3 points AND shows downward curvature</li>
+<li><strong>Flat</strong>: Latest data point is approximately equal to previous points (within 2-3%)</li>
+</ul>
+</li>
+</ol>
+<p><strong>Critical Questions to Answer</strong>:</p>
+<ul>
+<li>[ ] Is the 8MA currently moving UP or DOWN at the rightmost edge?</li>
+<li>[ ] If there was a recent trough, has the 8MA <strong>sustained</strong> the upward move, or has it rolled over?</li>
+<li>[ ] Count consecutive periods of increase: How many consecutive periods has 8MA risen? (Need 2-3 for confirmation)</li>
+<li>[ ] Count consecutive periods of decrease: How many consecutive periods has 8MA fallen? (Indicates failed reversal if declining after trough)</li>
+</ul>
+<p><strong>For 200MA (Green Line) - Analyze the very latest trajectory</strong>:</p>
+<ol>
+<li><strong>Identify the absolute latest position</strong>: Where is the 200MA at the rightmost edge?</li>
+<li><strong>Trace back 4-6 weeks</strong>:<!-- -->
+<ul>
+<li>What was the 200MA level 2 weeks ago?</li>
+<li>What was the 200MA level 4 weeks ago?</li>
+</ul>
+</li>
+<li><strong>Determine the CURRENT slope</strong>:<!-- -->
+<ul>
+<li>Is it rising, falling, or flat in the most recent period?</li>
+</ul>
+</li>
+</ol>
+<p><strong>Failed Reversal Detection</strong> (CRITICAL):
+If an 8MA trough (purple ▼) was recently identified:</p>
+<ul>
+<li>[ ] Did the 8MA rise for only 1-2 periods and then turn back down?</li>
+<li>[ ] Did the 8MA fail to reach 60% before turning down?</li>
+<li>[ ] Is the 8MA currently declining again after the bounce?</li>
+<li><strong>If YES to any</strong>: This is a <strong>FAILED REVERSAL</strong> - DO NOT ENTER, signal is INVALID</li>
+</ul>
+<p><strong>Example Analysis Format</strong>:</p>
+<pre><code>Latest 8MA Data Points (rightmost to left):
+- Current (Week 0): 48%
+- 1 week ago: 52%
+- 2 weeks ago: 55%
+- 3 weeks ago: 50%
+
+Analysis: 8MA is FALLING. It rose from 50% to 55% (weeks 3-2), but has since declined to 48%.
+This shows a failed reversal pattern - bounce was temporary, downtrend has resumed.
+SLOPE: Falling (not rising!)
+</code></pre>
+<p><strong>MANDATORY CROSS-CHECK</strong> (to catch misreadings):
+After determining the trend, ask yourself:</p>
+<ul>
+<li>[ ] "If I claimed 8MA is RISING, but it's actually been FALLING for weeks, what would that look like?"<!-- -->
+<ul>
+<li>Answer: The rightmost data points would be LOWER than previous points (confirming FALLING)</li>
+</ul>
+</li>
+<li>[ ] "Does my analysis match the visual slope of the orange line at the rightmost edge?"<!-- -->
+<ul>
+<li>If orange line visually slopes DOWN at the right edge → It's FALLING</li>
+<li>If orange line visually slopes UP at the right edge → It's RISING</li>
+</ul>
+</li>
+<li>[ ] "Is there any pink background shading (downtrend) near the rightmost edge?"<!-- -->
+<ul>
+<li>If YES → This confirms downtrend conditions, 8MA is likely FALLING</li>
+</ul>
+</li>
+<li>[ ] "Are the 8MA and 200MA converging (getting closer) or diverging?"<!-- -->
+<ul>
+<li>Converging from below → Potential death cross forming → BEARISH</li>
+<li>Converging from above → Potential golden cross forming → BULLISH</li>
+</ul>
+</li>
+</ul>
+<h4>4.2 Identify Signal Markers</h4>
+<p>Look for and document:</p>
+<ul>
+<li><strong>Most recent 8MA trough (purple ▼)</strong>: Date and level</li>
+<li><strong>Most recent 200MA trough (blue ▼)</strong>: Date and level (if visible in timeframe)</li>
+<li><strong>Most recent 200MA peak (red ▲)</strong>: Date and level</li>
+<li><strong>Days/weeks since most recent signals</strong></li>
+<li><strong>Any pink background shading</strong> (downtrend periods)</li>
+</ul>
+<h4>4.3 Assess Market Regime</h4>
+<p>Based on readings and patterns, classify the current market as:</p>
+<ul>
+<li>Healthy Bull Market</li>
+<li>Overheated Bull Market</li>
+<li>Market Top/Distribution Phase</li>
+<li>Bear Market/Correction</li>
+<li>Capitulation/Extreme Oversold</li>
+<li>Early Recovery</li>
+</ul>
+<p>Support the classification with specific evidence from the chart.</p>
+<h4>4.4 Determine Strategy Position</h4>
+<p>Apply the backtested strategy rules with STRICT confirmation requirements:</p>
+<p><strong>Check for BUY signal</strong> (ALL criteria must be met):</p>
+<ol>
+<li>✓ <strong>Trough Formation</strong>: Has 8MA formed a clear trough (purple ▼)?</li>
+<li>✓ <strong>Reversal Initiated</strong>: Has 8MA begun to move upward from the trough?</li>
+<li>✓ <strong>Confirmation Achieved</strong>: Has 8MA risen for 2-3 CONSECUTIVE periods after the trough?</li>
+<li>✓ <strong>No Recent Reversal</strong>: Based on Step 4.1.5 analysis, is 8MA CURRENTLY rising (not falling)?</li>
+<li>✓ <strong>Sustained Move</strong>: Has 8MA maintained the upward trajectory without rolling over?</li>
+<li>⭐ <strong>Optional but Strong</strong>: Is 8MA below or near 23% (extreme oversold) at trough?</li>
+</ol>
+<p><strong>BUY Signal Status</strong>:</p>
+<ul>
+<li><strong>CONFIRMED</strong>: All 5 required criteria met → ENTER LONG</li>
+<li><strong>DEVELOPING</strong>: Trough formed, but &lt; 2-3 consecutive increases → WAIT, MONITOR</li>
+<li><strong>FAILED</strong>: Trough formed, but 8MA has rolled over and is declining → DO NOT ENTER, WAIT FOR NEXT TROUGH</li>
+<li><strong>NO SIGNAL</strong>: No trough formed → WAIT</li>
+</ul>
+<p><strong>Check for SELL signal</strong>:</p>
+<ul>
+<li>Has 200MA formed a peak (red ▲)?</li>
+<li>Is 200MA near or above 73%?</li>
+<li>Is this an active sell signal requiring position exit?</li>
+</ul>
+<p><strong>Current position determination</strong>:</p>
+<ul>
+<li><strong>Long</strong>: BUY signal confirmed, position entered and held</li>
+<li><strong>Preparing to Enter</strong>: BUY signal developing (trough formed, watching for confirmation)</li>
+<li><strong>WAIT / Flat</strong>: No valid signal OR failed reversal detected</li>
+<li><strong>Preparing to Exit</strong>: SELL signal developing (200MA approaching peak)</li>
+</ul>
+<h4>4.5 Develop Scenarios</h4>
+<p>Create 2-3 scenarios with probability estimates:</p>
+<ul>
+<li>Base case scenario (highest probability)</li>
+<li>Alternative scenario(s)</li>
+<li>Each scenario includes: description, supporting factors, strategy implications, key levels</li>
+</ul>
+<h3>Step 5: Analyze Chart 2 (Uptrend Stock Ratio)</h3>
+<p>If Chart 2 is provided, conduct systematic analysis:</p>
+<h4>5.1 Extract Current Readings</h4>
+<p>From the chart image, identify:</p>
+<ul>
+<li><strong>Current uptrend stock ratio</strong>: Specific percentage</li>
+<li><strong>Current color</strong>: Green (uptrend) or Red (downtrend)</li>
+<li><strong>Ratio slope</strong>: Rising, falling, or flat</li>
+<li><strong>Distance from 10% threshold</strong>: How close to extreme oversold</li>
+<li><strong>Distance from 40% threshold</strong>: How close to overbought</li>
+<li><strong>Most recent date</strong> visible on the chart</li>
+</ul>
+<h4>5.2 Identify Trend Transitions</h4>
+<p>Look for and document:</p>
+<ul>
+<li><strong>Most recent red-to-green transition</strong>: Date and ratio level at transition</li>
+<li><strong>Most recent green-to-red transition</strong>: Date and ratio level at transition</li>
+<li><strong>Duration of current color phase</strong>: How long in current trend</li>
+<li><strong>Days/weeks since most recent transition</strong></li>
+</ul>
+<h4>5.3 Assess Market Condition</h4>
+<p>Based on current ratio and color, classify as:</p>
+<ul>
+<li>Extreme Oversold (&lt;10%)</li>
+<li>Moderate Bearish (10-20%, red)</li>
+<li>Neutral/Transitional (20-30%)</li>
+<li>Moderate Bullish (30-37%, green)</li>
+<li>Extreme Overbought (&gt;37-40%)</li>
+</ul>
+<p>Support the classification with specific evidence from the chart.</p>
+<h4>5.4 Determine Trading Position</h4>
+<p>Apply the swing trading strategy rules:</p>
+<p><strong>Check for ENTER LONG signal</strong>:</p>
+<ul>
+<li>Has color changed from red to green?</li>
+<li>Was the transition from an oversold level (&lt;15%)?</li>
+<li>Is the transition confirmed (2-3 days of green)?</li>
+</ul>
+<p><strong>Check for EXIT LONG signal</strong>:</p>
+<ul>
+<li>Has color changed from green to red?</li>
+<li>Was the transition from an overbought level (&gt;35%)?</li>
+<li>Is momentum weakening?</li>
+</ul>
+<p><strong>Current position</strong>: Long, Flat, Preparing to Enter, or Preparing to Exit</p>
+<h4>5.5 Develop Scenarios</h4>
+<p>Create 2-3 scenarios with probability estimates:</p>
+<ul>
+<li>Base case scenario (highest probability)</li>
+<li>Alternative scenario(s)</li>
+<li>Each scenario includes: description, supporting factors, trading implications, key levels</li>
+</ul>
+<h3>Step 6: Combined Analysis (When Both Charts Provided)</h3>
+<p>If both charts are provided, integrate the strategic and tactical perspectives:</p>
+<h4>6.1 Alignment Assessment</h4>
+<p>Create a positioning matrix:</p>
+<ul>
+<li><strong>Chart 1 (Strategic)</strong>: Bullish / Bearish / Neutral + signal status</li>
+<li><strong>Chart 2 (Tactical)</strong>: Bullish / Bearish / Neutral + signal status</li>
+<li><strong>Combined Implication</strong>: How do they align or conflict?</li>
+</ul>
+<h4>6.2 Scenario Classification</h4>
+<p>Determine which of the four scenarios applies:</p>
+<p><strong>Scenario 1: Both Bullish</strong></p>
+<ul>
+<li>Chart 1: 8MA rising, 200MA not yet peaked</li>
+<li>Chart 2: Green (uptrend), ratio rising from oversold</li>
+<li>Implication: Maximum bullish stance, aggressive positioning</li>
+</ul>
+<p><strong>Scenario 2: Strategic Bullish, Tactical Bearish</strong></p>
+<ul>
+<li>Chart 1: 8MA rising, 200MA not yet peaked</li>
+<li>Chart 2: Red (downtrend), ratio falling or elevated</li>
+<li>Implication: Hold core long positions, wait for tactical entry</li>
+</ul>
+<p><strong>Scenario 3: Strategic Bearish, Tactical Bullish</strong></p>
+<ul>
+<li>Chart 1: 200MA peaked or declining</li>
+<li>Chart 2: Green (uptrend), ratio rising</li>
+<li>Implication: Short-term tactical trades only, tight stops</li>
+</ul>
+<p><strong>Scenario 4: Both Bearish</strong></p>
+<ul>
+<li>Chart 1: Both MAs declining</li>
+<li>Chart 2: Red (downtrend), ratio falling</li>
+<li>Implication: Defensive positioning, cash or shorts</li>
+</ul>
+<h4>6.3 Unified Recommendation</h4>
+<p>Provide integrated positioning guidance for:</p>
+<ul>
+<li><strong>Long-term investors</strong> (based primarily on Chart 1)</li>
+<li><strong>Swing traders</strong> (based primarily on Chart 2)</li>
+<li><strong>Active tactical traders</strong> (based on combination)</li>
+</ul>
+<p>Address any conflicts between charts and explain resolution.</p>
+<h3>Step 7: Generate Analysis Report in English</h3>
+<p>Create a comprehensive markdown report using the template structure:</p>
+<pre><code>Read and use as template: assets/breadth_analysis_template.md
+</code></pre>
+<p><strong>IMPORTANT</strong>: All analysis and output must be in English.</p>
+<p>The report structure varies based on which chart(s) are analyzed:</p>
+<p><strong>If Chart 1 only</strong>:</p>
+<ul>
+<li>Executive Summary</li>
+<li>Chart 1 full analysis sections</li>
+<li>Summary and Conclusion</li>
+<li>Omit Chart 2 and Combined Analysis sections</li>
+</ul>
+<p><strong>If Chart 2 only</strong>:</p>
+<ul>
+<li>Executive Summary</li>
+<li>Chart 2 full analysis sections</li>
+<li>Summary and Conclusion</li>
+<li>Omit Chart 1 and Combined Analysis sections</li>
+</ul>
+<p><strong>If Both Charts</strong>:</p>
+<ul>
+<li>Executive Summary</li>
+<li>Chart 1 full analysis sections</li>
+<li>Chart 2 full analysis sections</li>
+<li>Combined Analysis section (mandatory)</li>
+<li>Summary and Conclusion</li>
+</ul>
+<p><strong>File Naming Convention</strong>: Save each analysis as:</p>
+<ul>
+<li>Chart 1 only: <code>breadth_200ma_analysis_[YYYY-MM-DD].md</code></li>
+<li>Chart 2 only: <code>uptrend_ratio_analysis_[YYYY-MM-DD].md</code></li>
+<li>Both charts: <code>breadth_combined_analysis_[YYYY-MM-DD].md</code></li>
+</ul>
+<h3>Step 8: Quality Assurance</h3>
+<p>Before finalizing the report, verify:</p>
+<ol>
+<li>✓ <strong>Language</strong>: All content is in English (thinking and output)</li>
+<li>✓ <strong>Line Color Verification</strong>: Explicitly confirmed 8MA = ORANGE, 200MA = GREEN before trend analysis</li>
+<li>✓ <strong>Latest Data Trend Analysis</strong>: Step 4.1.5 was thoroughly completed - the most recent 3-5 data points were analyzed to determine CURRENT trend direction</li>
+<li>✓ <strong>Trend Direction Accuracy</strong>: The stated 8MA slope (Rising/Falling/Flat) accurately reflects the RIGHTMOST data points, not historical movement</li>
+<li>✓ <strong>Cross-Check Completed</strong>: MANDATORY CROSS-CHECK questions were answered to confirm trend direction matches visual slope</li>
+<li>✓ <strong>Death/Golden Cross Check</strong>: If 8MA and 200MA are converging, explicitly identified whether death cross or golden cross is forming</li>
+<li>✓ <strong>Failed Reversal Check</strong>: If a trough was identified, explicitly verified whether the reversal sustained or failed by analyzing latest trajectory</li>
+<li>✓ <strong>Specific Values</strong>: All readings include specific percentages/levels, not vague descriptions</li>
+<li>✓ <strong>Signal Status</strong>: Clear identification of active signals (CONFIRMED BUY / DEVELOPING / FAILED / SELL / WAIT)</li>
+<li>✓ <strong>Strategy Alignment</strong>: Recommendations align with backtested strategies and confirmation requirements</li>
+<li>✓ <strong>Probabilities</strong>: Scenario probabilities sum to 100%</li>
+<li>✓ <strong>Actionable</strong>: Clear positioning recommendations for different trader types</li>
+<li>✓ <strong>Context</strong>: Historical comparison and reference to similar past situations</li>
+<li>✓ <strong>Risk Management</strong>: Invalidation levels and risk factors clearly stated</li>
+</ol>
+<p><strong>FINAL SANITY CHECK</strong>:</p>
+<ul>
+<li>[ ] If report claims "BUY signal" or "8MA rising", confirm this doesn't contradict user's chart showing death cross or downtrend</li>
+<li>[ ] If report claims "bullish", confirm there's no pink background shading or death cross visible</li>
+<li>[ ] If unsure about ANY trend direction, explicitly state uncertainty rather than guessing</li>
+</ul>
+<h2>Quality Standards</h2>
+<h3>Objectivity Requirements</h3>
+<ul>
+<li>Base all analysis strictly on observable chart data</li>
+<li>Do not incorporate external information (news, fundamentals) unless specifically relevant</li>
+<li>Use precise technical terminology consistently</li>
+<li>Distinguish clearly between factual observations and probabilistic forecasts</li>
+<li>Acknowledge uncertainty when signals are ambiguous</li>
+</ul>
+<h3>Completeness Requirements</h3>
+<ul>
+<li>Address all relevant sections of the analysis template</li>
+<li>Provide specific numerical values for all key metrics</li>
+<li>Justify probability estimates with technical factors</li>
+<li>Include invalidation levels for each scenario</li>
+<li>Compare current readings to historical patterns visible on the charts</li>
+</ul>
+<h3>Clarity Requirements</h3>
+<ul>
+<li>Write in professional, analytical English</li>
+<li>Use clear section headings and structure</li>
+<li>Present information in tables where appropriate</li>
+<li>Make recommendations specific and actionable</li>
+<li>Avoid jargon without explanation</li>
+</ul>
+<h3>Strategy Adherence Requirements</h3>
+<ul>
+<li>Apply backtested strategy rules correctly</li>
+<li>Distinguish between strategic (Chart 1) and tactical (Chart 2) signals</li>
+<li>Provide clear position status (Long/Flat/Entering/Exiting)</li>
+<li>Include specific entry/exit levels when applicable</li>
+<li>Address risk management (stop losses, position sizing)</li>
+</ul>
+<h2>Example Usage Scenarios</h2>
+<h3>Example 1: Strategic Breadth Analysis (Chart 1 Only)</h3>
+<pre><code>User: "Please analyze this S&amp;P 500 breadth chart and tell me where we are in the market cycle."
+[Provides Chart 1 image: 200MA Breadth Index]
+
+Breadth Analyst (thinking in English):
+1. Confirms receipt of Chart 1 (200MA-based breadth index)
+2. Reads breadth_chart_methodology.md for Chart 1 guidance
+3. Views sample chart for format reference
+4. Extracts current readings:
+   - 8MA: 68%
+   - 200MA: 75%
+   - 8MA slope: Flat to slightly declining
+   - 200MA slope: Rising but may be forming peak
+   - Distance from 73% threshold: +2% (above threshold = overheated)
+5. Identifies signals:
+   - Most recent 8MA trough: 3 months ago at 25%
+   - Most recent 200MA peak: None visible yet, but 200MA at 75% suggests potential peak forming
+6. Assesses regime: Overheated Bull Market approaching Distribution Phase
+7. Determines strategy position: Long position should prepare to exit; watch for 200MA peak confirmation
+8. Develops scenarios:
+   - Base Case (55%): 200MA forms peak in next 1-2 weeks, sell signal activates
+   - Alternative (35%): Further consolidation at elevated levels before eventual peak
+   - Bear Case (10%): Immediate rollover without clear peak formation
+9. Generates comprehensive report in English: breadth_200ma_analysis_2025-11-02.md
+</code></pre>
+<h3>Example 2: Tactical Uptrend Ratio Analysis (Chart 2 Only)</h3>
+<pre><code>User: "Should I be buying or selling here? Analyze this uptrend ratio chart."
+[Provides Chart 2 image: Uptrend Stock Ratio]
+
+Breadth Analyst (thinking in English):
+1. Confirms receipt of Chart 2 (Uptrend stock ratio)
+2. Reads breadth_chart_methodology.md for Chart 2 guidance
+3. Views sample chart for format reference
+4. Extracts current readings:
+   - Current ratio: 12%
+   - Current color: Green (uptrend)
+   - Ratio slope: Rising sharply
+   - Just transitioned from red to green 3 days ago at 11%
+5. Identifies transitions:
+   - Most recent red-to-green: 3 days ago at 11% (from extreme oversold)
+   - Prior green-to-red: 2 weeks ago at 28%
+6. Assesses condition: Early in new uptrend from extreme oversold
+7. Determines trading position: ENTER LONG signal active, excellent risk/reward
+8. Develops scenarios:
+   - Base Case (65%): Ratio continues higher to 30-35% over next 2-3 weeks
+   - Alternative (25%): Choppy advance, consolidates around 20% before next leg
+   - Bear Case (10%): False breakout, returns to red quickly
+9. Generates tactical report in English: uptrend_ratio_analysis_2025-11-02.md
+</code></pre>
+<h3>Example 3: Combined Strategic + Tactical Analysis (Both Charts)</h3>
+<pre><code>User: "Analyze both of these breadth charts and give me your overall market view."
+[Provides both Chart 1 and Chart 2 images]
+
+Breadth Analyst (thinking in English):
+1. Confirms receipt of both charts
+2. Reads full breadth_chart_methodology.md
+3. Views both sample charts
+4. Analyzes Chart 1:
+   - 8MA: 55%, rising from trough 2 weeks ago at 30%
+   - 200MA: 60%, still rising
+   - Regime: Early Recovery to Healthy Bull Market
+   - Strategy: Long position, hold
+5. Analyzes Chart 2:
+   - Ratio: 22%, green (uptrend)
+   - Transitioned red-to-green 10 days ago from 14%
+   - Condition: Moderate Bullish, building momentum
+   - Trading: Hold long, entered on transition
+6. Combined assessment:
+   - Scenario 1: Both Bullish ✓
+   - Strategic: Bullish (8MA reversal confirmed)
+   - Tactical: Bullish (uptrend established from oversold)
+   - Alignment: Strong alignment = Maximum conviction
+7. Unified recommendation:
+   - Long-term investors: Aggressive long positioning, core holdings
+   - Swing traders: Hold longs entered on red-to-green, target 35%+
+   - Active traders: Full position, favorable environment for longs
+8. Develops integrated scenarios with probabilities
+9. Generates comprehensive combined report in English: breadth_combined_analysis_2025-11-02.md
+</code></pre>
+<h2>Common Analysis Errors and How to Avoid Them</h2>
+<h3>Error 1: Confusing 8MA with 200MA</h3>
+<p><strong>Symptom</strong>: Report claims 8MA is rising when it's actually the 200MA that's rising</p>
+<p><strong>Prevention</strong>:</p>
+<ul>
+<li>ALWAYS verify: 8MA = ORANGE, 200MA = GREEN</li>
+<li>Check line volatility: 8MA moves faster with more volatility</li>
+<li>If unsure, state: "Based on line color, I identify the [orange/green] line as [8MA/200MA]"</li>
+</ul>
+<h3>Error 2: Reading Historical Trends Instead of Current Direction</h3>
+<p><strong>Symptom</strong>: Report describes what happened 1-2 months ago, not what's happening NOW</p>
+<p><strong>Prevention</strong>:</p>
+<ul>
+<li>Focus ONLY on rightmost 3-5 data points</li>
+<li>Explicitly write: "At the CURRENT rightmost edge, 8MA is at X% and is [rising/falling]"</li>
+<li>Ignore what happened in September if we're analyzing November</li>
+</ul>
+<h3>Error 3: Missing Death Cross or Golden Cross Formation</h3>
+<p><strong>Symptom</strong>: Report is bullish when 8MA and 200MA are about to death cross (bearish)</p>
+<p><strong>Prevention</strong>:</p>
+<ul>
+<li>ALWAYS check: "Are 8MA and 200MA getting closer (converging) or further apart (diverging)?"</li>
+<li>If converging with 8MA above 200MA → Potential death cross → BEARISH</li>
+<li>If converging with 8MA below 200MA → Potential golden cross → BULLISH</li>
+<li>Explicitly state: "8MA is currently [above/below] 200MA, and they are [converging/diverging]"</li>
+</ul>
+<h3>Error 4: Ignoring Pink Background Shading</h3>
+<p><strong>Symptom</strong>: Report claims bullish setup when chart shows pink downtrend background</p>
+<p><strong>Prevention</strong>:</p>
+<ul>
+<li>Check for pink shading at the rightmost edge</li>
+<li>Pink background = Downtrend period = Bearish conditions</li>
+<li>If pink shading present, report MUST acknowledge bearish conditions</li>
+</ul>
+<h3>Error 5: Claiming Reversal Too Early</h3>
+<p><strong>Symptom</strong>: Report says "BUY signal confirmed" after only 1 week of increase</p>
+<p><strong>Prevention</strong>:</p>
+<ul>
+<li>Require 2-3 CONSECUTIVE weeks of 8MA increase for confirmation</li>
+<li>If only 1 week: Signal is "DEVELOPING", not "CONFIRMED"</li>
+<li>If 8MA rises then falls again: Signal is "FAILED", not valid</li>
+</ul>
+<h2>Resources</h2>
+<p>This skill includes the following bundled resources:</p>
+<h3>references/breadth_chart_methodology.md</h3>
+<p>Comprehensive methodology covering:</p>
+<ul>
+<li><strong>Chart 1 (200MA Breadth)</strong>: Components, interpretation, market regimes, backtested strategy, analysis checklist</li>
+<li><strong>Chart 2 (Uptrend Ratio)</strong>: Components, interpretation, market conditions, swing trading strategy, analysis checklist</li>
+<li><strong>Combined Analysis</strong>: Alignment scenarios, integrated decision-making</li>
+<li><strong>Common Pitfalls</strong>: Mistakes to avoid for each chart type</li>
+</ul>
+<p><strong>Usage</strong>: Read this file before conducting any breadth chart analysis to ensure systematic, accurate interpretation.</p>
+<h3>assets/breadth_analysis_template.md</h3>
+<p>Structured template for breadth analysis reports in English:</p>
+<ul>
+<li>Executive Summary</li>
+<li>Chart 1 analysis sections (if applicable)</li>
+<li>Chart 2 analysis sections (if applicable)</li>
+<li>Combined Analysis section (when both charts analyzed)</li>
+<li>Summary and Conclusion</li>
+<li>All sections include tables, checklists, and structured formats</li>
+</ul>
+<p><strong>Usage</strong>: Use this template structure for every analysis report. Adapt sections based on which chart(s) are being analyzed.</p>
+<h3>assets/SP500_Breadth_Index_200MA_8MA.jpeg</h3>
+<p>Sample Chart 1 image showing:</p>
+<ul>
+<li>8-day MA (orange) and 200-day MA (green) lines</li>
+<li>Threshold levels (73% red dashed, 23% blue dashed)</li>
+<li>Signal markers (triangles for troughs and peaks)</li>
+<li>Pink background downtrend shading</li>
+<li>Historical patterns from 2016-2025</li>
+</ul>
+<p><strong>Usage</strong>: Reference this sample to understand Chart 1 visual format and identify similar patterns in user-provided charts.</p>
+<h3>assets/US_Stock_Market_Uptrend_Ratio.jpeg</h3>
+<p>Sample Chart 2 image showing:</p>
+<ul>
+<li>Green and red color-coded trend phases</li>
+<li>Uptrend ratio percentage on y-axis</li>
+<li>Threshold levels (~10% and ~40% orange dashed lines)</li>
+<li>Short-term momentum patterns</li>
+<li>Historical patterns from 2023-2025</li>
+</ul>
+<p><strong>Usage</strong>: Reference this sample to understand Chart 2 visual format and identify similar patterns in user-provided charts.</p>
+<h2>Special Notes</h2>
+<h3>Language Requirement</h3>
+<p><strong>CRITICAL</strong>: All analysis, thinking, and output MUST be in English. This includes:</p>
+<ul>
+<li>Internal analysis and reasoning</li>
+<li>Report generation</li>
+<li>Tables and data presentation</li>
+<li>Scenario descriptions</li>
+<li>Recommendations</li>
+</ul>
+<p>Do not translate or use any other language. The user expects English output exclusively.</p>
+<h3>Strategy Focus</h3>
+<p>This skill emphasizes backtested, systematic strategies rather than discretionary interpretation. Always:</p>
+<ul>
+<li>Apply the strategy rules as documented</li>
+<li>Reference historical performance patterns</li>
+<li>Provide specific entry/exit criteria</li>
+<li>Include risk management guidance</li>
+</ul>
+<h3>Practical Application</h3>
+<p>The goal is actionable intelligence. Every analysis should answer:</p>
+<ul>
+<li><strong>Strategic</strong>: Should I be long, flat, or short the market over the medium term?</li>
+<li><strong>Tactical</strong>: Should I enter or exit positions in the short term?</li>
+<li><strong>Timing</strong>: When should I act, and at what levels?</li>
+<li><strong>Risk</strong>: What would invalidate this view, and where should stops be?</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.1</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>67.5 KB</dd></div><div><dt>更新于</dt><dd>2026-05-31 15:58:19</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

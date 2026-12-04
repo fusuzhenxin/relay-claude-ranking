@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 足球赛事洞察分析报告 Skill 详情</title><meta name="description" content="足球（含韩K联、J联赛、欧洲五大联赛、中超、世界杯/亚洲杯等）赛事深度分析技能。当用户给出两支球队（可带联赛）并希望做赛事洞悉、盘口赔率分析、胜负与大小球研判、价值投注时触发。本技能输出结构化的四段式分析：赔率异动与天气矛盾点、战意与伤停权重表、ELO+泊松模型共识与价值点、终局决策矩阵与仓位建议，并可整合多场给出信心排序。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 足球赛事洞察分析报告 Skill 详情"><meta property="og:description" content="足球（含韩K联、J联赛、欧洲五大联赛、中超、世界杯/亚洲杯等）赛事深度分析技能。当用户给出两支球队（可带联赛）并希望做赛事洞悉、盘口赔率分析、胜负与大小球研判、价值投注时触发。本技能输出结构化的四段式分析：赔率异动与天气矛盾点、战意与伤停权重表、ELO+泊松模型共识与价值点、终局决策矩阵与仓位建议，并可整合多场给出信心排序。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 足球赛事洞察分析报告 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/football-plus/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/football-plus/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>足球赛事洞察分析报告</h1><p>足球（含韩K联、J联赛、欧洲五大联赛、中超、世界杯/亚洲杯等）赛事深度分析技能。当用户给出两支球队（可带联赛）并希望做赛事洞悉、盘口赔率分析、胜负与大小球研判、价值投注时触发。本技能输出结构化的四段式分析：赔率异动与天气矛盾点、战意与伤停权重表、ELO+泊松模型共识与价值点、终局决策矩阵与仓位建议，并可整合多场给出信心排序。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_5826ec7c</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/football-plus/package/index.html" download="足球赛事洞察分析报告.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>9.2K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>赛事洞悉（Match Insight）</h1>
+<h2>Overview</h2>
+<p>把任意"主队 vs 客队（联赛）"输入，产出一份结构化的足球赛事研判报告：从赔率异动、天气、战意伤停，到 ELO/泊松模型共识与价值点，再到带仓位建议的终局决策矩阵。适用于研究竞彩/亚盘方向、大小球、波胆与多场组合策略。</p>
+<p>报告严格遵循 <code>assets/template.md</code> 的章节结构。数值计算交给 <code>scripts/compute_models.py</code>，保证概率与价值点一致、可复现。</p>
+<h2>When to use</h2>
+<p>用户出现以下任意表达即触发：</p>
+<ul>
+<li>「赛事洞悉：A队 vs B队」/「分析一下 A 对 B（联赛）」</li>
+<li>「帮我看 A vs B 的盘口/赔率/胜负/大小球」</li>
+<li>直接给出两队名 + 联赛（如「韩K联 首尔 浦项」）</li>
+<li>要求"像之前那个赛事分析"一样的输出</li>
+</ul>
+<h2>Workflow</h2>
+<h3>Step 1 · 解析输入</h3>
+<p>提取 <code>主队</code>、<code>客队</code>、<code>联赛</code>。联赛缺失时根据队名推断并注明"推测来源"。</p>
+<h3>Step 2 · 采集数据（WebSearch / WebFetch）</h3>
+<p>按 <code>references/methodology.md</code> 第 1 节逐项采集，至少覆盖：</p>
+<ul>
+<li>近 5–10 场战绩 + 主客场拆分（场均进/失球、控球率、客队客场进球占比）</li>
+<li>排名与战意（积分差、争冠/亚冠/保级）</li>
+<li>伤停名单（缺阵主力及位置，量化攻防影响）</li>
+<li>比赛地天气与温度预报（雨战胜率对比）</li>
+<li>赔率：竞彩/机构胜平负初赔→现赔、亚盘盘口水位、让球赔付 vs 市场均值、大小球盘口</li>
+<li>交锋历史（H2H）、可搜到的 ELO/实力分</li>
+</ul>
+<blockquote>
+<p>用户提供的数据优先采用，仅补足缺失项。所有"估计值"在文中标注，区分"已确认/估计"。</p>
+</blockquote>
+<h3>Step 3 · 运行模型脚本</h3>
+<p>把采集到的数值代入 <code>scripts/compute_models.py</code>（用 managed python 运行）：</p>
+<pre><code class="hljs language-bash">C:/Users/19441/.workbuddy/binaries/python/versions/3.13.12/python.exe \
+  ~/.workbuddy/skills/足球赛事分析/scripts/compute_models.py \
+  --elo-home &lt;主队ELO&gt; --elo-away &lt;客队ELO&gt; \
+  --gf-home &lt;主队主场场均进球&gt; --ga-home &lt;主队主场场均失球&gt; \
+  --gf-away &lt;客队客场场均进球&gt; --ga-away &lt;客队客场场均失球&gt; \
+  --odds-home &lt;主胜赔&gt; --odds-draw &lt;平赔&gt; --odds-away &lt;客胜赔&gt; \
+  --ou-line &lt;大小球线&gt; --ou-over &lt;大球赔&gt; --ou-under &lt;小球赔&gt;
+</code></pre>
+<p>脚本打印可直接粘贴进报告第三、四段的 Markdown 片段（含 ELO/泊松/加权概率表与价值点 <code>f*</code>）。缺数据时用脚本默认值并标注"示例估计"。</p>
+<h3>Step 4 · 组装报告</h3>
+<p>严格按 <code>assets/template.md</code> 四段式撰写：</p>
+<ol>
+<li><strong>核心矛盾点</strong>：一句话点出赔率/盘口动作与基本面是否背离；给出赔率变动轨迹；天气段说明对技术/身体流打法的影响（控球率 + 天气战胜率对比）。</li>
+<li><strong>战意与伤停权重</strong>：表格（排名/伤停/近期状态/关键因子）+ 一句话"转折点"量化。</li>
+<li><strong>模型共识与机构倾向</strong>：三行模型表（ELO / 泊松 / 加权）+ 价值点公式行（用脚本输出，确保 <code>p</code> 取自加权概率）。</li>
+<li><strong>终局决策矩阵</strong>：选项配 S/A/B 评级与仓位%（合计≈100%）+ 终极策略组合 + 止损提示（临场变量触发权重修正）。</li>
+</ol>
+<p>多场比赛时在末尾追加"多场整合策略"表（推荐组合 / 仓位 / ★ 信心评级 / 黄金定律总结）。</p>
+<h3>Step 5 · 转 Word 并交付</h3>
+<p>报告先以 Markdown 写出（便于模型脚本与人工校对），再用 <code>scripts/build_docx.py</code> 转成 Word 文档。</p>
+<blockquote>
+<p><strong>路径可移植性</strong>：下方 venv 路径用 <code>~</code>（用户主目录）写法，跨机器/跨用户名通用。本机 managed python 的具体版本路径见运行时环境的 "Available binaries"（如 <code>C:/Users/&lt;你用户名&gt;/.workbuddy/binaries/python/versions/3.13.12/python.exe</code>）。首次使用需先建 venv 并装 python-docx（仅需一次）。</p>
+</blockquote>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 0) 首次使用：基于本机 managed python 建 venv 并装依赖（仅需一次）</span>
+C:/Users/19441/.workbuddy/binaries/python/versions/3.13.12/python.exe -m venv ~/.workbuddy/binaries/python/envs/default
+~/.workbuddy/binaries/python/envs/default/Scripts/python.exe -m pip install python-docx
+
+<span class="hljs-comment"># 1) 写出 Markdown 源文件（保留，便于后续修订）</span>
+赛事洞悉_{主队}_vs_{客队}.md
+
+<span class="hljs-comment"># 2) 转成 .docx</span>
+~/.workbuddy/binaries/python/envs/default/Scripts/python.exe \
+  ~/.workbuddy/skills/足球赛事分析/scripts/build_docx.py \
+  --md <span class="hljs-string">"赛事洞悉_{主队}_vs_{客队}.md"</span> \
+  --out <span class="hljs-string">"赛事洞悉_{主队}_vs_{客队}.docx"</span>
+</code></pre>
+<ul>
+<li>转换器自动识别：标题、<code>&gt;</code> 引用、<code>---</code> 分隔线、<code>|</code> 管道表格、<code>\t</code> 分隔的模型表、<code>-</code> 列表、<code>**加粗**</code>；中文默认「微软雅黑」，表格带网格线与表头底色。</li>
+<li>调用 present_files 交付该 <code>.docx</code>（同时保留 <code>.md</code> 源），并在小结中附"分析仅供参考、理性投注"提示。</li>
+</ul>
+<h2>Reference files</h2>
+<ul>
+<li><code>references/methodology.md</code> — 数据采集清单、模型口径、各章节撰写规范、价值点公式一致性要求。</li>
+<li><code>assets/template.md</code> — 最终报告的结构模板（含占位符与字段说明），输出须严格对齐。</li>
+<li><code>scripts/compute_models.py</code> — 确定性模型计算（ELO/泊松/加权/价值点），禁止手写这些数值。</li>
+<li><code>scripts/build_docx.py</code> — 把 Markdown 报告转成 Word 文档（依赖 managed venv 的 python-docx）。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>6</dd></div><div><dt>未压缩大小</dt><dd>28.2 KB</dd></div><div><dt>更新于</dt><dd>2026-11-07 15:57:46</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

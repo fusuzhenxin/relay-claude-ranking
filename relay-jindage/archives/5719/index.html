@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>AI写小说的“节奏感”：怎么让AI生成的故事情节不拖沓、不跳戏 - 金大哥</title><meta name="description" content="AI写故事要么拖沓要么跳戏？不是AI不会写，是你没告诉它怎么控制速度。本文教你给AI下“速度指令”、“过渡指令”、“留白指令”，附完整提示词模板。让AI生成的故事情节快慢得当、过渡自然。"><meta name="keywords" content="AI写小说， 故事节奏， AI情节控制"><meta property="og:title" content="AI写小说的“节奏感”：怎么让AI生成的故事情节不拖沓、不跳戏 - 金大哥"><meta property="og:description" content="AI写故事要么拖沓要么跳戏？不是AI不会写，是你没告诉它怎么控制速度。本文教你给AI下“速度指令”、“过渡指令”、“留白指令”，附完整提示词模板。让AI生成的故事情节快慢得当、过渡自然。"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2026-04-23T00:35:44.000Z"><meta property="article:modified_time" content="2026-04-23T00:35:44.000Z"><meta property="article:section" content="AI 文本写作教程"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI写小说的“节奏感”：怎么让AI生成的故事情节不拖沓、不跳戏 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/5719/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/5719/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-text-writing-tutorials/index.html">AI 文本写作教程</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">AI写小说的“节奏感”：怎么让AI生成的故事情节不拖沓、不跳戏</span></nav><header class="wordpress-article-header"><h1>AI写小说的“节奏感”：怎么让AI生成的故事情节不拖沓、不跳戏</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2026-04-23 08:35:44"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2026年4月23日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>2242<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">你有没有让AI帮你写过一个故事？开头还行，中间开始啰嗦——主角吃个早饭写了两百字，穿衣服又写了一百字。然后突然跳到高潮场景，中间怎么从家到现场的全没了。你读完的感觉是：该快的地方慢...</p></header><div class="wordpress-content"><!-- wp:quote -->
+<blockquote><!-- wp:image {"id":5721,"sizeSlug":"full","linkDestination":"none"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>你有没有让AI帮你写过一个故事？开头还行，中间开始啰嗦——主角吃个早饭写了两百字，穿衣服又写了一百字。然后突然跳到高潮场景，中间怎么从家到现场的全没了。你读完的感觉是：该快的地方慢得像蜗牛，该慢的地方快得像按了快进键。</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>这不是AI“不会写”，是你没告诉它“怎么控制速度”。今天不说文学理论，只说几个能让AI听懂、你也能用的节奏控制方法。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>01 先搞清楚：AI为什么要么拖沓、要么跳戏</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>AI生成故事的底层逻辑是“预测下一个最可能的词”。它不知道你心里想的“这里是铺垫，不用写太细”。它只知道：前文提到了早饭，那就接着写早饭。前文提到了出门，那就接着写出门。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>它不会主动省略，也不会主动跳跃。</strong> 你让它写从家到战场，它会写每一步。你让它写主角吃早饭，它会写先拿筷子还是先端碗。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>所以，不是AI啰嗦，是它不知道“哪些可以不说”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>02 给AI下“速度指令”</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>想让AI控制节奏，最直接的方法就是告诉它：这里快、那里慢。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“快速推进”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“接下来的情节用快速推进的方式写，不要展开细节，用两三句话带过。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>适用场景：从A地到B地的路途、重复性的日常、不重要的过渡。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例效果：“第二天一早，他收拾行李离开了村子。三天的山路，终于在第三天傍晚看到了城池的轮廓。”——十几字，读者知道发生了什么，但没被细节淹没。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“放慢写”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“这里是关键场景，放慢写，展开细节。写主角推开门的瞬间、屋内的光线、空气中的气味、他的心理活动。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>适用场景：高潮时刻、情感转折、重要发现。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例效果：“他推开门。屋里很暗，窗帘拉着。只有一道光从缝隙里挤进来，照在地板上的照片上。他蹲下去捡，手指碰到照片的瞬间，缩了一下——照片上的那个人，是他自己。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>慢下来，读者才能感受到“这一刻很重要”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>03 给AI“过渡指令”</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>场景跳跃本身不是问题，问题是“没有过渡”。AI从一个场景直接切到另一个场景，读者会懵。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“加过渡句”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“场景从A转换到B时，加一句过渡，让读者知道时间和空间的变化。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例：写完“他们在咖啡馆吵了一架”，下一段直接写“三天后，她收到一封信”。中间缺了一句“那天之后，两人没再联系”。这一句就是过渡。告诉AI加这句话，情节就顺了。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“分章节/分节”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“不同场景之间用‘***’分隔，或者另起一节。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>物理上的分隔，能让读者在视觉上准备好“要换场景了”。AI不会自动加，你需要说“每换一个场景，就加一行***”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>04 控制对话和叙述的比例</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>对话推进剧情快，叙述交代背景慢。如果觉得情节拖，增加对话比例；如果觉得情节飘，增加叙述比例。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“增加对话”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“这一段用对话来推进，让人物自己说话，不要旁白交代。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例：不说“他很生气”，而是写“‘你到底想怎样？’他摔了杯子。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“减少对话”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“这一段用叙述来总结，不要把对话一句句写出来。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例：不写“他说……她说……他又说……”，而是写“他们争论了半小时，谁也没说服谁。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>05 给AI“留白指令”</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>AI的另一个问题：写得太满。主角的每一个心理活动都写出来，每一个动作都交代清楚，读者没空间自己“脑补”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“留白”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“这里不要写太满，给读者留想象空间。只写结果，不写过程。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例：不写“他想了很久，终于下定决心，站起来，走出门”，只写“他走出门”。读者知道他想好了，但怎么想的，不需要知道。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>“一笔带过”指令</strong>：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>“这里不重要，一笔带过。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>示例：“接下来的几天，他忙着准备考试。”一句话，读者知道时间过去了，但没被细节折磨。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>06 一个完整的“节奏控制”提示词模板</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>把这些指令整合一下：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>text</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:preformatted -->
+<pre>请写一个【1000字】的故事片段，情节是【主角发现真相】。
+
+节奏要求：
+- 开头背景介绍，快速带过（100字以内）
+- 发现真相的过程，放慢写，展开细节和主角心理
+- 高潮时刻用短句，制造紧张感
+- 结尾留白，不要总结
+
+过渡要求：
+- 场景转换处加“***”分隔
+- 时间跳跃处加过渡句（如“三天后……”）
+
+对话/叙述比例：对话占40%，叙述占60%</pre>
+<!-- /wp:preformatted -->
+
+<!-- wp:paragraph -->
+<p>把这个模板存下来，每次写故事的时候改改关键词，AI输出的节奏会比默认好很多。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>07 反常识视角：AI不会“拖沓”，是你没告诉它“别拖”</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>最后，我想说一个可能让你意外的结论：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>AI的默认模式是“把每个细节写满”。</strong> 它不知道“这个不重要”，因为你没告诉它。它不知道“这里要快”，因为你没说。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>所以，下次觉得AI写的节奏不对，不用怪它，也不用换工具。给它加上几句节奏指令，你会发现，它不是不会写，是你没教它。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>试试看，把你上一个觉得“太拖沓”的故事片段，加上“快速推进”指令重新生成一遍。对比一下，你就知道我在说什么了。</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5626/index.html"><strong>用AI写故事：从一句话梗概到完整章节，一套创意写作工作流</strong><span>晚上十点，林薇在文档里写下最后一句话：“他推开门，走进了那片光里。” 两个月前，她只有一个念头：想写一个关于“时间旅行者被困在重复的一天”的故事。她试过自己写，写了三千字就卡住了。人...</span></a><a class="wordpress-related-card" href="../../archives/5584/index.html"><strong>AI时代的“第一行”难题：如何让AI帮你从空白文档到初稿完成</strong><span>凌晨一点，林薇盯着电脑屏幕上那个闪烁的光标，已经整整二十分钟。 文档标题写着“2026年Q2产品规划”，标题下面是无尽的空白。 她知道AI能写。她甚至已经把ChatGPT打开了。但她不知道让它写什...</span></a><a class="wordpress-related-card" href="../../archives/5575/index.html"><strong>AI生成的“作品感”：如何让AI内容从“能用”变成“值得收藏”</strong><span>凌晨两点，内容总监林薇翻着自己过去三个月的AI对话记录，越翻越心惊。 386篇文案、127份方案、54封邮件，能直接用的有八成，但她愿意存下来反复看的——零。 她突然意识到一个问题：我用AI产...</span></a><a class="wordpress-related-card" href="../../archives/5557/index.html"><strong>如何让AI写的文章更像你：一份可复用的个人风格注入指南</strong><span>上午十点，市场总监林薇收到一封下属转发的邮件，内容是AI生成的客户提案初稿。 她看了一眼，没读完就回了三个字：“重写，AI味儿太重。” 下属不服气：“内容没毛病啊，数据都对，结构也清晰。...</span></a><a class="wordpress-related-card" href="../../archives/5510/index.html"><strong>AI内容创作的“语义指纹”：如何让机器写出的每一篇文章都真正独一无二？</strong><span>深夜，一位内容编辑面对屏幕上三篇不同主题却语气雷同的AI初稿陷入沉思——工具解放了生产力，但内容的灵魂似乎正在被悄悄稀释。 深夜十一点，内容团队的负责人林薇面对屏幕上三篇即将发布的文...</span></a><a class="wordpress-related-card" href="../../archives/5488/index.html"><strong>从“词穷”到“文涌”：1个AI写作高阶技巧，让你告别平庸文案</strong><span>深夜的办公室里，营销总监李明对比着两份产品文案：一份是团队用AI生成的行业标准范文，另一份则来自一位用AI扮演“退休工程师”后写出的初稿。后者以一句“这玩意儿，让我想起了1978年厂里那台...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/5716/index.html"><span>上一篇</span><strong>AI生成图的“一眼假”破绽：普通人怎么快速识别AI图片</strong></a><a class="wordpress-adjacent-post" href="../../archives/5722/index.html"><span>下一篇</span><strong>AI会议的“沉默参与者”：怎么用AI同步会前、会中、会后的信息</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,384 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,021 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,944 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,778 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,801 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

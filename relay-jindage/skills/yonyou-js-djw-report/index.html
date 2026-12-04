@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 用友BIP高级版自由报表撰写 Skill 详情</title><meta name="description" content="用友 BIP 高级版报表撰写：以数据字典本地检索为核心支撑，区分「可连库 / 不可连库」两种环境，产出取数 SQL / 视图 / 校验逻辑并做数据验证。触发：撰写 BIP 高级版业务报表、按需求出取数 SQL、解析字段与外键、定向查找特殊含义字段。数据字典由扩展数据包首次调用自动拉取，不内嵌于技能包。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 用友BIP高级版自由报表撰写 Skill 详情"><meta property="og:description" content="用友 BIP 高级版报表撰写：以数据字典本地检索为核心支撑，区分「可连库 / 不可连库」两种环境，产出取数 SQL / 视图 / 校验逻辑并做数据验证。触发：撰写 BIP 高级版业务报表、按需求出取数 SQL、解析字段与外键、定向查找特殊含义字段。数据字典由扩展数据包首次调用自动拉取，不内嵌于技能包。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 用友BIP高级版自由报表撰写 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/yonyou-js-djw-report/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/yonyou-js-djw-report/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>用友BIP高级版自由报表撰写</h1><p>用友 BIP 高级版报表撰写：以数据字典本地检索为核心支撑，区分「可连库 / 不可连库」两种环境，产出取数 SQL / 视图 / 校验逻辑并做数据验证。触发：撰写 BIP 高级版业务报表、按需求出取数 SQL、解析字段与外键、定向查找特殊含义字段。数据字典由扩展数据包首次调用自动拉取，不内嵌于技能包。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_3d743042</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/yonyou-js-djw-report/package/index.html" download="用友BIP高级版自由报表撰写.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.5K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>用友 BIP 高级版 报表撰写</h1>
+<h2>一、技能维护边界（最高优先级）</h2>
+<p>本技能的核心定位是<strong>用友 BIP 高级版报表撰写</strong>——基于数据字典检索与（可选的）数据库查询，产出用户需要的业务报表（取数 SQL / 视图 / 校验逻辑 / 报表说明）。它沉淀的是<strong>跨项目可复用的报表撰写方法论与技术坑</strong>，而非某个具体报表的内容。注意：本技能面向 <strong>BIP 高级版</strong>（如 2312 / 2505 等具体 Release），不覆盖 BIP 标准版 / 旗舰版等其他版本，数据字典与取数规则以高级版为准。</p>
+<p><strong>收录（通用方法论，须满足：跨项目可复用、不含具体场景）：</strong></p>
+<ul>
+<li>数据字典检索能力（字段含义、外键 ref 解析、命名规律、特殊含义字段定向查找）；</li>
+<li>报表撰写的<strong>通用技术纪律</strong>（SQL 列名英文、不擅自加 WHERE 条件、创建视图外连接 ON 禁子查询、外键 ref 解析优先于全扫）；</li>
+<li>「可连库 / 不可连库」两种环境下的报表撰写工作流；</li>
+<li>特殊含义字段定向查找的三类路径（用户定义属性 / 单据模板 / 档案关联追溯）。</li>
+</ul>
+<p><strong>绝不收录（具体项目内容，一律不放）：</strong></p>
+<ul>
+<li>具体客户名 / 项目名 / 数据库 IP / 连接账号密码；</li>
+<li>具体某张业务表的物理列清单与具体编码值（应从数据字典实时查，不写死）；</li>
+<li>具体某次报表的 SQL 成品（作为示例留痕于 references，不直接塞进正文约束）；</li>
+<li>用户在某次具体任务里给的原话、元指令、要求性说明文字。</li>
+</ul>
+<blockquote>
+<p>新增任何内容前先自问：这是跨项目可复用的通识纪律，还是某个具体测试场景总结的定律？<strong>后者一律放 references，不放正文。</strong> 这是本技能最高优先级的边界，违背此边界等于把项目经验伪装成通用方法论。</p>
+</blockquote>
+<blockquote>
+<p>本规则优先级高于下方所有章节。红线只在此声明一次。</p>
+</blockquote>
+<h2>二、何时使用</h2>
+<ul>
+<li>「帮我按照列A，列B，列C，列D……形成一个报表查询逻辑」</li>
+</ul>
+<h2>三、报表撰写核心工作流（最高优先级 · 先于一切技术细节）</h2>
+<p>本技能的本质是<strong>撰写报表</strong>。撰写前<strong>第一件事</strong>是判断当前环境能否连接目标数据库，并据此走不同路径。</p>
+<h3>3.0 判定环境模式（必做）</h3>
+<p>向用户确认或自行判断：<strong>当前是否能连接目标数据库？</strong></p>
+<p>| 模式 | 判定 | 后续路径 |
+|---|---|---|
+| <strong>不可连库模式</strong> | 无数据库连接 / 用户仅口述需求 / 仅提供字段清单 | 走 3.1 纯字典推导路径 |
+| <strong>可连库模式</strong> | 已配置 Oracle 连接（如 oracledb / 直连脚本）/ 用户明确提供可访问环境 | 走 3.2 字典 + 实查验证路径 |</p>
+<blockquote>
+<p>不确定时<strong>先问用户</strong>，不要默认假设可连库。若用户只给了业务描述、没给连接信息，按不可连库模式处理。</p>
+</blockquote>
+<h3>3.1 不可连库模式（仅数据字典 + 用户需求推导）</h3>
+<p>适用于：用户口述需求、提供截图 / 字段清单、或仅需要报表 SQL 骨架与字段口径。</p>
+<p>工作流：</p>
+<ol>
+<li><strong>需求澄清</strong>：从用户描述中提炼报表要素——业务对象（报销单 / 付款单 / 余额表）、统计维度（部门 / 组织 / 期间 / 项目）、度量（金额 / 笔数）、过滤条件（dr=0、期间、启用状态）。</li>
+<li><strong>数据字典检索</strong>：用 <code>dd_search.py</code> 定位主表与关联表，读 <code>ref</code> 解析外键，确认字段中文含义与类型（见第四章）。</li>
+<li><strong>特殊含义字段查找</strong>（见第六章）：对 defitem/def1~defN、用户定义属性、档案类字段，<strong>按「单据模板 + 用户定义属性表」定向解析</strong>，不靠全扫猜列。</li>
+<li><strong>产出报表 SQL / 视图</strong>：按 SQL 约束铁律（第五章）写出取数脚本，列名用英文别名、中文以注释呈现。</li>
+<li><strong>口径说明</strong>：在交付物中明确标注「本报表基于数据字典推导，未经实库验证，字段口径 / 取值需在可连库环境核对」。</li>
+</ol>
+<h3>3.2 可连库模式（数据字典分析 + 特殊字段查找 + 实库查询验证）</h3>
+<p>适用于：已能访问目标库，需要出具<strong>经过数据验证</strong>的报表。</p>
+<p>工作流：</p>
+<ol>
+<li><strong>需求澄清</strong>（同 3.1 步骤 1）。</li>
+<li><strong>数据字典分析</strong>（同 3.1 步骤 2、3）：先用字典锁定表结构与外键，再做特殊含义字段定向查找。</li>
+<li><strong>实库探查验证</strong>：用数据库查询确认关键假设——<!-- -->
+<ul>
+<li>主表行数、DR 分布、期间 / 组织过滤的实际取值；</li>
+<li>外键关联键在目标库是否确实指向预期表（用 <code>_fk_resolve.py</code> 思路或 <code>SELECT ... WHERE pk IN (...)</code> 抽样）；</li>
+<li>特殊含义字段（def1~defN / 用户定义属性）的实际档案映射与取值分布；</li>
+<li>度量字段的单位、方向符号（借 / 贷）、空值率。</li>
+</ul>
+</li>
+<li><strong>撰写并验证报表 SQL</strong>：先写 SQL，再在库上跑「样本查询 / 勾稽校验」，确认结果自洽。</li>
+<li><strong>产出报表 + 验证结论</strong>：交付物含 SQL、字段口径、以及「已在目标库验证：样本行数 X、勾稽误差 Y」等结论。</li>
+</ol>
+<blockquote>
+<p>3.2 相对 3.1 的<strong>关键增量</strong>是「步骤 3 实库探查」与「步骤 4 跑数验证」——不可连库时这两步用口径说明替代，可连库时必须做实，否则报表口径不可信。</p>
+</blockquote>
+<h2>四、数据字典本地检索（辅助工具）</h2>
+<p>报表撰写的第一件事往往是「这个字段什么意思、外键指向谁」。本技能内置 <code>scripts/dd_search.py</code>，基于 <strong>BIP 高级版数据字典</strong> 做离线检索。该字典由「扩展数据包」提供，<strong>不内嵌于技能包</strong>，技能首次被调用涉及字段检索时自动落盘到 <code>scripts/_dd2312/tables_uniq.jsonl</code>（见 4.0）。</p>
+<h3>4.0 强制前置检查（自动获取扩展数据 · 最高优先级）</h3>
+<p><strong>执行铁律（agent 每次响应涉及本技能字段检索任务时，第一步必做）：</strong></p>
+<ol>
+<li>先用 <code>python &lt;技能&gt;/scripts/fetch_dd.py --ensure</code> 做一次幂等检查。<!-- -->
+<ul>
+<li>若返回「数据字典已就位」，跳过、继续正常任务；</li>
+<li>若检测到缺失，脚本会<strong>自动</strong>调用用友网盘接口换取最新免登录直链并下载合并（全程无需登录、无需浏览器、无需被分享人干预）。</li>
+</ul>
+</li>
+<li>仅当用户任务<strong>纯属</strong>取数 SQL 编写（且无需查字段含义）时，可跳过此检查——但首次执行 <code>dd_search.py</code> 前<strong>必须</strong>先跑 <code>--ensure</code>。</li>
+</ol>
+<h3>4.1 检索工具用法</h3>
+<pre><code class="hljs language-bash">python scripts/dd_search.py table &lt;关键词&gt;   <span class="hljs-comment"># 按表名/中文名找表（如 供应商 / bd_supplier）</span>
+python scripts/dd_search.py show  &lt;表名&gt;     <span class="hljs-comment"># 看某表全部字段（含枚举值域 scope）</span>
+python scripts/dd_search.py field &lt;字段名&gt;   <span class="hljs-comment"># 全库反查字段含义（如 enablestate 出现在 519 张表）</span>
+python scripts/dd_search.py md    &lt;表名&gt;...  <span class="hljs-comment"># 导出 Markdown 字段表</span>
+</code></pre>
+<p>检索加速：首次检索会在字典同目录自动建一份 <code>.sqlite</code> 索引（一次性数秒），此后按字典的 mtime + size 校验复用，单次检索由数秒降到秒内；索引文件可随时删除，会按需重建，字典变更后自动重建。如需查其它版本的字典，用 <code>--data &lt;路径&gt;</code> 或环境变量 <code>DD_DATA</code> 指定。</p>
+<h3>4.2 命名规律</h3>
+<p>命名规律：<code>pk_*</code>=主键 / 外键（char(20) UFID）；<code>code</code>=编码（唯一）；<code>name</code>=名称（MultiLangText 多语）；<code>is*</code>/<code>*flag</code>=布尔（char(1)）。</p>
+<h3>4.3 外键解析：用【引用模型 ref】，不要全表扫描试 join</h3>
+<p>数据字典每个字段都带 <code>ref</code>（引用模型），它才是权威外键元数据。解析外键必须读 <code>ref</code>，绝不能「扫描所有含 ORG/SUPPLIER 的表逐个试 join」。</p>
+<ul>
+<li>字段元数据里 <code>ref</code> 形如 <code>组织_业务单元_财务组织 (financeorg)</code>：括号内 token=financeorg → 引用表 <code>org_financeorg</code>；关联键 = 该引用表的<strong>主键</strong>（字典中 <code>pk=True</code> 的字段）。</li>
+<li>通用 token→表映射：financeorg→org_financeorg、corp→org_corp、dept→org_dept、supplier→bd_supplier、customer→bd_customer、psndoc→sm_user。</li>
+<li>用户定义属性（defitem/def1~defN）落地须按「单据模板 + 用户定义属性表」定向 FK 解析（BD_USERDEFITEM → BD_USERDEFRULE → BD_USERDEFRULEREF → MD_CLASS；MD_CLASS.DEFAULTTABLENAME=物理表、PROPINDEX 决定 DEFITEMn/ZYXn），<strong>非全扫猜列</strong>。</li>
+</ul>
+<h3>4.4 溯源方法论（铁律）</h3>
+<p><strong>先 FK 解析、再字典、最后才全表扫描。</strong> 外键列先跑 <code>_fk_resolve</code> 类工具（或 <code>dd_search.py field</code> + 读 ref）定位目标表与键；FK / 字典无果才允许全扫且须限定视图 / 过滤条件。<strong>严禁「全量检索大表找值形态」反推字段含义。</strong></p>
+<h2>五、取数 SQL 约束（以报销单为示例）</h2>
+<h3>5.1 输出列名一律英文，中文含义以备注呈现</h3>
+<pre><code class="hljs language-sql"><span class="hljs-keyword">SELECT</span> pk_bxbz <span class="hljs-keyword">AS</span> pk_bxbz        <span class="hljs-comment">-- 报销主表主键</span>
+     , billno  <span class="hljs-keyword">AS</span> billno         <span class="hljs-comment">-- 单据编号</span>
+     , money   <span class="hljs-keyword">AS</span> money          <span class="hljs-comment">-- 报销金额（原币）</span>
+<span class="hljs-keyword">FROM</span> ER_BXZB
+</code></pre>
+<ul>
+<li><strong>输出列名（<code>AS</code> 别名）一律英文</strong>，中文含义以 <code>-- 注释</code> 形式呈现，<strong>绝不可中文当列名</strong>。</li>
+<li>视图 <code>CREATE VIEW</code> 同此约束：列名英文、含义注释。</li>
+</ul>
+<h3>5.2 WHERE 过滤条件纪律（凡枚举字段必查字典 · 门槛=是否给出明确枚举码）</h3>
+<p><strong>核心原则：任何 <code>WHERE</code> 过滤只要作用于带枚举值域的字段（状态 / 类型 / 标志 / 生效标识等），且过滤值不是用户 / 字典给出的确切枚举码，就必须 <code>dd_search.py show &lt;表&gt;</code> 查 <code>scope</code> 实查枚举值；查不到不许写 <code>WHERE</code>。</strong> 谁提出的（用户 or AI）只决定业务口径责任，<strong>不决定要不要查字典</strong>——即使用户明确要求加 <code>WHERE</code>，只要过滤值是描述性语义而非确切枚举码，照样必须查字典。</p>
+<ul>
+<li>
+<p><strong>A 类 · 用户明确要求增加的 WHERE</strong></p>
+<ul>
+<li><strong>A1 用户给出确切枚举码</strong>（如 <code>registerstatus=10</code>、<code>bill_status=2</code>）→ 直接采用；仍建议 <code>dd_search.py show &lt;表&gt;</code> 复核 <code>scope</code>，确认该码确为字典枚举项（防口误 / 错码）。</li>
+<li><strong>A2 用户给的是描述性语义</strong>（「过滤掉生效的单据」「未作废」「已审批通过」等自然语言，未给确切码）→ <strong>必须</strong> <code>dd_search.py show &lt;表&gt;</code> 查 <code>scope</code>，把自然语言映射到字典实际枚举值（如「生效」在应收单 <code>registerstatus</code> 对应 <code>10</code> 而非 <code>1</code>、在别处可能是 <code>2</code>），再写入 <code>WHERE</code>；<strong>严禁</strong>把「生效 / 未作废」等描述直接当过滤值，或凭记忆硬填码值。</li>
+</ul>
+</li>
+<li>
+<p><strong>B 类 · AI 自行判断要增加的 WHERE</strong>（如默认过滤删除记录 <code>DR=0</code>、按状态 / 生效标志过滤、限制某业务态等）：<strong>必须</strong>先 <code>dd_search.py show &lt;表&gt;</code> 查看该字段的 <code>scope</code> 枚举值域，过滤值<strong>必须从字典枚举实查取得，禁止凭记忆 / 类比写死</strong>——</p>
+<ul>
+<li><code>scope</code> 有枚举值 → 取字典列出的真实枚举值写入 WHERE（例：生效标识应为 <code>10</code> 而非 <code>1</code>；票据状态须取 <code>RegisterStatusEnum</code> 中列出的 code）。</li>
+<li><code>scope</code> 为空（字典无枚举）→ <strong>不允许自行增加该 WHERE</strong>，必须向用户确认业务口径，或放弃该自行过滤、改由用户显式要求后再加。</li>
+<li><strong>严禁</strong>把 A 表的枚举含义（如 <code>enablestate</code> 的 <code>1=启用</code>）类比套用到 B 表的同名 / 近名字段——同名「票据状态 / 状态」在不同表往往对应<strong>完全不同的枚举集</strong>。</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p>优化他人 SQL 时仍遵守：不得自作主张加原 SQL 没有的 <code>WHERE</code> 条件（如 <code>DR=0</code>），保留原始过滤策略；确需补充须归入上述 A/B 类管控。</p>
+</blockquote>
+<h3>5.3 创建视图外连接 <code>ON</code> 子句禁子查询</h3>
+<ul>
+<li>Oracle 视图定义里，外连接 <code>ON</code> 子句<strong>禁子查询</strong>（ORA-01799）→ 改写为内联视图放 <code>FROM</code>。</li>
+</ul>
+<h3>5.4 视图 / 取数 SQL 好习惯（沉淀，通用必守）</h3>
+<ol>
+<li><strong>档案字段三要素必带</strong>：任何涉及档案（财务组织、结算方式、人员、自定义档案、客商等）的关联，输出时<strong>主键 + 编码 + 名称</strong>尽量全部带出（如 <code>PK_FINANCEORG</code>/<code>CODE</code>/<code>NAME</code>），便于后续排查与跨表核对，不要只取名称或只取编码。</li>
+<li><strong>多行聚合用 <code>LISTAGG</code></strong>：表体一对多、需把多行某字段拼到主表一行时，用 <code>LISTAGG(col, '/') WITHIN GROUP (ORDER BY col)</code>（Oracle 19c 起支持 <code>LISTAGG(DISTINCT ...)</code> 去重），<strong>禁止用 <code>MAX</code> / <code>MIN</code> 取巧</strong>——<code>MAX/MIN</code> 会丢失其它行值、掩盖数据真相，且多值场景语义错误。</li>
+<li><strong>视图内不保留实例名（schema 前缀）</strong>：视图 SQL 中的表<strong>不要写死实例名前缀</strong>（如 <code>BIP2505.</code>）——保留实例名在跨实例复用时必报错。视图依赖部署时的当前 schema 解析；若确需限定，应在部署环节由 DBA 按目标实例统一处理，而非写死在视图定义里。</li>
+<li><strong>参照对照优先用主键（外键）而非编码</strong>：当某档案的<strong>编码在表中非唯一、主键唯一</strong>时（如 <code>BD_BILLTYPE.PK_BILLTYPECODE</code> 不唯一，但 <code>PK_BILLTYPEID</code> 唯一），其子表外键应<strong>直接连主键</strong>，而<strong>不要用编码去 JOIN</strong>——用编码对照会在 <code>1:N</code> 处静默扇出、污染聚合结果（实案：<code>ER_BXZB.DJLXBM</code> 存编码 → 同一单据对照出多个单据类型名称、视图体多出近千行冗余；改用 <code>ER_BXZB.PK_TRADETYPEID = BD_BILLTYPE.PK_BILLTYPEID</code> 后零扇出、行数干净）。判断准则：<strong>外键是 UUID 形态 → 必然指向目标表主键，直接用主键对照；编码仅是展示值，仅在确证其唯一时才可用于对照。</strong></li>
+</ol>
+<h2>六、特殊含义字段定向查找（报表撰写必做）</h2>
+<p>实际系统配置的时候，大量业务含义藏在<strong>用户定义属性</strong>、<strong>档案引用列</strong>中，它们在不同项目 / 单据模板下含义完全不同。<strong>绝不能用「全表扫描猜列」的方式反推字段含义</strong>，必须按以下路径定向查找。</p>
+<h3>6.1 通过用户定义属性，定向查找特殊字段</h3>
+<ul>
+<li>用户定义属性（内部订单号、募集资金号、政府项目号、费用大类等）不写死物理列——它们通过 <code>BD_USERDEFITEM</code>(属性项, PROPINDEX 物理列序号/SHOWNAME, PK_USERDEFRULE) → <code>BD_USERDEFRULE</code>(PK_USERDEFRULE) → <code>BD_USERDEFRULEREF</code>(PK_USERDEFRULE, REFCLASS=元数据类 UUID) → <code>MD_CLASS</code>(ID=REFCLASS, DEFAULTTABLENAME=物理表名) 绑定到具体表的物理列；物理列由 <code>PROPINDEX</code> 决定（表体→<code>DEFITEMn</code>、表头→<code>ZYXn</code>）。</li>
+<li>反向（从表值解析档案）：主表上用户定义属性列值是档案 PK，须遍历解析到对应档案表。</li>
+<li><strong>具体绑定到哪张表的哪个物理列，每个项目 / 单据模板都不同，必须从数据字典实时定向解析，不可写死、不可照搬他项目</strong>。</li>
+</ul>
+<h3>6.2 通过单据模板，定向查找特殊字段</h3>
+<ul>
+<li>列定位技巧：<code>PUB_PAGE_TEMPLET</code>(APPCODE 关联菜单) → <code>PUB_AREA</code>(<strong>TEMPLETID = PUB_PAGE_TEMPLET.PK_PAGE_TEMPLET</strong>，注意不是 CODE，写成 CODE 会 0 行) → <code>PUB_FORM_PROPERTY</code>(AREAID=PK_AREA)。<code>PUB_FORM_PROPERTY</code> 无 <code>propName</code> 列——属性标识用 <code>CODE</code>、显示名用 <code>LABEL</code>、元数据绑定用 <code>METADATAPROPERTY</code>；检索可按 <code>CODE</code>/<code>METADATAPROPERTY</code>，<code>LABEL</code> 在部分环境为 <code>~</code> 空值不可单独依赖。</li>
+<li><strong>禁止用 <code>pub_billtemplet</code> 反查</strong>；定位某单据模板时，从 <code>SM_APPMENUITEM</code> 按菜单名模糊匹配拿到 <code>APPCODE</code>，再沿上述链路反查。</li>
+</ul>
+<h3>6.3 通过档案与特殊字段的关联关系，定向查找特殊字段</h3>
+<ul>
+<li>部分特殊字段通过某个档案与其他表关联，仅用 6.1（用户定义属性）与 6.2（单据模板）可能定位不到。此时可借助当前查询中已经出现的档案，反向追溯该特殊字段与档案之间的关联关系，从而定位其业务含义与对应物理列。</li>
+<li><strong>注意：采用本路径时，6.1（用户定义属性）与 6.2（单据模板）的定向查找方法同样适用</strong>——追溯出档案关联关系后，仍需回到属性绑定与单据模板两条路径确认具体物理列与取值口径，三者结合才能完整定位。</li>
+</ul>
+<h3>6.4 实库验证时（可连库模式）的特殊字段核对</h3>
+<p>可连库时，对上述特殊字段须抽样确认：</p>
+<ul>
+<li><code>SELECT</code> 该列 DISTINCT 值，对照档案表确认映射是否齐全；</li>
+<li>确认空值率，避免报表统计口径因空值漏算；</li>
+<li>对「系统短码↔外部编码」类映射，须抽样验证缺口比例，缺口可能属映射漏配（非 bug），报表需注明。</li>
+</ul>
+<h2>七、脚本与资源</h2>
+<p><strong>数据字典检索（第四章）</strong></p>
+<ul>
+<li><code>scripts/dd_search.py</code> — 数据字典本地检索工具（table / show / field / md）。</li>
+<li>2312 版数据字典 <code>tables_uniq.jsonl</code><strong>不在本技能包内</strong>，由「扩展数据包」提供（仅数据字典部分，不涉及接口清单）。</li>
+</ul>
+<p><strong>扩展数据包获取（获取重型数据用）</strong></p>
+<ul>
+<li><code>scripts/fetch_dd.py</code> — <strong>一键获取数据字典</strong>（免登录实时换直链 → 下载 → 仅提取 <code>scripts/_dd2312/</code> 合并到技能目录，接口清单部分自动忽略）。仅依赖 Python 标准库。</li>
+</ul>
+<p><strong>报表取数示例（references，仅作示例落痕，非技能正文）</strong></p>
+<ul>
+<li><code>references/baoxiao_sql_examples.md</code> — 取数 SQL 示例与 FK 解析实战（以报销单为示例，含研发费用过滤、用户定义属性落地；具体业务场景由用户实际需求决定）。</li>
+</ul>
+<blockquote>
+<p>提示：脚本内配置区标注了需要由客户提供的环境参数，使用时替换为实际值即可运行。</p>
+</blockquote>
+<h2>八、扩展数据包获取指引</h2>
+<p>本技能<strong>未内嵌重型数据</strong>（2312 数据字典）。安装技能后，这些数据由 <strong><code>fetch_dd.py --ensure</code> 在首次调用技能时自动拉取</strong>（见 4.0），被分享人<strong>无需手动执行任何命令</strong>。</p>
+<h3>8.1 自动获取（默认行为，被分享人零操作）</h3>
+<p>技能第四章的「强制前置检查」已要求 agent 在涉及字段检索的任务前，自动运行：</p>
+<pre><code class="hljs language-bash">python &lt;技能目录&gt;/scripts/fetch_dd.py --ensure
+</code></pre>
+<p><code>--ensure</code> 为<strong>幂等模式</strong>：数据已就位则静默跳过；缺失则自动完成。</p>
+<p><strong>下载缓存</strong>：扩展包 zip 落在用户级缓存 <code>~/.workbuddy/.ext_pack_cache/</code>（不落在技能目录、不随包外发）；同一台机器上的多个技能共用该缓存，同一分享包只会真正下载一次。需要强制重新下载时加 <code>--refresh</code>。</p>
+<p>本技能只取数据字典，不涉及接口清单——<code>fetch_dd.py</code> 在合并时只提取 <code>scripts/_dd2312/</code> 目录，接口清单部分自动忽略，技能职责与定位清晰。</p>
+<h2>文件清单</h2>
+<pre><code class="hljs language-text">yonyou-js-djw-report-pre/
+├── SKILL.md                   本文件：维护边界 / 何时使用 / 报表撰写核心工作流 / 数据字典检索 / SQL 约束 / 特殊字段定向查找 / 脚本资源 / 扩展包指引
+├── references/
+│   ├── baoxiao_sql_examples.md  取数 SQL 示例与 FK 解析实战（仅作示例落痕）
+│   └── faq.md                 技能问题题库（试错归此，正文不重述）
+└── scripts/
+    ├── dd_search.py           数据字典本地检索工具（table/show/field/md）
+    └── fetch_dd.py            一键获取数据字典（幂等、免登录）
+</code></pre></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>2.4.0</dd></div><div><dt>Skill 文件</dt><dd>6</dd></div><div><dt>未压缩大小</dt><dd>60.1 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:26:43</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

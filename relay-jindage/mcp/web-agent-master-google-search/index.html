@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - google-search MCP 详情</title><meta name="description" content="一个基于Playwright的Node.js工具，能够绕过搜索引擎反爬机制执行Google搜索并提取结果，可作为命令行工具或MCP服务器为AI助手提供实时搜索能力。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - google-search MCP 详情"><meta property="og:description" content="一个基于Playwright的Node.js工具，能够绕过搜索引擎反爬机制执行Google搜索并提取结果，可作为命令行工具或MCP服务器为AI助手提供实时搜索能力。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - google-search MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/web-agent-master-google-search/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/web-agent-master-google-search/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>google-search</h1><p>一个基于Playwright的Node.js工具，能够绕过搜索引擎反爬机制执行Google搜索并提取结果，可作为命令行工具或MCP服务器为AI助手提供实时搜索能力。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>226</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 谷歌搜索工具使用指南</h2>
+<p>本谷歌搜索工具为开发者提供了便捷的搜索功能，可在本地运行，支持多种模式，还具备强大的错误处理机制，能有效帮助用户进行搜索相关的学习和研究。</p>
+<h2>🚀 快速开始</h2>
+<p>在使用该工具前，你需要先完成安装步骤，之后就可以按照不同的需求运行相应的命令进行搜索操作。</p>
+<h2>📦 安装指南</h2>
+<p>请在项目根目录下运行以下命令完成工具的安装与配置：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 安装依赖项</span>
+pnpm install
+
+<span class="hljs-comment"># 安装Playwright浏览器</span>
+pnpm run postinstall
+
+<span class="hljs-comment"># 编译TypeScript代码</span>
+pnpm build
+
+<span class="hljs-comment"># 清理编译输出</span>
+pnpm clean
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<p>所有命令均可在项目根目录下运行：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 以开发模式运行</span>
+pnpm dev <span class="hljs-string">"搜索关键词"</span>
+
+<span class="hljs-comment"># 以调试模式运行（显示浏览器界面）</span>
+pnpm debug <span class="hljs-string">"搜索关键词"</span>
+
+<span class="hljs-comment"># 运行编译后的代码</span>
+pnpm start <span class="hljs-string">"搜索关键词"</span>
+
+<span class="hljs-comment"># 测试搜索功能</span>
+pnpm <span class="hljs-built_in">test</span>
+</code></pre>
+<h3>高级用法</h3>
+<h4>MCP服务器开发</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 以开发模式运行MCP服务器</span>
+pnpm mcp
+
+<span class="hljs-comment"># 运行编译后的MCP服务器</span>
+pnpm mcp:build
+</code></pre>
+<h2>🔧 技术细节</h2>
+<p>该工具内置了强大的错误处理机制：</p>
+<ul>
+<li>浏览器启动失败时显示友好的错误消息</li>
+<li>网络连接问题自动返回错误状态</li>
+<li>搜索结果解析失败时记录详细日志</li>
+<li>超时情况下的优雅退出并提供有用信息</li>
+</ul>
+<h2>📚 详细文档</h2>
+<h3>注意事项</h3>
+<h4>通用注意事项</h4>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<ul>
+<li>本工具仅用于学习和研究目的</li>
+<li>请遵守Google的服务条款和政策</li>
+<li>请勿频繁发送请求以免被Google封禁</li>
+<li>某些地区可能需要使用代理访问Google</li>
+<li>Playwright会自动下载浏览器，首次使用时可能会占用带宽</li>
+</ul>
+</blockquote>
+<h4>状态文件注意事项</h4>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<ul>
+<li>状态文件包含浏览器Cookies和存储数据，请妥善保管</li>
+<li>使用状态文件可以有效规避Google的反机器人检测并提高搜索成功率</li>
+</ul>
+</blockquote>
+<h4>MCP服务器注意事项</h4>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<ul>
+<li>MCP服务器要求Node.js v16或更高版本</li>
+<li>配置Claude桌面端时请确保使用最新版本</li>
+<li>配置Claude Desktop时请使用MCP服务文件的绝对路径</li>
+</ul>
+</blockquote>
+<h4>Windows特定注意事项</h4>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<ul>
+<li>在Windows环境中，可能需要管理员权限安装Playwright浏览器</li>
+<li>如遇权限问题，请尝试以管理员身份运行命令提示符或PowerShell</li>
+<li>Windows防火墙可能会阻止Playwright浏览器的网络连接，请在提示时允许访问</li>
+<li>浏览器状态文件默认保存在用户主目录下，名为<code>.google-search-browser-state.json</code></li>
+<li>日志文件存放在系统临时目录下的<code>google-search-logs</code>文件夹中</li>
+</ul>
+</blockquote>
+<h3>与商业SERP API对比</h3>
+<p>相比付费搜索引擎结果API服务（如SerpAPI），本项目具有以下优势：</p>
+<blockquote>
+<p>💡 <strong>使用建议</strong></p>
+<ul>
+<li><strong>完全免费</strong>：无API调用费用</li>
+<li><strong>本地运行</strong>：所有搜索均在本地执行，不依赖第三方服务</li>
+<li><strong>隐私保护</strong>：搜索查询不会被第三方记录</li>
+<li><strong>可定制性高</strong>：完全开源，可根据需求修改和扩展</li>
+<li><strong>无使用限制</strong>：不受API调用次数或频率限制</li>
+<li><strong>MCP集成</strong>：原生支持与Claude等工具的集成</li>
+</ul>
+</blockquote></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>web-agent-master</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/web-agent-master/google-search" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 03:00:28</em></span><span><strong>ID</strong><em>web-agent-master-google-search</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 3.5,
+  "dev_lang": "typescript",
+  "mcp_install": "{\n  \"mcpServers\": {\n    \"google-search\": {\n      \"command\": \"npx\",\n      \"args\": [\"google-search-mcp\"]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"google-search\": {\n      \"command\": \"cmd.exe\",\n      \"args\": [\"/c\", \"npx\", \"google-search-mcp\"]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"google-search\": {\n      \"command\": \"node\",\n      \"args\": [\"C:/path/to/your/google-search/dist/src/mcp-server.js\"]\n    }\n  }\n}"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>搜索与数据</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>谷歌搜索</span><span>反爬绕过</span><span>AI集成</span><span>本地执行</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-workspace"><div class="mcp-generator-controls"><div class="mcp-client-picker" role="tablist" aria-label="MCP 客户端配置生成器"><button type="button" role="tab" aria-selected="true" class="is-selected-client"><strong>Claude Desktop</strong><small>claude_desktop_config.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Cursor</strong><small>.cursor/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>VS Code</strong><small>.vscode/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Codex</strong><small>~/.codex/config.toml</small></button><button type="button" role="tab" aria-selected="false"><strong>Cherry Studio</strong><small>MCP 设置</small></button></div><div class="mcp-generator-ready"><span class="material-symbols-outlined">check</span>无需填写环境变量，可以直接复制</div></div><div class="mcp-generated-config"><div class="mcp-config-toolbar"><span>Claude Desktop</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制配置</button></div><pre><code>{
+  "mcpServers": {
+    "google-search": {
+      "command": "npx",
+      "args": [
+        "google-search-mcp"
+      ]
+    }
+  }
+}</code></pre><div class="mcp-config-destination"><span>建议保存到</span><code>claude_desktop_config.json</code></div></div></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

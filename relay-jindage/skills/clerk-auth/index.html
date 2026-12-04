@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Clerk Auth Skill 详情</title><meta name="description" content="涵盖 Clerk API 密钥测试版（2025年12月）、Next.js 16 proxy.ts（2025年3月 CVE 上下文）、API 版本 2025-11-10 重大变更、clerkMiddleware() 配置、Webhooks、生产环境注意事项（GCP 宕机）及组件参考。可预防 15 种已知错误。适用场景：用户/组织 API 密钥管理、Next.js 16 中间件文件名处理、排查 JWKS/CSRF/JWT/令牌类型不匹配错误、Webhook 验证、用户类型不一致，或使用 424242 OTP 进行测试。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Clerk Auth Skill 详情"><meta property="og:description" content="涵盖 Clerk API 密钥测试版（2025年12月）、Next.js 16 proxy.ts（2025年3月 CVE 上下文）、API 版本 2025-11-10 重大变更、clerkMiddleware() 配置、Webhooks、生产环境注意事项（GCP 宕机）及组件参考。可预防 15 种已知错误。适用场景：用户/组织 API 密钥管理、Next.js 16 中间件文件名处理、排查 JWKS/CSRF/JWT/令牌类型不匹配错误、Webhook 验证、用户类型不一致，或使用 424242 OTP 进行测试。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Clerk Auth Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/clerk-auth/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/clerk-auth/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->安全与合规</span><span>无需 API Key</span></div><h1>Clerk Auth</h1><p>涵盖 Clerk API 密钥测试版（2025年12月）、Next.js 16 proxy.ts（2025年3月 CVE 上下文）、API 版本 2025-11-10 重大变更、clerkMiddleware() 配置、Webhooks、生产环境注意事项（GCP 宕机）及组件参考。可预防 15 种已知错误。适用场景：用户/组织 API 密钥管理、Next.js 16 中间件文件名处理、排查 JWKS/CSRF/JWT/令牌类型不匹配错误、Webhook 验证、用户类型不一致，或使用 424242 OTP 进行测试。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/clerk-auth" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/clerk-auth/package/index.html" download="Clerk Auth.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2K</dd></div><div><dt>安装</dt><dd>1</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Clerk Auth - Breaking Changes &amp; Error Prevention Guide</h1>
+<p><strong>Package Versions</strong>: @clerk/nextjs@6.36.7, @clerk/backend@2.29.2, @clerk/clerk-react@5.59.2, @clerk/testing@1.13.26
+<strong>Breaking Changes</strong>: Nov 2025 - API version 2025-11-10, Oct 2024 - Next.js v6 async auth()
+<strong>Last Updated</strong>: 2026-01-09</p>
+<hr>
+<h2>What's New (Dec 2025 - Jan 2026)</h2>
+<h3>1. API Keys Beta (Dec 11, 2025) - NEW ✨</h3>
+<p>User-scoped and organization-scoped API keys for your application. Zero-code UI component.</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// 1. Add the component for self-service API key management</span>
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">APIKeys</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/nextjs'</span>
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">SettingsPage</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">return</span> (
+    <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>API Keys<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">APIKeys</span> /&gt;</span>  {/* Full CRUD UI for user's API keys */}
+    <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>
+  )
+}
+</code></pre>
+<p><strong>Backend Verification:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { verifyToken } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/backend'</span>
+
+<span class="hljs-comment">// API keys are verified like session tokens</span>
+<span class="hljs-keyword">const</span> { data, error } = <span class="hljs-keyword">await</span> <span class="hljs-title function_">verifyToken</span>(apiKey, {
+  <span class="hljs-attr">secretKey</span>: process.<span class="hljs-property">env</span>.<span class="hljs-property">CLERK_SECRET_KEY</span>,
+  <span class="hljs-attr">authorizedParties</span>: [<span class="hljs-string">'https://yourdomain.com'</span>],
+})
+
+<span class="hljs-comment">// Check token type</span>
+<span class="hljs-keyword">if</span> (data?.<span class="hljs-property">tokenType</span> === <span class="hljs-string">'api_key'</span>) {
+  <span class="hljs-comment">// Handle API key auth</span>
+}
+</code></pre>
+<p><strong>clerkMiddleware Token Types:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// v6.36.0+: Middleware can distinguish token types</span>
+<span class="hljs-title function_">clerkMiddleware</span>(<span class="hljs-function">(<span class="hljs-params">auth, req</span>) =&gt;</span> {
+  <span class="hljs-keyword">const</span> { userId, tokenType } = <span class="hljs-title function_">auth</span>()
+
+  <span class="hljs-keyword">if</span> (tokenType === <span class="hljs-string">'api_key'</span>) {
+    <span class="hljs-comment">// API key auth - programmatic access</span>
+  } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (tokenType === <span class="hljs-string">'session_token'</span>) {
+    <span class="hljs-comment">// Regular session - web UI access</span>
+  }
+})
+</code></pre>
+<p><strong>Pricing (Beta = Free):</strong></p>
+<ul>
+<li>Creation: $0.001/key</li>
+<li>Verification: $0.0001/verification</li>
+</ul>
+<h3>2. Next.js 16: proxy.ts Middleware Filename (Dec 2025)</h3>
+<p><strong>⚠️ BREAKING</strong>: Next.js 16 changed middleware filename due to critical security vulnerability (CVE disclosed March 2025).</p>
+<p><strong>Background</strong>: The March 2025 vulnerability (affecting Next.js 11.1.4-15.2.2) allowed attackers to completely bypass middleware-based authorization by adding a single HTTP header: <code>x-middleware-subrequest: true</code>. This affected all auth libraries (NextAuth, Clerk, custom solutions).</p>
+<p><strong>Why the Rename</strong>: The <code>middleware.ts</code> → <code>proxy.ts</code> change isn't just cosmetic - it's Next.js signaling that middleware-first security patterns are dangerous. Future auth implementations should not rely solely on middleware for authorization.</p>
+<pre><code>Next.js 15 and earlier: middleware.ts
+Next.js 16+:            proxy.ts
+</code></pre>
+<p><strong>Correct Setup for Next.js 16:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// src/proxy.ts (NOT middleware.ts!)</span>
+<span class="hljs-keyword">import</span> { clerkMiddleware } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/nextjs/server'</span>
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-title function_">clerkMiddleware</span>()
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> config = {
+  <span class="hljs-attr">matcher</span>: [
+    <span class="hljs-string">'/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)).*)'</span>,
+    <span class="hljs-string">'/(api|trpc)(.*)'</span>,
+  ],
+}
+</code></pre>
+<p><strong>Minimum Version</strong>: @clerk/nextjs@6.35.0+ required for Next.js 16 (fixes Turbopack build errors and cache invalidation on sign-out).</p>
+<h3>3. Force Password Reset (Dec 19, 2025)</h3>
+<p>Administrators can mark passwords as compromised and force reset:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { clerkClient } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/backend'</span>
+
+<span class="hljs-comment">// Force password reset for a user</span>
+<span class="hljs-keyword">await</span> clerkClient.<span class="hljs-property">users</span>.<span class="hljs-title function_">updateUser</span>(userId, {
+  <span class="hljs-attr">passwordDigest</span>: <span class="hljs-string">'compromised'</span>,  <span class="hljs-comment">// Triggers reset on next sign-in</span>
+})
+</code></pre>
+<h3>4. Organization Reports &amp; Filters (Dec 15-17, 2025)</h3>
+<p>Dashboard now includes org creation metrics and filtering by name/slug/date.</p>
+<hr>
+<h2>API Version 2025-11-10 Breaking Changes</h2>
+<h3>1. API Version 2025-11-10 (Nov 10, 2025) - BREAKING CHANGES ⚠️</h3>
+<p><strong>Affects:</strong> Applications using Clerk Billing/Commerce APIs</p>
+<p><strong>Critical Changes:</strong></p>
+<ul>
+<li>
+<p><strong>Endpoint URLs:</strong> <code>/commerce/</code> → <code>/billing/</code> (30+ endpoints)</p>
+<pre><code>GET /v1/commerce/plans → GET /v1/billing/plans
+GET /v1/commerce/statements → GET /v1/billing/statements
+POST /v1/me/commerce/checkouts → POST /v1/me/billing/checkouts
+</code></pre>
+</li>
+<li>
+<p><strong>Field Terminology:</strong> <code>payment_source</code> → <code>payment_method</code></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// OLD (deprecated)</span>
+{ <span class="hljs-attr">payment_source_id</span>: <span class="hljs-string">"..."</span>, <span class="hljs-attr">payment_source</span>: {...} }
+
+<span class="hljs-comment">// NEW (required)</span>
+{ <span class="hljs-attr">payment_method_id</span>: <span class="hljs-string">"..."</span>, <span class="hljs-attr">payment_method</span>: {...} }
+</code></pre>
+</li>
+<li>
+<p><strong>Removed Fields:</strong> Plans responses no longer include:</p>
+<ul>
+<li><code>amount</code>, <code>amount_formatted</code> (use <code>fee.amount</code> instead)</li>
+<li><code>currency</code>, <code>currency_symbol</code> (use fee objects)</li>
+<li><code>payer_type</code> (use <code>for_payer_type</code>)</li>
+<li><code>annual_monthly_amount</code>, <code>annual_amount</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Removed Endpoints:</strong></p>
+<ul>
+<li>Invoices endpoint (use statements)</li>
+<li>Products endpoint</li>
+</ul>
+</li>
+<li>
+<p><strong>Null Handling:</strong> Explicit rules - <code>null</code> means "doesn't exist", omitted means "not asserting existence"</p>
+</li>
+</ul>
+<p><strong>Migration:</strong> Update SDK to v6.35.0+ which includes support for API version 2025-11-10.</p>
+<p><strong>Official Guide:</strong> https://clerk.com/docs/guides/development/upgrading/upgrade-guides/2025-11-10</p>
+<h3>2. Next.js v6 Async auth() (Oct 2024) - BREAKING CHANGE ⚠️</h3>
+<p><strong>Affects:</strong> All Next.js Server Components using <code>auth()</code></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ OLD (v5 - synchronous)</span>
+<span class="hljs-keyword">const</span> { userId } = <span class="hljs-title function_">auth</span>()
+
+<span class="hljs-comment">// ✅ NEW (v6 - asynchronous)</span>
+<span class="hljs-keyword">const</span> { userId } = <span class="hljs-keyword">await</span> <span class="hljs-title function_">auth</span>()
+</code></pre>
+<p><strong>Also affects:</strong> <code>auth.protect()</code> is now async in middleware</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ OLD (v5)</span>
+auth.<span class="hljs-title function_">protect</span>()
+
+<span class="hljs-comment">// ✅ NEW (v6)</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-title function_">protect</span>()
+</code></pre>
+<p><strong>Compatibility:</strong> Next.js 15, 16 supported. Static rendering by default.</p>
+<h3>3. PKCE Support for Custom OAuth (Nov 12, 2025)</h3>
+<p>Custom OIDC providers and social connections now support PKCE (Proof Key for Code Exchange) for enhanced security in native/mobile applications where client secrets cannot be safely stored.</p>
+<p><strong>Use case:</strong> Mobile apps, native apps, public clients that can't securely store secrets.</p>
+<h3>4. Client Trust: Credential Stuffing Defense (Nov 14, 2025)</h3>
+<p>Automatic secondary authentication when users sign in from unrecognized devices:</p>
+<ul>
+<li>Activates for users with valid passwords but no 2FA</li>
+<li>No configuration required</li>
+<li>Included in all Clerk plans</li>
+</ul>
+<p><strong>How it works:</strong> Clerk automatically prompts for additional verification (email code, backup code) when detecting sign-in from new device.</p>
+<h3>5. Next.js 16 Support (Nov 2025)</h3>
+<p><strong>@clerk/nextjs v6.35.2+</strong> includes cache invalidation improvements for Next.js 16 during sign-out.</p>
+<hr>
+<h2>Critical Patterns &amp; Error Prevention</h2>
+<h3>Next.js v6: Async auth() Helper</h3>
+<p><strong>Pattern:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { auth } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/nextjs/server'</span>
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">Page</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">const</span> { userId } = <span class="hljs-keyword">await</span> <span class="hljs-title function_">auth</span>()  <span class="hljs-comment">// ← Must await</span>
+
+  <span class="hljs-keyword">if</span> (!userId) {
+    <span class="hljs-keyword">return</span> <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>Unauthorized<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>
+  }
+
+  <span class="hljs-keyword">return</span> <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>User ID: {userId}<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>
+}
+</code></pre>
+<h3>Cloudflare Workers: authorizedParties (CSRF Prevention)</h3>
+<p><strong>CRITICAL:</strong> Always set <code>authorizedParties</code> to prevent CSRF attacks</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { verifyToken } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/backend'</span>
+
+<span class="hljs-keyword">const</span> { data, error } = <span class="hljs-keyword">await</span> <span class="hljs-title function_">verifyToken</span>(token, {
+  <span class="hljs-attr">secretKey</span>: c.<span class="hljs-property">env</span>.<span class="hljs-property">CLERK_SECRET_KEY</span>,
+  <span class="hljs-comment">// REQUIRED: Prevent CSRF attacks</span>
+  <span class="hljs-attr">authorizedParties</span>: [<span class="hljs-string">'https://yourdomain.com'</span>],
+})
+</code></pre>
+<p><strong>Why:</strong> Without <code>authorizedParties</code>, attackers can use valid tokens from other domains.</p>
+<p><strong>Source:</strong> https://clerk.com/docs/reference/backend/verify-token</p>
+<hr>
+<h2>clerkMiddleware() Configuration</h2>
+<h3>Route Protection Patterns</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { clerkMiddleware, createRouteMatcher } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/nextjs/server'</span>
+
+<span class="hljs-comment">// Define protected routes</span>
+<span class="hljs-keyword">const</span> isProtectedRoute = <span class="hljs-title function_">createRouteMatcher</span>([
+  <span class="hljs-string">'/dashboard(.*)'</span>,
+  <span class="hljs-string">'/api/private(.*)'</span>,
+])
+
+<span class="hljs-keyword">const</span> isAdminRoute = <span class="hljs-title function_">createRouteMatcher</span>([<span class="hljs-string">'/admin(.*)'</span>])
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-title function_">clerkMiddleware</span>(<span class="hljs-title function_">async</span> (auth, req) =&gt; {
+  <span class="hljs-comment">// Protect routes</span>
+  <span class="hljs-keyword">if</span> (<span class="hljs-title function_">isProtectedRoute</span>(req)) {
+    <span class="hljs-keyword">await</span> auth.<span class="hljs-title function_">protect</span>()  <span class="hljs-comment">// Redirects unauthenticated users</span>
+  }
+
+  <span class="hljs-comment">// Require specific permissions</span>
+  <span class="hljs-keyword">if</span> (<span class="hljs-title function_">isAdminRoute</span>(req)) {
+    <span class="hljs-keyword">await</span> auth.<span class="hljs-title function_">protect</span>({
+      <span class="hljs-attr">role</span>: <span class="hljs-string">'org:admin'</span>,  <span class="hljs-comment">// Requires organization admin role</span>
+    })
+  }
+})
+</code></pre>
+<h3>All Middleware Options</h3>
+<p>| Option | Type | Description |
+|--------|------|-------------|
+| <code>debug</code> | <code>boolean</code> | Enable debug logging |
+| <code>jwtKey</code> | <code>string</code> | JWKS public key for networkless verification |
+| <code>clockSkewInMs</code> | <code>number</code> | Token time variance (default: 5000ms) |
+| <code>organizationSyncOptions</code> | <code>object</code> | URL-based org activation |
+| <code>signInUrl</code> | <code>string</code> | Custom sign-in URL |
+| <code>signUpUrl</code> | <code>string</code> | Custom sign-up URL |</p>
+<h3>Organization Sync (URL-based Org Activation)</h3>
+<p><strong>⚠️ Next.js Only</strong>: This feature currently only works with <code>clerkMiddleware()</code> in Next.js. It does NOT work with <code>authenticateRequest()</code> in other runtimes (Cloudflare Workers, Express, etc.) due to <code>Sec-Fetch-Dest</code> header checks.</p>
+<p><strong>Source</strong>: <a href="https://github.com/clerk/javascript/issues/7178">GitHub Issue #7178</a></p>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">clerkMiddleware</span>({
+  <span class="hljs-attr">organizationSyncOptions</span>: {
+    <span class="hljs-attr">organizationPatterns</span>: [<span class="hljs-string">'/orgs/:slug'</span>, <span class="hljs-string">'/orgs/:slug/(.*)'</span>],
+    <span class="hljs-attr">personalAccountPatterns</span>: [<span class="hljs-string">'/personal'</span>, <span class="hljs-string">'/personal/(.*)'</span>],
+  },
+})
+</code></pre>
+<hr>
+<h2>Webhooks</h2>
+<h3>Webhook Verification</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Webhook</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'svix'</span>
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">POST</span>(<span class="hljs-params"><span class="hljs-attr">req</span>: <span class="hljs-title class_">Request</span></span>) {
+  <span class="hljs-keyword">const</span> payload = <span class="hljs-keyword">await</span> req.<span class="hljs-title function_">text</span>()
+  <span class="hljs-keyword">const</span> headers = {
+    <span class="hljs-string">'svix-id'</span>: req.<span class="hljs-property">headers</span>.<span class="hljs-title function_">get</span>(<span class="hljs-string">'svix-id'</span>)!,
+    <span class="hljs-string">'svix-timestamp'</span>: req.<span class="hljs-property">headers</span>.<span class="hljs-title function_">get</span>(<span class="hljs-string">'svix-timestamp'</span>)!,
+    <span class="hljs-string">'svix-signature'</span>: req.<span class="hljs-property">headers</span>.<span class="hljs-title function_">get</span>(<span class="hljs-string">'svix-signature'</span>)!,
+  }
+
+  <span class="hljs-keyword">const</span> wh = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Webhook</span>(process.<span class="hljs-property">env</span>.<span class="hljs-property">CLERK_WEBHOOK_SIGNING_SECRET</span>!)
+
+  <span class="hljs-keyword">try</span> {
+    <span class="hljs-keyword">const</span> event = wh.<span class="hljs-title function_">verify</span>(payload, headers)
+    <span class="hljs-comment">// Process event</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-title class_">Response</span>.<span class="hljs-title function_">json</span>({ <span class="hljs-attr">success</span>: <span class="hljs-literal">true</span> })
+  } <span class="hljs-keyword">catch</span> (err) {
+    <span class="hljs-keyword">return</span> <span class="hljs-title class_">Response</span>.<span class="hljs-title function_">json</span>({ <span class="hljs-attr">error</span>: <span class="hljs-string">'Invalid signature'</span> }, { <span class="hljs-attr">status</span>: <span class="hljs-number">400</span> })
+  }
+}
+</code></pre>
+<h3>Common Event Types</h3>
+<p>| Event | Trigger |
+|-------|---------|
+| <code>user.created</code> | New user signs up |
+| <code>user.updated</code> | User profile changes |
+| <code>user.deleted</code> | User account deleted |
+| <code>session.created</code> | New sign-in |
+| <code>session.ended</code> | Sign-out |
+| <code>organization.created</code> | New org created |
+| <code>organization.membership.created</code> | User joins org |</p>
+<p><strong>⚠️ Important:</strong> Webhook routes must be PUBLIC (no auth). Add to middleware exclude list:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> isPublicRoute = <span class="hljs-title function_">createRouteMatcher</span>([
+  <span class="hljs-string">'/api/webhooks/clerk(.*)'</span>,  <span class="hljs-comment">// Clerk webhooks are public</span>
+])
+
+<span class="hljs-title function_">clerkMiddleware</span>(<span class="hljs-function">(<span class="hljs-params">auth, req</span>) =&gt;</span> {
+  <span class="hljs-keyword">if</span> (!<span class="hljs-title function_">isPublicRoute</span>(req)) {
+    auth.<span class="hljs-title function_">protect</span>()
+  }
+})
+</code></pre>
+<hr>
+<h2>UI Components Quick Reference</h2>
+<p>| Component | Purpose |
+|-----------|---------|
+| <code>&lt;SignIn /&gt;</code> | Full sign-in flow |
+| <code>&lt;SignUp /&gt;</code> | Full sign-up flow |
+| <code>&lt;SignInButton /&gt;</code> | Trigger sign-in modal |
+| <code>&lt;SignUpButton /&gt;</code> | Trigger sign-up modal |
+| <code>&lt;SignedIn&gt;</code> | Render only when authenticated |
+| <code>&lt;SignedOut&gt;</code> | Render only when unauthenticated |
+| <code>&lt;UserButton /&gt;</code> | User menu with sign-out |
+| <code>&lt;UserProfile /&gt;</code> | Full profile management |
+| <code>&lt;OrganizationSwitcher /&gt;</code> | Switch between orgs |
+| <code>&lt;OrganizationProfile /&gt;</code> | Org settings |
+| <code>&lt;CreateOrganization /&gt;</code> | Create new org |
+| <code>&lt;APIKeys /&gt;</code> | API key management (NEW) |</p>
+<h3>React Hooks</h3>
+<p>| Hook | Returns |
+|------|---------|
+| <code>useAuth()</code> | <code>{ userId, sessionId, isLoaded, isSignedIn, getToken }</code> |
+| <code>useUser()</code> | <code>{ user, isLoaded, isSignedIn }</code> |
+| <code>useClerk()</code> | Clerk instance with methods |
+| <code>useSession()</code> | Current session object |
+| <code>useOrganization()</code> | Current org context |
+| <code>useOrganizationList()</code> | All user's orgs |</p>
+<hr>
+<h2>JWT Templates - Size Limits &amp; Shortcodes</h2>
+<h3>JWT Size Limitation: 1.2KB for Custom Claims ⚠️</h3>
+<p><strong>Problem</strong>: Browser cookies limited to 4KB. Clerk's default claims consume ~2.8KB, leaving <strong>1.2KB for custom claims</strong>.</p>
+<p><strong>⚠️ Development Note</strong>: When testing custom JWT claims in Vite dev mode, you may encounter <strong>"431 Request Header Fields Too Large"</strong> error. This is caused by Clerk's handshake token in the URL exceeding Vite's 8KB limit. See <a href="#issue-11-431-request-header-fields-too-large-vite-dev-mode">Issue #11</a> for solution.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-comment">// ✅ GOOD: Minimal claims</span>
+<span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"user_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"{{user.id}}"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"email"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"{{user.primary_email_address}}"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"role"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"{{user.public_metadata.role}}"</span>
+<span class="hljs-punctuation">}</span>
+
+<span class="hljs-comment">// ❌ BAD: Exceeds limit</span>
+<span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"bio"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"{{user.public_metadata.bio}}"</span><span class="hljs-punctuation">,</span>  <span class="hljs-comment">// 6KB field</span>
+  <span class="hljs-attr">"all_metadata"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"{{user.public_metadata}}"</span>  <span class="hljs-comment">// Entire object</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>Best Practice</strong>: Store large data in database, include only identifiers/roles in JWT.</p>
+<h3>Available Shortcodes Reference</h3>
+<p>| Category | Shortcodes | Example |
+|----------|-----------|---------|
+| <strong>User ID &amp; Name</strong> | <code>{{user.id}}</code>, <code>{{user.first_name}}</code>, <code>{{user.last_name}}</code>, <code>{{user.full_name}}</code> | <code>"John Doe"</code> |
+| <strong>Contact</strong> | <code>{{user.primary_email_address}}</code>, <code>{{user.primary_phone_address}}</code> | <code>"john@example.com"</code> |
+| <strong>Profile</strong> | <code>{{user.image_url}}</code>, <code>{{user.username}}</code>, <code>{{user.created_at}}</code> | <code>"https://..."</code> |
+| <strong>Verification</strong> | <code>{{user.email_verified}}</code>, <code>{{user.phone_number_verified}}</code> | <code>true</code> |
+| <strong>Metadata</strong> | <code>{{user.public_metadata}}</code>, <code>{{user.public_metadata.FIELD}}</code> | <code>{"role": "admin"}</code> |
+| <strong>Organization</strong> | <code>org_id</code>, <code>org_slug</code>, <code>org_role</code> (in sessionClaims) | <code>"org:admin"</code> |</p>
+<p><strong>Advanced Features:</strong></p>
+<ul>
+<li><strong>String Interpolation</strong>: <code>"{{user.last_name}} {{user.first_name}}"</code></li>
+<li><strong>Conditional Fallbacks</strong>: <code>"{{user.public_metadata.role || 'user'}}"</code></li>
+<li><strong>Nested Metadata</strong>: <code>"{{user.public_metadata.profile.interests}}"</code></li>
+</ul>
+<p><strong>Official Docs</strong>: https://clerk.com/docs/guides/sessions/jwt-templates</p>
+<hr>
+<h2>Testing with Clerk</h2>
+<h3>Test Credentials (Fixed OTP: 424242)</h3>
+<p><strong>Test Emails</strong> (no emails sent, fixed OTP):</p>
+<pre><code>john+clerk_test@example.com
+jane+clerk_test@gmail.com
+</code></pre>
+<p><strong>Test Phone Numbers</strong> (no SMS sent, fixed OTP):</p>
+<pre><code>+12015550100
++19735550133
+</code></pre>
+<p><strong>Fixed OTP Code</strong>: <code>424242</code> (works for all test credentials)</p>
+<h3>Generate Session Tokens (60-second lifetime)</h3>
+<p><strong>Script</strong> (<code>scripts/generate-session-token.js</code>):</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Generate token</span>
+CLERK_SECRET_KEY=sk_test_... node scripts/generate-session-token.js
+
+<span class="hljs-comment"># Create new test user</span>
+CLERK_SECRET_KEY=sk_test_... node scripts/generate-session-token.js --create-user
+
+<span class="hljs-comment"># Auto-refresh token every 50 seconds</span>
+CLERK_SECRET_KEY=sk_test_... node scripts/generate-session-token.js --refresh
+</code></pre>
+<p><strong>Manual Flow</strong>:</p>
+<ol>
+<li>Create user: <code>POST /v1/users</code></li>
+<li>Create session: <code>POST /v1/sessions</code></li>
+<li>Generate token: <code>POST /v1/sessions/{session_id}/tokens</code></li>
+<li>Use in header: <code>Authorization: Bearer &lt;token&gt;</code></li>
+</ol>
+<h3>E2E Testing with Playwright</h3>
+<p>Install <code>@clerk/testing</code> for automatic Testing Token management:</p>
+<pre><code class="hljs language-bash">npm install -D @clerk/testing
+</code></pre>
+<p><strong>Global Setup</strong> (<code>global.setup.ts</code>):</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { clerkSetup } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/testing/playwright'</span>
+<span class="hljs-keyword">import</span> { test <span class="hljs-keyword">as</span> setup } <span class="hljs-keyword">from</span> <span class="hljs-string">'@playwright/test'</span>
+
+<span class="hljs-title function_">setup</span>(<span class="hljs-string">'global setup'</span>, <span class="hljs-title function_">async</span> ({}) =&gt; {
+  <span class="hljs-keyword">await</span> <span class="hljs-title function_">clerkSetup</span>()
+})
+</code></pre>
+<p><strong>Test File</strong> (<code>auth.spec.ts</code>):</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { setupClerkTestingToken } <span class="hljs-keyword">from</span> <span class="hljs-string">'@clerk/testing/playwright'</span>
+<span class="hljs-keyword">import</span> { test } <span class="hljs-keyword">from</span> <span class="hljs-string">'@playwright/test'</span>
+
+<span class="hljs-title function_">test</span>(<span class="hljs-string">'sign up'</span>, <span class="hljs-title function_">async</span> ({ page }) =&gt; {
+  <span class="hljs-keyword">await</span> <span class="hljs-title function_">setupClerkTestingToken</span>({ page })
+
+  <span class="hljs-keyword">await</span> page.<span class="hljs-title function_">goto</span>(<span class="hljs-string">'/sign-up'</span>)
+  <span class="hljs-keyword">await</span> page.<span class="hljs-title function_">fill</span>(<span class="hljs-string">'input[name="emailAddress"]'</span>, <span class="hljs-string">'test+clerk_test@example.com'</span>)
+  <span class="hljs-keyword">await</span> page.<span class="hljs-title function_">fill</span>(<span class="hljs-string">'input[name="password"]'</span>, <span class="hljs-string">'TestPassword123!'</span>)
+  <span class="hljs-keyword">await</span> page.<span class="hljs-title function_">click</span>(<span class="hljs-string">'button[type="submit"]'</span>)
+
+  <span class="hljs-comment">// Verify with fixed OTP</span>
+  <span class="hljs-keyword">await</span> page.<span class="hljs-title function_">fill</span>(<span class="hljs-string">'input[name="code"]'</span>, <span class="hljs-string">'424242'</span>)
+  <span class="hljs-keyword">await</span> page.<span class="hljs-title function_">click</span>(<span class="hljs-string">'button[type="submit"]'</span>)
+
+  <span class="hljs-keyword">await</span> <span class="hljs-title function_">expect</span>(page).<span class="hljs-title function_">toHaveURL</span>(<span class="hljs-string">'/dashboard'</span>)
+})
+</code></pre>
+<p><strong>Official Docs</strong>: https://clerk.com/docs/guides/development/testing/overview</p>
+<hr>
+<h2>Known Issues Prevention</h2>
+<p>This skill prevents <strong>15 documented issues</strong>:</p>
+<h3>Issue #1: Missing Clerk Secret Key</h3>
+<p><strong>Error</strong>: "Missing Clerk Secret Key or API Key"
+<strong>Source</strong>: https://stackoverflow.com/questions/77620604
+<strong>Prevention</strong>: Always set in <code>.env.local</code> or via <code>wrangler secret put</code></p>
+<h3>Issue #2: API Key → Secret Key Migration</h3>
+<p><strong>Error</strong>: "apiKey is deprecated, use secretKey"
+<strong>Source</strong>: https://clerk.com/docs/upgrade-guides/core-2/backend
+<strong>Prevention</strong>: Replace <code>apiKey</code> with <code>secretKey</code> in all calls</p>
+<h3>Issue #3: JWKS Cache Race Condition</h3>
+<p><strong>Error</strong>: "No JWK available"
+<strong>Source</strong>: https://github.com/clerk/javascript/blob/main/packages/backend/CHANGELOG.md
+<strong>Prevention</strong>: Use @clerk/backend@2.17.2 or later (fixed)</p>
+<h3>Issue #4: Missing authorizedParties (CSRF)</h3>
+<p><strong>Error</strong>: No error, but CSRF vulnerability
+<strong>Source</strong>: https://clerk.com/docs/reference/backend/verify-token
+<strong>Prevention</strong>: Always set <code>authorizedParties: ['https://yourdomain.com']</code></p>
+<h3>Issue #5: Import Path Changes (Core 2)</h3>
+<p><strong>Error</strong>: "Cannot find module"
+<strong>Source</strong>: https://clerk.com/docs/upgrade-guides/core-2/backend
+<strong>Prevention</strong>: Update import paths for Core 2</p>
+<h3>Issue #6: JWT Size Limit Exceeded</h3>
+<p><strong>Error</strong>: Token exceeds size limit
+<strong>Source</strong>: https://clerk.com/docs/backend-requests/making/custom-session-token
+<strong>Prevention</strong>: Keep custom claims under 1.2KB</p>
+<h3>Issue #7: Deprecated API Version v1</h3>
+<p><strong>Error</strong>: "API version v1 is deprecated"
+<strong>Source</strong>: https://clerk.com/docs/upgrade-guides/core-2/backend
+<strong>Prevention</strong>: Use latest SDK versions (API v2025-11-10)</p>
+<h3>Issue #8: ClerkProvider JSX Component Error</h3>
+<p><strong>Error</strong>: "cannot be used as a JSX component"
+<strong>Source</strong>: https://stackoverflow.com/questions/79265537
+<strong>Prevention</strong>: Ensure React 19 compatibility with @clerk/clerk-react@5.59.2+</p>
+<h3>Issue #9: Async auth() Helper Confusion</h3>
+<p><strong>Error</strong>: "auth() is not a function"
+<strong>Source</strong>: https://clerk.com/changelog/2024-10-22-clerk-nextjs-v6
+<strong>Prevention</strong>: Always await: <code>const { userId } = await auth()</code></p>
+<h3>Issue #10: Environment Variable Misconfiguration</h3>
+<p><strong>Error</strong>: "Missing Publishable Key" or secret leaked
+<strong>Prevention</strong>: Use correct prefixes (<code>NEXT_PUBLIC_</code>, <code>VITE_</code>), never commit secrets</p>
+<h3>Issue #11: 431 Request Header Fields Too Large (Vite Dev Mode)</h3>
+<p><strong>Error</strong>: "431 Request Header Fields Too Large" when signing in
+<strong>Source</strong>: Common in Vite dev mode when testing custom JWT claims
+<strong>Cause</strong>: Clerk's <code>__clerk_handshake</code> token in URL exceeds Vite's 8KB header limit
+<strong>Prevention</strong>:</p>
+<p>Add to <code>package.json</code>:</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"scripts"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"dev"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"NODE_OPTIONS='--max-http-header-size=32768' vite"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>Temporary Workaround</strong>: Clear browser cache, sign out, sign back in</p>
+<p><strong>Why</strong>: Clerk dev tokens are larger than production; custom JWT claims increase handshake token size</p>
+<p><strong>Note</strong>: This is different from Issue #6 (session token size). Issue #6 is about cookies (1.2KB), this is about URL parameters in dev mode (8KB → 32KB).</p>
+<h3>Issue #12: User Type Mismatch (useUser vs currentUser)</h3>
+<p><strong>Error</strong>: TypeScript errors when sharing user utilities across client/server
+<strong>Source</strong>: <a href="https://github.com/clerk/javascript/issues/2176">GitHub Issue #2176</a>
+<strong>Why It Happens</strong>: <code>useUser()</code> returns <code>UserResource</code> (client-side) with different properties than <code>currentUser()</code> returns <code>User</code> (server-side). Client has <code>fullName</code>, <code>primaryEmailAddress</code> object; server has <code>primaryEmailAddressId</code> and <code>privateMetadata</code> instead.
+<strong>Prevention</strong>: Use shared properties only, or create separate utility functions for client vs server contexts.</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ✅ CORRECT: Use properties that exist in both</span>
+<span class="hljs-keyword">const</span> primaryEmailAddress = user.<span class="hljs-property">emailAddresses</span>.<span class="hljs-title function_">find</span>(
+  <span class="hljs-function">(<span class="hljs-params">{ id }</span>) =&gt;</span> id === user.<span class="hljs-property">primaryEmailAddressId</span>
+)
+
+<span class="hljs-comment">// ✅ CORRECT: Separate types</span>
+<span class="hljs-keyword">type</span> <span class="hljs-title class_">ClientUser</span> = <span class="hljs-title class_">ReturnType</span>&lt;<span class="hljs-keyword">typeof</span> useUser&gt;[<span class="hljs-string">'user'</span>]
+<span class="hljs-keyword">type</span> <span class="hljs-title class_">ServerUser</span> = <span class="hljs-title class_">Awaited</span>&lt;<span class="hljs-title class_">ReturnType</span>&lt;<span class="hljs-keyword">typeof</span> currentUser&gt;&gt;
+</code></pre>
+<h3>Issue #13: Multiple acceptsToken Types Causes token-type-mismatch</h3>
+<p><strong>Error</strong>: "token-type-mismatch" when using <code>authenticateRequest()</code> with multiple token types
+<strong>Source</strong>: <a href="https://github.com/clerk/javascript/issues/7520">GitHub Issue #7520</a>
+<strong>Why It Happens</strong>: When using <code>authenticateRequest()</code> with multiple <code>acceptsToken</code> values (e.g., <code>['session_token', 'api_key']</code>), Clerk incorrectly throws token-type-mismatch error.
+<strong>Prevention</strong>: Upgrade to @clerk/backend@2.29.2+ (fix available in snapshot, releasing soon).</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// This now works in @clerk/backend@2.29.2+</span>
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">authenticateRequest</span>(request, {
+  <span class="hljs-attr">acceptsToken</span>: [<span class="hljs-string">'session_token'</span>, <span class="hljs-string">'api_key'</span>],  <span class="hljs-comment">// Fixed!</span>
+})
+</code></pre>
+<h3>Issue #14: deriveUrlFromHeaders Server Crash on Malformed URLs</h3>
+<p><strong>Error</strong>: Server crashes with URL parsing error
+<strong>Source</strong>: <a href="https://github.com/clerk/javascript/issues/7275">GitHub Issue #7275</a>
+<strong>Why It Happens</strong>: Internal <code>deriveUrlFromHeaders()</code> function performs unsafe URL parsing and crashes the entire server when receiving malformed URLs in headers (e.g., <code>x-forwarded-host: 'example.com[invalid]'</code>). This is a denial-of-service vulnerability.
+<strong>Prevention</strong>: Upgrade to @clerk/backend@2.29.0+ (fixed).</p>
+<h3>Issue #15: treatPendingAsSignedOut Option for Pending Sessions</h3>
+<p><strong>Error</strong>: None - optional parameter for edge case handling
+<strong>Source</strong>: <a href="https://github.com/clerk/javascript/blob/main/packages/nextjs/CHANGELOG.md#6320">Changelog @clerk/nextjs@6.32.0</a>
+<strong>Why It Exists</strong>: Sessions can have a <code>pending</code> status during certain flows (e.g., credential stuffing defense secondary auth). By default, pending sessions are treated as signed-out (user is null).
+<strong>Usage</strong>: Set <code>treatPendingAsSignedOut: false</code> to treat pending as signed-in (available in @clerk/nextjs@6.32.0+).</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Default: pending = signed out</span>
+<span class="hljs-keyword">const</span> user = <span class="hljs-keyword">await</span> <span class="hljs-title function_">currentUser</span>()  <span class="hljs-comment">// null if status is 'pending'</span>
+
+<span class="hljs-comment">// Treat pending as signed in</span>
+<span class="hljs-keyword">const</span> user = <span class="hljs-keyword">await</span> <span class="hljs-title function_">currentUser</span>({ <span class="hljs-attr">treatPendingAsSignedOut</span>: <span class="hljs-literal">false</span> })  <span class="hljs-comment">// defined if pending</span>
+</code></pre>
+<hr>
+<h2>Production Considerations</h2>
+<h3>Service Availability &amp; Reliability</h3>
+<p><strong>Context</strong>: Clerk experienced 3 major service disruptions in May-June 2025 attributed to Google Cloud Platform (GCP) outages. The June 26, 2025 outage lasted 45 minutes (6:16-7:01 UTC) and affected all Clerk customers.</p>
+<p><strong>Source</strong>: <a href="https://clerk.com/blog/postmortem-jun-26-2025-service-outage">Clerk Postmortem: June 26, 2025</a></p>
+<p><strong>Mitigation Strategies</strong>:</p>
+<ul>
+<li>Monitor <a href="https://status.clerk.com">Clerk Status</a> for real-time updates</li>
+<li>Implement graceful degradation when Clerk API is unavailable</li>
+<li>Cache auth tokens locally where possible</li>
+<li>For existing sessions, use <code>jwtKey</code> option for networkless verification:</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">clerkMiddleware</span>({
+  <span class="hljs-attr">jwtKey</span>: process.<span class="hljs-property">env</span>.<span class="hljs-property">CLERK_JWT_KEY</span>,  <span class="hljs-comment">// Allows offline token verification</span>
+})
+</code></pre>
+<p><strong>Note</strong>: During total outage, no new sessions can be created (auth requires Clerk API). However, existing sessions can continue working if you verify JWTs locally with <code>jwtKey</code>. Clerk committed to exploring multi-cloud redundancy to reduce single-vendor dependency risk.</p>
+<hr>
+<h2>Official Documentation</h2>
+<ul>
+<li><strong>Clerk Docs</strong>: https://clerk.com/docs</li>
+<li><strong>Next.js Guide</strong>: https://clerk.com/docs/references/nextjs/overview</li>
+<li><strong>React Guide</strong>: https://clerk.com/docs/references/react/overview</li>
+<li><strong>Backend SDK</strong>: https://clerk.com/docs/reference/backend/overview</li>
+<li><strong>JWT Templates</strong>: https://clerk.com/docs/guides/sessions/jwt-templates</li>
+<li><strong>API Version 2025-11-10 Upgrade</strong>: https://clerk.com/docs/guides/development/upgrading/upgrade-guides/2025-11-10</li>
+<li><strong>Testing Guide</strong>: https://clerk.com/docs/guides/development/testing/overview</li>
+<li><strong>Context7 Library ID</strong>: <code>/clerk/clerk-docs</code></li>
+</ul>
+<hr>
+<h2>Package Versions</h2>
+<p><strong>Latest (Nov 22, 2025):</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"dependencies"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"@clerk/nextjs"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"^6.36.7"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"@clerk/clerk-react"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"^5.59.2"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"@clerk/backend"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"^2.29.2"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"@clerk/testing"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"^1.13.26"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<hr>
+<p><strong>Token Efficiency</strong>:</p>
+<ul>
+<li><strong>Without skill</strong>: ~6,500 tokens (setup tutorials, JWT templates, testing setup, webhooks, production considerations)</li>
+<li><strong>With skill</strong>: ~3,200 tokens (breaking changes + critical patterns + error prevention + production guidance)</li>
+<li><strong>Savings</strong>: ~51% (~3,300 tokens)</li>
+</ul>
+<p><strong>Errors prevented</strong>: 15 documented issues with exact solutions
+<strong>Key value</strong>: API Keys beta, Next.js 16 proxy.ts (with March 2025 CVE context), clerkMiddleware() options, webhooks, component reference, API 2025-11-10 breaking changes, JWT size limits, user type mismatches, production considerations (GCP outages, jwtKey offline verification)</p>
+<hr>
+<p><strong>Last verified</strong>: 2026-01-20 | <strong>Skill version</strong>: 3.1.0 | <strong>Changes</strong>: Added 4 new Known Issues (#12-15: user type mismatch, acceptsToken type mismatch, deriveUrlFromHeaders crash, treatPendingAsSignedOut option), expanded proxy.ts section with March 2025 CVE security context, added Production Considerations section (GCP outages + mitigation), added organizationSyncOptions Next.js-only limitation note, updated minimum version requirements for Next.js 16 (6.35.0+).</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>26</dd></div><div><dt>未压缩大小</dt><dd>124.9 KB</dd></div><div><dt>更新于</dt><dd>2026-05-25 15:20:41</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/t-trading/index.html"><span>wscats</span><strong>T Trading</strong><small>基于维加斯通道EMA多层通道与斐波那契回撤，提供A股和加密货币短线交易的多维度结构化技术分析和明确操作建议。</small></a><a href="../../skills/verified-agent-identity/index.html"><span>obrezhniev</span><strong>Verified Agent Identity</strong><small>用于代理的去中心化身份系统。利用Billions ERC-8004和证明注册库将代理与人类身份关联。验证并生成真实可信的凭证。</small></a><a href="../../skills/pdf-smart-tool-cn/index.html"><span>huyong2023</span><strong>Pdf Smart Tool Cn</strong><small>PDF智能处理工具 v2.1 | PDF Smart Tool. 支持PDF转换、OCR识别、合并拆分、数字签名、批量处理、水印添加、加密解密。触发词：PDF、转换、识别。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

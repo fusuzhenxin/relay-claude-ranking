@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Data Profiler Skill 详情</title><meta name="description" content="构建数据概况以解析特征、分布、质量指标与模式。对于数据质量评估与ETL规划至关重要。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Data Profiler Skill 详情"><meta property="og:description" content="构建数据概况以解析特征、分布、质量指标与模式。对于数据质量评估与ETL规划至关重要。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Data Profiler Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-profiler/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-profiler/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Data Profiler</h1><p>构建数据概况以解析特征、分布、质量指标与模式。对于数据质量评估与ETL规划至关重要。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->datadrivenconstruction</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/datadrivenconstruction/data-profiler" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/data-profiler/package/index.html" download="Data Profiler.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2K</dd></div><div><dt>安装</dt><dd>57</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Data Profiler for Construction</h1>
+<h2>Overview</h2>
+<p>Analyze construction data to understand its characteristics, distributions, quality, and patterns. Essential for data quality assessment, ETL planning, and identifying data issues before they impact projects.</p>
+<h2>Business Case</h2>
+<p>Before using any construction data, you need to understand:</p>
+<ul>
+<li>What data types are present</li>
+<li>Distribution of values</li>
+<li>Missing data patterns</li>
+<li>Anomalies and outliers</li>
+<li>Referential integrity issues</li>
+</ul>
+<p>This skill profiles data to answer these questions and provides actionable insights.</p>
+<h2>Technical Implementation</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass, field
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">List</span>, <span class="hljs-type">Dict</span>, <span class="hljs-type">Any</span>, <span class="hljs-type">Optional</span>, <span class="hljs-type">Tuple</span>
+<span class="hljs-keyword">import</span> pandas <span class="hljs-keyword">as</span> pd
+<span class="hljs-keyword">import</span> numpy <span class="hljs-keyword">as</span> np
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+<span class="hljs-keyword">import</span> json
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ColumnProfile</span>:
+    name: <span class="hljs-built_in">str</span>
+    data_type: <span class="hljs-built_in">str</span>
+    inferred_type: <span class="hljs-built_in">str</span>  <span class="hljs-comment"># More specific: project_id, cost, date, csi_code, etc.</span>
+    total_count: <span class="hljs-built_in">int</span>
+    null_count: <span class="hljs-built_in">int</span>
+    null_percentage: <span class="hljs-built_in">float</span>
+    unique_count: <span class="hljs-built_in">int</span>
+    uniqueness_ratio: <span class="hljs-built_in">float</span>
+    <span class="hljs-comment"># For numeric columns</span>
+    min_value: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>] = <span class="hljs-literal">None</span>
+    max_value: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>] = <span class="hljs-literal">None</span>
+    mean_value: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>] = <span class="hljs-literal">None</span>
+    median_value: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>] = <span class="hljs-literal">None</span>
+    std_dev: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>] = <span class="hljs-literal">None</span>
+    <span class="hljs-comment"># For string columns</span>
+    min_length: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">int</span>] = <span class="hljs-literal">None</span>
+    max_length: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">int</span>] = <span class="hljs-literal">None</span>
+    avg_length: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">float</span>] = <span class="hljs-literal">None</span>
+    <span class="hljs-comment"># Top values</span>
+    top_values: <span class="hljs-type">List</span>[<span class="hljs-type">Tuple</span>[<span class="hljs-type">Any</span>, <span class="hljs-built_in">int</span>]] = field(default_factory=<span class="hljs-built_in">list</span>)
+    <span class="hljs-comment"># Patterns</span>
+    common_patterns: <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>] = field(default_factory=<span class="hljs-built_in">list</span>)
+    <span class="hljs-comment"># Quality flags</span>
+    quality_issues: <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>] = field(default_factory=<span class="hljs-built_in">list</span>)
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DataProfile</span>:
+    source_name: <span class="hljs-built_in">str</span>
+    row_count: <span class="hljs-built_in">int</span>
+    column_count: <span class="hljs-built_in">int</span>
+    columns: <span class="hljs-type">List</span>[ColumnProfile]
+    duplicate_rows: <span class="hljs-built_in">int</span>
+    memory_usage: <span class="hljs-built_in">str</span>
+    profiled_at: datetime
+    quality_score: <span class="hljs-built_in">float</span>
+    recommendations: <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ConstructionDataProfiler</span>:
+    <span class="hljs-string">"""Profile construction data for quality and characteristics."""</span>
+
+    <span class="hljs-comment"># Known construction data patterns</span>
+    CONSTRUCTION_PATTERNS = {
+        <span class="hljs-string">'csi_code'</span>: <span class="hljs-string">r'^\d{2}\s?\d{2}\s?\d{2}$'</span>,
+        <span class="hljs-string">'project_id'</span>: <span class="hljs-string">r'^[A-Z]{2,4}[-_]?\d{3,6}$'</span>,
+        <span class="hljs-string">'cost_code'</span>: <span class="hljs-string">r'^\d{2}[-.]?\d{2,4}$'</span>,
+        <span class="hljs-string">'wbs'</span>: <span class="hljs-string">r'^[\d.]+$'</span>,
+        <span class="hljs-string">'phone'</span>: <span class="hljs-string">r'^\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$'</span>,
+        <span class="hljs-string">'email'</span>: <span class="hljs-string">r'^[\w.-]+@[\w.-]+\.\w+$'</span>,
+        <span class="hljs-string">'date_iso'</span>: <span class="hljs-string">r'^\d{4}-\d{2}-\d{2}'</span>,
+        <span class="hljs-string">'date_us'</span>: <span class="hljs-string">r'^\d{1,2}/\d{1,2}/\d{2,4}$'</span>,
+        <span class="hljs-string">'currency'</span>: <span class="hljs-string">r'^\$?[\d,]+\.?\d{0,2}$'</span>,
+        <span class="hljs-string">'percentage'</span>: <span class="hljs-string">r'^\d+\.?\d*%?$'</span>,
+    }
+
+    <span class="hljs-comment"># Construction-specific column name patterns</span>
+    COLUMN_TYPE_HINTS = {
+        <span class="hljs-string">'project'</span>: [<span class="hljs-string">'project_id'</span>, <span class="hljs-string">'project_name'</span>, <span class="hljs-string">'proj'</span>, <span class="hljs-string">'job'</span>],
+        <span class="hljs-string">'cost'</span>: [<span class="hljs-string">'cost'</span>, <span class="hljs-string">'amount'</span>, <span class="hljs-string">'price'</span>, <span class="hljs-string">'total'</span>, <span class="hljs-string">'budget'</span>, <span class="hljs-string">'actual'</span>],
+        <span class="hljs-string">'date'</span>: [<span class="hljs-string">'date'</span>, <span class="hljs-string">'start'</span>, <span class="hljs-string">'finish'</span>, <span class="hljs-string">'end'</span>, <span class="hljs-string">'created'</span>, <span class="hljs-string">'modified'</span>],
+        <span class="hljs-string">'quantity'</span>: [<span class="hljs-string">'qty'</span>, <span class="hljs-string">'quantity'</span>, <span class="hljs-string">'count'</span>, <span class="hljs-string">'units'</span>],
+        <span class="hljs-string">'csi'</span>: [<span class="hljs-string">'csi'</span>, <span class="hljs-string">'division'</span>, <span class="hljs-string">'masterformat'</span>, <span class="hljs-string">'spec'</span>],
+        <span class="hljs-string">'location'</span>: [<span class="hljs-string">'location'</span>, <span class="hljs-string">'area'</span>, <span class="hljs-string">'zone'</span>, <span class="hljs-string">'floor'</span>, <span class="hljs-string">'level'</span>],
+        <span class="hljs-string">'person'</span>: [<span class="hljs-string">'owner'</span>, <span class="hljs-string">'manager'</span>, <span class="hljs-string">'superintendent'</span>, <span class="hljs-string">'foreman'</span>, <span class="hljs-string">'contact'</span>],
+    }
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-variable language_">self</span>.profiles: <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, DataProfile] = {}
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">profile_dataframe</span>(<span class="hljs-params">self, df: pd.DataFrame, source_name: <span class="hljs-built_in">str</span></span>) -&gt; DataProfile:
+        <span class="hljs-string">"""Profile a pandas DataFrame."""</span>
+        columns = []
+
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> df.columns:
+            col_profile = <span class="hljs-variable language_">self</span>._profile_column(df[col], col)
+            columns.append(col_profile)
+
+        <span class="hljs-comment"># Calculate duplicates</span>
+        duplicate_rows = <span class="hljs-built_in">len</span>(df) - <span class="hljs-built_in">len</span>(df.drop_duplicates())
+
+        <span class="hljs-comment"># Calculate memory usage</span>
+        memory_bytes = df.memory_usage(deep=<span class="hljs-literal">True</span>).<span class="hljs-built_in">sum</span>()
+        <span class="hljs-keyword">if</span> memory_bytes &lt; <span class="hljs-number">1024</span>:
+            memory_usage = <span class="hljs-string">f"<span class="hljs-subst">{memory_bytes}</span> B"</span>
+        <span class="hljs-keyword">elif</span> memory_bytes &lt; <span class="hljs-number">1024</span>**<span class="hljs-number">2</span>:
+            memory_usage = <span class="hljs-string">f"<span class="hljs-subst">{memory_bytes/<span class="hljs-number">1024</span>:<span class="hljs-number">.1</span>f}</span> KB"</span>
+        <span class="hljs-keyword">else</span>:
+            memory_usage = <span class="hljs-string">f"<span class="hljs-subst">{memory_bytes/<span class="hljs-number">1024</span>**<span class="hljs-number">2</span>:<span class="hljs-number">.1</span>f}</span> MB"</span>
+
+        <span class="hljs-comment"># Calculate overall quality score</span>
+        quality_score = <span class="hljs-variable language_">self</span>._calculate_quality_score(columns)
+
+        <span class="hljs-comment"># Generate recommendations</span>
+        recommendations = <span class="hljs-variable language_">self</span>._generate_recommendations(columns, df)
+
+        profile = DataProfile(
+            source_name=source_name,
+            row_count=<span class="hljs-built_in">len</span>(df),
+            column_count=<span class="hljs-built_in">len</span>(df.columns),
+            columns=columns,
+            duplicate_rows=duplicate_rows,
+            memory_usage=memory_usage,
+            profiled_at=datetime.now(),
+            quality_score=quality_score,
+            recommendations=recommendations
+        )
+
+        <span class="hljs-variable language_">self</span>.profiles[source_name] = profile
+        <span class="hljs-keyword">return</span> profile
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_profile_column</span>(<span class="hljs-params">self, series: pd.Series, name: <span class="hljs-built_in">str</span></span>) -&gt; ColumnProfile:
+        <span class="hljs-string">"""Profile a single column."""</span>
+        total_count = <span class="hljs-built_in">len</span>(series)
+        null_count = series.isnull().<span class="hljs-built_in">sum</span>()
+        null_percentage = (null_count / total_count * <span class="hljs-number">100</span>) <span class="hljs-keyword">if</span> total_count &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-number">0</span>
+
+        <span class="hljs-comment"># Get non-null values for analysis</span>
+        non_null = series.dropna()
+        unique_count = non_null.nunique()
+        uniqueness_ratio = unique_count / <span class="hljs-built_in">len</span>(non_null) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-number">0</span>
+
+        profile = ColumnProfile(
+            name=name,
+            data_type=<span class="hljs-built_in">str</span>(series.dtype),
+            inferred_type=<span class="hljs-variable language_">self</span>._infer_construction_type(series, name),
+            total_count=total_count,
+            null_count=null_count,
+            null_percentage=<span class="hljs-built_in">round</span>(null_percentage, <span class="hljs-number">2</span>),
+            unique_count=unique_count,
+            uniqueness_ratio=<span class="hljs-built_in">round</span>(uniqueness_ratio, <span class="hljs-number">4</span>)
+        )
+
+        <span class="hljs-comment"># Numeric analysis</span>
+        <span class="hljs-keyword">if</span> pd.api.types.is_numeric_dtype(series):
+            profile.min_value = <span class="hljs-built_in">float</span>(non_null.<span class="hljs-built_in">min</span>()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+            profile.max_value = <span class="hljs-built_in">float</span>(non_null.<span class="hljs-built_in">max</span>()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+            profile.mean_value = <span class="hljs-built_in">float</span>(non_null.mean()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+            profile.median_value = <span class="hljs-built_in">float</span>(non_null.median()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+            profile.std_dev = <span class="hljs-built_in">float</span>(non_null.std()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">1</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+
+            <span class="hljs-comment"># Check for outliers</span>
+            <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">10</span> <span class="hljs-keyword">and</span> profile.std_dev:
+                outliers = non_null[<span class="hljs-built_in">abs</span>(non_null - profile.mean_value) &gt; <span class="hljs-number">3</span> * profile.std_dev]
+                <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(outliers) &gt; <span class="hljs-number">0</span>:
+                    profile.quality_issues.append(<span class="hljs-string">f"<span class="hljs-subst">{<span class="hljs-built_in">len</span>(outliers)}</span> potential outliers detected"</span>)
+
+            <span class="hljs-comment"># Check for negative costs</span>
+            <span class="hljs-keyword">if</span> <span class="hljs-built_in">any</span>(hint <span class="hljs-keyword">in</span> name.lower() <span class="hljs-keyword">for</span> hint <span class="hljs-keyword">in</span> [<span class="hljs-string">'cost'</span>, <span class="hljs-string">'amount'</span>, <span class="hljs-string">'price'</span>, <span class="hljs-string">'total'</span>]):
+                negatives = (non_null &lt; <span class="hljs-number">0</span>).<span class="hljs-built_in">sum</span>()
+                <span class="hljs-keyword">if</span> negatives &gt; <span class="hljs-number">0</span>:
+                    profile.quality_issues.append(<span class="hljs-string">f"<span class="hljs-subst">{negatives}</span> negative values in cost column"</span>)
+
+        <span class="hljs-comment"># String analysis</span>
+        <span class="hljs-keyword">elif</span> pd.api.types.is_object_dtype(series) <span class="hljs-keyword">or</span> pd.api.types.is_string_dtype(series):
+            str_series = non_null.astype(<span class="hljs-built_in">str</span>)
+            lengths = str_series.<span class="hljs-built_in">str</span>.<span class="hljs-built_in">len</span>()
+            profile.min_length = <span class="hljs-built_in">int</span>(lengths.<span class="hljs-built_in">min</span>()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(lengths) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+            profile.max_length = <span class="hljs-built_in">int</span>(lengths.<span class="hljs-built_in">max</span>()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(lengths) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+            profile.avg_length = <span class="hljs-built_in">float</span>(lengths.mean()) <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(lengths) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+
+            <span class="hljs-comment"># Detect patterns</span>
+            profile.common_patterns = <span class="hljs-variable language_">self</span>._detect_patterns(str_series)
+
+        <span class="hljs-comment"># Top values</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) &gt; <span class="hljs-number">0</span>:
+            value_counts = non_null.value_counts().head(<span class="hljs-number">5</span>)
+            profile.top_values = <span class="hljs-built_in">list</span>(<span class="hljs-built_in">zip</span>(value_counts.index.tolist(), value_counts.values.tolist()))
+
+        <span class="hljs-comment"># Quality checks</span>
+        <span class="hljs-keyword">if</span> null_percentage &gt; <span class="hljs-number">50</span>:
+            profile.quality_issues.append(<span class="hljs-string">"High null rate (&gt;50%)"</span>)
+        <span class="hljs-keyword">if</span> uniqueness_ratio == <span class="hljs-number">1.0</span> <span class="hljs-keyword">and</span> total_count &gt; <span class="hljs-number">100</span>:
+            profile.quality_issues.append(<span class="hljs-string">"All unique values - possible ID column"</span>)
+        <span class="hljs-keyword">if</span> uniqueness_ratio &lt; <span class="hljs-number">0.01</span> <span class="hljs-keyword">and</span> unique_count &gt; <span class="hljs-number">1</span>:
+            profile.quality_issues.append(<span class="hljs-string">"Low cardinality - possible category"</span>)
+
+        <span class="hljs-keyword">return</span> profile
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_infer_construction_type</span>(<span class="hljs-params">self, series: pd.Series, name: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">str</span>:
+        <span class="hljs-string">"""Infer construction-specific data type."""</span>
+        name_lower = name.lower()
+
+        <span class="hljs-comment"># Check column name hints</span>
+        <span class="hljs-keyword">for</span> type_name, hints <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.COLUMN_TYPE_HINTS.items():
+            <span class="hljs-keyword">if</span> <span class="hljs-built_in">any</span>(hint <span class="hljs-keyword">in</span> name_lower <span class="hljs-keyword">for</span> hint <span class="hljs-keyword">in</span> hints):
+                <span class="hljs-keyword">return</span> type_name
+
+        <span class="hljs-comment"># Check data patterns</span>
+        non_null = series.dropna().astype(<span class="hljs-built_in">str</span>)
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(non_null) == <span class="hljs-number">0</span>:
+            <span class="hljs-keyword">return</span> <span class="hljs-string">"unknown"</span>
+
+        sample = non_null.head(<span class="hljs-number">100</span>)
+
+        <span class="hljs-keyword">for</span> pattern_name, pattern <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.CONSTRUCTION_PATTERNS.items():
+            matches = sample.<span class="hljs-built_in">str</span>.<span class="hljs-keyword">match</span>(pattern, na=<span class="hljs-literal">False</span>).<span class="hljs-built_in">sum</span>()
+            <span class="hljs-keyword">if</span> matches / <span class="hljs-built_in">len</span>(sample) &gt; <span class="hljs-number">0.8</span>:
+                <span class="hljs-keyword">return</span> pattern_name
+
+        <span class="hljs-comment"># Default to pandas dtype</span>
+        <span class="hljs-keyword">if</span> pd.api.types.is_numeric_dtype(series):
+            <span class="hljs-keyword">return</span> <span class="hljs-string">"numeric"</span>
+        <span class="hljs-keyword">elif</span> pd.api.types.is_datetime64_any_dtype(series):
+            <span class="hljs-keyword">return</span> <span class="hljs-string">"datetime"</span>
+        <span class="hljs-keyword">else</span>:
+            <span class="hljs-keyword">return</span> <span class="hljs-string">"text"</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_detect_patterns</span>(<span class="hljs-params">self, str_series: pd.Series</span>) -&gt; <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]:
+        <span class="hljs-string">"""Detect common patterns in string data."""</span>
+        patterns_found = []
+
+        sample = str_series.head(<span class="hljs-number">1000</span>)
+
+        <span class="hljs-keyword">for</span> pattern_name, pattern <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.CONSTRUCTION_PATTERNS.items():
+            matches = sample.<span class="hljs-built_in">str</span>.<span class="hljs-keyword">match</span>(pattern, na=<span class="hljs-literal">False</span>).<span class="hljs-built_in">sum</span>()
+            <span class="hljs-keyword">if</span> matches / <span class="hljs-built_in">len</span>(sample) &gt; <span class="hljs-number">0.1</span>:
+                patterns_found.append(<span class="hljs-string">f"<span class="hljs-subst">{pattern_name}</span> (<span class="hljs-subst">{matches/<span class="hljs-built_in">len</span>(sample):<span class="hljs-number">.0</span>%}</span>)"</span>)
+
+        <span class="hljs-keyword">return</span> patterns_found[:<span class="hljs-number">3</span>]
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_calculate_quality_score</span>(<span class="hljs-params">self, columns: <span class="hljs-type">List</span>[ColumnProfile]</span>) -&gt; <span class="hljs-built_in">float</span>:
+        <span class="hljs-string">"""Calculate overall data quality score (0-100)."""</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> columns:
+            <span class="hljs-keyword">return</span> <span class="hljs-number">0.0</span>
+
+        scores = []
+
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> columns:
+            col_score = <span class="hljs-number">100</span>
+
+            <span class="hljs-comment"># Penalize for nulls</span>
+            col_score -= <span class="hljs-built_in">min</span>(col.null_percentage, <span class="hljs-number">50</span>)
+
+            <span class="hljs-comment"># Penalize for quality issues</span>
+            col_score -= <span class="hljs-built_in">len</span>(col.quality_issues) * <span class="hljs-number">10</span>
+
+            scores.append(<span class="hljs-built_in">max</span>(col_score, <span class="hljs-number">0</span>))
+
+        <span class="hljs-keyword">return</span> <span class="hljs-built_in">round</span>(<span class="hljs-built_in">sum</span>(scores) / <span class="hljs-built_in">len</span>(scores), <span class="hljs-number">1</span>)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_generate_recommendations</span>(<span class="hljs-params">self, columns: <span class="hljs-type">List</span>[ColumnProfile], df: pd.DataFrame</span>) -&gt; <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]:
+        <span class="hljs-string">"""Generate recommendations based on profile."""</span>
+        recommendations = []
+
+        <span class="hljs-comment"># High null columns</span>
+        high_null = [c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> columns <span class="hljs-keyword">if</span> c.null_percentage &gt; <span class="hljs-number">30</span>]
+        <span class="hljs-keyword">if</span> high_null:
+            recommendations.append(
+                <span class="hljs-string">f"Review <span class="hljs-subst">{<span class="hljs-built_in">len</span>(high_null)}</span> columns with &gt;30% null values: "</span>
+                <span class="hljs-string">f"<span class="hljs-subst">{<span class="hljs-string">', '</span>.join(c.name <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> high_null[:<span class="hljs-number">3</span>])}</span>"</span>
+            )
+
+        <span class="hljs-comment"># Potential ID columns without uniqueness</span>
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> columns:
+            <span class="hljs-keyword">if</span> <span class="hljs-string">'id'</span> <span class="hljs-keyword">in</span> col.name.lower() <span class="hljs-keyword">and</span> col.uniqueness_ratio &lt; <span class="hljs-number">1.0</span>:
+                recommendations.append(
+                    <span class="hljs-string">f"Column '<span class="hljs-subst">{col.name}</span>' appears to be an ID but has duplicate values"</span>
+                )
+
+        <span class="hljs-comment"># Date columns that should be datetime</span>
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> columns:
+            <span class="hljs-keyword">if</span> col.inferred_type <span class="hljs-keyword">in</span> [<span class="hljs-string">'date_iso'</span>, <span class="hljs-string">'date_us'</span>] <span class="hljs-keyword">and</span> col.data_type == <span class="hljs-string">'object'</span>:
+                recommendations.append(
+                    <span class="hljs-string">f"Convert '<span class="hljs-subst">{col.name}</span>' to datetime type for better analysis"</span>
+                )
+
+        <span class="hljs-comment"># Cost columns that are strings</span>
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> columns:
+            <span class="hljs-keyword">if</span> col.inferred_type == <span class="hljs-string">'currency'</span> <span class="hljs-keyword">and</span> col.data_type == <span class="hljs-string">'object'</span>:
+                recommendations.append(
+                    <span class="hljs-string">f"Convert '<span class="hljs-subst">{col.name}</span>' to numeric type (remove $ and commas)"</span>
+                )
+
+        <span class="hljs-keyword">return</span> recommendations
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">profile_to_dict</span>(<span class="hljs-params">self, profile: DataProfile</span>) -&gt; <span class="hljs-type">Dict</span>:
+        <span class="hljs-string">"""Convert profile to dictionary for JSON export."""</span>
+        <span class="hljs-keyword">return</span> {
+            <span class="hljs-string">'source_name'</span>: profile.source_name,
+            <span class="hljs-string">'row_count'</span>: profile.row_count,
+            <span class="hljs-string">'column_count'</span>: profile.column_count,
+            <span class="hljs-string">'duplicate_rows'</span>: profile.duplicate_rows,
+            <span class="hljs-string">'memory_usage'</span>: profile.memory_usage,
+            <span class="hljs-string">'profiled_at'</span>: profile.profiled_at.isoformat(),
+            <span class="hljs-string">'quality_score'</span>: profile.quality_score,
+            <span class="hljs-string">'recommendations'</span>: profile.recommendations,
+            <span class="hljs-string">'columns'</span>: [
+                {
+                    <span class="hljs-string">'name'</span>: c.name,
+                    <span class="hljs-string">'data_type'</span>: c.data_type,
+                    <span class="hljs-string">'inferred_type'</span>: c.inferred_type,
+                    <span class="hljs-string">'null_percentage'</span>: c.null_percentage,
+                    <span class="hljs-string">'unique_count'</span>: c.unique_count,
+                    <span class="hljs-string">'quality_issues'</span>: c.quality_issues,
+                    <span class="hljs-string">'top_values'</span>: c.top_values[:<span class="hljs-number">3</span>]
+                }
+                <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> profile.columns
+            ]
+        }
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">generate_profile_report</span>(<span class="hljs-params">self, profile: DataProfile</span>) -&gt; <span class="hljs-built_in">str</span>:
+        <span class="hljs-string">"""Generate markdown profile report."""</span>
+        report = [<span class="hljs-string">f"# Data Profile: <span class="hljs-subst">{profile.source_name}</span>"</span>, <span class="hljs-string">""</span>]
+        report.append(<span class="hljs-string">f"**Profiled At:** <span class="hljs-subst">{profile.profiled_at.strftime(<span class="hljs-string">'%Y-%m-%d %H:%M'</span>)}</span>"</span>)
+        report.append(<span class="hljs-string">f"**Quality Score:** <span class="hljs-subst">{profile.quality_score}</span>/100"</span>)
+        report.append(<span class="hljs-string">""</span>)
+
+        <span class="hljs-comment"># Summary</span>
+        report.append(<span class="hljs-string">"## Summary"</span>)
+        report.append(<span class="hljs-string">f"- **Rows:** <span class="hljs-subst">{profile.row_count:,}</span>"</span>)
+        report.append(<span class="hljs-string">f"- **Columns:** <span class="hljs-subst">{profile.column_count}</span>"</span>)
+        report.append(<span class="hljs-string">f"- **Duplicate Rows:** <span class="hljs-subst">{profile.duplicate_rows:,}</span>"</span>)
+        report.append(<span class="hljs-string">f"- **Memory Usage:** <span class="hljs-subst">{profile.memory_usage}</span>"</span>)
+        report.append(<span class="hljs-string">""</span>)
+
+        <span class="hljs-comment"># Recommendations</span>
+        <span class="hljs-keyword">if</span> profile.recommendations:
+            report.append(<span class="hljs-string">"## Recommendations"</span>)
+            <span class="hljs-keyword">for</span> rec <span class="hljs-keyword">in</span> profile.recommendations:
+                report.append(<span class="hljs-string">f"- <span class="hljs-subst">{rec}</span>"</span>)
+            report.append(<span class="hljs-string">""</span>)
+
+        <span class="hljs-comment"># Column Details</span>
+        report.append(<span class="hljs-string">"## Column Details"</span>)
+        report.append(<span class="hljs-string">""</span>)
+        report.append(<span class="hljs-string">"| Column | Type | Inferred | Nulls | Unique | Issues |"</span>)
+        report.append(<span class="hljs-string">"|--------|------|----------|-------|--------|--------|"</span>)
+
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> profile.columns:
+            issues = <span class="hljs-built_in">len</span>(col.quality_issues)
+            report.append(
+                <span class="hljs-string">f"| <span class="hljs-subst">{col.name}</span> | <span class="hljs-subst">{col.data_type}</span> | <span class="hljs-subst">{col.inferred_type}</span> | "</span>
+                <span class="hljs-string">f"<span class="hljs-subst">{col.null_percentage:<span class="hljs-number">.1</span>f}</span>% | <span class="hljs-subst">{col.unique_count:,}</span> | <span class="hljs-subst">{issues}</span> |"</span>
+            )
+
+        <span class="hljs-comment"># Detailed column profiles</span>
+        report.append(<span class="hljs-string">""</span>)
+        report.append(<span class="hljs-string">"## Detailed Column Profiles"</span>)
+
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> profile.columns:
+            report.append(<span class="hljs-string">f"\n### <span class="hljs-subst">{col.name}</span>"</span>)
+            report.append(<span class="hljs-string">f"- **Type:** <span class="hljs-subst">{col.data_type}</span> (inferred: <span class="hljs-subst">{col.inferred_type}</span>)"</span>)
+            report.append(<span class="hljs-string">f"- **Nulls:** <span class="hljs-subst">{col.null_count:,}</span> (<span class="hljs-subst">{col.null_percentage:<span class="hljs-number">.1</span>f}</span>%)"</span>)
+            report.append(<span class="hljs-string">f"- **Unique Values:** <span class="hljs-subst">{col.unique_count:,}</span> (<span class="hljs-subst">{col.uniqueness_ratio:<span class="hljs-number">.1</span>%}</span>)"</span>)
+
+            <span class="hljs-keyword">if</span> col.min_value <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span>:
+                report.append(<span class="hljs-string">f"- **Range:** <span class="hljs-subst">{col.min_value:,<span class="hljs-number">.2</span>f}</span> to <span class="hljs-subst">{col.max_value:,<span class="hljs-number">.2</span>f}</span>"</span>)
+                report.append(<span class="hljs-string">f"- **Mean:** <span class="hljs-subst">{col.mean_value:,<span class="hljs-number">.2</span>f}</span>, Median: <span class="hljs-subst">{col.median_value:,<span class="hljs-number">.2</span>f}</span>"</span>)
+
+            <span class="hljs-keyword">if</span> col.min_length <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span>:
+                report.append(<span class="hljs-string">f"- **Length:** <span class="hljs-subst">{col.min_length}</span> to <span class="hljs-subst">{col.max_length}</span> (avg: <span class="hljs-subst">{col.avg_length:<span class="hljs-number">.1</span>f}</span>)"</span>)
+
+            <span class="hljs-keyword">if</span> col.top_values:
+                report.append(<span class="hljs-string">f"- **Top Values:** <span class="hljs-subst">{col.top_values[:<span class="hljs-number">3</span>]}</span>"</span>)
+
+            <span class="hljs-keyword">if</span> col.common_patterns:
+                report.append(<span class="hljs-string">f"- **Patterns:** <span class="hljs-subst">{<span class="hljs-string">', '</span>.join(col.common_patterns)}</span>"</span>)
+
+            <span class="hljs-keyword">if</span> col.quality_issues:
+                report.append(<span class="hljs-string">f"- **Issues:** <span class="hljs-subst">{<span class="hljs-string">', '</span>.join(col.quality_issues)}</span>"</span>)
+
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"\n"</span>.join(report)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">compare_profiles</span>(<span class="hljs-params">self, profile1: DataProfile, profile2: DataProfile</span>) -&gt; <span class="hljs-type">Dict</span>:
+        <span class="hljs-string">"""Compare two profiles to detect schema changes or data drift."""</span>
+        comparison = {
+            <span class="hljs-string">'profiles'</span>: [profile1.source_name, profile2.source_name],
+            <span class="hljs-string">'row_count_change'</span>: profile2.row_count - profile1.row_count,
+            <span class="hljs-string">'quality_change'</span>: profile2.quality_score - profile1.quality_score,
+            <span class="hljs-string">'new_columns'</span>: [],
+            <span class="hljs-string">'removed_columns'</span>: [],
+            <span class="hljs-string">'type_changes'</span>: [],
+            <span class="hljs-string">'null_rate_changes'</span>: []
+        }
+
+        cols1 = {c.name: c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> profile1.columns}
+        cols2 = {c.name: c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> profile2.columns}
+
+        <span class="hljs-comment"># Find new/removed columns</span>
+        comparison[<span class="hljs-string">'new_columns'</span>] = [n <span class="hljs-keyword">for</span> n <span class="hljs-keyword">in</span> cols2 <span class="hljs-keyword">if</span> n <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> cols1]
+        comparison[<span class="hljs-string">'removed_columns'</span>] = [n <span class="hljs-keyword">for</span> n <span class="hljs-keyword">in</span> cols1 <span class="hljs-keyword">if</span> n <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> cols2]
+
+        <span class="hljs-comment"># Compare common columns</span>
+        <span class="hljs-keyword">for</span> name <span class="hljs-keyword">in</span> cols1:
+            <span class="hljs-keyword">if</span> name <span class="hljs-keyword">in</span> cols2:
+                c1, c2 = cols1[name], cols2[name]
+
+                <span class="hljs-keyword">if</span> c1.data_type != c2.data_type:
+                    comparison[<span class="hljs-string">'type_changes'</span>].append({
+                        <span class="hljs-string">'column'</span>: name,
+                        <span class="hljs-string">'from'</span>: c1.data_type,
+                        <span class="hljs-string">'to'</span>: c2.data_type
+                    })
+
+                null_change = c2.null_percentage - c1.null_percentage
+                <span class="hljs-keyword">if</span> <span class="hljs-built_in">abs</span>(null_change) &gt; <span class="hljs-number">10</span>:
+                    comparison[<span class="hljs-string">'null_rate_changes'</span>].append({
+                        <span class="hljs-string">'column'</span>: name,
+                        <span class="hljs-string">'change'</span>: null_change
+                    })
+
+        <span class="hljs-keyword">return</span> comparison
+</code></pre>
+<h2>Quick Start</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> pandas <span class="hljs-keyword">as</span> pd
+
+<span class="hljs-comment"># Load construction data</span>
+df = pd.read_excel(<span class="hljs-string">"project_costs.xlsx"</span>)
+
+<span class="hljs-comment"># Profile the data</span>
+profiler = ConstructionDataProfiler()
+profile = profiler.profile_dataframe(df, <span class="hljs-string">"Project Costs 2025"</span>)
+
+<span class="hljs-comment"># Generate report</span>
+report = profiler.generate_profile_report(profile)
+<span class="hljs-built_in">print</span>(report)
+
+<span class="hljs-comment"># Export to JSON</span>
+profile_dict = profiler.profile_to_dict(profile)
+<span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(<span class="hljs-string">"profile.json"</span>, <span class="hljs-string">"w"</span>) <span class="hljs-keyword">as</span> f:
+    json.dump(profile_dict, f, indent=<span class="hljs-number">2</span>)
+
+<span class="hljs-comment"># Compare with previous profile</span>
+old_profile = profiler.profile_dataframe(old_df, <span class="hljs-string">"Project Costs 2024"</span>)
+comparison = profiler.compare_profiles(old_profile, profile)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Quality changed by: <span class="hljs-subst">{comparison[<span class="hljs-string">'quality_change'</span>]}</span>"</span>)
+</code></pre>
+<h2>Common Use Cases</h2>
+<ol>
+<li><strong>Pre-ETL Analysis</strong>: Profile source data before building pipelines</li>
+<li><strong>Quality Monitoring</strong>: Track data quality over time</li>
+<li><strong>Schema Validation</strong>: Detect unexpected changes in data structure</li>
+<li><strong>Anomaly Detection</strong>: Find outliers and data quality issues</li>
+</ol>
+<h2>Dependencies</h2>
+<pre><code class="hljs language-bash">pip install pandas numpy
+</code></pre>
+<h2>Resources</h2>
+<ul>
+<li><strong>Data Profiling Best Practices</strong>: DAMA DMBOK</li>
+<li><strong>Construction Data Standards</strong>: CSI MasterFormat, UniFormat</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>2.1.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>20.1 KB</dd></div><div><dt>更新于</dt><dd>2026-10-08 15:53:47</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

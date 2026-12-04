@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Data Type Classifier Skill 详情</title><meta name="description" content="按类型（结构化、非结构化、半结构化）对建筑数据进行分类，分析数据源并推荐合适的存储与处理方法"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Data Type Classifier Skill 详情"><meta property="og:description" content="按类型（结构化、非结构化、半结构化）对建筑数据进行分类，分析数据源并推荐合适的存储与处理方法"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Data Type Classifier Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-type-classifier/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-type-classifier/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Data Type Classifier</h1><p>按类型（结构化、非结构化、半结构化）对建筑数据进行分类，分析数据源并推荐合适的存储与处理方法</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->datadrivenconstruction</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/datadrivenconstruction/data-type-classifier" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/data-type-classifier/package/index.html" download="Data Type Classifier.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.8K</dd></div><div><dt>安装</dt><dd>53</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Data Type Classifier</h1>
+<h2>Overview</h2>
+<p>Based on DDC methodology (Chapter 2.1), this skill classifies construction data by type, analyzes data sources, and recommends appropriate storage, processing, and integration methods.</p>
+<p><strong>Book Reference:</strong> "Типы данных в строительстве" / "Data Types in Construction"</p>
+<h2>Quick Start</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> dataclasses <span class="hljs-keyword">import</span> dataclass, field
+<span class="hljs-keyword">from</span> enum <span class="hljs-keyword">import</span> Enum
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">List</span>, <span class="hljs-type">Dict</span>, <span class="hljs-type">Optional</span>, <span class="hljs-type">Any</span>, <span class="hljs-type">Tuple</span>
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+<span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">import</span> re
+<span class="hljs-keyword">import</span> mimetypes
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DataStructure</span>(<span class="hljs-title class_ inherited__">Enum</span>):
+    <span class="hljs-string">"""Data structure classification"""</span>
+    STRUCTURED = <span class="hljs-string">"structured"</span>           <span class="hljs-comment"># Tables, databases, spreadsheets</span>
+    SEMI_STRUCTURED = <span class="hljs-string">"semi_structured"</span> <span class="hljs-comment"># JSON, XML, IFC</span>
+    UNSTRUCTURED = <span class="hljs-string">"unstructured"</span>       <span class="hljs-comment"># Documents, images, videos</span>
+    GEOMETRIC = <span class="hljs-string">"geometric"</span>             <span class="hljs-comment"># CAD, BIM geometry</span>
+    TEMPORAL = <span class="hljs-string">"temporal"</span>               <span class="hljs-comment"># Time-series, schedules</span>
+    SPATIAL = <span class="hljs-string">"spatial"</span>                 <span class="hljs-comment"># GIS, coordinates</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DataFormat</span>(<span class="hljs-title class_ inherited__">Enum</span>):
+    <span class="hljs-string">"""Common construction data formats"""</span>
+    <span class="hljs-comment"># Structured</span>
+    CSV = <span class="hljs-string">"csv"</span>
+    EXCEL = <span class="hljs-string">"excel"</span>
+    SQL = <span class="hljs-string">"sql"</span>
+    PARQUET = <span class="hljs-string">"parquet"</span>
+
+    <span class="hljs-comment"># Semi-structured</span>
+    JSON = <span class="hljs-string">"json"</span>
+    XML = <span class="hljs-string">"xml"</span>
+    IFC = <span class="hljs-string">"ifc"</span>
+    BCF = <span class="hljs-string">"bcf"</span>
+
+    <span class="hljs-comment"># Unstructured</span>
+    PDF = <span class="hljs-string">"pdf"</span>
+    DOCX = <span class="hljs-string">"docx"</span>
+    IMAGE = <span class="hljs-string">"image"</span>
+    VIDEO = <span class="hljs-string">"video"</span>
+
+    <span class="hljs-comment"># Geometric</span>
+    DWG = <span class="hljs-string">"dwg"</span>
+    DXF = <span class="hljs-string">"dxf"</span>
+    RVT = <span class="hljs-string">"rvt"</span>
+    NWD = <span class="hljs-string">"nwd"</span>
+    OBJ = <span class="hljs-string">"obj"</span>
+    STL = <span class="hljs-string">"stl"</span>
+
+    <span class="hljs-comment"># Schedule</span>
+    MPP = <span class="hljs-string">"mpp"</span>
+    P6 = <span class="hljs-string">"p6"</span>
+    XER = <span class="hljs-string">"xer"</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">StorageRecommendation</span>(<span class="hljs-title class_ inherited__">Enum</span>):
+    <span class="hljs-string">"""Storage system recommendations"""</span>
+    RELATIONAL_DB = <span class="hljs-string">"relational_database"</span>
+    DOCUMENT_DB = <span class="hljs-string">"document_database"</span>
+    OBJECT_STORAGE = <span class="hljs-string">"object_storage"</span>
+    GRAPH_DB = <span class="hljs-string">"graph_database"</span>
+    TIME_SERIES_DB = <span class="hljs-string">"time_series_database"</span>
+    VECTOR_DB = <span class="hljs-string">"vector_database"</span>
+    FILE_SYSTEM = <span class="hljs-string">"file_system"</span>
+    DATA_LAKE = <span class="hljs-string">"data_lake"</span>
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DataCharacteristics</span>:
+    <span class="hljs-string">"""Characteristics of a data source"""</span>
+    has_schema: <span class="hljs-built_in">bool</span>
+    has_relationships: <span class="hljs-built_in">bool</span>
+    is_queryable: <span class="hljs-built_in">bool</span>
+    is_binary: <span class="hljs-built_in">bool</span>
+    has_geometry: <span class="hljs-built_in">bool</span>
+    has_temporal: <span class="hljs-built_in">bool</span>
+    has_text_content: <span class="hljs-built_in">bool</span>
+    avg_record_size: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">int</span>] = <span class="hljs-literal">None</span>  <span class="hljs-comment"># bytes</span>
+    estimated_volume: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">str</span>] = <span class="hljs-literal">None</span>  <span class="hljs-comment"># small/medium/large/huge</span>
+    update_frequency: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">str</span>] = <span class="hljs-literal">None</span>
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DataClassification</span>:
+    <span class="hljs-string">"""Classification result for a data source"""</span>
+    source_name: <span class="hljs-built_in">str</span>
+    source_type: <span class="hljs-built_in">str</span>
+    detected_format: DataFormat
+    structure: DataStructure
+    characteristics: DataCharacteristics
+    storage_recommendation: StorageRecommendation
+    processing_tools: <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]
+    integration_options: <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]
+    quality_considerations: <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]
+    confidence: <span class="hljs-built_in">float</span>
+
+<span class="hljs-meta">@dataclass</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ClassificationReport</span>:
+    <span class="hljs-string">"""Complete classification report"""</span>
+    total_sources: <span class="hljs-built_in">int</span>
+    classifications: <span class="hljs-type">List</span>[DataClassification]
+    summary_by_structure: <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-built_in">int</span>]
+    summary_by_format: <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-built_in">int</span>]
+    storage_recommendations: <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]]
+    integration_strategy: <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-built_in">str</span>]
+
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DataTypeClassifier</span>:
+    <span class="hljs-string">"""
+    Classify construction data by type and recommend processing methods.
+    Based on DDC methodology Chapter 2.1.
+    """</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-variable language_">self</span>.format_signatures = <span class="hljs-variable language_">self</span>._define_format_signatures()
+        <span class="hljs-variable language_">self</span>.structure_mapping = <span class="hljs-variable language_">self</span>._define_structure_mapping()
+        <span class="hljs-variable language_">self</span>.storage_mapping = <span class="hljs-variable language_">self</span>._define_storage_mapping()
+        <span class="hljs-variable language_">self</span>.processing_tools = <span class="hljs-variable language_">self</span>._define_processing_tools()
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_define_format_signatures</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-type">Dict</span>]:
+        <span class="hljs-string">"""Define format detection signatures"""</span>
+        <span class="hljs-keyword">return</span> {
+            <span class="hljs-comment"># File extensions</span>
+            <span class="hljs-string">".csv"</span>: {<span class="hljs-string">"format"</span>: DataFormat.CSV, <span class="hljs-string">"structure"</span>: DataStructure.STRUCTURED},
+            <span class="hljs-string">".xlsx"</span>: {<span class="hljs-string">"format"</span>: DataFormat.EXCEL, <span class="hljs-string">"structure"</span>: DataStructure.STRUCTURED},
+            <span class="hljs-string">".xls"</span>: {<span class="hljs-string">"format"</span>: DataFormat.EXCEL, <span class="hljs-string">"structure"</span>: DataStructure.STRUCTURED},
+            <span class="hljs-string">".json"</span>: {<span class="hljs-string">"format"</span>: DataFormat.JSON, <span class="hljs-string">"structure"</span>: DataStructure.SEMI_STRUCTURED},
+            <span class="hljs-string">".xml"</span>: {<span class="hljs-string">"format"</span>: DataFormat.XML, <span class="hljs-string">"structure"</span>: DataStructure.SEMI_STRUCTURED},
+            <span class="hljs-string">".ifc"</span>: {<span class="hljs-string">"format"</span>: DataFormat.IFC, <span class="hljs-string">"structure"</span>: DataStructure.SEMI_STRUCTURED},
+            <span class="hljs-string">".bcf"</span>: {<span class="hljs-string">"format"</span>: DataFormat.BCF, <span class="hljs-string">"structure"</span>: DataStructure.SEMI_STRUCTURED},
+            <span class="hljs-string">".pdf"</span>: {<span class="hljs-string">"format"</span>: DataFormat.PDF, <span class="hljs-string">"structure"</span>: DataStructure.UNSTRUCTURED},
+            <span class="hljs-string">".docx"</span>: {<span class="hljs-string">"format"</span>: DataFormat.DOCX, <span class="hljs-string">"structure"</span>: DataStructure.UNSTRUCTURED},
+            <span class="hljs-string">".dwg"</span>: {<span class="hljs-string">"format"</span>: DataFormat.DWG, <span class="hljs-string">"structure"</span>: DataStructure.GEOMETRIC},
+            <span class="hljs-string">".dxf"</span>: {<span class="hljs-string">"format"</span>: DataFormat.DXF, <span class="hljs-string">"structure"</span>: DataStructure.GEOMETRIC},
+            <span class="hljs-string">".rvt"</span>: {<span class="hljs-string">"format"</span>: DataFormat.RVT, <span class="hljs-string">"structure"</span>: DataStructure.GEOMETRIC},
+            <span class="hljs-string">".nwd"</span>: {<span class="hljs-string">"format"</span>: DataFormat.NWD, <span class="hljs-string">"structure"</span>: DataStructure.GEOMETRIC},
+            <span class="hljs-string">".mpp"</span>: {<span class="hljs-string">"format"</span>: DataFormat.MPP, <span class="hljs-string">"structure"</span>: DataStructure.TEMPORAL},
+            <span class="hljs-string">".xer"</span>: {<span class="hljs-string">"format"</span>: DataFormat.XER, <span class="hljs-string">"structure"</span>: DataStructure.TEMPORAL},
+            <span class="hljs-string">".parquet"</span>: {<span class="hljs-string">"format"</span>: DataFormat.PARQUET, <span class="hljs-string">"structure"</span>: DataStructure.STRUCTURED},
+            <span class="hljs-string">".jpg"</span>: {<span class="hljs-string">"format"</span>: DataFormat.IMAGE, <span class="hljs-string">"structure"</span>: DataStructure.UNSTRUCTURED},
+            <span class="hljs-string">".png"</span>: {<span class="hljs-string">"format"</span>: DataFormat.IMAGE, <span class="hljs-string">"structure"</span>: DataStructure.UNSTRUCTURED},
+            <span class="hljs-string">".mp4"</span>: {<span class="hljs-string">"format"</span>: DataFormat.VIDEO, <span class="hljs-string">"structure"</span>: DataStructure.UNSTRUCTURED}
+        }
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_define_structure_mapping</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-type">Dict</span>[DataStructure, <span class="hljs-type">Dict</span>]:
+        <span class="hljs-string">"""Define characteristics for each structure type"""</span>
+        <span class="hljs-keyword">return</span> {
+            DataStructure.STRUCTURED: {
+                <span class="hljs-string">"description"</span>: <span class="hljs-string">"Tabular data with fixed schema"</span>,
+                <span class="hljs-string">"examples"</span>: [<span class="hljs-string">"Cost databases"</span>, <span class="hljs-string">"Material lists"</span>, <span class="hljs-string">"Vendor records"</span>],
+                <span class="hljs-string">"query_support"</span>: <span class="hljs-literal">True</span>,
+                <span class="hljs-string">"schema_required"</span>: <span class="hljs-literal">True</span>
+            },
+            DataStructure.SEMI_STRUCTURED: {
+                <span class="hljs-string">"description"</span>: <span class="hljs-string">"Hierarchical data with flexible schema"</span>,
+                <span class="hljs-string">"examples"</span>: [<span class="hljs-string">"BIM models (IFC)"</span>, <span class="hljs-string">"API responses"</span>, <span class="hljs-string">"Configuration files"</span>],
+                <span class="hljs-string">"query_support"</span>: <span class="hljs-literal">True</span>,
+                <span class="hljs-string">"schema_required"</span>: <span class="hljs-literal">False</span>
+            },
+            DataStructure.UNSTRUCTURED: {
+                <span class="hljs-string">"description"</span>: <span class="hljs-string">"No predefined schema or format"</span>,
+                <span class="hljs-string">"examples"</span>: [<span class="hljs-string">"Contracts"</span>, <span class="hljs-string">"Photos"</span>, <span class="hljs-string">"Emails"</span>, <span class="hljs-string">"Meeting notes"</span>],
+                <span class="hljs-string">"query_support"</span>: <span class="hljs-literal">False</span>,
+                <span class="hljs-string">"schema_required"</span>: <span class="hljs-literal">False</span>
+            },
+            DataStructure.GEOMETRIC: {
+                <span class="hljs-string">"description"</span>: <span class="hljs-string">"3D/2D geometric and spatial data"</span>,
+                <span class="hljs-string">"examples"</span>: [<span class="hljs-string">"CAD drawings"</span>, <span class="hljs-string">"BIM geometry"</span>, <span class="hljs-string">"Point clouds"</span>],
+                <span class="hljs-string">"query_support"</span>: <span class="hljs-literal">True</span>,
+                <span class="hljs-string">"schema_required"</span>: <span class="hljs-literal">True</span>
+            },
+            DataStructure.TEMPORAL: {
+                <span class="hljs-string">"description"</span>: <span class="hljs-string">"Time-based sequential data"</span>,
+                <span class="hljs-string">"examples"</span>: [<span class="hljs-string">"Schedules"</span>, <span class="hljs-string">"Progress data"</span>, <span class="hljs-string">"Sensor readings"</span>],
+                <span class="hljs-string">"query_support"</span>: <span class="hljs-literal">True</span>,
+                <span class="hljs-string">"schema_required"</span>: <span class="hljs-literal">True</span>
+            },
+            DataStructure.SPATIAL: {
+                <span class="hljs-string">"description"</span>: <span class="hljs-string">"Geographic and location data"</span>,
+                <span class="hljs-string">"examples"</span>: [<span class="hljs-string">"Site maps"</span>, <span class="hljs-string">"GPS tracks"</span>, <span class="hljs-string">"GIS layers"</span>],
+                <span class="hljs-string">"query_support"</span>: <span class="hljs-literal">True</span>,
+                <span class="hljs-string">"schema_required"</span>: <span class="hljs-literal">True</span>
+            }
+        }
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_define_storage_mapping</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-type">Dict</span>[DataStructure, StorageRecommendation]:
+        <span class="hljs-string">"""Map data structures to storage recommendations"""</span>
+        <span class="hljs-keyword">return</span> {
+            DataStructure.STRUCTURED: StorageRecommendation.RELATIONAL_DB,
+            DataStructure.SEMI_STRUCTURED: StorageRecommendation.DOCUMENT_DB,
+            DataStructure.UNSTRUCTURED: StorageRecommendation.OBJECT_STORAGE,
+            DataStructure.GEOMETRIC: StorageRecommendation.FILE_SYSTEM,
+            DataStructure.TEMPORAL: StorageRecommendation.TIME_SERIES_DB,
+            DataStructure.SPATIAL: StorageRecommendation.RELATIONAL_DB
+        }
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_define_processing_tools</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-type">Dict</span>[DataFormat, <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]]:
+        <span class="hljs-string">"""Define processing tools for each format"""</span>
+        <span class="hljs-keyword">return</span> {
+            DataFormat.CSV: [<span class="hljs-string">"pandas"</span>, <span class="hljs-string">"polars"</span>, <span class="hljs-string">"duckdb"</span>],
+            DataFormat.EXCEL: [<span class="hljs-string">"pandas"</span>, <span class="hljs-string">"openpyxl"</span>, <span class="hljs-string">"xlrd"</span>],
+            DataFormat.JSON: [<span class="hljs-string">"json"</span>, <span class="hljs-string">"pandas"</span>, <span class="hljs-string">"jq"</span>],
+            DataFormat.XML: [<span class="hljs-string">"lxml"</span>, <span class="hljs-string">"ElementTree"</span>, <span class="hljs-string">"BeautifulSoup"</span>],
+            DataFormat.IFC: [<span class="hljs-string">"ifcopenshell"</span>, <span class="hljs-string">"IfcOpenShell"</span>, <span class="hljs-string">"xBIM"</span>],
+            DataFormat.BCF: [<span class="hljs-string">"bcfpython"</span>, <span class="hljs-string">"ifcopenshell"</span>],
+            DataFormat.PDF: [<span class="hljs-string">"pdfplumber"</span>, <span class="hljs-string">"PyPDF2"</span>, <span class="hljs-string">"pdf2image"</span>],
+            DataFormat.DOCX: [<span class="hljs-string">"python-docx"</span>, <span class="hljs-string">"mammoth"</span>],
+            DataFormat.DWG: [<span class="hljs-string">"ezdxf"</span>, <span class="hljs-string">"Teigha"</span>, <span class="hljs-string">"ODA SDK"</span>],
+            DataFormat.DXF: [<span class="hljs-string">"ezdxf"</span>, <span class="hljs-string">"dxfgrabber"</span>],
+            DataFormat.RVT: [<span class="hljs-string">"Revit API"</span>, <span class="hljs-string">"pyRevit"</span>, <span class="hljs-string">"Dynamo"</span>],
+            DataFormat.NWD: [<span class="hljs-string">"Navisworks API"</span>, <span class="hljs-string">"NW API"</span>],
+            DataFormat.MPP: [<span class="hljs-string">"mpxj"</span>, <span class="hljs-string">"Project API"</span>],
+            DataFormat.XER: [<span class="hljs-string">"xerparser"</span>, <span class="hljs-string">"P6 API"</span>],
+            DataFormat.PARQUET: [<span class="hljs-string">"pandas"</span>, <span class="hljs-string">"pyarrow"</span>, <span class="hljs-string">"polars"</span>],
+            DataFormat.IMAGE: [<span class="hljs-string">"PIL"</span>, <span class="hljs-string">"opencv"</span>, <span class="hljs-string">"scikit-image"</span>],
+            DataFormat.VIDEO: [<span class="hljs-string">"opencv"</span>, <span class="hljs-string">"ffmpeg"</span>, <span class="hljs-string">"moviepy"</span>]
+        }
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">classify_source</span>(<span class="hljs-params">
+        self,
+        source_name: <span class="hljs-built_in">str</span>,
+        source_type: <span class="hljs-built_in">str</span>,
+        file_extension: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">str</span>] = <span class="hljs-literal">None</span>,
+        sample_data: <span class="hljs-type">Optional</span>[<span class="hljs-type">Any</span>] = <span class="hljs-literal">None</span>,
+        metadata: <span class="hljs-type">Optional</span>[<span class="hljs-type">Dict</span>] = <span class="hljs-literal">None</span>
+    </span>) -&gt; DataClassification:
+        <span class="hljs-string">"""
+        Classify a single data source.
+
+        Args:
+            source_name: Name of the data source
+            source_type: Type (file, database, api, etc.)
+            file_extension: File extension if applicable
+            sample_data: Sample of the data for analysis
+            metadata: Additional metadata
+
+        Returns:
+            Classification result
+        """</span>
+        <span class="hljs-comment"># Detect format</span>
+        detected_format, structure = <span class="hljs-variable language_">self</span>._detect_format(
+            file_extension, source_type, sample_data
+        )
+
+        <span class="hljs-comment"># Analyze characteristics</span>
+        characteristics = <span class="hljs-variable language_">self</span>._analyze_characteristics(
+            detected_format, structure, sample_data, metadata
+        )
+
+        <span class="hljs-comment"># Determine storage recommendation</span>
+        storage = <span class="hljs-variable language_">self</span>._recommend_storage(structure, characteristics)
+
+        <span class="hljs-comment"># Get processing tools</span>
+        tools = <span class="hljs-variable language_">self</span>.processing_tools.get(detected_format, [])
+
+        <span class="hljs-comment"># Determine integration options</span>
+        integration = <span class="hljs-variable language_">self</span>._get_integration_options(detected_format, structure)
+
+        <span class="hljs-comment"># Quality considerations</span>
+        quality = <span class="hljs-variable language_">self</span>._get_quality_considerations(detected_format, structure)
+
+        <span class="hljs-comment"># Calculate confidence</span>
+        confidence = <span class="hljs-variable language_">self</span>._calculate_confidence(
+            file_extension, sample_data, metadata
+        )
+
+        <span class="hljs-keyword">return</span> DataClassification(
+            source_name=source_name,
+            source_type=source_type,
+            detected_format=detected_format,
+            structure=structure,
+            characteristics=characteristics,
+            storage_recommendation=storage,
+            processing_tools=tools,
+            integration_options=integration,
+            quality_considerations=quality,
+            confidence=confidence
+        )
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_detect_format</span>(<span class="hljs-params">
+        self,
+        extension: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">str</span>],
+        source_type: <span class="hljs-built_in">str</span>,
+        sample: <span class="hljs-type">Optional</span>[<span class="hljs-type">Any</span>]
+    </span>) -&gt; <span class="hljs-type">Tuple</span>[DataFormat, DataStructure]:
+        <span class="hljs-string">"""Detect data format and structure"""</span>
+        <span class="hljs-comment"># Check file extension</span>
+        <span class="hljs-keyword">if</span> extension:
+            ext = extension.lower() <span class="hljs-keyword">if</span> extension.startswith(<span class="hljs-string">'.'</span>) <span class="hljs-keyword">else</span> <span class="hljs-string">f".<span class="hljs-subst">{extension.lower()}</span>"</span>
+            <span class="hljs-keyword">if</span> ext <span class="hljs-keyword">in</span> <span class="hljs-variable language_">self</span>.format_signatures:
+                sig = <span class="hljs-variable language_">self</span>.format_signatures[ext]
+                <span class="hljs-keyword">return</span> sig[<span class="hljs-string">"format"</span>], sig[<span class="hljs-string">"structure"</span>]
+
+        <span class="hljs-comment"># Check source type</span>
+        <span class="hljs-keyword">if</span> source_type == <span class="hljs-string">"database"</span>:
+            <span class="hljs-keyword">return</span> DataFormat.SQL, DataStructure.STRUCTURED
+        <span class="hljs-keyword">elif</span> source_type == <span class="hljs-string">"api"</span>:
+            <span class="hljs-keyword">return</span> DataFormat.JSON, DataStructure.SEMI_STRUCTURED
+
+        <span class="hljs-comment"># Analyze sample data</span>
+        <span class="hljs-keyword">if</span> sample:
+            <span class="hljs-keyword">if</span> <span class="hljs-built_in">isinstance</span>(sample, <span class="hljs-built_in">dict</span>):
+                <span class="hljs-keyword">return</span> DataFormat.JSON, DataStructure.SEMI_STRUCTURED
+            <span class="hljs-keyword">elif</span> <span class="hljs-built_in">isinstance</span>(sample, <span class="hljs-built_in">list</span>) <span class="hljs-keyword">and</span> <span class="hljs-built_in">all</span>(<span class="hljs-built_in">isinstance</span>(x, <span class="hljs-built_in">dict</span>) <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> sample):
+                <span class="hljs-keyword">return</span> DataFormat.JSON, DataStructure.STRUCTURED
+            <span class="hljs-keyword">elif</span> <span class="hljs-built_in">isinstance</span>(sample, <span class="hljs-built_in">str</span>):
+                <span class="hljs-keyword">if</span> sample.strip().startswith(<span class="hljs-string">'&lt;'</span>):
+                    <span class="hljs-keyword">return</span> DataFormat.XML, DataStructure.SEMI_STRUCTURED
+                <span class="hljs-keyword">elif</span> sample.strip().startswith(<span class="hljs-string">'{'</span>):
+                    <span class="hljs-keyword">return</span> DataFormat.JSON, DataStructure.SEMI_STRUCTURED
+
+        <span class="hljs-comment"># Default</span>
+        <span class="hljs-keyword">return</span> DataFormat.JSON, DataStructure.SEMI_STRUCTURED
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_analyze_characteristics</span>(<span class="hljs-params">
+        self,
+        <span class="hljs-built_in">format</span>: DataFormat,
+        structure: DataStructure,
+        sample: <span class="hljs-type">Optional</span>[<span class="hljs-type">Any</span>],
+        metadata: <span class="hljs-type">Optional</span>[<span class="hljs-type">Dict</span>]
+    </span>) -&gt; DataCharacteristics:
+        <span class="hljs-string">"""Analyze data characteristics"""</span>
+        <span class="hljs-keyword">return</span> DataCharacteristics(
+            has_schema=structure <span class="hljs-keyword">in</span> [DataStructure.STRUCTURED, DataStructure.TEMPORAL],
+            has_relationships=<span class="hljs-built_in">format</span> <span class="hljs-keyword">in</span> [DataFormat.IFC, DataFormat.SQL],
+            is_queryable=structure != DataStructure.UNSTRUCTURED,
+            is_binary=<span class="hljs-built_in">format</span> <span class="hljs-keyword">in</span> [
+                DataFormat.DWG, DataFormat.RVT, DataFormat.NWD,
+                DataFormat.IMAGE, DataFormat.VIDEO, DataFormat.PDF
+            ],
+            has_geometry=structure == DataStructure.GEOMETRIC <span class="hljs-keyword">or</span> <span class="hljs-built_in">format</span> == DataFormat.IFC,
+            has_temporal=structure == DataStructure.TEMPORAL,
+            has_text_content=<span class="hljs-built_in">format</span> <span class="hljs-keyword">in</span> [
+                DataFormat.PDF, DataFormat.DOCX, DataFormat.CSV
+            ],
+            estimated_volume=metadata.get(<span class="hljs-string">"volume"</span>) <span class="hljs-keyword">if</span> metadata <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>,
+            update_frequency=metadata.get(<span class="hljs-string">"update_frequency"</span>) <span class="hljs-keyword">if</span> metadata <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>
+        )
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_recommend_storage</span>(<span class="hljs-params">
+        self,
+        structure: DataStructure,
+        characteristics: DataCharacteristics
+    </span>) -&gt; StorageRecommendation:
+        <span class="hljs-string">"""Recommend storage solution"""</span>
+        <span class="hljs-comment"># Special cases</span>
+        <span class="hljs-keyword">if</span> characteristics.has_text_content <span class="hljs-keyword">and</span> <span class="hljs-keyword">not</span> characteristics.has_schema:
+            <span class="hljs-keyword">return</span> StorageRecommendation.VECTOR_DB
+
+        <span class="hljs-keyword">if</span> characteristics.is_binary <span class="hljs-keyword">and</span> characteristics.estimated_volume == <span class="hljs-string">"huge"</span>:
+            <span class="hljs-keyword">return</span> StorageRecommendation.OBJECT_STORAGE
+
+        <span class="hljs-keyword">if</span> characteristics.has_relationships:
+            <span class="hljs-keyword">return</span> StorageRecommendation.GRAPH_DB
+
+        <span class="hljs-comment"># Default mapping</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-variable language_">self</span>.storage_mapping.get(structure, StorageRecommendation.FILE_SYSTEM)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_get_integration_options</span>(<span class="hljs-params">
+        self,
+        <span class="hljs-built_in">format</span>: DataFormat,
+        structure: DataStructure
+    </span>) -&gt; <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]:
+        <span class="hljs-string">"""Get integration options for the data"""</span>
+        options = []
+
+        <span class="hljs-keyword">if</span> structure == DataStructure.STRUCTURED:
+            options.extend([<span class="hljs-string">"Direct SQL queries"</span>, <span class="hljs-string">"ETL pipelines"</span>, <span class="hljs-string">"API export"</span>])
+        <span class="hljs-keyword">elif</span> structure == DataStructure.SEMI_STRUCTURED:
+            options.extend([<span class="hljs-string">"JSON/XML parsing"</span>, <span class="hljs-string">"Schema validation"</span>, <span class="hljs-string">"API integration"</span>])
+        <span class="hljs-keyword">elif</span> structure == DataStructure.UNSTRUCTURED:
+            options.extend([<span class="hljs-string">"OCR extraction"</span>, <span class="hljs-string">"NLP processing"</span>, <span class="hljs-string">"ML classification"</span>])
+        <span class="hljs-keyword">elif</span> structure == DataStructure.GEOMETRIC:
+            options.extend([<span class="hljs-string">"IFC export"</span>, <span class="hljs-string">"Geometry extraction"</span>, <span class="hljs-string">"Clash detection"</span>])
+
+        <span class="hljs-comment"># Format-specific options</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">format</span> == DataFormat.IFC:
+            options.append(<span class="hljs-string">"IFC import/export via IfcOpenShell"</span>)
+        <span class="hljs-keyword">elif</span> <span class="hljs-built_in">format</span> == DataFormat.EXCEL:
+            options.append(<span class="hljs-string">"Pandas DataFrame conversion"</span>)
+        <span class="hljs-keyword">elif</span> <span class="hljs-built_in">format</span> == DataFormat.PDF:
+            options.append(<span class="hljs-string">"PDF text/table extraction"</span>)
+
+        <span class="hljs-keyword">return</span> options
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_get_quality_considerations</span>(<span class="hljs-params">
+        self,
+        <span class="hljs-built_in">format</span>: DataFormat,
+        structure: DataStructure
+    </span>) -&gt; <span class="hljs-type">List</span>[<span class="hljs-built_in">str</span>]:
+        <span class="hljs-string">"""Get quality considerations"""</span>
+        considerations = []
+
+        <span class="hljs-keyword">if</span> structure == DataStructure.STRUCTURED:
+            considerations.extend([
+                <span class="hljs-string">"Validate schema consistency"</span>,
+                <span class="hljs-string">"Check for null/missing values"</span>,
+                <span class="hljs-string">"Verify data types"</span>
+            ])
+        <span class="hljs-keyword">elif</span> structure == DataStructure.UNSTRUCTURED:
+            considerations.extend([
+                <span class="hljs-string">"OCR accuracy verification"</span>,
+                <span class="hljs-string">"Text encoding issues"</span>,
+                <span class="hljs-string">"Content extraction completeness"</span>
+            ])
+        <span class="hljs-keyword">elif</span> structure == DataStructure.GEOMETRIC:
+            considerations.extend([
+                <span class="hljs-string">"Model validity (closed solids)"</span>,
+                <span class="hljs-string">"Coordinate system consistency"</span>,
+                <span class="hljs-string">"Unit verification"</span>
+            ])
+
+        <span class="hljs-comment"># Format-specific</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-built_in">format</span> == DataFormat.IFC:
+            considerations.append(<span class="hljs-string">"IFC schema version compatibility"</span>)
+        <span class="hljs-keyword">elif</span> <span class="hljs-built_in">format</span> == DataFormat.EXCEL:
+            considerations.append(<span class="hljs-string">"Formula vs value extraction"</span>)
+
+        <span class="hljs-keyword">return</span> considerations
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_calculate_confidence</span>(<span class="hljs-params">
+        self,
+        extension: <span class="hljs-type">Optional</span>[<span class="hljs-built_in">str</span>],
+        sample: <span class="hljs-type">Optional</span>[<span class="hljs-type">Any</span>],
+        metadata: <span class="hljs-type">Optional</span>[<span class="hljs-type">Dict</span>]
+    </span>) -&gt; <span class="hljs-built_in">float</span>:
+        <span class="hljs-string">"""Calculate classification confidence"""</span>
+        confidence = <span class="hljs-number">0.5</span>  <span class="hljs-comment"># Base confidence</span>
+
+        <span class="hljs-keyword">if</span> extension:
+            confidence += <span class="hljs-number">0.3</span>  <span class="hljs-comment"># Extension provides good hint</span>
+        <span class="hljs-keyword">if</span> sample:
+            confidence += <span class="hljs-number">0.15</span>  <span class="hljs-comment"># Sample data helps</span>
+        <span class="hljs-keyword">if</span> metadata:
+            confidence += <span class="hljs-number">0.05</span>  <span class="hljs-comment"># Metadata adds context</span>
+
+        <span class="hljs-keyword">return</span> <span class="hljs-built_in">min</span>(<span class="hljs-number">1.0</span>, confidence)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">classify_multiple</span>(<span class="hljs-params">
+        self,
+        sources: <span class="hljs-type">List</span>[<span class="hljs-type">Dict</span>]
+    </span>) -&gt; ClassificationReport:
+        <span class="hljs-string">"""
+        Classify multiple data sources.
+
+        Args:
+            sources: List of source definitions
+
+        Returns:
+            Complete classification report
+        """</span>
+        classifications = []
+
+        <span class="hljs-keyword">for</span> source <span class="hljs-keyword">in</span> sources:
+            classification = <span class="hljs-variable language_">self</span>.classify_source(
+                source_name=source[<span class="hljs-string">"name"</span>],
+                source_type=source.get(<span class="hljs-string">"type"</span>, <span class="hljs-string">"file"</span>),
+                file_extension=source.get(<span class="hljs-string">"extension"</span>),
+                sample_data=source.get(<span class="hljs-string">"sample"</span>),
+                metadata=source.get(<span class="hljs-string">"metadata"</span>)
+            )
+            classifications.append(classification)
+
+        <span class="hljs-comment"># Generate summaries</span>
+        summary_structure = {}
+        summary_format = {}
+        storage_recs = {}
+
+        <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> classifications:
+            <span class="hljs-comment"># Structure summary</span>
+            struct = c.structure.value
+            summary_structure[struct] = summary_structure.get(struct, <span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
+
+            <span class="hljs-comment"># Format summary</span>
+            fmt = c.detected_format.value
+            summary_format[fmt] = summary_format.get(fmt, <span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
+
+            <span class="hljs-comment"># Storage recommendations</span>
+            storage = c.storage_recommendation.value
+            <span class="hljs-keyword">if</span> storage <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> storage_recs:
+                storage_recs[storage] = []
+            storage_recs[storage].append(c.source_name)
+
+        <span class="hljs-comment"># Integration strategy</span>
+        strategy = <span class="hljs-variable language_">self</span>._generate_integration_strategy(classifications)
+
+        <span class="hljs-keyword">return</span> ClassificationReport(
+            total_sources=<span class="hljs-built_in">len</span>(sources),
+            classifications=classifications,
+            summary_by_structure=summary_structure,
+            summary_by_format=summary_format,
+            storage_recommendations=storage_recs,
+            integration_strategy=strategy
+        )
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">_generate_integration_strategy</span>(<span class="hljs-params">
+        self,
+        classifications: <span class="hljs-type">List</span>[DataClassification]
+    </span>) -&gt; <span class="hljs-type">Dict</span>[<span class="hljs-built_in">str</span>, <span class="hljs-built_in">str</span>]:
+        <span class="hljs-string">"""Generate integration strategy"""</span>
+        strategy = {}
+
+        <span class="hljs-comment"># Group by structure</span>
+        structured = [c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> classifications <span class="hljs-keyword">if</span> c.structure == DataStructure.STRUCTURED]
+        semi = [c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> classifications <span class="hljs-keyword">if</span> c.structure == DataStructure.SEMI_STRUCTURED]
+        unstructured = [c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> classifications <span class="hljs-keyword">if</span> c.structure == DataStructure.UNSTRUCTURED]
+        geometric = [c <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> classifications <span class="hljs-keyword">if</span> c.structure == DataStructure.GEOMETRIC]
+
+        <span class="hljs-keyword">if</span> structured:
+            strategy[<span class="hljs-string">"structured_data"</span>] = (
+                <span class="hljs-string">"Use ETL pipeline to consolidate into central data warehouse. "</span>
+                <span class="hljs-string">"Implement SQL-based querying and reporting."</span>
+            )
+
+        <span class="hljs-keyword">if</span> semi:
+            strategy[<span class="hljs-string">"semi_structured_data"</span>] = (
+                <span class="hljs-string">"Use document database for flexible storage. "</span>
+                <span class="hljs-string">"Implement schema validation at ingestion."</span>
+            )
+
+        <span class="hljs-keyword">if</span> unstructured:
+            strategy[<span class="hljs-string">"unstructured_data"</span>] = (
+                <span class="hljs-string">"Extract text content using OCR/NLP. "</span>
+                <span class="hljs-string">"Store in vector database for semantic search."</span>
+            )
+
+        <span class="hljs-keyword">if</span> geometric:
+            strategy[<span class="hljs-string">"geometric_data"</span>] = (
+                <span class="hljs-string">"Standardize on IFC format for exchange. "</span>
+                <span class="hljs-string">"Maintain native formats for editing."</span>
+            )
+
+        <span class="hljs-keyword">return</span> strategy
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">generate_report</span>(<span class="hljs-params">self, report: ClassificationReport</span>) -&gt; <span class="hljs-built_in">str</span>:
+        <span class="hljs-string">"""Generate classification report"""</span>
+        output = <span class="hljs-string">f"""
+# Data Classification Report
+
+**Total Sources Analyzed:** <span class="hljs-subst">{report.total_sources}</span>
+
+## Summary by Structure
+
+"""</span>
+        <span class="hljs-keyword">for</span> struct, count <span class="hljs-keyword">in</span> report.summary_by_structure.items():
+            output += <span class="hljs-string">f"- **<span class="hljs-subst">{struct.title()}</span>**: <span class="hljs-subst">{count}</span> sources\n"</span>
+
+        output += <span class="hljs-string">"\n## Summary by Format\n\n"</span>
+        <span class="hljs-keyword">for</span> fmt, count <span class="hljs-keyword">in</span> report.summary_by_format.items():
+            output += <span class="hljs-string">f"- **<span class="hljs-subst">{fmt.upper()}</span>**: <span class="hljs-subst">{count}</span> sources\n"</span>
+
+        output += <span class="hljs-string">"\n## Storage Recommendations\n\n"</span>
+        <span class="hljs-keyword">for</span> storage, sources <span class="hljs-keyword">in</span> report.storage_recommendations.items():
+            output += <span class="hljs-string">f"### <span class="hljs-subst">{storage.replace(<span class="hljs-string">'_'</span>, <span class="hljs-string">' '</span>).title()}</span>\n"</span>
+            <span class="hljs-keyword">for</span> src <span class="hljs-keyword">in</span> sources:
+                output += <span class="hljs-string">f"- <span class="hljs-subst">{src}</span>\n"</span>
+            output += <span class="hljs-string">"\n"</span>
+
+        output += <span class="hljs-string">"## Integration Strategy\n\n"</span>
+        <span class="hljs-keyword">for</span> category, strategy <span class="hljs-keyword">in</span> report.integration_strategy.items():
+            output += <span class="hljs-string">f"### <span class="hljs-subst">{category.replace(<span class="hljs-string">'_'</span>, <span class="hljs-string">' '</span>).title()}</span>\n<span class="hljs-subst">{strategy}</span>\n\n"</span>
+
+        output += <span class="hljs-string">"## Detailed Classifications\n\n"</span>
+        <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> report.classifications[:<span class="hljs-number">10</span>]:
+            output += <span class="hljs-string">f"""
+### <span class="hljs-subst">{c.source_name}</span>
+- **Format:** <span class="hljs-subst">{c.detected_format.value}</span>
+- **Structure:** <span class="hljs-subst">{c.structure.value}</span>
+- **Storage:** <span class="hljs-subst">{c.storage_recommendation.value}</span>
+- **Tools:** <span class="hljs-subst">{<span class="hljs-string">', '</span>.join(c.processing_tools[:<span class="hljs-number">3</span>])}</span>
+- **Confidence:** <span class="hljs-subst">{c.confidence:<span class="hljs-number">.0</span>%}</span>
+"""</span>
+
+        <span class="hljs-keyword">return</span> output
+</code></pre>
+<h2>Common Use Cases</h2>
+<h3>Classify Single Data Source</h3>
+<pre><code class="hljs language-python">classifier = DataTypeClassifier()
+
+<span class="hljs-comment"># Classify a BIM model</span>
+classification = classifier.classify_source(
+    source_name=<span class="hljs-string">"Building Model"</span>,
+    source_type=<span class="hljs-string">"file"</span>,
+    file_extension=<span class="hljs-string">".ifc"</span>,
+    metadata={<span class="hljs-string">"volume"</span>: <span class="hljs-string">"large"</span>}
+)
+
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Format: <span class="hljs-subst">{classification.detected_format.value}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Structure: <span class="hljs-subst">{classification.structure.value}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Storage: <span class="hljs-subst">{classification.storage_recommendation.value}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Tools: <span class="hljs-subst">{classification.processing_tools}</span>"</span>)
+</code></pre>
+<h3>Classify Multiple Sources</h3>
+<pre><code class="hljs language-python">sources = [
+    {<span class="hljs-string">"name"</span>: <span class="hljs-string">"Cost Database"</span>, <span class="hljs-string">"type"</span>: <span class="hljs-string">"database"</span>, <span class="hljs-string">"extension"</span>: <span class="hljs-string">".sql"</span>},
+    {<span class="hljs-string">"name"</span>: <span class="hljs-string">"Building Model"</span>, <span class="hljs-string">"type"</span>: <span class="hljs-string">"file"</span>, <span class="hljs-string">"extension"</span>: <span class="hljs-string">".ifc"</span>},
+    {<span class="hljs-string">"name"</span>: <span class="hljs-string">"Contract PDFs"</span>, <span class="hljs-string">"type"</span>: <span class="hljs-string">"file"</span>, <span class="hljs-string">"extension"</span>: <span class="hljs-string">".pdf"</span>},
+    {<span class="hljs-string">"name"</span>: <span class="hljs-string">"Site Photos"</span>, <span class="hljs-string">"type"</span>: <span class="hljs-string">"file"</span>, <span class="hljs-string">"extension"</span>: <span class="hljs-string">".jpg"</span>},
+    {<span class="hljs-string">"name"</span>: <span class="hljs-string">"Schedule"</span>, <span class="hljs-string">"type"</span>: <span class="hljs-string">"file"</span>, <span class="hljs-string">"extension"</span>: <span class="hljs-string">".mpp"</span>}
+]
+
+report = classifier.classify_multiple(sources)
+
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Total: <span class="hljs-subst">{report.total_sources}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"By structure: <span class="hljs-subst">{report.summary_by_structure}</span>"</span>)
+</code></pre>
+<h3>Generate Classification Report</h3>
+<pre><code class="hljs language-python">report_text = classifier.generate_report(report)
+<span class="hljs-built_in">print</span>(report_text)
+
+<span class="hljs-comment"># Save to file</span>
+<span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(<span class="hljs-string">"classification_report.md"</span>, <span class="hljs-string">"w"</span>) <span class="hljs-keyword">as</span> f:
+    f.write(report_text)
+</code></pre>
+<h2>Quick Reference</h2>
+<p>| Component | Purpose |
+|-----------|---------|
+| <code>DataTypeClassifier</code> | Main classification engine |
+| <code>DataStructure</code> | Structure types (structured, semi, unstructured) |
+| <code>DataFormat</code> | File format detection |
+| <code>StorageRecommendation</code> | Storage system recommendations |
+| <code>DataClassification</code> | Classification result |
+| <code>ClassificationReport</code> | Multi-source report |</p>
+<h2>Resources</h2>
+<ul>
+<li><strong>Book</strong>: "Data-Driven Construction" by Artem Boiko, Chapter 2.1</li>
+<li><strong>Website</strong>: https://datadrivenconstruction.io</li>
+</ul>
+<h2>Next Steps</h2>
+<ul>
+<li>Use <a href="../../sql-query-builder/SKILL.md/index.html">sql-query-builder</a> for structured data queries</li>
+<li>Use <a href="../../Chapter-2.4/pdf-to-structured/SKILL.md/index.html">pdf-to-structured</a> for unstructured data</li>
+<li>Use <a href="../../Chapter-2.5/data-model-designer/SKILL.md/index.html">data-model-designer</a> for schema design</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>2.1.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>26.2 KB</dd></div><div><dt>更新于</dt><dd>2026-09-11 15:43:10</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

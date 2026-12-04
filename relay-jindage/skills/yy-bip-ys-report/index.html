@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 用友BIP&amp;ys的报表分析工具 Skill 详情</title><meta name="description" content='用友BIP / YonSuite（YS）管理报表数据分析技能。针对从用友系统导出的管理报表（科目余额表、辅助余额表、预算执行表、利润表/管理报表、合并报表等 Excel/CSV），执行数据清洗、结构化解析、同比/环比/趋势分析、预算执行率与差异分析、结构占比分析、异常余额与超预算预警，并产出 Markdown/HTML 分析报告与图表。当用户提到"用友报表分析""BIP导出""YS管理报表""科目余额表分析""预算执行分析""药企管理报表"或给出用友导出的 Excel/CSV 要求做分析、可视化、异常预警时使用。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 用友BIP&amp;ys的报表分析工具 Skill 详情"><meta property="og:description" content='用友BIP / YonSuite（YS）管理报表数据分析技能。针对从用友系统导出的管理报表（科目余额表、辅助余额表、预算执行表、利润表/管理报表、合并报表等 Excel/CSV），执行数据清洗、结构化解析、同比/环比/趋势分析、预算执行率与差异分析、结构占比分析、异常余额与超预算预警，并产出 Markdown/HTML 分析报告与图表。当用户提到"用友报表分析""BIP导出""YS管理报表""科目余额表分析""预算执行分析""药企管理报表"或给出用友导出的 Excel/CSV 要求做分析、可视化、异常预警时使用。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 用友BIP&amp;ys的报表分析工具 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/yy-bip-ys-report/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/yy-bip-ys-report/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>用友BIP&amp;ys的报表分析工具</h1><p>用友BIP / YonSuite（YS）管理报表数据分析技能。针对从用友系统导出的管理报表（科目余额表、辅助余额表、预算执行表、利润表/管理报表、合并报表等 Excel/CSV），执行数据清洗、结构化解析、同比/环比/趋势分析、预算执行率与差异分析、结构占比分析、异常余额与超预算预警，并产出 Markdown/HTML 分析报告与图表。当用户提到"用友报表分析""BIP导出""YS管理报表""科目余额表分析""预算执行分析""药企管理报表"或给出用友导出的 Excel/CSV 要求做分析、可视化、异常预警时使用。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_a16b2e76</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/yy-bip-ys-report/package/index.html" download="用友BIP&amp;ys的报表分析工具.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>用友BIP / YonSuite 管理报表分析</h1>
+<h2>适用范围</h2>
+<ul>
+<li><strong>输入</strong>：用友 BIP / YonSuite（YS）导出的管理类报表，常见格式为 <code>.xlsx</code> / <code>.xls</code> / <code>.csv</code>。也兼容 U8/U9 cloud 导出的同结构报表。</li>
+<li><strong>核心能力</strong>：<!-- -->
+<ol>
+<li>识别报表类型（科目余额表 / 辅助余额表 / 预算执行表 / 利润表·管理报表 / 合并报表 / 通用明细表）。</li>
+<li>数据清洗（表头定位、合并单元格拆分、金额列数值化、借贷方向归一、空行/合计行处理）。</li>
+<li>多维分析：同比(YoY)、环比(MoM)、趋势、结构占比、预算执行率与差异。</li>
+<li>异常检测：借贷不平、负余额异常、超预算、同比剧烈波动（z-score / 阈值）。</li>
+<li>产出：Markdown 报告 + 图表 PNG（亦可转 HTML），按"分析结论优先"结构呈现。</li>
+</ol>
+</li>
+<li><strong>典型场景</strong>：药企（GxP 合规要求）的管理报表月度/季度分析、销售费用与研发费用拆解、各产品线毛利、预算执行监控、合并报表核对。</li>
+</ul>
+<h2>工作流</h2>
+<blockquote>
+<p>流程遵循：读取 memory → 执行任务 → 交付附件 → 撰写摘要。本技能聚焦"执行任务"阶段。</p>
+</blockquote>
+<h3>Step 1 · 接收与识别</h3>
+<ul>
+<li>接收用户上传/指定的报表文件（路径或附件）。</li>
+<li>用 <code>scripts/yonyou_report_analyze.py</code> 的 <code>--type auto</code> 自动识别报表类型；识别依据见 <code>references/report_schemas.md</code>。</li>
+<li>若自动识别不准，让用户用 <code>--type</code> 指定（balance / aux / budget / pl / consolidation / generic）。</li>
+</ul>
+<h3>Step 2 · 清洗与解析</h3>
+<ul>
+<li>脚本自动完成：跳过多余表头行、拆分合并单元格、将"借方/贷方"两列归一到带符号的"净额"列、把"元"单位文本转 float、剔除"合计/小计"行（保留为校验用）。</li>
+<li>科目编码按层级（如 <code>6001.01</code>）保留，便于按上级科目聚合。</li>
+<li>详细列映射与口径见 <code>references/report_schemas.md</code>。</li>
+</ul>
+<h3>Step 3 · 选择分析模板</h3>
+<p>按报表类型套用 <code>references/analysis_methods.md</code> 中的方法：</p>
+<ul>
+<li><strong>科目余额表</strong>：借贷平衡校验 → 期末 vs 期初变动 → 异常余额（负资产/负负债、零变动大额）。</li>
+<li><strong>辅助余额表</strong>：按辅助维度（部门/客户/供应商/项目/产品）拆解 → 结构占比 → Top N。</li>
+<li><strong>预算执行表</strong>：执行率 = 实际/预算 → 差异 → 超预算阈值预警（默认 &gt;100% 标红，可配）。</li>
+<li><strong>利润表/管理报表</strong>：同比/环比 → 趋势 → 毛利率等派生指标。</li>
+<li><strong>合并报表</strong>：内部往来抵销校验 → 层层级联汇总核对。</li>
+<li><strong>通用明细</strong>：用户指定维度列 + 数值列后做透视、趋势、异常。</li>
+</ul>
+<h3>Step 4 · 异常与预警</h3>
+<ul>
+<li>内置规则（可在脚本 <code>--rules</code> 覆盖）：<!-- -->
+<ul>
+<li>借贷不平衡（差额 &gt; 0.01 元）</li>
+<li>超预算（执行率 &gt; 阈值，默认 1.0）</li>
+<li>同比波动 |Δ%| &gt; 阈值（默认 50%）且基数 &gt; 最小金额</li>
+<li>z-score &gt; 3 的离群金额</li>
+</ul>
+</li>
+<li>产出"预警清单"表格，每条含：对象、指标、数值、阈值、建议动作。</li>
+</ul>
+<h3>Step 5 · 产出报告</h3>
+<ul>
+<li>脚本生成 <code>analysis.md</code>（结论先行：摘要 → 关键指标 → 预警 → 明细）与 <code>charts/*.png</code>。</li>
+<li>用 <code>present_files</code> 交付 <code>.md</code> 与图表；如需 PPT，再调用图表+摘要转制。</li>
+<li>报告语言与用户偏好一致（默认中文；药企合规材料可切英文）。</li>
+</ul>
+<h2>调用脚本</h2>
+<pre><code class="hljs language-bash">PY=<span class="hljs-string">"C:/Users/HP/.workbuddy/binaries/python/envs/yonyou/Scripts/python.exe"</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-string">"C:/Users/HP/.workbuddy/skills/yonyou-report-analysis/scripts/yonyou_report_analyze.py"</span> \
+  --input <span class="hljs-string">"&lt;报表路径&gt;"</span> \
+  --<span class="hljs-built_in">type</span> auto \
+  --out <span class="hljs-string">"&lt;输出目录&gt;"</span> \
+  --budget-threshold 1.0 \
+  --yoy-threshold 0.5
+</code></pre>
+<p>参数说明见脚本 <code>--help</code>。无样本数据时可用 <code>sample_data/</code> 下的合成样例自测。</p>
+<h2>反模式与常见问题 FAQ（排错）</h2>
+<blockquote>
+<p>本节解决"识别错了 / 图表乱码 / 数字变空 / 跑不起来"等实际报错，遇到问题时先来这里查。</p>
+</blockquote>
+<h3>反模式（不要这样做）</h3>
+<ol>
+<li><strong>丢文件不说明类型，指望 auto 100% 正确</strong>：用友 BIP/YonSuite/U8/U9 导出格式千差万别，auto 失败时用 <code>--type</code> 显式指定。</li>
+<li><strong>忽略 <code>processing_log.txt</code> 直接信报告</strong>：先核对日志里的"表头定位行 / 排除行数 / 单位归一"，确认读对表再下结论。</li>
+<li><strong>把未审、未抵销的导出当合规证据</strong>：必须在报告中标注"未经审计 / 未含抵销明细"，药企 GxP 场景尤甚。</li>
+<li><strong>多 sheet 工作簿不指定 <code>--sheet</code></strong>：默认只读第 0 个 sheet，合并报表/带抵销分录的表要显式指定。</li>
+<li><strong>阈值拍脑袋</strong>：超预算阈值默认 1.0，但季度/年度进度不同（6 月应≈50%），要结合时间进度判断是否"透支"，而非机械看 &gt;100%。</li>
+<li><strong>把 <code>analysis.md</code> 当唯一真相</strong>：报告是分析辅助，异常项需回到企业端系统二次确认（凭证状态、在途数据）。</li>
+</ol>
+<h3>FAQ（常见问题与解答）</h3>
+<p><strong>Q1 · 报表被识别成错误类型（如利润表被当辅助余额表、辅助表被当 generic）？</strong>
+A：加 <code>--type pl|aux|budget|balance|consolidation|generic</code> 显式指定；或检查表头是否含 <code>references/report_schemas.md</code> 里的标准关键词（如"本期金额""营业收入""辅助核算"）。"项目"列既是利润表行也是辅助维度，脚本已把利润表识别优先级放在辅助表之前。</p>
+<p><strong>Q2 · 图表里中文是方框/乱码？</strong>
+A：环境无 CJK 字体时 matplotlib 会退化显示方框。这**不影响 <code>analysis.md</code>（主交付物）**的表格与结论。要修复：确保系统存在中文字体（如 <code>C:/Windows/Fonts/msyh.ttc</code>），脚本已自动尝试注册微软雅黑；无该字体时图表仅作占位，以 MD 为准。</p>
+<p><strong>Q3 · 金额变成空（NaN）或报错？</strong>
+A：金额列混入非常规字符（全角括号、全角逗号、单元格内"元/万元"后缀）。脚本已处理半角逗号、括号负数 <code>(123)</code>→<code>-123</code>、"—/空"→NaN。若仍有 NaN，查 <code>processing_log.txt</code> 对应行，或导出时选"纯数值"格式。</p>
+<p><strong>Q4 · 单位错了（万元被当元，数值放大 10000 倍）？</strong>
+A：脚本按表头/页脚"单位：万元/千元"自动归一（万元×10000、千元×1000）。若导出无该标注，需先在导出端统一单位，或人工核对报告顶部"单位"字段是否与实际一致。</p>
+<p><strong>Q5 · 运行报 <code>ModuleNotFoundError: No module named 'pandas'</code>？</strong>
+A：依赖未装。在 venv 内执行：</p>
+<pre><code class="hljs language-bash">C:/Users/HP/.workbuddy/binaries/python/envs/yonyou/Scripts/pip.exe install pandas openpyxl matplotlib
+</code></pre>
+<p><strong>Q6 · 超预算预警太多/太少？</strong>
+A：调 <code>--budget-threshold</code>（如 <code>0.9</code> 提前预警、<code>1.1</code> 仅看明显超支）；并结合期间进度判断是否为"预算透支"而非单纯超支。</p>
+<p><strong>Q7 · 借贷不平衡被大量误报？</strong>
+A：用友导出可能含未记账凭证、在途数据，或"合计/小计"行混入。脚本已剔除"合计/小计"行、容差 0.01 元。若仍大量不平，先在企业端确认凭证状态，必要时仅分析末级科目（无下级编码）。</p>
+<p><strong>Q8 · 多 sheet 工作簿只分析了第一个？</strong>
+A：默认读 sheet 0。指定 <code>--sheet "科目余额表"</code> 或索引号，例如 <code>--sheet 2</code>。</p>
+<p><strong>Q9 · 合并报表内部抵销校验不准？</strong>
+A：纯导出数据无法完整校验。需有"抵销分录"sheet 且脚本能读取；否则报告中标注"未含抵销明细，不可作合规证据"。</p>
+<p><strong>Q10 · 真实导出的列名和文档不一样，识别不到？</strong>
+A：脚本用别名映射（见 <code>report_schemas.md</code>），常见别名已覆盖。非常规列名请用 <code>--dim 部门名 --value 金额列</code> 显式指定，或先把列名改成标准名（如"科目编码""期末借方"）。</p>
+<p><strong>Q11 · CSV 读不到/乱码？</strong>
+A：编码问题。导出时选 UTF-8 或 GBK；若已乱码，先用编辑器转码为 UTF-8 再跑。</p>
+<p><strong>Q12 · 输出文件在哪？</strong>
+A：<code>&lt;out&gt;/analysis.md</code>（主报告）+ <code>&lt;out&gt;/charts/*.png</code> + <code>&lt;out&gt;/processing_log.txt</code>。默认 <code>&lt;out&gt;</code> = <code>&lt;input&gt;_out</code>。</p>
+<h2>注意事项</h2>
+<ul>
+<li>用友导出常含"单位：元/万元"混用，脚本以表头"单位"标注为准，缺省按"元"。</li>
+<li>合并报表涉及内部抵销，纯导出数据无法完全校验，需在报告中标注"未经审计/未含抵销明细"。</li>
+<li>药企 GxP 场景：报表若用于合规论证，须保留原始导出文件与处理日志（脚本会输出 <code>processing_log.txt</code>）。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.1</dd></div><div><dt>Skill 文件</dt><dd>14</dd></div><div><dt>未压缩大小</dt><dd>50.7 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:26:47</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 舆情传播溯源助手 Skill Details</title><meta name="description" content="舆情传播溯源助手：追踪社交媒体内容（推文、截图、新闻、热帖）的来源与完整传播链路。覆盖从线索提取、主动溯源（递归 API 调用 + 搜索引擎反查 + 多轮迭代深度搜索）、时间线重建、影响力分级到生成可视化 HTML 传播路线图的全流程。触发词：溯源、传播路线、传播链、信息来源、追踪、溯源分析、trace、propagation，或当用户提供社交媒体截图/推文链接要求查找原始信源、还原传播路径时使用。"><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 舆情传播溯源助手 Skill Details"><meta property="og:description" content="舆情传播溯源助手：追踪社交媒体内容（推文、截图、新闻、热帖）的来源与完整传播链路。覆盖从线索提取、主动溯源（递归 API 调用 + 搜索引擎反查 + 多轮迭代深度搜索）、时间线重建、影响力分级到生成可视化 HTML 传播路线图的全流程。触发词：溯源、传播路线、传播链、信息来源、追踪、溯源分析、trace、propagation，或当用户提供社交媒体截图/推文链接要求查找原始信源、还原传播路径时使用。"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 舆情传播溯源助手 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/propagation-tracer/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/propagation-tracer/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>No API key required</span></div><h1>舆情传播溯源助手</h1><p>舆情传播溯源助手：追踪社交媒体内容（推文、截图、新闻、热帖）的来源与完整传播链路。覆盖从线索提取、主动溯源（递归 API 调用 + 搜索引擎反查 + 多轮迭代深度搜索）、时间线重建、影响力分级到生成可视化 HTML 传播路线图的全流程。触发词：溯源、传播路线、传播链、信息来源、追踪、溯源分析、trace、propagation，或当用户提供社交媒体截图/推文链接要求查找原始信源、还原传播路径时使用。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_5f968195</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/propagation-tracer/package/index.html" download="舆情传播溯源助手.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>1.6K</dd></div><div><dt>Installs</dt><dd>0</dd></div><div><dt>Stars</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>舆情传播溯源助手 V4.0</h1>
+<p>追踪社交媒体内容的来源与完整传播链路，并生成可视化 HTML 传播路线图。
+本 skill 的核心是<strong>主动溯源引擎</strong>——并非仅获取用户提供的链接数据，而是通过
+递归 API 调用、文本分析、<strong>跨中英文平台的多轮迭代深度搜索</strong>以及搜索引擎反查，
+主动发现传播链中的未知节点。</p>
+<p>V4 enhancements:</p>
+<ul>
+<li><strong>公共化版本</strong>：去除内部定制内容，面向所有用户通用化</li>
+<li><strong>Deep search protocol</strong>: Mandatory multi-round iterative search covering Chinese media,
+English platforms (Reddit, HN, YouTube, GitHub), and broad discovery</li>
+<li><strong>Impact data</strong>: Prominent display of views/engagement on every node card, with 5-tier
+impact classification (M/10W/W/K/百级)</li>
+<li><strong>Mermaid topology</strong>: High-quality propagation topology graph using Mermaid flowchart
+(rendered via mermaid.js CDN), replacing the previous force-directed JS engine</li>
+<li><strong>Quantitative thresholds</strong>: Hard minimums for search depth before visualization</li>
+</ul>
+<h2>When to Use</h2>
+<p>Activate this skill when any of the following conditions are met:</p>
+<ul>
+<li>The user provides a social media screenshot and asks to find the original source</li>
+<li>The user provides tweet URLs and asks to map the propagation chain</li>
+<li>The user mentions "溯源", "传播路线", "trace", "propagation map", "信息来源"</li>
+<li>The user wants to understand how a piece of information spread across platforms</li>
+</ul>
+<h2>Workflow</h2>
+<p>Execute the following phases in order. The tracing engine (Phases 0 → 2.5) is the most
+critical part — invest the most effort here. A beautiful template with shallow data
+produces worse results than a simple template with deep, verified data.</p>
+<hr>
+<h3>Phase 0: Input Preprocessing</h3>
+<p>Normalize and deduplicate all user input before processing. Users (often non-technical)
+may provide messy input — handle it gracefully.</p>
+<ol>
+<li>
+<p><strong>Extract URLs</strong> from user input using regex:</p>
+<pre><code>https?://(?:x\.com|twitter\.com|vxtwitter\.com|fxtwitter\.com)/(\w+)/status/(\d+)
+</code></pre>
+<p>URLs may be mixed with Chinese text, scattered across multiple messages, or include
+tracking parameters (<code>?s=20&amp;t=...</code>).</p>
+</li>
+<li>
+<p><strong>Normalize</strong> all URLs to <code>https://x.com/{user}/status/{id}</code> format.
+Strip query parameters and fragments.</p>
+</li>
+<li>
+<p><strong>Deduplicate</strong> by <code>tweet_id</code> — the same tweet may appear as different domain URLs.</p>
+</li>
+<li>
+<p><strong>Incremental merging</strong> — if the user provides URLs in batches (across multiple
+messages), merge new URLs into the existing node pool without re-fetching already
+processed tweets.</p>
+</li>
+</ol>
+<p>For detailed normalization rules, read: <code>{SKILL_DIR}/references/methodology.md</code> (Section 一).</p>
+<hr>
+<h3>Phase 1: Information Extraction</h3>
+<p>Extract clues from the user's input (screenshots or URLs):</p>
+<ol>
+<li>
+<p><strong>For screenshots</strong>: Apply the "onion peeling" method — identify nested layers of content.
+Social media screenshots frequently contain embedded screenshots of other content.
+Work from the outermost layer inward:</p>
+<ul>
+<li>Layer 1: Who posted this? (platform + username)</li>
+<li>Layer 2: What content is embedded? (article screenshot? another tweet?)</li>
+<li>Layer 3: What does that embedded content reference? (chat screenshot? URL?)</li>
+<li>Layer N: What is the ultimate original source?</li>
+</ul>
+</li>
+<li>
+<p><strong>For each layer</strong>, identify:</p>
+<ul>
+<li>Username / @handle</li>
+<li>Platform (identify by UI characteristics)</li>
+<li>Timestamp</li>
+<li>Watermarks (often reveal the original publisher)</li>
+<li>Embedded URLs</li>
+<li>Key phrases (for search engine lookups)</li>
+</ul>
+</li>
+<li>
+<p><strong>For tweet URLs</strong>: Parse the user and tweet ID from each URL.</p>
+</li>
+</ol>
+<p>For platform identification reference, read: <code>{SKILL_DIR}/references/methodology.md</code> (Section 二).</p>
+<hr>
+<h3>Phase 2: Data Acquisition</h3>
+<p>Fetch complete data for all identified nodes.</p>
+<h4>Twitter/X Tweets</h4>
+<p>Use the bundled script for batch fetching with <strong>recursive mode enabled</strong>:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Recursive mode: automatically traces qrtURL chains</span>
+python3 {SKILL_DIR}/scripts/fetch_tweets.py URL1 URL2 ... --recursive --output tweets.json
+
+<span class="hljs-comment"># Without recursion (if only basic data needed):</span>
+python3 {SKILL_DIR}/scripts/fetch_tweets.py URL1 URL2 ... --output tweets.json
+</code></pre>
+<p>The script:</p>
+<ul>
+<li>Tries <code>api.vxtwitter.com</code> first, then falls back to <code>api.fxtwitter.com</code></li>
+<li>Returns JSON with: text, date, date_epoch, likes, retweets, replies, views, qrtURL, media_urls</li>
+<li>In <code>--recursive</code> mode: automatically follows qrtURL chains upward (up to <code>--depth 5</code>)</li>
+<li>Includes retry with exponential backoff, request interval control, and deduplication</li>
+<li>Tags each result with <code>_discovered_via</code> and <code>_depth</code> metadata</li>
+</ul>
+<p>If the script is unavailable, manually call the APIs via <code>web_fetch</code>:</p>
+<ul>
+<li>Primary: <code>https://api.vxtwitter.com/{user}/status/{id}</code></li>
+<li>Fallback: <code>https://api.fxtwitter.com/{user}/status/{id}</code></li>
+</ul>
+<p><strong>CRITICAL</strong>: Never attempt to directly fetch from <code>x.com</code> — it will be blocked.
+Nitter instances (xcancel.com, nitter.privacydev.net) are unreliable as of 2025+.</p>
+<p>For complete API documentation, read: <code>{SKILL_DIR}/references/api_reference.md</code>.</p>
+<h4>News Articles / Media Reports</h4>
+<ol>
+<li>Use <code>web_search</code> with title keywords + media name to find the original source</li>
+<li>Use <code>web_fetch</code> to retrieve the full article</li>
+<li>Compare publication times across outlets to identify the <strong>first publisher</strong></li>
+<li>Check for watermarks in screenshots — they usually point to the original publisher</li>
+</ol>
+<h4>Platforms Without Direct Access</h4>
+<p>For Discord, Slack, WeChat, or other private platforms: extract information from
+screenshots and mark timestamps as "approximate" or "as shown in screenshot".</p>
+<hr>
+<h3>Phase 2.5: Active Tracing Engine ⚡ (CORE)</h3>
+<p><strong>This is the most critical phase.</strong> Do not skip or abbreviate it. The quality of the
+final propagation map is directly determined by the depth and breadth of data collected
+in this phase. A beautiful template with shallow data produces worse results than a
+simple template with deep, verified data.</p>
+<p>After Phase 2 fetches the initial data, proactively discover unknown nodes through
+three parallel tracing paths, then execute multi-round iterative search until the
+quantitative thresholds are met.</p>
+<h4>Path A: qrtURL Recursive Backtracking (trace upward to source)</h4>
+<pre><code>For each fetched tweet with a non-empty qrtURL:
+  1. Parse the qrtURL to extract user + tweet_id
+  2. Fetch the referenced tweet via API
+  3. Check the new tweet's qrtURL
+  4. Repeat until qrtURL is empty (reached source) or depth &gt; 5
+  5. Maintain visited-URL set to prevent infinite loops
+</code></pre>
+<p>This is the most reliable tracing method — qrtURL provides structural proof of the
+quote-tweet relationship. If <code>fetch_tweets.py --recursive</code> was used in Phase 2,
+this path is already covered.</p>
+<h4>Path B: Tweet Text Clue Extraction (expand outward)</h4>
+<pre><code>For each fetched tweet's text field, extract:
+
+1. @mention usernames
+   → web_search: "from:{username} {event_keywords}" to find their related tweets
+   → Focus on mentions in high-engagement tweets
+
+2. Embedded tweet URLs (in the text body)
+   → Regex: https?://(x\.com|twitter\.com)/\w+/status/\d+
+   → Fetch directly via API
+
+3. Embedded non-tweet URLs (media articles, blog posts)
+   → web_fetch to retrieve the linked content
+   → Extract title, publication date, author for timeline placement
+</code></pre>
+<h4>Path C: Deep Search Engine Discovery (MANDATORY — who cited this?)</h4>
+<p><strong>Path C is no longer optional or only for "important nodes" — it is mandatory for ALL
+tracing tasks.</strong> This path discovers the majority of cross-platform propagation nodes
+that API-based tracing cannot reach.</p>
+<h5>C1. X/Twitter Discussion Search</h5>
+<pre><code>web_search: site:x.com "{key phrase from tweet text}"
+web_search: site:x.com "{event keywords}" "{key person handle}"
+web_search: site:x.com "{event keywords}" — general discovery
+</code></pre>
+<h5>C2. Chinese Media &amp; Tech Coverage</h5>
+<pre><code>web_search: "{event keywords}" site:ithome.com OR site:36kr.com OR site:odaily.news
+web_search: "{event title}" 报道 OR 资讯 OR 新闻
+web_search: "{event keywords}" site:weibo.com
+web_search: "{event keywords}" site:zhihu.com
+</code></pre>
+<h5>C3. English-Language Platform Search</h5>
+<pre><code>web_search: "{event keywords}" site:reddit.com
+web_search: "{event keywords}" site:news.ycombinator.com OR "Hacker News"
+web_search: "{event keywords}" site:youtube.com
+web_search: "{event keywords}" site:github.com discussions OR issues
+</code></pre>
+<h5>C4. General &amp; Broad Discovery (catch-all for unexpected platforms)</h5>
+<pre><code>web_search: "{event keywords}" — unscoped, to discover platforms you didn't predict
+web_search: "{event title in English}" — if event has English relevance
+web_search: "{event title in Chinese}" — if event has Chinese relevance
+</code></pre>
+<h5>C5. Timeline Gap Filling</h5>
+<pre><code>When gap &gt; 6 hours between two known nodes:
+web_search: "{event keywords}" after:{date1} before:{date2}
+</code></pre>
+<h4>Multi-Round Iterative Search Protocol 🔄</h4>
+<p>Do NOT stop after one pass of Paths A/B/C. Use iterative search to progressively
+deepen the propagation map:</p>
+<pre><code>Round 1: Execute Paths A → B → C with initial data
+  → Collect all newly discovered nodes
+  → If 3+ new nodes found → trigger Round 2
+
+Round 2: For each new node discovered in Round 1:
+  → Extract new keywords, handles, and clues
+  → Re-execute Path C with these new search terms
+  → If 3+ new nodes found → trigger Round 3
+
+Round 3 (final): Same as Round 2 but with Round 2's discoveries
+  → After Round 3, stop iterating regardless of results
+</code></pre>
+<p><strong>Maximum 3 rounds of iteration.</strong> If no new nodes are found in a round, stop early.</p>
+<h4>Quantitative Search Thresholds ✅ (HARD REQUIREMENTS)</h4>
+<p>Before proceeding to Phase 3, the following minimums MUST be met:</p>
+<p>| Metric | Minimum Requirement | Action if Not Met |
+|:---|:---|:---|
+| Total web_search calls | ≥ 10 | Execute more searches from C1-C5 templates |
+| Platform coverage | ≥ 4 distinct platforms searched | Add missing platforms from C1-C4 |
+| Propagation nodes discovered | ≥ 8 (for events with any virality) | Broaden search terms, try synonyms |
+| Chinese-language sources checked | ≥ 3 searches | Add C2 searches |
+| English-language sources checked | ≥ 2 searches | Add C3 searches |</p>
+<p><strong>Exception</strong>: If the event is genuinely small-scale (&lt; 1000 total views across all nodes),
+the node count threshold can be relaxed to ≥ 5, but all other thresholds still apply.</p>
+<p><strong>Priority</strong>: Execute Path A first (fastest, most reliable), then Path B, then Path C
+(most comprehensive). Path C is the most important for cross-platform discovery — invest
+the most web_search calls here.</p>
+<p>For detailed tracing strategies and the full search completeness scorecard,
+read: <code>{SKILL_DIR}/references/methodology.md</code> (Sections 三, 十二, 十三).</p>
+<hr>
+<h3>Phase 3: Timeline Reconstruction + Impact Ranking + Completeness Check</h3>
+<ol>
+<li>
+<p><strong>Normalize all timestamps to UTC+8</strong> (for Chinese audience context)</p>
+<ul>
+<li>vxtwitter/fxtwitter return UTC — add 8 hours</li>
+<li>Use <code>date_epoch</code> (Unix timestamp) when available for precision</li>
+<li>Screenshot timestamps may be in the poster's local timezone — note uncertainty</li>
+</ul>
+</li>
+<li>
+<p><strong>Sort all nodes chronologically</strong> and identify:</p>
+<ul>
+<li>The earliest node (original source)</li>
+<li>The latest node</li>
+<li>Time gaps between propagation phases</li>
+</ul>
+</li>
+<li>
+<p><strong>Rank all nodes by impact</strong> (for card display order within each phase):</p>
+<ul>
+<li>Primary sort: <code>views</code> descending (if available from API)</li>
+<li>Secondary sort: <code>(likes + retweets + replies)</code> descending</li>
+<li>Nodes without any engagement data go last</li>
+<li><strong>Important</strong>: <code>views = 0</code> from API may mean "data not available" rather than "zero views".
+When views is 0, fall back to engagement metrics for ranking, and display "浏览量数据不可用" instead of "0 次浏览"</li>
+</ul>
+</li>
+<li>
+<p><strong>Assign impact tier</strong> to each node based on views (or total engagement if views unavailable):
+| Tier | Range | Display Label | Visual Treatment |
+|:---|:---|:---|:---|
+| M级 | ≥ 1,000,000 | "XXX万 次浏览" | Largest font, strongest accent color |
+| 10W级 | 100,000 - 999,999 | "XX.X万 次浏览" | Large font, strong accent |
+| W级 | 10,000 - 99,999 | "X.X万 次浏览" | Medium font, moderate accent |
+| K级 | 1,000 - 9,999 | "XXXX 次浏览" | Normal font, subtle accent |
+| 百级 | &lt; 1,000 | "XXX 次浏览" | Small font, muted color |</p>
+</li>
+<li>
+<p><strong>Classify each propagation relationship</strong>:
+| Type | Description | Identifier |
+|:---|:---|:---|
+| Original post | First-hand information | Earliest + no references |
+| Platform relay | Shared on different platform | Different platform + contains link |
+| Quote tweet | X/Twitter Quote Tweet | <code>qrtURL</code> field is non-empty |
+| Screenshot cite | Screenshot + own commentary | Has image + no qrtURL |
+| Media coverage | Journalist writes article | Has byline + editorial narration |
+| Media repost | Verbatim republication | Identical content + credits source |</p>
+</li>
+<li>
+<p><strong>Identify hub nodes</strong> — the most influential propagation points:</p>
+<ul>
+<li>Highest engagement (likes + retweets + replies)</li>
+<li>Most cited/referenced by others</li>
+<li>Changed the narrative frame</li>
+<li>Triggered cross-community spread</li>
+</ul>
+</li>
+<li>
+<p><strong>Assign dynamic roles</strong> from the semantic color palette (see Phase 4 color system).
+Choose 3-8 role types that best fit the specific event. Do NOT force-fit into
+exactly 4 roles — let the data determine the roles.</p>
+</li>
+</ol>
+<h4>Completeness Self-Check ✅</h4>
+<p>Before proceeding to visualization, verify:</p>
+<p>| Check Item | Criteria | Action if Failed |
+|:---|:---|:---|
+| Timeline gaps | &gt; 6 hours between adjacent nodes | Run Path C search to fill |
+| Orphan nodes | Node with no reference relationships | Verify or label as "independent spread" |
+| Untraced qrtURL | Node has qrtURL but referenced tweet not fetched | Fetch it |
+| Source confirmation | Earliest node's qrtURL is confirmed empty | If not empty, continue backtracking |
+| High-engagement untraced | Top 3 engagement nodes have been reverse-searched | Run Path C |
+| Confidence labels | Every non-API node has a confidence label | Add labels |</p>
+<p>If the self-check reveals gaps, return to Phase 2.5 to fill them. If gaps persist
+after additional tracing (genuinely no more nodes found), note this in the analysis.</p>
+<p>For the complete self-check specification, read: <code>{SKILL_DIR}/references/methodology.md</code> (Section 六).</p>
+<hr>
+<h3>Phase 4: HTML Visualization</h3>
+<p>Generate a single-file HTML propagation map using the template at:
+<code>{SKILL_DIR}/assets/propagation-map-template.html</code></p>
+<p>Read the template for the full CSS design system, component structure, and inline
+comments. The final HTML uses <strong>mermaid.js CDN</strong> for topology rendering (requires
+internet connection).</p>
+<p><strong>External dependencies</strong> (CDN only — no other external resources allowed):</p>
+<ul>
+<li><code>mermaid.js</code>: <code>https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js</code> (topology rendering)</li>
+<li><code>html2canvas</code>: <code>https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js</code> (image export, loaded on-demand)</li>
+</ul>
+<h4>Dynamic Color Palette System</h4>
+<p>Do NOT use hardcoded CSS classes for roles. Instead, inject colors via inline <code>style</code>
+attributes. The palette provides 8 semantic color tiers:</p>
+<p>| Tier | Semantic | Main | Dark | Light |
+|:---|:---|:---|:---|:---|
+| 1 | Event origin | #3b82f6 | #1e3a5f | #60a5fa |
+| 2 | Key relay | #8b5cf6 | #2e2558 | #a78bfa |
+| 3 | Media coverage | #ec4899 | #3b1838 | #f472b6 |
+| 4 | Community spread | #f97316 | #3b2010 | #fb923c |
+| 5 | Escalation | #ef4444 | #3b1818 | #f87171 |
+| 6 | Reversal | #10b981 | #1a3b2e | #34d399 |
+| 7 | Official response | #06b6d4 | #1a2e3b | #22d3ee |
+| 8 | Cooling down | #6b7280 | #1e2530 | #9ca3af |</p>
+<p>Select 3-8 tiers based on the actual event. Each role maps to one tier.
+Use the Dark color for tag backgrounds, Light for tag text, Main for timeline dots.</p>
+<p>For role selection guidelines, read: <code>{SKILL_DIR}/references/methodology.md</code> (Section 七).</p>
+<h4>Page Structure</h4>
+<p>Generate the following sections in order:</p>
+<ol>
+<li><strong>Title + subtitle</strong> (event name + date range)</li>
+<li><strong>Info banner</strong> (optional — key metrics grid, when quantitative data is available):
+Use the <code>.info-banner</code> component to display 4-6 headline metrics (e.g., total views,
+media count, timeline span, key engagement stats). Only include when the event has
+clear quantitative data points. Omit for events where data is mostly qualitative.<!-- -->
+<pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-banner"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-item"</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-num"</span>&gt;</span>778,967<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-label"</span>&gt;</span>原始推文浏览量<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-item"</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-num"</span>&gt;</span>20+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"info-label"</span>&gt;</span>媒体报道数<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</code></pre>
+</li>
+<li><strong>Legend</strong> (dynamically generated — only include actually used roles)
+<strong>CRITICAL</strong>: Legend items use a CSS <code>.legend-dot</code> as the color indicator. Do NOT
+add emoji circles (🔵🔴🟢🟠🟣💗 etc.) in the legend text — this causes a
+double-icon visual bug. Write only the role name in plain text after the dot.<!-- -->
+<pre><code class="hljs language-html">✅ <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"legend-item"</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"legend-dot"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"background:#3b82f6"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>事件引爆<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+❌ <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"legend-item"</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"legend-dot"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"background:#3b82f6"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>🔵 事件引爆<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</code></pre>
+</li>
+<li><strong>Phase sections</strong> (N phases, grouped by propagation layer):<!-- -->
+<ul>
+<li>Each phase has: badge number, title, description, card(s)</li>
+<li>Phases connected by arrow connectors with descriptive labels</li>
+</ul>
+</li>
+<li><strong>Timeline</strong> (dual-mode: horizontal if ≤ 7 nodes, vertical if &gt; 7 nodes)</li>
+<li><strong>Topology map</strong> (Mermaid flowchart rendered via mermaid.js CDN, with fallback text)</li>
+<li><strong>Relationship map</strong> (From → Action → To rows)</li>
+<li><strong>Flow summary</strong> (compact chain visualization)</li>
+<li><strong>Analysis section</strong> (hub nodes, narrative, cross-community patterns)</li>
+</ol>
+<h4>Card Component</h4>
+<p>Each node is rendered as a card. <strong>Cards within each phase are sorted by impact
+(views descending, then engagement descending).</strong> Each card contains:</p>
+<ul>
+<li>
+<p>Avatar (emoji), display name, @handle</p>
+</li>
+<li>
+<p><strong>Top-right area</strong> (<code>.card-top-right</code> — role tag, timestamp, and confidence badge
+stacked vertically to prevent overlap):</p>
+<ul>
+<li>Role tag (<code>.card-tag</code> — color injected via inline style)</li>
+<li>Timestamp (UTC+8)</li>
+<li>Confidence badge:<!-- -->
+<ul>
+<li><code>&lt;span class="confidence verified"&gt;✅ API 已验证&lt;/span&gt;</code> — data from API with date_epoch</li>
+<li><code>&lt;span class="confidence approximate"&gt;⚠️ 近似&lt;/span&gt;</code> — screenshot/timezone uncertainty</li>
+<li><code>&lt;span class="confidence uncertain"&gt;❓ 推测&lt;/span&gt;</code> — indirect evidence only</li>
+</ul>
+</li>
+</ul>
+<p><strong>HTML structure</strong> (card-tag is INSIDE card-top-right, NOT absolutely positioned):</p>
+<pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-top"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"avatar"</span>&gt;</span>👩‍💻<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-meta"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-name"</span>&gt;</span>用户名<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-handle"</span>&gt;</span>@handle<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-top-right"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-tag"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"background:#1e3a5f;color:#60a5fa"</span>&gt;</span>🔵 原始信源<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"card-time"</span>&gt;</span>Mar 14, 2026<span class="hljs-tag">&lt;<span class="hljs-name">br</span>&gt;</span>20:46 (UTC+8)<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"confidence verified"</span>&gt;</span>✅ API 已验证<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+  <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</code></pre>
+</li>
+<li>
+<p>Platform badge (color-coded)</p>
+</li>
+<li>
+<p>Content summary (with <code>.highlight</code> for key phrases)</p>
+</li>
+<li>
+<p><strong>Impact stats block</strong> (MANDATORY for API-verified nodes):</p>
+<pre><code class="hljs language-html"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"impact-stats"</span>&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"impact-level-m"</span>&gt;</span>77.9万 次浏览<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+  <span class="hljs-comment">&lt;!-- OR for lower tiers: --&gt;</span>
+  <span class="hljs-tag">&lt;<span class="hljs-name">span</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"impact-level-k"</span>&gt;</span>1,542 次浏览<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+</code></pre>
+<p>Impact tiers use different CSS classes: <code>.impact-level-m</code>, <code>.impact-level-10w</code>,
+<code>.impact-level-w</code>, <code>.impact-level-k</code>, <code>.impact-level-low</code></p>
+<ul>
+<li>When <code>views = 0</code> from API: show <code>&lt;span class="impact-level-na"&gt;浏览量数据不可用&lt;/span&gt;</code></li>
+<li>When no API data at all: omit the impact stats block entirely</li>
+<li><strong>For media/blog nodes</strong>: If the article page shows a visible read count or comment
+count, include an impact-stats block with that data (mark as <code>approximate</code>).
+If no readable metrics exist, omit the block.</li>
+</ul>
+</li>
+<li>
+<p>Engagement stats (likes, retweets, replies — specific numbers for API-verified data only)</p>
+</li>
+<li>
+<p>Original URL link</p>
+</li>
+</ul>
+<h4>Topology Graph — Mermaid Flowchart</h4>
+<p>For Mermaid flowchart syntax reference (node shapes, connections, subgraphs, classDef
+styling, mermaid.initialize() configuration, and common pitfalls), consult:
+<code>{SKILL_DIR}/references/mermaid-flowchart-reference.md</code></p>
+<p>Populate the <code>{{MERMAID_TOPOLOGY_CODE}}</code> placeholder in the HTML template with a
+complete Mermaid flowchart definition. The template renders it via mermaid.js CDN.</p>
+<h5>Mermaid Code Generation Rules</h5>
+<ol>
+<li>
+<p><strong>Direction</strong>: Use <code>flowchart TD</code> (top-down) — propagation flows from source downward</p>
+</li>
+<li>
+<p><strong>classDef color mapping</strong> (MUST define at the top of every diagram):</p>
+<pre><code>classDef origin fill:#1e3a5f,stroke:#3b82f6,color:#60a5fa,stroke-width:2px
+classDef relay fill:#2e2558,stroke:#8b5cf6,color:#a78bfa,stroke-width:2px
+classDef media fill:#3b1838,stroke:#ec4899,color:#f472b6,stroke-width:2px
+classDef community fill:#3b2010,stroke:#f97316,color:#fb923c,stroke-width:2px
+classDef escalation fill:#3b1818,stroke:#ef4444,color:#f87171,stroke-width:2px
+classDef reversal fill:#1a3b2e,stroke:#10b981,color:#34d399,stroke-width:2px
+classDef official fill:#1a2e3b,stroke:#06b6d4,color:#22d3ee,stroke-width:2px
+classDef cooling fill:#1e2530,stroke:#6b7280,color:#9ca3af,stroke-width:2px
+</code></pre>
+<p>Only define classDef entries for roles actually used in this event.</p>
+</li>
+<li>
+<p><strong>Subgraph layering</strong>: Group nodes by propagation layer</p>
+<pre><code>subgraph L0["🔵 源头层"]
+  node_id["Display Name"]:::origin
+end
+subgraph L1["🟣 中继层"]
+  ...
+end
+</code></pre>
+</li>
+<li>
+<p><strong>Node ID naming</strong>: Use <code>snake_case</code> derived from username/handle (e.g., <code>sam_codes</code>, <code>devwatch</code>, <code>ithome_report</code>). Node IDs must be unique and contain only alphanumeric characters and underscores.</p>
+</li>
+<li>
+<p><strong>Node labels</strong>: Use <code>["Display Text"]</code> with double quotes wrapping. Keep labels
+concise (≤ 15 characters). Include platform if cross-platform: <code>["Sam Lee (X)"]</code></p>
+</li>
+<li>
+<p><strong>Connection labels</strong>: Use <code>--&gt;|"label"| </code> format. Labels ≤ 8 characters.
+<strong>Language consistency</strong>: Labels MUST match the page language — use Chinese labels
+for Chinese reports (e.g., <code>--&gt;|"引用转推"|</code>), English for English reports.
+Examples: <code>--&gt;|"引用转推"|</code>, <code>--&gt;|"截图评论"|</code>, <code>--&gt;|"采写报道"|</code></p>
+</li>
+<li>
+<p><strong>Special character escaping</strong>: Any label containing Chinese punctuation, parentheses,
+or quotes MUST be wrapped in double quotes: <code>["标签内容"]</code>, <code>--&gt;|"传播行为"|</code></p>
+</li>
+<li>
+<p><strong>Before embedding in HTML</strong>: First output the Mermaid code in a ````mermaid<code>code block in the chat response so the user can preview it. Confirm there are no syntax errors (no unmatched quotes, no undefined nodes, all subgraphs closed). Then embed it into the HTML</code>{{MERMAID_TOPOLOGY_CODE}}` placeholder.</p>
+</li>
+</ol>
+<h5>Example Mermaid Topology Code</h5>
+<pre><code class="hljs language-mermaid">flowchart TD
+    classDef origin fill:#1e3a5f,stroke:#3b82f6,color:#60a5fa,stroke-width:2px
+    classDef relay fill:#2e2558,stroke:#8b5cf6,color:#a78bfa,stroke-width:2px
+    classDef media fill:#3b1838,stroke:#ec4899,color:#f472b6,stroke-width:2px
+    classDef community fill:#3b2010,stroke:#f97316,color:#fb923c,stroke-width:2px
+
+    subgraph L0["🔵 源头层"]
+        sam_codes["Sam Lee"]:::origin
+    end
+
+    subgraph L1["🟣 中继层"]
+        devwatch["DevWatch"]:::relay
+        lumenkit["LumenKit项目"]:::relay
+    end
+
+    subgraph L2["🩷 媒体层"]
+        ithome["IT之家"]:::media
+        techcrunch["TechCrunch"]:::media
+    end
+
+    subgraph L3["🟠 社区层"]
+        reddit_post["Reddit讨论"]:::community
+        hacker_news["HN讨论"]:::community
+    end
+
+    sam_codes --&gt;|"开源公告"| devwatch
+    sam_codes --&gt;|"发布项目"| lumenkit
+    devwatch --&gt;|"采写报道"| ithome
+    devwatch --&gt;|"采写报道"| techcrunch
+    ithome --&gt;|"截图评论"| reddit_post
+    lumenkit --&gt;|"社区讨论"| hacker_news
+</code></pre>
+<h4>Timeline Mode Selection</h4>
+<ul>
+<li><strong>Horizontal mode</strong> (<code>.tl-track-h</code>): Use when total timeline nodes ≤ 7.
+Renders as a gradient horizontal bar with positioned dots.</li>
+<li><strong>Vertical mode</strong> (<code>.tl-track-v</code>): Use when total timeline nodes &gt; 7.
+Renders as a vertical track with alternating content blocks.</li>
+</ul>
+<h4>Print &amp; PDF Export (V3.2) + Image Export (V3.3)</h4>
+<p>The template includes <strong>two floating export buttons</strong> (bottom-right corner):</p>
+<h5>📸 导出长图（主推 — V3.3 新增）</h5>
+<p>Generates a <strong>pixel-perfect PNG screenshot</strong> of the entire page, preserving the dark theme,
+gradients, rounded corners, and all visual effects exactly as seen in the browser.</p>
+<ul>
+<li>Uses <code>html2canvas</code> (loaded via CDN on first click, ~40KB)</li>
+<li>2x resolution for retina/high-DPI quality</li>
+<li>Mermaid SVG is pre-rasterized before capture to ensure topology graph is included</li>
+<li>Fixed <code>windowWidth: 1280</code> ensures consistent output across different screen sizes</li>
+<li>Best for: <strong>social media sharing</strong> (WeChat, Feishu, DingTalk direct preview — no PDF reader needed)</li>
+<li>The <code>ignoreElements</code> callback hides the export button container during capture</li>
+</ul>
+<h5>📄 导出 PDF（次要）</h5>
+<p>Uses browser's native Print → Save as PDF with comprehensive <code>@media print</code> styles:</p>
+<ul>
+<li><strong>Mermaid topology preserved</strong>: Before printing, the export script automatically
+converts the Mermaid SVG into a 2x resolution PNG image embedded inline. This ensures
+the topology graph appears in the PDF (previously it was hidden).</li>
+<li><strong>White background with dark text</strong>: All cards, sections, and labels switch to
+print-friendly colors while preserving role color coding on tags and legend dots.</li>
+<li><strong>Page break protection</strong>: Every card, phase, analysis block, timeline, relationship
+map has <code>break-inside: avoid</code> to prevent mid-element page splits.
+Phase headers use <code>break-after: avoid</code> to stay attached to their content.</li>
+<li><strong>Forced color preservation</strong>: Uses <code>print-color-adjust: exact</code> globally so role tags,
+platform badges, legend dots, and timeline dots retain their semantic colors in PDF.</li>
+<li><strong>Export button auto-hides</strong> in print output.</li>
+</ul>
+<p><strong>User instruction</strong>: After the HTML opens in the browser, click the 「📄 导出 PDF」
+button in the bottom-right corner. The browser's print dialog will open with optimized
+settings. Select "Save as PDF" as the destination.</p>
+<hr>
+<h3>Output</h3>
+<p>Deliver two artifacts:</p>
+<ol>
+<li>
+<p><strong>Text summary</strong>: A structured markdown table showing the complete timeline and
+propagation chain, presented in the chat response. Include a Mermaid <code>graph</code> diagram
+as a text-based complement to the HTML topology map:</p>
+<pre><code class="hljs language-mermaid">graph LR
+  A[Source] --&gt;|action| B[Relay]
+  B --&gt;|action| C[Media]
+</code></pre>
+</li>
+<li>
+<p><strong>HTML file</strong>: The visual propagation map, saved to the user's working directory
+and opened via <code>preview_url</code> or browser</p>
+<p>⚠️ <strong>Large file write caution</strong>: The final HTML typically exceeds 15KB and may hit
+the single-write token limit of some AI IDEs, causing truncated/corrupted output.
+If the file cannot be written in one pass, <strong>split into sequential writes</strong>: write
+the <code>&lt;head&gt;</code> + CSS first, then append phase sections in batches, then append scripts.
+Use <code>write_to_file</code> for the first chunk and <code>replace_in_file</code> or append for subsequent
+chunks. Always verify the closing <code>&lt;/html&gt;</code> tag is present after the final write.</p>
+</li>
+</ol>
+<p>After delivering the HTML file, <strong>always inform the user about both export options</strong>:</p>
+<blockquote>
+<p>💡 <strong>导出长图（推荐）</strong>：点击右下角橙色「📸 导出长图」按钮，自动生成与页面 1:1 还原的高清 PNG 长图，
+可直接在微信/飞书群聊中分享预览。</p>
+<p>📄 <strong>导出 PDF</strong>：点击蓝色「📄 导出 PDF」按钮，浏览器会弹出打印对话框，选择「另存为 PDF」。</p>
+</blockquote>
+<hr>
+<h2>Tips for Best Results</h2>
+<ul>
+<li><strong>Invest most effort in tracing</strong> (Phase 2 + 2.5), not in template formatting</li>
+<li><strong>Search deeply</strong>: Execute at least 10 web_search calls covering 4+ platforms. The
+propagation map is only as good as the data behind it</li>
+<li>When multiple tweets are provided, batch-fetch them all with <code>--recursive</code> for efficiency</li>
+<li>Always cross-reference timestamps — if a "repost" appears earlier than the "original",
+the propagation direction may need to be reversed</li>
+<li>Pay special attention to <code>qrtURL</code> — it reveals hidden quote-tweet relationships</li>
+<li>Screenshots with watermarks are goldmines for identifying original publishers</li>
+<li>When data is ambiguous, mark the confidence level rather than guessing</li>
+<li><strong>Impact data is critical</strong>: For every API-verified node, prominently display views,
+likes, retweets, and replies. Users need to understand the scale of reach.
+When <code>views = 0</code>, display "浏览量数据不可用" — do NOT show 0 as if nobody read it</li>
+<li>Sort cards within each phase by impact (views → engagement) so the most influential
+nodes appear first</li>
+<li>For engagement stats: only display specific numbers from API responses. Never show
+fabricated or estimated engagement numbers — show nothing instead</li>
+<li>When the event spans multiple days or has 20+ nodes, consider grouping into macro-phases
+and using vertical timeline mode</li>
+<li><strong>Mermaid topology</strong>: Always preview the Mermaid code in a code block in chat before
+embedding into HTML. Check for syntax errors (unmatched quotes, undefined nodes,
+unclosed subgraphs). Refer to <code>{SKILL_DIR}/references/mermaid-flowchart-reference.md</code>
+for syntax guidance and common pitfalls</li>
+<li>Use Mermaid graphs in chat responses as a quick visual complement before generating HTML</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API key requirement</h2><p>This skill is marked as not requiring an API key. You can still check the skill introduction for optional environment variables or setup notes.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>1.0.0</dd></div><div><dt>Skill files</dt><dd>8</dd></div><div><dt>Uncompressed size</dt><dd>122.2 KB</dd></div><div><dt>Updated</dt><dd>2026-10-30 15:53:19</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

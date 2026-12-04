@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - figma-mcp-bridge MCP 详情</title><meta name="description" content="Figma MCP Bridge是一个实时双向通信的MCP服务器，通过WebSocket桥接Figma插件，使Claude能够读取和操作Figma文档，支持62种Figma操作，包括创建形状、修改样式、管理组件和导出资源等。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - figma-mcp-bridge MCP 详情"><meta property="og:description" content="Figma MCP Bridge是一个实时双向通信的MCP服务器，通过WebSocket桥接Figma插件，使Claude能够读取和操作Figma文档，支持62种Figma操作，包括创建形状、修改样式、管理组件和导出资源等。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - figma-mcp-bridge MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/magic-spells-figma-mcp-bridge/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/magic-spells-figma-mcp-bridge/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>figma-mcp-bridge</h1><p>Figma MCP Bridge是一个实时双向通信的MCP服务器，通过WebSocket桥接Figma插件，使Claude能够读取和操作Figma文档，支持62种Figma操作，包括创建形状、修改样式、管理组件和导出资源等。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Figma MCP Bridge</h2>
+<p>Figma MCP Bridge 是一款基于模型上下文协议（MCP）的服务器，它借助 WebSocket 桥接至 Figma 插件，赋能 Claude 实时读取和操作 Figma 文档。</p>
+<h2>✨ 主要特性</h2>
+<ul>
+<li><strong>62 种 Figma 操作</strong>：涵盖创建图形、修改样式、管理组件、导出资源等功能。</li>
+<li><strong>实时双向通信</strong>：操作更改可在 Figma 中即时呈现。</li>
+<li><strong>令牌优化查询</strong>：通过高效的变量搜索和节点遍历，提升与 AI 的交互效率。</li>
+<li><strong>全面访问 Figma API</strong>：支持样式、变量、自动布局、布尔运算等功能。</li>
+</ul>
+<h2>🏗️ 架构</h2>
+<pre><code>Claude Code ←──stdio──→ MCP Server ←──WebSocket──→ Figma Plugin ←──→ Figma API
+                        (Node.js)    localhost:3055    (runs in Figma)
+</code></pre>
+<h2>🚀 快速开始</h2>
+<h3>🔍 前提条件</h3>
+<ul>
+<li>Node.js 18 及以上版本</li>
+<li>Figma 桌面应用程序</li>
+<li>Claude Code CLI 或 Claude 桌面应用</li>
+</ul>
+<h3>📦 安装</h3>
+<h4>选项 A：从 npm 安装（推荐）</h4>
+<p><strong>针对 Claude Code CLI：</strong></p>
+<pre><code class="hljs language-bash">claude mcp add figma-mcp-bridge -- npx @magic-spells/figma-mcp-bridge
+</code></pre>
+<p><strong>针对 Claude 桌面应用：</strong></p>
+<p>编辑配置文件：</p>
+<ul>
+<li><strong>macOS</strong>：<code>~/Library/Application Support/Claude/claude_desktop_config.json</code></li>
+<li><strong>Windows</strong>：<code>%APPDATA%\Claude\claude_desktop_config.json</code></li>
+</ul>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"figma-mcp-bridge"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"-y"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"@magic-spells/figma-mcp-bridge"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>然后重启 Claude 桌面应用。</p>
+<p><strong>安装 Figma 插件：</strong></p>
+<ul>
+<li>从本仓库下载 <code>plugin</code> 文件夹。</li>
+<li>在 Figma 中，选择 <strong>插件 → 开发 → 从清单导入插件</strong>。</li>
+<li>选择 <code>plugin/manifest.json</code> 文件。</li>
+</ul>
+<p><strong>连接：</strong></p>
+<ul>
+<li>打开一个 Figma 文件。</li>
+<li>运行插件：<strong>插件 → 开发 → Claude Figma Bridge</strong>。</li>
+<li>状态应显示为“已连接”。</li>
+</ul>
+<h4>选项 B：从源代码安装</h4>
+<ol>
+<li>
+<p><strong>克隆仓库</strong></p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/magic-spells/figma-mcp-bridge.git
+<span class="hljs-built_in">cd</span> figma-mcp-bridge
+npm install
+</code></pre>
+</li>
+<li>
+<p><strong>添加到 Claude Code</strong></p>
+<pre><code class="hljs language-bash">claude mcp add figma-mcp-bridge node /path/to/figma-mcp-bridge/src/index.js
+</code></pre>
+</li>
+<li>
+<p><strong>安装 Figma 插件</strong></p>
+<ul>
+<li>在 Figma 中，选择 <strong>插件 → 开发 → 从清单导入插件</strong>。</li>
+<li>选择克隆仓库中的 <code>plugin/manifest.json</code> 文件。</li>
+</ul>
+</li>
+<li>
+<p><strong>连接</strong></p>
+</li>
+</ol>
+<ul>
+<li>打开一个 Figma 文件。</li>
+<li>运行插件：<strong>插件 → 开发 → Claude Figma Bridge</strong>。</li>
+<li>状态应显示为“已连接”。</li>
+</ul>
+<h2>⚙️ 配置</h2>
+<h3>🌐 环境变量</h3>
+<p>| 变量 | 默认值 | 描述 |
+|------|--------|------|
+| <code>FIGMA_BRIDGE_PORT</code> | <code>3055</code> | WebSocket 服务器端口（若端口繁忙，将自动递增） |</p>
+<h3>✅ 自动批准 Figma 工具</h3>
+<p>在 <code>.claude/settings.local.json</code> 中添加以下内容：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"permissions"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"allow"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"mcp__figma-mcp-bridge__*"</span><span class="hljs-punctuation">]</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>📄 命令参考</h2>
+<h3>🔍 查询命令</h3>
+<h4><code>figma_get_context</code></h4>
+<p>获取当前 Figma 文档的上下文信息，包括文件信息、当前页面和所选内容。</p>
+<p>| 参数 | 类型 | 描述 |
+|------|------|------|
+| <em>(无)</em> |  |  |</p>
+<h4><code>figma_list_pages</code></h4>
+<p>列出当前 Figma 文档中的所有页面。</p>
+<p>| 参数 | 类型 | 描述 |
+|------|------|------|
+| <em>(无)</em> |  |  |</p>
+<h4><code>figma_get_nodes</code></h4>
+<p>根据节点 ID 获取特定节点的详细信息。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeIds</code> | string[] | 是 | 节点 ID 数组（例如，<code>["1:23", "4:56"]</code>） |
+| <code>depth</code> | string | 否 | 详细程度：<code>minimal</code>、<code>compact</code> 或 <code>full</code>（默认） |</p>
+<h4><code>figma_get_local_styles</code></h4>
+<p>列出文档中定义的所有本地样式。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>type</code> | string | 否 | 过滤器：<code>PAINT</code>、<code>TEXT</code>、<code>EFFECT</code>、<code>GRID</code> 或 <code>ALL</code>（默认） |</p>
+<h4><code>figma_get_local_variables</code></h4>
+<p>获取所有本地变量和变量集合。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>type</code> | string | 否 | 过滤器：<code>COLOR</code>、<code>FLOAT</code>、<code>STRING</code>、<code>BOOLEAN</code> 或 <code>ALL</code>（默认） |</p>
+<blockquote>
+<p><strong>注意</strong>：该命令可能返回超过 25000 个令牌。为提高效率，建议使用 <code>figma_search_variables</code>。</p>
+</blockquote>
+<h4><code>figma_get_children</code></h4>
+<p>获取节点的直接子节点。适用于逐层浏览节点层次结构。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>parentId</code> | string | 是 |  | 要获取子节点的父节点 ID |
+| <code>compact</code> | boolean | 否 | <code>true</code> | 返回最少的数据 |</p>
+<h4><code>figma_search_nodes</code></h4>
+<p>在指定范围内按名称搜索节点。<strong>推荐用于查找特定的框架、部分或元素</strong>。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>parentId</code> | string | 是 |  | 搜索范围（页面/框架/部分 ID） |
+| <code>nameContains</code> | string | 否 |  | 不区分大小写的子字符串匹配 |
+| <code>namePattern</code> | string | 否 |  | 带有通配符的全局模式（例如，<code>*button*</code>） |
+| <code>types</code> | string[] | 否 |  | 按节点类型过滤：<code>FRAME</code>、<code>TEXT</code>、<code>SECTION</code>、<code>COMPONENT</code>、<code>INSTANCE</code>、<code>GROUP</code> 等 |
+| <code>maxDepth</code> | number | 否 | <code>-1</code> | 搜索深度（-1 表示无限制，1 表示直接子节点） |
+| <code>compact</code> | boolean | 否 | <code>true</code> | 返回最少的数据 |
+| <code>limit</code> | number | 否 | <code>50</code> | 最大结果数 |</p>
+<blockquote>
+<p>每个节点返回约 50 个令牌，而完整节点数据约为 500 个令牌。</p>
+</blockquote>
+<h4><code>figma_search_components</code></h4>
+<p>按名称搜索本地组件。适用于查找特定的组件，如“Button”、“Header”等。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>nameContains</code> | string | 否 |  | 不区分大小写的子字符串匹配 |
+| <code>namePattern</code> | string | 否 |  | 带有通配符的全局模式 |
+| <code>includeVariants</code> | boolean | 否 | <code>false</code> | 是否包含组件集中的单个变体 |
+| <code>compact</code> | boolean | 否 | <code>true</code> | 返回最少的数据 |
+| <code>limit</code> | number | 否 | <code>50</code> | 最大结果数 |</p>
+<h4><code>figma_search_styles</code></h4>
+<p>按名称搜索本地样式。在查找特定样式时，比 <code>figma_get_local_styles</code> 更高效。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>nameContains</code> | string | 否 |  | 不区分大小写的子字符串匹配 |
+| <code>type</code> | string | 否 | <code>"ALL"</code> | 过滤器：<code>PAINT</code>、<code>TEXT</code>、<code>EFFECT</code>、<code>GRID</code>、<code>ALL</code> |
+| <code>compact</code> | boolean | 否 | <code>true</code> | 返回最少的数据 |
+| <code>limit</code> | number | 否 | <code>50</code> | 最大结果数 |</p>
+<h3>🆕 创建命令</h3>
+<h4><code>figma_create_rectangle</code></h4>
+<p>创建一个新的矩形。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>x</code> | number | 否 | <code>0</code> | X 坐标位置 |
+| <code>y</code> | number | 否 | <code>0</code> | Y 坐标位置 |
+| <code>width</code> | number | 否 | <code>100</code> | 宽度（像素） |
+| <code>height</code> | number | 否 | <code>100</code> | 高度（像素） |
+| <code>name</code> | string | 否 | <code>"Rectangle"</code> | 节点名称 |
+| <code>fills</code> | color | 否 |  | 填充颜色 |
+| <code>parentId</code> | string | 否 |  | 父节点 ID |</p>
+<h4><code>figma_create_ellipse</code></h4>
+<p>创建一个椭圆、圆形、弧形或环形。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>x</code> | number | 否 | <code>0</code> | X 坐标位置 |
+| <code>y</code> | number | 否 | <code>0</code> | Y 坐标位置 |
+| <code>width</code> | number | 否 | <code>100</code> | 宽度（圆形的直径） |
+| <code>height</code> | number | 否 | <code>100</code> | 高度 |
+| <code>name</code> | string | 否 | <code>"Ellipse"</code> | 节点名称 |
+| <code>fills</code> | color | 否 |  | 填充颜色 |
+| <code>parentId</code> | string | 否 |  | 父节点 ID |
+| <code>arcData.startingAngle</code> | number | 否 |  | 起始角度（弧度） |
+| <code>arcData.endingAngle</code> | number | 否 |  | 结束角度（弧度） |
+| <code>arcData.innerRadius</code> | number | 否 |  | 环形的内半径比例（0 - 1） |</p>
+<h4><code>figma_create_line</code></h4>
+<p>创建一条线。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>x</code> | number | 否 | <code>0</code> | X 坐标位置 |
+| <code>y</code> | number | 否 | <code>0</code> | Y 坐标位置 |
+| <code>length</code> | number | 否 | <code>100</code> | 线的长度 |
+| <code>rotation</code> | number | 否 | <code>0</code> | 旋转角度（度） |
+| <code>strokeWeight</code> | number | 否 | <code>1</code> | 线的粗细 |
+| <code>strokes</code> | color | 否 |  | 线的颜色 |
+| <code>strokeCap</code> | string | 否 | <code>"NONE"</code> | 线的端点样式：<code>NONE</code>、<code>ROUND</code>、<code>SQUARE</code>、<code>ARROW_LINES</code>、<code>ARROW_EQUILATERAL</code> |
+| <code>name</code> | string | 否 | <code>"Line"</code> | 节点名称 |
+| <code>parentId</code> | string | 否 |  | 父节点 ID |</p>
+<h4><code>figma_create_frame</code></h4>
+<p>创建一个框架容器（支持自动布局）。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>x</code> | number | 否 | <code>0</code> | X 坐标位置 |
+| <code>y</code> | number | 否 | <code>0</code> | Y 坐标位置 |
+| <code>width</code> | number | 否 | <code>100</code> | 宽度 |
+| <code>height</code> | number | 否 | <code>100</code> | 高度 |
+| <code>name</code> | string | 否 | <code>"Frame"</code> | 节点名称 |
+| <code>fills</code> | color | 否 |  | 填充颜色 |
+| <code>parentId</code> | string | 否 |  | 父节点 ID |</p>
+<h4><code>figma_create_text</code></h4>
+<p>创建一个文本节点。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>x</code> | number | 否 | <code>0</code> | X 坐标位置 |
+| <code>y</code> | number | 否 | <code>0</code> | Y 坐标位置 |
+| <code>text</code> | string | 否 | <code>"Text"</code> | 文本内容 |
+| <code>fontSize</code> | number | 否 | <code>16</code> | 字体大小 |
+| <code>fontFamily</code> | string | 否 | <code>"Inter"</code> | 字体家族 |
+| <code>fontStyle</code> | string | 否 | <code>"Regular"</code> | 字体样式 |
+| <code>fills</code> | color | 否 |  | 文本颜色 |
+| <code>name</code> | string | 否 | <code>"Text"</code> | 节点名称 |
+| <code>parentId</code> | string | 否 |  | 父节点 ID |</p>
+<h4><code>figma_clone_nodes</code></h4>
+<p>克隆（复制）节点。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>nodeIds</code> | string[] | 是 |  | 要克隆的节点 ID 数组 |
+| <code>parentId</code> | string | 否 |  | 克隆节点的父节点 |
+| <code>offset.x</code> | number | 否 | <code>20</code> | 相对于原始节点的 X 偏移量 |
+| <code>offset.y</code> | number | 否 | <code>20</code> | 相对于原始节点的 Y 偏移量 |</p>
+<h4><code>figma_create_component</code></h4>
+<p>创建一个可重复使用的组件。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>fromNodeId</code> | string | 否 |  | 将现有节点转换为组件 |
+| <code>x</code> | number | 否 | <code>0</code> | X 坐标位置 |
+| <code>y</code> | number | 否 | <code>0</code> | Y 坐标位置 |
+| <code>width</code> | number | 否 | <code>100</code> | 宽度 |
+| <code>height</code> | number | 否 | <code>100</code> | 高度 |
+| <code>name</code> | string | 否 | <code>"Component"</code> | 组件名称 |
+| <code>fills</code> | color | 否 |  | 填充颜色 |
+| <code>parentId</code> | string | 否 |  | 父节点 ID |
+| <code>description</code> | string | 否 |  | 组件描述 |</p>
+<h4><code>figma_create_instance</code></h4>
+<p>创建一个组件的实例。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>componentId</code> | string | 是 | 要实例化的组件 ID |
+| <code>x</code> | number | 否 | X 坐标位置 |
+| <code>y</code> | number | 否 | Y 坐标位置 |
+| <code>parentId</code> | string | 否 | 父节点 ID |
+| <code>name</code> | string | 否 | 实例名称 |</p>
+<h3>💅 样式命令</h3>
+<h4><code>figma_set_fills</code></h4>
+<p>设置节点的填充颜色。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的节点 ID |
+| <code>fills</code> | color | 是 | 填充颜色 |</p>
+<p><strong>颜色格式：</strong></p>
+<ul>
+<li>十六进制：<code>{ color: "#FF0000" }</code> 或 <code>{ color: "#FF0000AA" }</code>（包含透明度）</li>
+<li>RGB：<code>{ r: 1, g: 0, b: 0, a: 0.5 }</code></li>
+<li>完整数组：<code>[{ type: "SOLID", color: { r, g, b }, opacity: 1 }]</code></li>
+</ul>
+<h4><code>figma_set_strokes</code></h4>
+<p>设置节点的描边颜色。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的节点 ID |
+| <code>strokes</code> | color | 是 | 描边颜色 |
+| <code>strokeWeight</code> | number | 否 | 描边粗细（像素） |</p>
+<h4><code>figma_set_text</code></h4>
+<p>设置文本节点的文本内容。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的文本节点 ID |
+| <code>text</code> | string | 是 | 新的文本内容 |</p>
+<h4><code>figma_set_opacity</code></h4>
+<p>设置节点的透明度。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的节点 ID |
+| <code>opacity</code> | number | 是 | 透明度（0 - 1） |</p>
+<h4><code>figma_set_corner_radius</code></h4>
+<p>设置节点的圆角半径。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的节点 ID |
+| <code>radius</code> | number | 否 | 所有角的统一圆角半径 |
+| <code>topLeft</code> | number | 否 | 左上角的圆角半径 |
+| <code>topRight</code> | number | 否 | 右上角的圆角半径 |
+| <code>bottomLeft</code> | number | 否 | 左下角的圆角半径 |
+| <code>bottomRight</code> | number | 否 | 右下角的圆角半径 |</p>
+<h4><code>figma_set_effects</code></h4>
+<p>设置节点的效果（阴影、模糊等）。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的节点 ID |
+| <code>effects</code> | array | 是 | 效果对象数组 |</p>
+<p><strong>阴影效果：</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"DROP_SHADOW"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"color"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"color"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"#000000"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"offset"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"x"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"y"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">4</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"radius"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">8</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"spread"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"visible"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>模糊效果：</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"LAYER_BLUR"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"radius"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">10</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"visible"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4><code>figma_apply_style</code></h4>
+<p>将本地样式应用到节点。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要应用样式的节点 ID |
+| <code>styleId</code> | string | 是 | 样式 ID |
+| <code>property</code> | string | 是 | 属性：<code>fills</code>、<code>strokes</code>、<code>text</code>、<code>effects</code>、<code>grid</code> |</p>
+<h4><code>figma_set_variable</code></h4>
+<p>设置变量值或将变量绑定到节点属性。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>variableId</code> | string | 是 | 变量 ID |
+| <code>modeId</code> | string | 否 | 模式 ID（用于设置值） |
+| <code>value</code> | any | 否 | 要设置的值 |
+| <code>nodeId</code> | string | 否 | 节点 ID（用于绑定） |
+| <code>field</code> | string | 否 | 要绑定的字段（<code>opacity</code>、<code>cornerRadius</code>、<code>fills</code> 等） |
+| <code>paintIndex</code> | number | 否 | 填充/描边的绘制数组索引（默认 0） |</p>
+<h3>📐 布局命令</h3>
+<h4><code>figma_set_auto_layout</code></h4>
+<p>配置框架的自动布局。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要配置的框架 ID |
+| <code>layoutMode</code> | string | 否 | <code>NONE</code>、<code>HORIZONTAL</code>、<code>VERTICAL</code> |
+| <code>primaryAxisSizingMode</code> | string | 否 | <code>FIXED</code>、<code>AUTO</code> |
+| <code>counterAxisSizingMode</code> | string | 否 | <code>FIXED</code>、<code>AUTO</code> |
+| <code>primaryAxisAlignItems</code> | string | 否 | <code>MIN</code>、<code>CENTER</code>、<code>MAX</code>、<code>SPACE_BETWEEN</code> |
+| <code>counterAxisAlignItems</code> | string | 否 | <code>MIN</code>、<code>CENTER</code>、<code>MAX</code>、<code>BASELINE</code> |
+| <code>paddingTop</code> | number | 否 | 顶部内边距 |
+| <code>paddingRight</code> | number | 否 | 右侧内边距 |
+| <code>paddingBottom</code> | number | 否 | 底部内边距 |
+| <code>paddingLeft</code> | number | 否 | 左侧内边距 |
+| <code>itemSpacing</code> | number | 否 | 项目之间的间距 |
+| <code>counterAxisSpacing</code> | number | 否 | 换行时行与行之间的间距 |
+| <code>layoutWrap</code> | string | 否 | <code>NO_WRAP</code>、<code>WRAP</code> |</p>
+<h4><code>figma_set_layout_align</code></h4>
+<p>设置子节点在自动布局中的对齐方式。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要修改的子节点 ID |
+| <code>layoutAlign</code> | string | 否 | <code>MIN</code>、<code>CENTER</code>、<code>MAX</code>、<code>STRETCH</code>、<code>INHERIT</code> |
+| <code>layoutGrow</code> | number | 否 | 增长因子（0 - 1） |
+| <code>layoutPositioning</code> | string | 否 | <code>AUTO</code>、<code>ABSOLUTE</code> |</p>
+<h3>🚚 转换命令</h3>
+<h4><code>figma_move_nodes</code></h4>
+<p>将节点移动到新的位置。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeIds</code> | string[] | 是 | 要移动的节点 ID 数组 |
+| <code>x</code> | number | 否 | X 坐标位置或偏移量 |
+| <code>y</code> | number | 否 | Y 坐标位置或偏移量 |
+| <code>relative</code> | boolean | 否 | 如果为 true，x/y 为偏移量（默认 false） |</p>
+<h4><code>figma_resize_nodes</code></h4>
+<p>调整节点的大小。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeIds</code> | string[] | 是 | 要调整大小的节点 ID 数组 |
+| <code>width</code> | number | 否 | 新的宽度 |
+| <code>height</code> | number | 否 | 新的高度 |</p>
+<h4><code>figma_delete_nodes</code></h4>
+<p>删除节点。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeIds</code> | string[] | 是 | 要删除的节点 ID 数组 |</p>
+<h4><code>figma_group_nodes</code></h4>
+<p>将多个节点组合成一个组。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>nodeIds</code> | string[] | 是 |  | 要组合的节点 ID 数组 |
+| <code>name</code> | string | 否 | <code>"Group"</code> | 组的名称 |</p>
+<h4><code>figma_ungroup_nodes</code></h4>
+<p>将组节点解组。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeIds</code> | string[] | 是 | 要解组的组节点 ID 数组 |</p>
+<h4><code>figma_rename_node</code></h4>
+<p>重命名节点。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 否 | 单个节点 ID |
+| <code>nodeIds</code> | string[] | 否 | 批量节点 ID 数组 |
+| <code>name</code> | string | 是 | 新的名称 |</p>
+<h4><code>figma_reorder_node</code></h4>
+<p>更改节点的 z 轴顺序（图层顺序）。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要重新排序的节点 ID |
+| <code>position</code> | string/number | 是 | <code>"front"</code>、<code>"back"</code> 或索引数字 |</p>
+<h4><code>figma_set_constraints</code></h4>
+<p>设置调整大小的约束条件（仅适用于非自动布局的框架）。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要配置的节点 ID |
+| <code>horizontal</code> | string | 否 | <code>MIN</code>、<code>CENTER</code>、<code>MAX</code>、<code>STRETCH</code>、<code>SCALE</code> |
+| <code>vertical</code> | string | 否 | <code>MIN</code>、<code>CENTER</code>、<code>MAX</code>、<code>STRETCH</code>、<code>SCALE</code> |</p>
+<h3>🧭 导航命令</h3>
+<h4><code>figma_set_selection</code></h4>
+<p>设置当前的选择内容。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeIds</code> | string[] | 是 | 要选择的节点 ID 数组（为空则清除选择） |</p>
+<h4><code>figma_set_current_page</code></h4>
+<p>切换到不同的页面。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>pageId</code> | string | 是 | 要切换到的页面 ID |</p>
+<h3>📤 导出命令</h3>
+<h4><code>figma_export_node</code></h4>
+<p>将节点导出为图像。</p>
+<p>| 参数 | 类型 | 是否必需 | 默认值 | 描述 |
+|------|------|----------|--------|------|
+| <code>nodeId</code> | string | 是 |  | 要导出的节点 ID |
+| <code>format</code> | string | 否 | <code>"PNG"</code> | 导出格式：<code>PNG</code>、<code>SVG</code>、<code>JPG</code>、<code>PDF</code> |
+| <code>scale</code> | number | 否 | <code>1</code> | 导出比例（1 表示 100%） |</p>
+<p>返回 base64 编码的数据。</p>
+<h3>🧩 组件命令</h3>
+<h4><code>figma_detach_instance</code></h4>
+<p>将实例从组件中分离（转换为框架）。</p>
+<p>| 参数 | 类型 | 是否必需 | 描述 |
+|------|------|----------|------|
+| <code>nodeId</code> | string | 是 | 要分离的实例 ID |</p>
+<h2>🔍 令牌优化</h2>
+<h3>变量查询</h3>
+<p>建议使用 <code>figma_search_variables</code> 替代 <code>figma_get_local_variables</code>：</p>
+<pre><code class="hljs language-javascript"><span class="hljs-comment">// 效率较低（约 25000 个以上令牌）</span>
+<span class="hljs-title function_">figma_get_local_variables</span>({ <span class="hljs-attr">type</span>: <span class="hljs-string">'ALL'</span> })
+
+<span class="hljs-comment">// 效率较高（约 500 个令牌）</span>
+<span class="hljs-title function_">figma_search_variables</span>({
+  <span class="hljs-attr">namePattern</span>: <span class="hljs-string">'tailwind/orange/*'</span>,
+  <span class="hljs-attr">type</span>: <span class="hljs-string">'COLOR'</span>,
+  <span class="hljs-attr">compact</span>: <span class="hljs-literal">true</span>,
+  <span class="hljs-attr">limit</span>: <span class="hljs-number">50</span>
+})
+</code></pre>
+<p><strong><code>figma_search_variables</code> 参数：</strong></p>
+<p>| 参数 | 类型 | 默认值 | 描述 |
+|------|------|--------|------|
+| <code>namePattern</code> | string |  | 通配符模式（<code>*</code> 表示任意字符） |
+| <code>type</code> | string | <code>"ALL"</code> | 变量类型过滤器 |
+| <code>collectionName</code> | string |  | 集合名称过滤器 |
+| <code>compact</code> | boolean | <code>true</code> | 最少的数据（仅包含 ID、名称、值） |
+| <code>limit</code> | number | <code>50</code> | 最大结果数 |</p>
+<h3>节点遍历</h3>
+<p>在 <code>figma_get_nodes</code> 中使用 <code>depth</code> 参数：</p>
+<p>| 深度 | 属性数量 | 使用场景 |
+|------|----------|----------|
+| <code>minimal</code> | ~5 | 树遍历、查找节点 |
+| <code>compact</code> | ~10 | 布局检查 |
+| <code>full</code> | ~40 | 详细的节点编辑 |</p>
+<h3>查找节点</h3>
+<p>使用搜索工具替代遍历整个树：</p>
+<pre><code class="hljs language-javascript"><span class="hljs-comment">// 在页面/框架内按名称查找节点</span>
+<span class="hljs-title function_">figma_search_nodes</span>({
+  <span class="hljs-attr">parentId</span>: <span class="hljs-string">'1:2'</span>,           <span class="hljs-comment">// 必需的搜索范围</span>
+  <span class="hljs-attr">nameContains</span>: <span class="hljs-string">'button'</span>,    <span class="hljs-comment">// 不区分大小写</span>
+  <span class="hljs-attr">types</span>: [<span class="hljs-string">'FRAME'</span>, <span class="hljs-string">'COMPONENT'</span>],
+  <span class="hljs-attr">compact</span>: <span class="hljs-literal">true</span>
+})
+
+<span class="hljs-comment">// 逐层浏览层次结构</span>
+<span class="hljs-title function_">figma_get_children</span>({ <span class="hljs-attr">parentId</span>: <span class="hljs-string">'1:2'</span> })
+
+<span class="hljs-comment">// 按名称查找组件</span>
+<span class="hljs-title function_">figma_search_components</span>({ <span class="hljs-attr">nameContains</span>: <span class="hljs-string">'Header'</span> })
+
+<span class="hljs-comment">// 按名称查找样式</span>
+<span class="hljs-title function_">figma_search_styles</span>({ <span class="hljs-attr">nameContains</span>: <span class="hljs-string">'primary'</span>, <span class="hljs-attr">type</span>: <span class="hljs-string">'PAINT'</span> })
+</code></pre>
+<p>| 工具 | 使用场景 | 令牌效率 |
+|------|----------|----------|
+| <code>figma_search_nodes</code> | 按名称查找框架/元素 | 每个节点约 50 个令牌 |
+| <code>figma_get_children</code> | 逐层浏览层次结构 | 每个节点约 50 个令牌 |
+| <code>figma_search_components</code> | 按名称查找特定组件 | 每个结果约 50 个令牌 |
+| <code>figma_search_styles</code> | 按名称查找特定样式 | 每个结果约 30 个令牌 |</p>
+<h2>❗ 已知限制</h2>
+<ul>
+<li><strong>插件代码中不支持 ES6 扩展运算符</strong></li>
+<li><strong>布尔运算要求节点具有相同的父节点</strong></li>
+<li><strong>约束不适用于自动布局的子节点（请使用 <code>layoutAlign</code>）</strong></li>
+<li><strong>线条的高度为 0，请使用 <code>length</code> 参数</strong></li>
+<li><strong>向量仅支持 M、L、Q、C、Z 命令（不支持弧线）</strong></li>
+<li><strong><code>detachInstance()</code> 也会分离祖先实例</strong></li>
+<li><strong>所有命令的超时时间为 30 秒</strong></li>
+</ul>
+<h2>🛠️ 故障排除</h2>
+<h3>插件无法连接</h3>
+<ol>
+<li>确保 MCP 服务器正在运行。</li>
+<li>检查端口：默认端口为 3055，或设置 <code>FIGMA_BRIDGE_PORT</code>。</li>
+<li>在 Figma 中重启插件。</li>
+<li>点击插件 UI 中的“重新连接”按钮。</li>
+</ol>
+<h3>端口已被使用</h3>
+<p>服务器会自动尝试 3055 - 3070 之间的端口。若要使用特定端口，请执行以下命令：</p>
+<pre><code class="hljs language-bash">FIGMA_BRIDGE_PORT=3057 node src/index.js
+</code></pre>
+<h3>多个 Claude Code 实例</h3>
+<p>每个 Claude Code 实例可以通过使用不同的端口与不同的 Figma 文件配合使用：</p>
+<ol>
+<li><strong>第一个实例</strong>：使用默认端口 3055。</li>
+<li><strong>第二个实例</strong>：设置 <code>FIGMA_BRIDGE_PORT=3056</code>。</li>
+<li><strong>在 Figma 插件中</strong>：在插件 UI 中更改端口号以匹配。</li>
+</ol>
+<p>插件 UI 中有一个端口输入字段，可通过更改该字段连接到不同的 MCP 服务器。</p>
+<h3>命令超时</h3>
+<ul>
+<li>命令的超时时间为 30 秒。</li>
+<li>大型导出可能会超时，请尝试较小的导出比例。</li>
+<li>检查插件是否仍处于连接状态（绿色状态）。</li>
+</ul>
+<h3>字体错误</h3>
+<p>文本操作需要加载字体。插件会自动处理此问题，但如果字体未安装，操作将失败。请使用系统中可用的字体。</p>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>magic-spells</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/magic-spells/figma-mcp-bridge" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 09:03:37</em></span><span><strong>ID</strong><em>magic-spells-figma-mcp-bridge</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "javascript",
+  "mcp_install": {
+    "mcpServers": {
+      "figma-mcp-bridge": {
+        "args": [
+          "-y",
+          "@magic-spells/figma-mcp-bridge"
+        ],
+        "command": "npx"
+      }
+    }
+  }
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>Figma集成</span><span>实时协作</span><span>设计工具</span><span>MCP协议</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

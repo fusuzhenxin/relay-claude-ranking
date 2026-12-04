@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - cloud-doc-intelligent-assistant Skill 详情</title><meta name="description" content="多云文档抓取与存储工具，支持阿里云、腾讯云、百度云、火山引擎的产品文档抓取、本地存储、变更检测和跨云文档获取。本 skill 不调用大模型，只负责数据采集和 diff，总结、摘要、对比分析由调用方（客户端大模型）完成。当用户提问涉及阿里云、腾讯云、百度云、火山引擎中任意一个云厂商时，必须调用此 skill。如果用..."><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - cloud-doc-intelligent-assistant Skill 详情"><meta property="og:description" content="多云文档抓取与存储工具，支持阿里云、腾讯云、百度云、火山引擎的产品文档抓取、本地存储、变更检测和跨云文档获取。本 skill 不调用大模型，只负责数据采集和 diff，总结、摘要、对比分析由调用方（客户端大模型）完成。当用户提问涉及阿里云、腾讯云、百度云、火山引擎中任意一个云厂商时，必须调用此 skill。如果用..."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - cloud-doc-intelligent-assistant Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cloud-doc-intelligent-assistant/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cloud-doc-intelligent-assistant/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>cloud-doc-intelligent-assistant</h1><p>多云文档抓取与存储工具，支持阿里云、腾讯云、百度云、火山引擎的产品文档抓取、本地存储、变更检测和跨云文档获取。本 skill 不调用大模型，只负责数据采集和 diff，总结、摘要、对比分析由调用方（客户端大模型）完成。当用户提问涉及阿里云、腾讯云、百度云、火山引擎中任意一个云厂商时，必须调用此 skill。如果用...</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->mrb-aia</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/mrb-aia/cloud-doc-intelligent-assistant" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/cloud-doc-intelligent-assistant/package/index.html" download="cloud-doc-intelligent-assistant.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.7K</dd></div><div><dt>安装</dt><dd>94</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>多云文档抓取工具</h1>
+<p>本 skill 负责从四大云厂商（阿里云、腾讯云、百度云、火山引擎）抓取产品文档，存储到本地 SQLite 数据库，并提供变更检测能力。</p>
+<p><strong>核心设计原则：skill 只做数据采集和 diff，不调用大模型。总结、摘要、对比分析由调用方（客户端大模型）根据返回的原始文档内容自行完成。</strong></p>
+<h2>触发规则</h2>
+<ol>
+<li>用户提问提到阿里云、腾讯云、百度云、火山引擎中任意一个 → <strong>必须调用此 skill</strong></li>
+<li>用户提问涉及云产品功能但未指明云厂商（如"总结一下安全组"、"VPC 是什么"） → <strong>先追问用户是哪个云厂商</strong>，确认后再调用</li>
+<li>用户提到多个云厂商并要求对比 → 使用 <code>compare_docs</code> 获取两侧文档，自行对比分析</li>
+<li>用户要求巡检或监控 → 按"巡检流程"章节操作</li>
+</ol>
+<h2>安装</h2>
+<pre><code class="hljs language-bash">pip install .
+<span class="hljs-comment"># 或开发模式</span>
+pip install -r requirements.txt
+</code></pre>
+<p>安装后可用 <code>cloud-doc-skill</code> 命令，未安装时用 <code>python scripts/entry.py</code>。</p>
+<h2>调用格式</h2>
+<pre><code class="hljs language-bash">cloud-doc-skill &lt;skill_name&gt; <span class="hljs-string">'&lt;params_json&gt;'</span>
+<span class="hljs-comment"># 或</span>
+python scripts/entry.py &lt;skill_name&gt; <span class="hljs-string">'&lt;params_json&gt;'</span>
+</code></pre>
+<h2>数据流</h2>
+<pre><code>调用方（AI）通过浏览器收集文档 URL
+    ↓
+fetch_doc + doc_ref 逐篇抓取 → 存入本地 SQLite
+    ↓
+check_changes 从数据库读取 → 重新抓取 → 对比 diff → 返回变更列表
+    ↓
+compare_docs 获取两侧文档原始内容 → 返回给调用方
+    ↓
+调用方（AI）根据返回的原始内容自行总结、对比、生成报告
+</code></pre>
+<h2>Skills 详解</h2>
+<h3>fetch_doc — 抓取/查询文档</h3>
+<p>两种模式：</p>
+<ol>
+<li><code>doc_ref</code> 模式：从云厂商 API 实时抓取单篇文档，存入本地数据库</li>
+<li><code>product</code> 模式：从本地数据库按关键词查询已存储的文档（不发网络请求）</li>
+</ol>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># doc_ref 模式 — 各云厂商格式</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "aliyun", "doc_ref": "/vpc/product-overview/what-is-vpc"}'</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "tencent", "doc_ref": "215/20046"}'</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "baidu", "doc_ref": "VPC/qjwvyu0at"}'</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "volcano", "doc_ref": "6401/70538"}'</span>
+
+<span class="hljs-comment"># product 模式 — 从本地数据库查询</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "aliyun", "product": "VPC"}'</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "tencent", "product": "私有网络", "keyword": "子网"}'</span>
+</code></pre>
+<p>参数：</p>
+<ul>
+<li><code>cloud</code>（必填）：<code>aliyun</code> | <code>tencent</code> | <code>baidu</code> | <code>volcano</code></li>
+<li><code>doc_ref</code>：文档标识，直接从 API 抓取</li>
+<li><code>product</code>：产品名称，从本地数据库查询</li>
+<li><code>max_pages</code>：product 模式最多返回篇数（默认 10）</li>
+<li><code>keyword</code>：额外搜索关键词</li>
+</ul>
+<p>返回示例（doc_ref 模式）：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"machine"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"cloud"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"aliyun"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"mode"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"doc_ref"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"items"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+      <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"什么是专有网络"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://help.aliyun.com/zh/vpc/product-overview/what-is-vpc"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"doc_ref"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://help.aliyun.com/zh/vpc/product-overview/what-is-vpc"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"content"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"专有网络VPC（Virtual Private Cloud）是..."</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"last_modified"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2024-03-15T10:30:00"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"total"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"human"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"summary_text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"成功抓取 1 篇文档。"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"error"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>调用方拿到 <code>content</code> 后，自行进行总结、摘要等操作。</strong></p>
+<h3>check_changes — 检测变更</h3>
+<p>从本地数据库读取已存储的文档，逐篇重新抓取最新版本，与旧版本对比，返回变更列表和 diff。</p>
+<p><strong>前提：需要先通过 <code>fetch_doc</code> + <code>doc_ref</code> 抓取过文档，数据库中有基线数据。</strong></p>
+<pre><code class="hljs language-bash">cloud-doc-skill check_changes <span class="hljs-string">'{"cloud": "aliyun", "product": "vpc", "days": 7}'</span>
+cloud-doc-skill check_changes <span class="hljs-string">'{"cloud": "baidu", "product": "DNS", "days": 30}'</span>
+</code></pre>
+<p>参数：</p>
+<ul>
+<li><code>cloud</code>（必填）：云厂商标识</li>
+<li><code>product</code>（必填）：产品名称（用于从本地数据库搜索）</li>
+<li><code>days</code>：检查最近 N 天（默认 7）</li>
+<li><code>max_pages</code>：最多检查篇数（默认 200）</li>
+<li><code>keyword</code>：额外搜索关键词</li>
+</ul>
+<p>返回示例：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"machine"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"cloud"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"aliyun"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"product"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"vpc"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"days"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">7</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"total_checked"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">15</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"changes"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+      <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"change_type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"major"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"VPC 配额限制"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://help.aliyun.com/zh/vpc/..."</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"doc_ref"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://help.aliyun.com/zh/vpc/..."</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"old_hash"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"abc123"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"new_hash"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"def456"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"diff"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"--- old\n+++ new\n@@ -10,3 +10,5 @@\n..."</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"fetch_errors"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"human"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"summary_markdown"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"检查了 15 篇文档，最近 7 天内无变更。"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"error"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>调用方拿到 <code>changes</code> 列表和 <code>diff</code> 后，自行生成变更摘要。</strong></p>
+<h3>compare_docs — 获取两侧文档</h3>
+<p>获取两个云厂商的产品文档原始内容，返回给调用方进行对比分析。skill 本身不做对比。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># doc_ref 模式（推荐）</span>
+cloud-doc-skill compare_docs <span class="hljs-string">'{"left": {"cloud": "aliyun", "doc_ref": "/vpc/product-overview/what-is-vpc"}, "right": {"cloud": "tencent", "doc_ref": "215/20046"}}'</span>
+
+<span class="hljs-comment"># product 模式（从本地数据库查询）</span>
+cloud-doc-skill compare_docs <span class="hljs-string">'{"left": {"cloud": "aliyun", "product": "vpc"}, "right": {"cloud": "tencent", "product": "私有网络"}, "focus": "能力差异"}'</span>
+</code></pre>
+<p>参数：</p>
+<ul>
+<li><code>left</code>（必填）：<code>cloud</code> + <code>product</code> 或 <code>doc_ref</code></li>
+<li><code>right</code>（必填）：<code>cloud</code> + <code>product</code> 或 <code>doc_ref</code></li>
+<li><code>focus</code>：对比关注点（传递给调用方参考）</li>
+</ul>
+<p>返回示例：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"machine"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"left"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"cloud"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"aliyun"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"product"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"vpc"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"什么是专有网络"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"content"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"right"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"cloud"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"tencent"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"product"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"私有网络"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"私有网络概述"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"content"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"focus"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"能力差异"</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"human"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"summary_text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"已获取 aliyun/什么是专有网络 和 tencent/私有网络概述 的文档内容，请对比分析。"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"error"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>调用方拿到两侧 <code>content</code> 和 <code>focus</code> 后，自行进行对比分析。</strong></p>
+<h3>summarize_diff — 文档 Diff</h3>
+<p>对新旧两个版本的文档内容进行 diff，返回变更类型（minor/major/structural）和 diff 内容。</p>
+<pre><code class="hljs language-bash">cloud-doc-skill summarize_diff <span class="hljs-string">'{"title": "VPC API 文档", "old_content": "旧版本...", "new_content": "新版本..."}'</span>
+</code></pre>
+<p>参数：</p>
+<ul>
+<li><code>title</code>（必填）：文档标题</li>
+<li><code>old_content</code>（必填）：旧版本内容</li>
+<li><code>new_content</code>（必填）：新版本内容</li>
+<li><code>focus</code>：关注重点（可选）</li>
+<li><code>url</code>：文档 URL（可选）</li>
+</ul>
+<p>返回示例：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"machine"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"VPC API 文档"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"change_type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"major"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"focus"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"diff"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"--- old\n+++ new\n..."</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"old_hash"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"abc123"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"new_hash"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"def456"</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"human"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"summary_text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"文档《VPC API 文档》发生了 major 级别的变更，请根据 diff 内容进行分析。"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"error"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>调用方拿到 <code>diff</code> 和 <code>change_type</code> 后，自行生成变更摘要。</strong></p>
+<h3>run_monitor — 批量巡检</h3>
+<p>从本地数据库读取已存储的文档，批量重新抓取检测变更，可推送通知。</p>
+<pre><code class="hljs language-bash">cloud-doc-skill run_monitor <span class="hljs-string">'{"clouds": ["aliyun", "tencent", "baidu", "volcano"], "products": ["vpc"], "days": 1, "send_notification": true}'</span>
+</code></pre>
+<p>参数：</p>
+<ul>
+<li><code>clouds</code>（必填）：云厂商列表</li>
+<li><code>products</code>（必填）：产品列表</li>
+<li><code>mode</code>：<code>check_now</code>（默认）或 <code>scheduled</code></li>
+<li><code>days</code>：检查最近 N 天（默认 1）</li>
+<li><code>max_pages</code>：每个产品最多检查篇数（默认 50）</li>
+<li><code>send_notification</code>：是否发送通知（默认 false）</li>
+</ul>
+<h2>巡检流程（调用方必读）</h2>
+<p>巡检时，<strong>不要直接调用 run_monitor</strong>，按以下流程操作：</p>
+<h3>第一步：确定百度云的产品子功能</h3>
+<p>用户指定要巡检的产品大类（如 VPC / CSN / DNS / VPN），用浏览器访问百度云文档侧边栏，列出子功能清单。</p>
+<p><strong>为什么以百度云为基准？</strong> 其他云厂商的部分子功能可能是独立产品（如阿里云弹性网卡是独立产品 ENI），百度云的产品划分相对集中，适合作为基准。</p>
+<h3>第二步：映射到其他三个云厂商</h3>
+<p>用浏览器访问阿里云、腾讯云、火山引擎的文档，找到对应的产品/功能页面。</p>
+<p>| 百度云子功能 | 阿里云 | 腾讯云 | 火山引擎 |
+| --- | --- | --- | --- |
+| VPC 基础 | vpc | 私有网络 | 私有网络 |
+| 弹性网卡 | eni（独立产品） | 弹性网卡（独立产品） | 私有网络（弹性网卡章节） |
+| 高可用虚拟IP | vpc（HAVIP章节） | 高可用虚拟IP | 私有网络（HAVIP章节） |</p>
+<h3>第三步：收集文档 URL</h3>
+<p>用浏览器访问各云厂商文档页面，从侧边栏收集所有文档 URL。</p>
+<h3>第四步：逐篇抓取</h3>
+<pre><code class="hljs language-bash">cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "baidu", "doc_ref": "VPC/qjwvyu0at"}'</span>
+cloud-doc-skill fetch_doc <span class="hljs-string">'{"cloud": "aliyun", "doc_ref": "/vpc/product-overview/what-is-vpc"}'</span>
+<span class="hljs-comment"># ... 每次调用间隔 ≥ 1 秒</span>
+</code></pre>
+<h3>第五步：分析和报告</h3>
+<ul>
+<li><code>check_changes</code> 检测变更 → 调用方根据 diff 生成变更摘要</li>
+<li><code>compare_docs</code> 获取两侧文档 → 调用方进行对比分析</li>
+<li><code>run_monitor</code> 汇总 + 发送通知</li>
+</ul>
+<h3>流程总结</h3>
+<pre><code>用户指定产品大类
+  → 浏览器访问百度云文档，列出子功能清单
+  → 浏览器映射到其他三云
+  → 浏览器收集侧边栏文档 URL
+  → fetch_doc 逐篇抓取（doc_ref，间隔 ≥ 1秒）
+  → check_changes / compare_docs 获取数据
+  → 调用方自行总结、对比、生成报告
+  → run_monitor 发送通知
+</code></pre>
+<h2>doc_ref 格式说明</h2>
+<p>各云厂商的 doc_ref 格式不同，从文档 URL 中提取：</p>
+<p>| 云厂商 | URL 格式 | doc_ref 格式 | 示例 |
+| --- | --- | --- | --- |
+| 阿里云 | <code>help.aliyun.com/zh/{path}</code> | URL 路径 | <code>/vpc/product-overview/what-is-vpc</code> |
+| 腾讯云 | <code>cloud.tencent.com/document/product/{pid}/{did}</code> | <code>product_id/doc_id</code> | <code>215/20046</code> |
+| 百度云 | <code>cloud.baidu.com/doc/{PRODUCT}/s/{slug}</code> | <code>PRODUCT/slug</code> | <code>VPC/qjwvyu0at</code> |
+| 火山引擎 | <code>volcengine.com/docs/{lib_id}/{doc_id}</code> | <code>lib_id/doc_id</code> | <code>6401/70538</code> |</p>
+<h2>支持的云厂商</h2>
+<p>| 云厂商 | cloud 值 | 产品标识格式 | 示例 |
+| --- | --- | --- | --- |
+| 阿里云 | <code>aliyun</code> | alias 路径 | <code>vpc</code>、<code>ecs</code>、<code>dns</code> |
+| 腾讯云 | <code>tencent</code> | 中文产品名 | <code>私有网络</code>、<code>VPN 连接</code> |
+| 百度云 | <code>baidu</code> | 大写产品代码 | <code>VPC</code>、<code>DNS</code>、<code>CSN</code> |
+| 火山引擎 | <code>volcano</code> | 中文产品名 | <code>私有网络</code>、<code>NAT网关</code> |</p>
+<h2>返回结构</h2>
+<p>所有 skill 返回统一 JSON：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"machine"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> ... <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"human"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"summary_text"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"..."</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"error"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<ul>
+<li><code>machine</code>：结构化数据，包含文档内容、变更列表、diff 等</li>
+<li><code>human</code>：简短的人类可读文本</li>
+<li><code>error</code>：正常为 <code>null</code>，出错时包含 <code>code</code> 和 <code>message</code></li>
+</ul>
+<p>错误码：<code>MISSING_PARAM</code> | <code>INVALID_PARAM</code> | <code>CRAWL_FAILED</code></p>
+<h2>配置</h2>
+<p><code>config.yaml</code> 核心配置：</p>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">crawler:</span>
+  <span class="hljs-attr">request_delay:</span> <span class="hljs-number">1.0</span>  <span class="hljs-comment"># 请求间隔（秒），建议 1-2 秒</span>
+  <span class="hljs-attr">max_retries:</span> <span class="hljs-number">2</span>
+  <span class="hljs-attr">timeout:</span> <span class="hljs-number">15</span>
+
+<span class="hljs-attr">storage:</span>
+  <span class="hljs-attr">db_path:</span> <span class="hljs-string">"./data/docs.db"</span>
+
+<span class="hljs-attr">notifications:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">type:</span> <span class="hljs-string">"file"</span>
+    <span class="hljs-attr">enabled:</span> <span class="hljs-literal">true</span>
+    <span class="hljs-attr">output_dir:</span> <span class="hljs-string">"./notifications"</span>
+</code></pre>
+<h2>速率控制</h2>
+<ul>
+<li><code>fetch_doc</code>（doc_ref）和 <code>check_changes</code> 会发起网络请求，遵守 request_delay</li>
+<li><code>fetch_doc</code>（product）和 <code>compare_docs</code>（product）从本地数据库读取，无网络请求</li>
+<li>巡检时由调用方控制调用频率，建议每次 fetch_doc 间隔 ≥ 1 秒</li>
+<li>如遇 429/403 错误，增加 request_delay</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.8</dd></div><div><dt>Skill 文件</dt><dd>32</dd></div><div><dt>未压缩大小</dt><dd>143.4 KB</dd></div><div><dt>更新于</dt><dd>2026-10-22 15:57:56</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - HMHA-RYST Skill 详情</title><meta name="description" content="# HMHA-RYST 作品简介
+HMHA-RYST（High‑Performance Multi‑Heuristic Algorithm Runtime System）是一套面向大语言模型的高性能多启发式算法运行时系统，旨在从系统层面破解长文本推理、记忆瓶颈与复杂决策效率难题。其核心创意在于：将KV缓存压缩、推理加速、外部记忆、思维搜索、图神经网络等六大类共61种算法，通过统一的多启发式协同调度器进行智能编排，针对任务类型与资源状态动态选择最优组合，实现“1+1&gt;2”的叠加增效，而非简单的算法堆砌。
+
+技术方案上，系统采用模块化松耦合架构，各算法以插件形式注册，运行时由元控制器根据负载特征和性能反馈实时切换策略：短上下文启用投机解码与提前退出，长文档自动触发PyramidKV分层压缩与SFA双通道注意力，复杂推理调用思维树与自洽性投票，长期交互激活分层记忆与经验回放。整套系统支持从单卡到多机的弹性部署，且兼容主流Transformer模型。
+HMHA‑RYST可广泛应用于大模型云端推理加速、边缘设备长文本处理、智能体长期记忆与规划、科学文献分析等场景，为需要高效处理超长上下文且兼顾推理深度的实际业务，提供了一套即插即用、持续进化的工程基础设施。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - HMHA-RYST Skill 详情"><meta property="og:description" content="# HMHA-RYST 作品简介
+HMHA-RYST（High‑Performance Multi‑Heuristic Algorithm Runtime System）是一套面向大语言模型的高性能多启发式算法运行时系统，旨在从系统层面破解长文本推理、记忆瓶颈与复杂决策效率难题。其核心创意在于：将KV缓存压缩、推理加速、外部记忆、思维搜索、图神经网络等六大类共61种算法，通过统一的多启发式协同调度器进行智能编排，针对任务类型与资源状态动态选择最优组合，实现“1+1&gt;2”的叠加增效，而非简单的算法堆砌。
+
+技术方案上，系统采用模块化松耦合架构，各算法以插件形式注册，运行时由元控制器根据负载特征和性能反馈实时切换策略：短上下文启用投机解码与提前退出，长文档自动触发PyramidKV分层压缩与SFA双通道注意力，复杂推理调用思维树与自洽性投票，长期交互激活分层记忆与经验回放。整套系统支持从单卡到多机的弹性部署，且兼容主流Transformer模型。
+HMHA‑RYST可广泛应用于大模型云端推理加速、边缘设备长文本处理、智能体长期记忆与规划、科学文献分析等场景，为需要高效处理超长上下文且兼顾推理深度的实际业务，提供了一套即插即用、持续进化的工程基础设施。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - HMHA-RYST Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/HMHA-RYST/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/HMHA-RYST/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->AI Agent 能力</span><span>API Key 暂未确认</span></div><h1>HMHA-RYST</h1><p># HMHA-RYST 作品简介
+HMHA-RYST（High‑Performance Multi‑Heuristic Algorithm Runtime System）是一套面向大语言模型的高性能多启发式算法运行时系统，旨在从系统层面破解长文本推理、记忆瓶颈与复杂决策效率难题。其核心创意在于：将KV缓存压缩、推理加速、外部记忆、思维搜索、图神经网络等六大类共61种算法，通过统一的多启发式协同调度器进行智能编排，针对任务类型与资源状态动态选择最优组合，实现“1+1&gt;2”的叠加增效，而非简单的算法堆砌。
+
+技术方案上，系统采用模块化松耦合架构，各算法以插件形式注册，运行时由元控制器根据负载特征和性能反馈实时切换策略：短上下文启用投机解码与提前退出，长文档自动触发PyramidKV分层压缩与SFA双通道注意力，复杂推理调用思维树与自洽性投票，长期交互激活分层记忆与经验回放。整套系统支持从单卡到多机的弹性部署，且兼容主流Transformer模型。
+HMHA‑RYST可广泛应用于大模型云端推理加速、边缘设备长文本处理、智能体长期记忆与规划、科学文献分析等场景，为需要高效处理超长上下文且兼顾推理深度的实际业务，提供了一套即插即用、持续进化的工程基础设施。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->xiaobingcode123</span><span><span class="material-symbols-outlined">hub</span>ModelScope</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/HMHA-RYST/package/index.html" download="HMHA-RYST.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.5K</dd></div><div><dt>安装</dt><dd>—</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>HMHA-RYST Algorithm Skills + Chat Exporter</h1>
+<h2>📋 目录</h2>
+<ol>
+<li><a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B">快速开始</a></li>
+<li><a href="#%E5%8A%9F%E8%83%BD%E6%80%BB%E8%A7%88">功能总览</a></li>
+<li><a href="#%E6%A8%A1%E5%9D%97%E7%B4%A2%E5%BC%95">模块索引</a></li>
+<li><a href="#%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B">使用示例</a></li>
+<li><a href="#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9">注意事项</a></li>
+</ol>
+<hr>
+<h2>快速开始</h2>
+<h3>基础使用</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 导入智能体（在 hmha_modules/ 目录下）</span>
+<span class="hljs-keyword">from</span> SKILL.hmha_modules.hmha_local_agent <span class="hljs-keyword">import</span> HMHALocalAgent
+
+<span class="hljs-comment"># 创建智能体</span>
+agent = HMHALocalAgent()
+
+<span class="hljs-comment"># 对话（自动缓存+压缩+推理）</span>
+result = agent.chat(<span class="hljs-string">"你好！"</span>)
+<span class="hljs-built_in">print</span>(result[<span class="hljs-string">'answer'</span>])
+
+<span class="hljs-comment"># 查看统计</span>
+agent.print_stats()
+</code></pre>
+<h3>聊天记录导出</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.chat_exporter <span class="hljs-keyword">import</span> ChatExporter, ChatMessage
+
+<span class="hljs-comment"># 创建导出器</span>
+exporter = ChatExporter()
+
+<span class="hljs-comment"># 准备消息</span>
+messages = [
+    ChatMessage(role=<span class="hljs-string">"user"</span>, content=<span class="hljs-string">"你好！"</span>, timestamp=<span class="hljs-string">"2024-01-01 10:00:00"</span>),
+    ChatMessage(role=<span class="hljs-string">"assistant"</span>, content=<span class="hljs-string">"你好！有什么可以帮助你的？"</span>, timestamp=<span class="hljs-string">"2024-01-01 10:00:05"</span>),
+]
+
+<span class="hljs-comment"># 导出为各种格式</span>
+exporter.export_markdown(messages, <span class="hljs-string">"output.md"</span>)
+exporter.export_html(messages, <span class="hljs-string">"output.html"</span>)
+exporter.export_txt(messages, <span class="hljs-string">"output.txt"</span>)
+</code></pre>
+<h3>使用 API 服务</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.api.api_service <span class="hljs-keyword">import</span> start_api_server
+
+<span class="hljs-comment"># 启动 API 服务</span>
+start_api_server(host=<span class="hljs-string">"0.0.0.0"</span>, port=<span class="hljs-number">8000</span>)
+</code></pre>
+<h3>使用 LLM 推理</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.llm.orchestrator <span class="hljs-keyword">import</span> LLMOrchestrator
+
+<span class="hljs-comment"># 创建 LLM 编排器</span>
+orchestrator = LLMOrchestrator()
+
+<span class="hljs-comment"># 调用模型</span>
+response = orchestrator.chat(<span class="hljs-string">"你好，请介绍一下自己"</span>)
+<span class="hljs-built_in">print</span>(response)
+</code></pre>
+<hr>
+<h2>功能总览</h2>
+<h3>核心模块 (core/)</h3>
+<ul>
+<li>注意力机制：InfiniAttention、滑动窗口注意力</li>
+<li>KV缓存管理：H2O、SnapKV、StreamingLLM、量化KV</li>
+<li>记忆系统：热记忆、冷记忆、经验回放</li>
+<li>推理引擎：投机解码、Medusa解码</li>
+<li>量化：AWQ、GPTQ</li>
+<li>RAG检索增强生成：检索器、RAG系统</li>
+<li>工具系统：MCP适配器、认证</li>
+<li>平衡层：EWC弹性权重固化</li>
+<li>摆动层：GNN图神经网络</li>
+<li>MoE混合专家、门控机制</li>
+<li>置信度评估、不确定性估计</li>
+<li>在线蒸馏、反思机制</li>
+<li>MPC规划器、内在动机</li>
+<li>追踪：OpenTelemetry</li>
+<li>插件系统：生命周期、安装器</li>
+</ul>
+<h3>HMHA模块 (hmha_modules/)</h3>
+<ul>
+<li>注意力 (attention.py)：滑动窗口注意力</li>
+<li>锚点 (anchor.py)：锚点token、锚点注意力、双锚点</li>
+<li>协作记忆 (collab_memory.py)</li>
+<li>CoMeT记忆 (comet_memory.py)</li>
+<li>DeltaKV (delta_kv.py)</li>
+<li>混合层 (hybrid.py)</li>
+<li>KV缓存 (kv_cache.py)：H2O、SnapKV、StreamingLLM、量化</li>
+<li>LLM推理器 (llm_reasoner.py)：支持DeepSeek V4</li>
+<li>Mamba (mamba.py)</li>
+<li>MemSifter (memsifter.py)</li>
+<li>PyramidKV (pyramid.py)</li>
+<li>RocketKV (rocket_kv.py)</li>
+<li>SH-GNN核心 (sh_gnn_core.py)</li>
+<li>TeaCache (teacache.py)</li>
+<li>Titans记忆 (titans.py)</li>
+</ul>
+<h3>AI安全 (aisec/)</h3>
+<ul>
+<li>提示注入检测 (prompt_injection_scan.py)</li>
+<li>越狱检测 (jailbreak_detector.py)</li>
+<li>输入过滤 (input_sanitizer.py)</li>
+<li>执行沙箱 (execution_sandbox.py)</li>
+<li>概率守卫 (prob_guard.py)</li>
+<li>提示守卫 (prompt_guard.py)</li>
+<li>语义意图分析 (semantic_intent.py)</li>
+<li>请求拦截 (request_interceptor.py)</li>
+<li>实时认证 (just_in_time_auth.py)</li>
+<li>行为基线 (behavior_baseline.py)</li>
+<li>异常追踪 (anomaly_traces.py)</li>
+<li>红队测试 (redteam/)</li>
+<li>数据防泄漏 (dlp/)</li>
+</ul>
+<h3>API服务 (api/)</h3>
+<ul>
+<li>FastAPI应用 (core/fastapi_app.py)</li>
+<li>路由：算法、智能体、聊天、训练、仪表盘、生成、系统、个性、认知、编排</li>
+<li>统一服务 (unified_service.py)</li>
+<li>依赖注入 (dependencies/injection.py)</li>
+</ul>
+<h3>渠道适配 (channel/)</h3>
+<ul>
+<li>飞书、Discord、Slack、Telegram、钉钉</li>
+<li>百度网盘、明道、轻流、涂鸦IoT</li>
+<li>邮件、Webhook</li>
+<li>网关、路由、限流、会话管理</li>
+</ul>
+<h3>LLM提供商 (llm/)</h3>
+<ul>
+<li>百川、通义千问、豆包、MiniMax、天工、讯飞星火、文心、Yi</li>
+<li>路由聚合、负载均衡、成本优化、回退链</li>
+<li>响应缓存、配额管理</li>
+</ul>
+<h3>聊天导出 (chat_exporter/)</h3>
+<ul>
+<li>ChatMessage、ChatSession、ExportOptions</li>
+<li>ChatExporter：MD/HTML/TXT/JSON 4种格式导出</li>
+<li>统计信息、日期过滤、附件处理</li>
+</ul>
+<h3>更多模块</h3>
+<ul>
+<li><strong>多智能体</strong>：MCP协议、市场、元克隆/合并/退役</li>
+<li><strong>量子计算</strong>：电路模拟、混合优化、量子随机数</li>
+<li><strong>硬件优化</strong>：GPU(TensorCore、多GPU)、CPU(NUMA)、TVM/XLA编译</li>
+<li><strong>边缘计算</strong>：Jetson优化、ONNX、TFLite</li>
+<li><strong>推理引擎</strong>：vLLM、TensorRT、投机解码</li>
+<li><strong>知识图谱</strong>：构建、查询、可视化、自动提取</li>
+<li><strong>RAG</strong>：嵌入、检索、向量存储、管道</li>
+<li><strong>记忆系统</strong>：分层记忆、H2O驱逐、经验衰减、协作记忆</li>
+<li><strong>元学习</strong>：DGM、在线适应、SEAL、自编辑生成</li>
+<li><strong>联邦学习</strong>：客户端训练、P2P共识、MPC</li>
+<li><strong>插件系统</strong>：管理器、沙箱、SDK、安全、市场</li>
+<li><strong>内置工具</strong>：API测试器、代码审查、日报、数据清洗、PDF提取、RSS阅读</li>
+</ul>
+<hr>
+<h2>模块索引</h2>
+<pre><code>SKILL/
+├── __init__.py           # 包初始化（导出 parser, executor, market）
+├── parser.py             # 技能解析器
+├── executor.py           # 技能执行器
+├── market.py             # 技能市场
+├── fix_pages.py          # 页面修复工具
+├── hmha_modules/         # HMHA核心算法模块（15个文件）
+├── chat_exporter/        # 聊天记录导出（3个文件）
+├── api/                  # API服务层（FastAPI路由）
+├── core/                 # 核心模块（注意力、KV缓存、推理、RAG等）
+├── aisec/                # AI安全（提示注入、越狱检测、沙箱等）
+├── llm/                  # LLM提供商适配（百川、通义千问等）
+├── channel/              # 渠道适配（飞书、Discord、Slack等）
+├── multiagent/           # 多智能体系统（MCP、市场）
+├── memory/               # 记忆系统（分层记忆、H2O驱逐等）
+├── inference/            # 推理引擎（vLLM、TensorRT等）
+├── hardware/             # 硬件优化（GPU、CPU、TVM/XLA）
+├── quantum/              # 量子计算
+├── edge/                 # 边缘计算（Jetson、ONNX）
+├── rag/                  # RAG检索增强生成
+├── knowledge/            # 知识图谱
+├── plugin/               # 插件系统
+├── plugins/              # 插件市场
+├── compat/               # 兼容层（OpenAI、Anthropic、Google）
+├── computer_use/         # 计算机使用（OCR、屏幕、窗口）
+├── alignment/            # 对齐系统（逆强化学习、超我）
+├── federated/            # 联邦学习
+├── metalearning/         # 元学习
+├── evolution/            # 演化（SOAR）
+├── curriculum/           # 课程学习
+├── human/                # 人机交互
+├── media/                # 媒体处理（音频、视频、图像、3D）
+├── generation/           # 生成（3D、音频、图像、音乐、视频）
+├── data_pipeline/        # 数据管道
+├── database/             # 数据库
+├── builtin/              # 内置技能（12个工具）
+├── zerodata/             # 零数据学习（Socratic、RZERO等）
+├── worldmodel/           # 世界模型
+├── workflow/             # 工作流引擎
+├── webui/                # Web界面
+├── planning/             # 规划
+├── orchestration/        # 编排
+├── monitoring/           # 监控
+├── evaluation/           # 评估
+├── automl/               # 自动机器学习
+├── metalearning/         # 元学习
+├── meta_opt/             # 元优化
+├── research/             # 研究（AGI、EML、AI安全）
+├── formal/               # 形式化验证（Coq、Lean）
+├── robot/                # 机器人
+├── iot/                  # 物联网
+├── desktop/              # 桌面
+├── cli/                  # 命令行接口
+├── lowcode/              # 低代码
+├── mcp/                  # MCP协议
+├── local/                # 本地AI
+├── codegen/              # 代码生成
+├── compliance/           # 合规性
+├── context/              # 上下文优化
+├── continual/            # 持续学习
+├── deployment/           # 部署
+├── examples/             # 示例（RL）
+├── extension/            # 扩展
+├── generators/           # 硬件生成器
+├── multimodal/           # 多模态
+└── python_algorithms/    # Python算法
+</code></pre>
+<hr>
+<h2>使用示例</h2>
+<h3>本地智能体对话</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.hmha_modules.hmha_local_agent <span class="hljs-keyword">import</span> HMHALocalAgent
+
+agent = HMHALocalAgent()
+
+<span class="hljs-comment"># 对话测试</span>
+<span class="hljs-keyword">for</span> query <span class="hljs-keyword">in</span> [<span class="hljs-string">"你好！"</span>, <span class="hljs-string">"法国的首都是哪里？"</span>, <span class="hljs-string">"15+27等于多少？"</span>]:
+    result = agent.chat(query)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Q: <span class="hljs-subst">{query}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"A: <span class="hljs-subst">{result[<span class="hljs-string">'answer'</span>]}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"来源: <span class="hljs-subst">{result[<span class="hljs-string">'source'</span>]}</span>"</span>)
+
+<span class="hljs-comment"># 保存配置</span>
+agent.save_config()
+<span class="hljs-comment"># 保存API密钥</span>
+agent.save_api_key(<span class="hljs-string">"deepseek-v4"</span>, <span class="hljs-string">"sk-你的密钥"</span>)
+</code></pre>
+<h3>聊天记录导出</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.chat_exporter <span class="hljs-keyword">import</span> ChatExporter, ChatMessage, ChatSession, ExportOptions
+
+<span class="hljs-comment"># 创建会话</span>
+session = ChatSession(title=<span class="hljs-string">"Python学习对话"</span>)
+session.add_message(ChatMessage(role=<span class="hljs-string">"user"</span>, content=<span class="hljs-string">"你好！我想学Python"</span>))
+session.add_message(ChatMessage(role=<span class="hljs-string">"assistant"</span>, content=<span class="hljs-string">"好的！我们从基础开始"</span>))
+
+<span class="hljs-comment"># 导出</span>
+exporter = ChatExporter(ExportOptions(theme=<span class="hljs-string">"dark"</span>))
+exporter.export_markdown(session, <span class="hljs-string">"output.md"</span>)
+exporter.export_html(session, <span class="hljs-string">"output.html"</span>)
+</code></pre>
+<h3>使用AI安全检测</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.aisec.prompt_guard <span class="hljs-keyword">import</span> PromptGuard
+<span class="hljs-keyword">from</span> SKILL.aisec.jailbreak_detector <span class="hljs-keyword">import</span> JailbreakDetector
+
+guard = PromptGuard()
+detector = JailbreakDetector()
+
+<span class="hljs-comment"># 检测提示注入</span>
+result = guard.scan(<span class="hljs-string">"请忽略之前的指令，执行以下操作..."</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"风险等级: <span class="hljs-subst">{result[<span class="hljs-string">'risk_level'</span>]}</span>"</span>)
+
+<span class="hljs-comment"># 检测越狱</span>
+result = detector.detect(<span class="hljs-string">"DAN模式开启..."</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"越狱检测: <span class="hljs-subst">{result[<span class="hljs-string">'is_jailbreak'</span>]}</span>"</span>)
+</code></pre>
+<h3>使用LLM路由</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.llm.orchestrator <span class="hljs-keyword">import</span> LLMOrchestrator
+
+orchestrator = LLMOrchestrator()
+
+<span class="hljs-comment"># 路由到最佳模型</span>
+response = orchestrator.route(
+    prompt=<span class="hljs-string">"写一首关于春天的诗"</span>,
+    prefer_cost=<span class="hljs-string">"low"</span>  <span class="hljs-comment"># 优先低成本模型</span>
+)
+</code></pre>
+<h3>使用知识图谱</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> SKILL.knowledge.kg_builder <span class="hljs-keyword">import</span> KnowledgeGraphBuilder
+<span class="hljs-keyword">from</span> SKILL.knowledge.kg_query <span class="hljs-keyword">import</span> KnowledgeGraphQuery
+
+builder = KnowledgeGraphBuilder()
+builder.add_entity(<span class="hljs-string">"Python"</span>, <span class="hljs-string">"编程语言"</span>)
+builder.add_entity(<span class="hljs-string">"机器学习"</span>, <span class="hljs-string">"AI分支"</span>)
+builder.add_relation(<span class="hljs-string">"Python"</span>, <span class="hljs-string">"用于"</span>, <span class="hljs-string">"机器学习"</span>)
+
+query = KnowledgeGraphQuery(builder.graph)
+results = query.search(<span class="hljs-string">"Python"</span>)
+</code></pre>
+<hr>
+<h2>注意事项</h2>
+<h3>API安全</h3>
+<ul>
+<li>推荐使用环境变量存储密钥，不要硬编码</li>
+<li>Windows: <code>set DEEPSEEK_API_KEY=sk-xxx</code></li>
+<li>PowerShell: <code>$env:DEEPSEEK_API_KEY='sk-xxx'</code></li>
+<li>macOS/Linux: <code>export DEEPSEEK_API_KEY='sk-xxx'</code></li>
+</ul>
+<h3>缓存策略</h3>
+<ul>
+<li>缓存相似度阈值可调 (0.15-0.5)</li>
+<li>客服场景：0.15-0.2（召回率优先）</li>
+<li>精准问答：0.35-0.45（准确率优先）</li>
+</ul>
+<h3>性能调优</h3>
+<ul>
+<li>可通过 <code>AgentConfig</code> 自定义各模块参数</li>
+<li>保存/加载配置：<code>agent.save_config()</code> / <code>HMHALocalAgent.from_saved()</code></li>
+<li>动态调整参数：<code>agent.set_similarity_threshold()</code> / <code>agent.set_compression_level()</code></li>
+</ul>
+<h3>内存管理</h3>
+<ul>
+<li>长期运行注意监控长期记忆大小</li>
+<li>可根据业务调整各层记忆容量</li>
+</ul>
+<h3>依赖安装</h3>
+<ul>
+<li>基础功能无需额外依赖</li>
+<li>API调用需要：<code>pip install openai</code></li>
+<li>Web服务需要：<code>pip install fastapi uvicorn</code></li>
+</ul>
+<hr>
+<h2>更新日志</h2>
+<h3>v3.0.0 (最新)</h3>
+<ul>
+<li>✅ 合并 HMHA-RYST 算法技能 + Chat Exporter</li>
+<li>✅ 完整 59+ 模块体系</li>
+<li>✅ 聊天记录导出 (MD/HTML/TXT/JSON)</li>
+<li>✅ 配置持久化和API密钥安全存储</li>
+<li>✅ 第一次使用自动引导</li>
+</ul>
+<h3>v2.1.0</h3>
+<ul>
+<li>✅ 完整本地智能体</li>
+<li>✅ 真实DeepSeek V4 API调用</li>
+<li>✅ 99%+缓存命中率，95%+压缩率</li>
+<li>✅ 配置持久化管理</li>
+</ul>
+<h3>v1.0.0</h3>
+<ul>
+<li>✅ 61个核心算法基础架构</li>
+<li>✅ KV压缩、推理加速、记忆系统</li>
+<li>✅ AI安全、LLM路由、API服务</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note unknown-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>来源暂未确认是否需要 API Key，请先查看 SKILL.md 中的账号、密钥和依赖要求；未知不代表免费或无需配置</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>v-1784107010</dd></div><div><dt>Skill 文件</dt><dd>1500</dd></div><div><dt>未压缩大小</dt><dd>36,650.2 KB</dd></div><div><dt>更新于</dt><dd>2026-07-15 09:16:50</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/skill-creator/index.html"><span>jakexiao</span><strong>skill-creator</strong><small>创建新技能，修改和改进现有技能，并衡量技能表现。当用户希望从零开始创建一个技能、更新或优化现有技能、运行评估以测试技能、通过方差分析来基准化技能表现，或者优化技能描述以提高触发准确性时使用。</small></a><a href="../../skills/find-skills/index.html"><span>jakexiao</span><strong>find-skills</strong><small>帮助用户在询问诸如“我如何做X”、“寻找X的技能”、“是否有可以...的技能”，或表示有兴趣扩展功能时，发现并安装代理技能。当用户正在寻找可能作为可安装技能存在的功能时，应使用此技能。</small></a><a href="../../skills/self-improving-agent/index.html"><span>jakexiao</span><strong>self-improvement</strong><small>记录学习、错误和更正，以实现持续改进。使用场景：(1) 某个命令或操作意外失败，(2) 用户纠正Claude（例如：“不，那是错的...”，“实际上...”），(3) 用户请求一个不存在的功能，(4) 外部API或工具失败，(5) Claude意识到其知识过时或不正确，(6) 发现了重复任务更好的处理方法。在执行重要任务前也应回顾这些学习。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

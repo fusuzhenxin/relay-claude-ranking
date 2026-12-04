@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>万向接 - AI API Gateway</title>
+    <script type="module" crossorigin src="/assets/index-CBGVJ-v7.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-vue-CKAbT-vw.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-misc-BXSsKnhT.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-i18n-BcKQm_4b.js">
+    <link rel="stylesheet" crossorigin href="/assets/vendor-misc-DB0Q8XAf.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-tdGkkYEs.css">
+  <script nonce="KUhxoaQ7jZIwIrQdPDtlEQ==">window.__APP_CONFIG__={"registration_enabled":true,"email_verify_enabled":true,"registration_email_suffix_whitelist":[],"promo_code_enabled":true,"password_reset_enabled":false,"invitation_code_enabled":false,"totp_enabled":false,"turnstile_enabled":true,"turnstile_site_key":"0x4AAAAAAC8aL6Dw2WovzolI","site_name":"万向接","site_logo":"data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgogICAgPHJlY3QgeD0iMzUiIHk9IjM1IiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjMDA2NkZGIi8+CiAgICA8cmVjdCB4PSI0NCIgeT0iMTAiIHdpZHRoPSIxMiIgaGVpZ2h0PSIyMCIgcng9IjMiIGZpbGw9IiMwMDY2RkYiIGZpbGwtb3BhY2l0eT0iMC42Ii8+CiAgICA8cmVjdCB4PSI0NCIgeT0iNzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSIyMCIgcng9IjMiIGZpbGw9IiMwMDY2RkYiIGZpbGwtb3BhY2l0eT0iMC42Ii8+CiAgICA8cmVjdCB4PSIxMCIgeT0iNDQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxMiIgcng9IjMiIGZpbGw9IiMwMDY2RkYiIGZpbGwtb3BhY2l0eT0iMC42Ii8+CiAgICA8cmVjdCB4PSI3MCIgeT0iNDQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxMiIgcng9IjMiIGZpbGw9IiMwMDY2RkYiIGZpbGwtb3BhY2l0eT0iMC42Ii8+CiAgICA8cGF0aCBkPSJNNDUgNTBINTVNNTAgNDVWNTUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=","site_subtitle":"Subscription to API Conversion Platform","api_base_url":"https://ai.jiaxinxinyu.com/","contact_info":"wx:fengfeng02130010","hide_ccs_import_button":false,"purchase_subscription_enabled":true,"purchase_subscription_url":"https://aipay.jiaxinxinyu.com/pay","sora_client_enabled":false,"custom_menu_items":[],"custom_endpoints":[],"linuxdo_oauth_enabled":false,"backend_mode_enabled":false};</script></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

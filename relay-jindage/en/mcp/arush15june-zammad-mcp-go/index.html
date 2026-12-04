@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - zammad-mcp-go MCP Details</title><meta name="description" content="Zammad API的MCP服务端，提供票务系统数据查询和管理功能"><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - zammad-mcp-go MCP Details"><meta property="og:description" content="Zammad API的MCP服务端，提供票务系统数据查询和管理功能"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - zammad-mcp-go MCP Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/mcp/arush15june-zammad-mcp-go/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/mcp/arush15june-zammad-mcp-go/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="" href="../../../en/skills/index.html">Skills</a><a class="active" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../../en/mcp/index.html">← <!-- -->Back to MCP directory</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>Public</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="Click to jump to the runtime guide below"><span class="material-symbols-outlined">dns</span>Local runtime</a></div><h1>zammad-mcp-go</h1><p>Zammad API的MCP服务端，提供票务系统数据查询和管理功能</p></div><aside class="mcp-score-card"><span>Signals</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>Views</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Zammad-go-mcp 服务</h2>
+<p>Zammad-go-mcp 服务用于访问 Zammad 的 API，可实现以下核心功能：</p>
+<ul>
+<li>读取票务和用户列表。</li>
+<li>获取特定票务和用户的详细信息。</li>
+<li>搜索票务和用户。</li>
+<li>创建新票务。</li>
+<li>向现有票务添加备注（文章）。</li>
+<li>获取票务的沟通历史记录（文章）。</li>
+</ul>
+<h2>🚀 快速开始</h2>
+<h3>✨ 主要特性</h3>
+<p>该服务器公开了以下 MCP 资源和工具：</p>
+<h4>资源</h4>
+<p>资源允许 AI 通过 URI 从 Zammad 中以结构化方式读取数据。</p>
+<ul>
+<li><strong><code>zammad://tickets</code></strong>
+<ul>
+<li><strong>名称</strong>：列出票务</li>
+<li><strong>描述</strong>：列出 API 令牌可访问的所有票务。</li>
+<li><strong>MIME 类型</strong>：<code>application/json</code></li>
+</ul>
+</li>
+<li><strong><code>zammad://tickets/{ticket_id}</code></strong>（模板）
+<ul>
+<li><strong>名称</strong>：显示票务（资源）</li>
+<li><strong>描述</strong>：显示特定票务的详细信息，该票务由其 <code>{ticket_id}</code> 标识。</li>
+<li><strong>MIME 类型</strong>：<code>application/json</code></li>
+</ul>
+</li>
+<li><strong><code>zammad://users</code></strong>
+<ul>
+<li><strong>名称</strong>：列出用户</li>
+<li><strong>描述</strong>：列出 API 令牌可访问的所有用户。</li>
+<li><strong>MIME 类型</strong>：<code>application/json</code></li>
+</ul>
+</li>
+<li><strong><code>zammad://users/{user_id}</code></strong>（模板）
+<ul>
+<li><strong>名称</strong>：显示用户（资源）</li>
+<li><strong>描述</strong>：显示特定用户的详细信息，该用户由其 <code>{user_id}</code> 标识。</li>
+<li><strong>MIME 类型</strong>：<code>application/json</code></li>
+</ul>
+</li>
+</ul>
+<h4>工具</h4>
+<p>工具允许 AI 在 Zammad 中执行操作或特定查询。</p>
+<ul>
+<li><strong><code>create_ticket</code></strong>：在 Zammad 中创建新票务。
+<ul>
+<li><strong>必需参数</strong>：<code>title</code>、<code>group</code>、<code>customer</code>（电子邮件或用户 ID）、<code>body</code>。</li>
+<li><strong>可选参数</strong>：<code>tags</code>、<code>priority</code>、<code>status</code>。</li>
+</ul>
+</li>
+<li><strong><code>get_ticket</code></strong>：获取特定票务的详细信息。
+<ul>
+<li><strong>必需参数</strong>：<code>ticket_id</code>。</li>
+</ul>
+</li>
+<li><strong><code>search_tickets</code></strong>：搜索符合条件的票务。
+<ul>
+<li><strong>接受过滤条件</strong>：例如 <code>tag</code>、<code>priority</code>、<code>status</code>。</li>
+</ul>
+</li>
+<li><strong><code>add_comment</code></strong>：向票务添加备注。
+<ul>
+<li><strong>必需参数</strong>：<code>ticket_id</code>、<code>comment</code>。</li>
+</ul>
+</li>
+<li><strong><code>search_users</code></strong>：搜索用户。
+<ul>
+<li><strong>接受过滤条件</strong>：例如 <code>email</code>、<code>name</code>。</li>
+</ul>
+</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>先决条件</h3>
+<h4>系统要求</h4>
+<ul>
+<li><strong>操作系统</strong>：Windows、Linux、macOS</li>
+<li><strong>内存</strong>：至少 512MB</li>
+<li><strong>处理器</strong>：任意现代处理器</li>
+</ul>
+<h4>安装依赖项</h4>
+<p>确保以下库已安装：</p>
+<ul>
+<li><strong>Go</strong>：版本 1.20 或更高。</li>
+<li><strong>Git</strong>：用于克隆仓库。</li>
+</ul>
+<h3>获取 Zammad API 令牌</h3>
+<p>要使用该服务，您需要获取具有适当权限的 Zammad API 令牌，步骤如下：</p>
+<ol>
+<li>登录到 Zammad 系统。</li>
+<li>进入“ administer → User”菜单。</li>
+<li>导航至“API tokens”部分。</li>
+<li>创建新令牌并授予以下权限：
+<ul>
+<li><code>view tickets</code></li>
+<li><code>create ticket</code></li>
+<li><code>update ticket</code></li>
+<li><code>delete ticket</code></li>
+</ul>
+</li>
+</ol>
+<h3>安装与设置</h3>
+<h4>克隆仓库</h4>
+<p>使用 Git 克隆项目仓库：</p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/your-username/zammad-go-mcp.git
+</code></pre>
+<h4>构建二进制文件</h4>
+<p>在项目的根目录中，运行以下命令构建可执行文件：</p>
+<pre><code class="hljs language-bash">go build -o zammad-mcp-go main.go
+</code></pre>
+<p>这将生成一个名为 <code>zammad-mcp-go</code> 的可执行文件（或 <code>zammad-mcp-go.exe</code> 在 Windows 上）。</p>
+<h4>配置环境变量</h4>
+<p>在运行服务之前，设置以下环境变量：</p>
+<ul>
+<li><strong>ZAMMAD_URL</strong>：Zammad 实例的 URL，例如 <code>https://your-zammad-instance.com</code>。</li>
+<li><strong>ZAMMAD_TOKEN</strong>：您创建的 API 令牌。</li>
+</ul>
+<h3>Claude Desktop 配置示例</h3>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"zammad"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+            <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"&lt;path-to&gt;/zammad-go-mcp.exe"</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+                <span class="hljs-attr">"ZAMMAD_URL"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"&lt;zammad_url&gt;"</span><span class="hljs-punctuation">,</span>
+                <span class="hljs-attr">"ZAMMAD_TOKEN"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"&lt;zammad_token&gt;"</span>
+            <span class="hljs-punctuation">}</span>
+        <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>Publisher / author / owner</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>arush15june</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/arush15june/zammad-mcp-go" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>Source repository</a><div class="mcp-publisher-meta"><span><strong>Detail synced</strong><em>2026-05-20 06:09:02</em></span><span><strong>ID</strong><em>arush15june-zammad-mcp-go</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>Technical config</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2,
+  "dev_lang": "go",
+  "mcp_install": {
+    "mcpServers": {
+      "zammad": {
+        "env": {
+          "ZAMMAD_URL": "&lt;zammad_url&gt;",
+          "ZAMMAD_TOKEN": "&lt;zammad_token&gt;"
+        },
+        "args": [],
+        "command": "&lt;path-to&gt;/zammad-go-mcp.exe"
+      }
+    }
+  }
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>Discovery labels</h2></div><div class="mcp-taxonomy-stack"><div><strong>Categories</strong><div class="mcp-tag-row"><span>Business Ops</span></div></div><div><strong>Tags</strong><div class="mcp-tag-row"><span>票务系统</span><span>API接口</span><span>数据管理</span><span>用户查询</span></div></div><div><strong>Locales</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>READY-TO-PASTE CONFIG</span><h2>MCP client config generator</h2><p>Choose your client, fill the required environment variables, then copy a config generated from this server's published metadata</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>This entry does not contain a standard command or remote URL, so a safe client config cannot be generated automatically</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>Runtime guide</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>Hosted runtime</h3></div><p>Hosted servers run from a provider-managed environment. You usually connect the MCP client to the hosted endpoint or follow the provider's authorization flow, without keeping a local process alive</p><ol><li>Open provider connection page</li><li>Authorize or copy endpoint</li><li>Connect from your MCP client</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>Local runtime / other methods</h3></div><p>Local servers run on your own machine or infrastructure. You normally copy the server_config into your MCP client, install the required package, and provide env variables from env_schema when needed</p><ol><li>Copy server_config</li><li>Install required package</li><li>Fill env variables and restart client</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

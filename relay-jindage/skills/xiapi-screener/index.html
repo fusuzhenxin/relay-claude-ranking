@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 虾皮选股器 Skill 详情</title><meta name="description" content="基于技术形态筛选A股股票池，支持VCP、RPS强势股、创新高、高股息等多种形态，并可按涨跌幅、动量、强度等维度排序。触发词：股票筛选、选股、VCP形态、RPS强势股、创新高、技术形态、形态选股、自下而上选股、涨幅最大、跌幅最大、最强股票。适用场景：技术形态选股、趋势跟踪、动量选股、价值选股、按指定维度排序筛选、多条件组合筛选。不适用场景：个股深度基本面分析、财报研究、估值建模。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 虾皮选股器 Skill 详情"><meta property="og:description" content="基于技术形态筛选A股股票池，支持VCP、RPS强势股、创新高、高股息等多种形态，并可按涨跌幅、动量、强度等维度排序。触发词：股票筛选、选股、VCP形态、RPS强势股、创新高、技术形态、形态选股、自下而上选股、涨幅最大、跌幅最大、最强股票。适用场景：技术形态选股、趋势跟踪、动量选股、价值选股、按指定维度排序筛选、多条件组合筛选。不适用场景：个股深度基本面分析、财报研究、估值建模。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 虾皮选股器 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/xiapi-screener/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/xiapi-screener/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>虾皮选股器</h1><p>基于技术形态筛选A股股票池，支持VCP、RPS强势股、创新高、高股息等多种形态，并可按涨跌幅、动量、强度等维度排序。触发词：股票筛选、选股、VCP形态、RPS强势股、创新高、技术形态、形态选股、自下而上选股、涨幅最大、跌幅最大、最强股票。适用场景：技术形态选股、趋势跟踪、动量选股、价值选股、按指定维度排序筛选、多条件组合筛选。不适用场景：个股深度基本面分析、财报研究、估值建模。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_506878eb</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/xiapi-screener/package/index.html" download="虾皮选股器.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3.3K</dd></div><div><dt>安装</dt><dd>31</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>股票筛选器 Skill</h1>
+<p>基于技术形态筛选A股股票，支持VCP、RPS、创新高、高股息等多种形态，进行智能排序和推荐分析。</p>
+<h2>Overview（功能概述）</h2>
+<p>使用大虾皮 API 获取符合特定技术形态的股票列表，按强度、趋势、成交量等维度综合评分，为自下而上选股提供数据支撑。</p>
+<h2>When to Use（何时使用）</h2>
+<p>当用户需要以下功能时触发：</p>
+<ul>
+<li>筛选符合特定技术形态的股票（VCP、RPS、创新高等）</li>
+<li>挖掘动量强势股或价值股</li>
+<li>进行自下而上的选股分析</li>
+<li>查找突破形态或趋势跟踪标的</li>
+<li>按用户指定维度排序筛选，如"今日涨幅最大的股票"、"近期动量最强的股票"等</li>
+</ul>
+<p><strong>具体触发词</strong>：股票筛选、选股、VCP形态、RPS强势股、创新高、技术形态、形态选股、自下而上选股、涨幅最大、跌幅最大、最强股票</p>
+<h2>When Not to Use（何时不使用）</h2>
+<p>以下场景不应使用本 Skill：</p>
+<ul>
+<li>个股深度基本面分析（财报、估值、商业模式研究）</li>
+<li>长线投资标的价值评估</li>
+<li>技术指标详细解读或教学</li>
+<li>债券、基金、期货等其他品种分析</li>
+</ul>
+<h2>Process（流程主体）</h2>
+<h3>Step 0: 前期准备</h3>
+<p><strong>触发条件</strong>：首次使用或 Token 未配置</p>
+<p><strong>跳过条件</strong>：Token 已配置且有效，确认已经配置了Token则跳过该步骤</p>
+<p><strong>完成标准</strong>：API 调用正常，无认证错误</p>
+<p><strong>执行步骤</strong>：</p>
+<p><strong>步骤 0.1：检查 Token 配置状态</strong></p>
+<pre><code class="hljs language-bash">npx daxiapi-cli@latest config get token
+</code></pre>
+<p><strong>步骤 0.2：如未配置，获取 Token</strong></p>
+<ol>
+<li>提示用户访问 <a href="https://daxiapi.com">daxiapi.com</a> 个人主页</li>
+<li>开通 API Token 功能</li>
+<li>获取生成的 Token</li>
+</ol>
+<p><strong>步骤 0.3：配置 Token</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 方式一：通过 CLI 配置（推荐）</span>
+npx daxiapi-cli@latest config <span class="hljs-built_in">set</span> token YOUR_TOKEN_FROM_DAXIAPI
+
+<span class="hljs-comment"># 方式二：设置环境变量</span>
+<span class="hljs-built_in">export</span> DAXIAPI_TOKEN=YOUR_TOKEN_FROM_DAXIAPI
+</code></pre>
+<p><strong>步骤 0.4：验证配置</strong></p>
+<pre><code class="hljs language-bash">npx daxiapi-cli@latest stock pattern vcp
+</code></pre>
+<p>如返回正常数据，则配置成功。</p>
+<hr>
+<h3>Step 1: Agent 循环（获取+分析）</h3>
+<p><strong>目标</strong>：获取符合用户需求的形态股票并进行深入分析</p>
+<p><strong>推荐维度</strong>（根据用户需求选择）：</p>
+<p>| 维度         | CLI 命令                                  | 分析重点                   | 优先级 |
+| ------------ | ----------------------------------------- | -------------------------- | ------ |
+| 形态股票列表 | <code>daxiapi stock pattern &lt;pattern&gt;</code>         | 符合形态的股票清单         | 高     |
+| 板块分布     | 统计股票所属板块                          | 热点板块识别               | 高     |
+| 强度排序     | 按 RPS/SCTR/CS 等指标排序                 | 筛选最强标的               | 高     |
+| 概念题材     | 提取股票所属概念                          | 核心炒作题材               | 中     |
+| 涨幅分析     | 分析 5/10/20 日涨跌幅                     | 趋势持续性判断             | 中     |</p>
+<p><strong>支持的形态类型</strong>：</p>
+<p>| 类型       | 形态代码         | 说明                                       |
+| ---------- | ---------------- | ------------------------------------------ |
+| 价值指标   | <code>gxl</code>            | 股息率大于 3% 的股票                       |
+| 强度指标   | <code>rps</code>            | RPS 大于 70 的股票（欧奈尔 RPS 指标）      |
+| 强度指标   | <code>sctr</code>           | SCTR 大于 70 的股票                        |
+| 强度指标   | <code>rpsTop3</code>        | RPS 行业前三                               |
+| 强度指标   | <code>csTop3</code>         | CS 行业前三                                |
+| 强度指标   | <code>sctrTop3</code>       | SCTR 行业前三                              |
+| 趋势形态   | <code>trendUp</code>        | K 线趋势向上                               |
+| 趋势形态   | <code>newHigh</code>        | 新高附近                                   |
+| 趋势形态   | <code>high_60d</code>       | 创 60 日新高                               |
+| 趋势形态   | <code>crossMa50</code>      | 上穿 MA50                                  |
+| 趋势形态   | <code>crossoverBox</code>   | 价格行为交易法信号 K，上穿箱体             |
+| 趋势形态   | <code>cs_crossover_20</code> | CS 穿过 MA20                              |
+| 成交量形态 | <code>fangliang</code>      | 放量上涨（VCP/3C 形态后放量突破）         |
+| 成交量形态 | <code>fangliangtupo</code>  | 放量突破箱体                               |
+| 涨幅排名   | <code>zdf1dTop3</code>      | 1 日涨幅行业前三                           |
+| 涨幅排名   | <code>zdf5dTop3</code>      | 5 日涨幅行业前三                           |
+| 涨幅排名   | <code>zdf10dTop3</code>     | 10 日涨幅行业前三                          |
+| 涨幅排名   | <code>zdf20dTop3</code>     | 20 日涨幅行业前三                          |
+| 涨幅排名   | <code>shizhiTop3</code>     | 行业市值前三                               |
+| 经典形态   | <code>vcp</code>            | 股魔 VCP 形态（波动收缩形态）              |
+| 经典形态   | <code>joc</code>            | 跨越小溪 Joc                               |
+| 经典形态   | <code>sos</code>            | 强势上涨 SOS                               |
+| 经典形态   | <code>sos_h1</code>         | SOS 之后出现高 1 入场点                    |
+| 经典形态   | <code>spring</code>         | Spring 弹簧形态                            |
+| 经典形态   | <code>w</code>              | SOS 之后出现 W 底吸收                      |
+| 经典形态   | <code>lps</code>            | LPS 最后支撑点，吸筹阶段末期买入信号       |
+| 经典形态   | <code>ibs</code>            | IBS 强势K线，当日放量上涨收盘超昨日高点，K线实体超振幅69% |
+| 回调形态   | <code>bu</code>             | 强势上涨后的回调盘整                       |
+| 强度指标   | <code>strongerThanMarket</code> | 最近走势强于大盘                        |
+| 趋势形态   | <code>crossEma20</code>     | 带量突破 EMA20                             |
+| 趋势形态   | <code>crossoverBox2</code>  | 价格行为交易法信号 K + 缺口                |
+| 趋势形态   | <code>crossoverBox3</code>  | 价格行为交易法信号 K + 缺口 + 趋势向上     |
+| 经典形态   | <code>lps2</code>           | SOS 之后的 LPS=2                           |
+| 经典形态   | <code>lps3</code>           | SOS 之后的 LPS=3                           |
+| 经典形态   | <code>lps4</code>           | SOS 之后的 LPS=4                           |
+| 趋势形态   | <code>willUp</code>         | 逼近关键阻力位、即将突破                   |
+| 动量形态   | <code>mvpStrict</code>      | MVP 严格模式                               |
+| 动量形态   | <code>mvpLoose</code>       | MVP 宽松模式                               |</p>
+<p><strong>多条件筛选流程</strong>：</p>
+<p>当用户提供多个筛选条件时，按以下流程处理：</p>
+<p><strong>步骤 1.1：识别筛选条件类型</strong></p>
+<p>将用户提供的筛选条件分为两类：</p>
+<p>| 类型 | 说明 | 示例 |
+| ---- | ---- | ---- |
+| 主要筛选条件 | 可直接通过 CLI 命令获取的形态 | VCP、SOS、Spring、trendUp、crossoverBox 等 |
+| 二次筛选条件 | 需要在数据获取后进行本地过滤 | SCTR&gt;70、IBS&gt;69、MA20以上、市值&gt;100亿等 |</p>
+<p><strong>步骤 1.2：选择主要筛选条件</strong></p>
+<p>优先级规则：</p>
+<ol>
+<li>如有经典形态（VCP、SOS、Spring、W、LPS），优先使用</li>
+<li>如有趋势形态（trendUp、crossoverBox、newHigh），次优先使用</li>
+<li>如有强度指标（rps、sctr），再次优先使用</li>
+<li>如有多个主要条件，选择最具体的一个</li>
+</ol>
+<p><strong>步骤 1.3：获取数据并二次筛选</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 使用主要筛选条件获取数据</span>
+npx daxiapi-cli@latest stock pattern &lt;pattern&gt;
+
+<span class="hljs-comment"># 2. 对返回的数据应用二次筛选条件</span>
+<span class="hljs-comment"># 参考筛选逻辑见下方"二次筛选条件说明"</span>
+</code></pre>
+<p><strong>支持的二次筛选条件</strong>，二次筛选为获取数据之后，在获取的股票数据中使用下面的筛选字段条件进行筛选</p>
+<p>| 筛选条件 | 二次筛选字段 | 说明 | 筛选逻辑 |
+| -------- | ---- | ---- | -------- |
+| 强度指标 | <code>sctr</code> | SCTR&gt;70，强于市场70%股票 | <code>sctr &gt; 70</code> |
+| 强度指标 | <code>sctr</code> | SCTR&gt;50，强于市场50%股票 | <code>sctr &gt; 50</code> |
+| IBS强度 | <code>ibs</code> | IBS&gt;69，收盘在69%以上 | <code>ibs &gt; 69</code> |
+| 均线位置 | <code>ma20</code> | 价格在20日均线上方 | <code>price &gt; ma20</code> |
+| 均线位置 | <code>ma50</code> | 价格在50日均线上方 | <code>price &gt; ma50</code> |
+| 均线位置 | <code>ma150</code> | 价格在150日均线上方 | <code>price &gt; ma150</code> |
+| 均线位置 | <code>ma200</code> | 价格在200日均线上方 | <code>price &gt; ma200</code> |
+| 均线关系 | <code>ma20</code>、<code>ma50</code> | 20日均线在50日均线上方 | <code>ma20 &gt; ma50</code> |
+| 均线关系 | <code>ma50</code>、<code>ma150</code> | 50日均线在150日均线上方 | <code>ma50 &gt; ma150</code> |
+| 均线关系 | <code>ma150</code>、<code>ma200</code> | 1在200在200日均线上方 | <code>ma150 &gt; ma200</code> |
+| CS指标 | <code>cs</code>,<code>cs_ma20</code> | CS在CS20日均线上方 | <code>cs &gt; cs_ma20 &amp;&amp; cs &gt; -0.3</code> |
+| CS指标 | <code>cs</code> | CS在-2~10之间 | <code>cs &gt; -2.9 &amp;&amp; cs &lt; 10</code> |
+| 市值筛选 | <code>shizhi</code> | 市值大于100亿 | <code>shizhi &gt; 100</code> |
+| 成交量 | <code>vol</code>,<code>vma5</code>,<code>vol1</code> | 放量（成交量&gt;5日均量1.5倍或&gt;昨日1.13倍） | <code>vol &gt; vma5 * 1.5 \|\| vol &gt; vol1 * 1.13</code> |
+| 高潮过滤 | <code>rps_score</code>,<code>cs</code>,<code>sm</code>,<code>ml</code> | 过滤高潮股票 | <code>rps_score &lt; 90 &amp;&amp; cs &lt; 23 &amp;&amp; sm &lt; 15 &amp;&amp; ml &lt; 10</code> |
+| 位置筛选 | <code>low_20d_days</code>,<code>low_60d_days</code> | 在20日/60日低点附近 | <code>low_60d_days &lt; 5 \|\| low_20d_days &lt; 5</code> |
+| 位置筛选 | <code>high_52w_days</code> | 52周新高附近 | <code>high_52w_days &lt; 10</code> |
+| 位置筛选 | <code>low_52w_days</code> | 52周低点附近 | <code>low_52w_days &lt; 10</code> |
+| RSI指标 | <code>rsi</code> | RSI&gt;70 | <code>rsi &gt; 70</code> |
+| RSI指标 | <code>rsi</code> | RSI&lt;30 | <code>rsi &lt; 30</code> |</p>
+<p><strong>二次筛选示例</strong>：</p>
+<p>用户需求："找出VCP形态且SCTR&gt;70、市值&gt;100亿的股票"</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># 1. 识别条件</span>
+<span class="hljs-bullet">-</span> 主要条件：VCP（经典形态）
+<span class="hljs-bullet">-</span> 二次条件：SCTR&gt;70、市值&gt;100亿
+
+<span class="hljs-section"># 2. 获取数据</span>
+npx daxiapi-cli@latest stock pattern vcp
+
+<span class="hljs-section"># 3. 二次筛选</span>
+对返回的数据遍历，每条数据应用二次筛选条件：
+<span class="hljs-bullet">-</span> sctr &gt; 70
+<span class="hljs-bullet">-</span> shizhi &gt; 100
+</code></pre>
+<p><strong>循环流程</strong>：</p>
+<p><strong>每次循环包含</strong>：</p>
+<ol>
+<li>
+<p><strong>获取数据</strong></p>
+<ul>
+<li>执行 CLI 命令：<code>npx daxiapi-cli@latest stock pattern &lt;pattern&gt;</code></li>
+<li>检查数据完整性（股票名称、代码、涨跌幅、强度指标等）</li>
+<li>处理异常情况</li>
+</ul>
+</li>
+<li>
+<p><strong>分析数据</strong></p>
+<ul>
+<li>统计股票所属板块分布</li>
+<li>按强度指标（RPS/SCTR/CS）排序</li>
+<li>分析涨跌幅持续性（5/10/20 日）</li>
+<li>识别核心概念题材</li>
+<li>标记潜在风险点</li>
+</ul>
+</li>
+</ol>
+<p><strong>灵活性</strong>：</p>
+<ul>
+<li>✅ 可根据用户需求选择特定形态</li>
+<li>✅ 可根据数据质量调整分析深度</li>
+<li>✅ 可结合多个形态进行交叉筛选</li>
+<li>✅ <strong>支持多条件组合筛选</strong>：识别主要条件获取数据后，应用二次筛选条件过滤</li>
+<li>✅ <strong>智能条件识别</strong>：自动区分主要筛选条件和二次筛选条件</li>
+</ul>
+<p><strong>完成标准</strong>：</p>
+<ul>
+<li>形态股票数据已获取</li>
+<li>板块分布统计完成</li>
+<li>强度排序已完成</li>
+<li>关键发现已记录</li>
+</ul>
+<hr>
+<h3>Step 2: 汇总报告</h3>
+<p><strong>目标</strong>：整合分析结果，生成结构化报告</p>
+<p><strong>执行步骤</strong>：</p>
+<ol>
+<li><strong>整理发现</strong>：汇总形态股票数据和统计结果</li>
+<li><strong>提炼结论</strong>：识别最强标的和热点板块</li>
+<li><strong>生成报告</strong>：按照模版格式化输出</li>
+</ol>
+<p><strong>报告要求</strong>：</p>
+<ul>
+<li>✅ 结论先行（推荐标的和核心结论）</li>
+<li>✅ 数据支撑（引用具体指标）</li>
+<li>✅ 逻辑清晰（因果明确）</li>
+<li>✅ 格式规范</li>
+<li>✅ 必填项完整：核心结论、关键数据、分析维度、投资建议、免责声明</li>
+<li>✅ 选填项按需输出：后续关注点、风险提示</li>
+</ul>
+<p><strong>完成标准</strong>：</p>
+<ul>
+<li>报告包含所有必填部分</li>
+<li>数据引用准确</li>
+<li>结论有理有据</li>
+</ul>
+<h2>Report Template（报告模版）</h2>
+<h3>股票筛选分析报告</h3>
+<p><strong>报告日期</strong>：[YYYY-MM-DD]
+<strong>筛选形态</strong>：[形态名称]
+<strong>数据截止</strong>：[YYYY-MM-DD] 收盘（必填具体交易日）</p>
+<hr>
+<h4>一、核心结论（必填）</h4>
+<p>[一句话总结筛选结果和核心推荐，不超过 50 字]</p>
+<h4>二、关键数据（必填）</h4>
+<p>| 指标             | 数值   | 说明                 |
+| ---------------- | ------ | -------------------- |
+| 筛选股票总数     | [值]   | 符合形态的股票数量   |
+| 最强板块         | [板块] | 股票分布最多的板块   |
+| 平均涨幅         | [值]%  | 筛选股票平均涨幅     |
+| 平均 RPS         | [值]   | 筛选股票平均 RPS 值  |</p>
+<h4>三、分析维度（必填）</h4>
+<p><strong>维度1：股票清单</strong></p>
+<p>| 股票名称 | 代码 | 涨幅 | RPS | SCTR | CS | 所属板块 | 核心概念 |
+| -------- | ---- | ---- | --- | ---- | -- | -------- | -------- |
+| [名称]   | [代码] | [%]  | [值] | [值] | [值] | [板块]   | [概念]   |</p>
+<p><strong>维度2：板块分布</strong></p>
+<p>| 板块名称 | 股票数量 | 占比   | 代表股票 |
+| -------- | -------- | ------ | -------- |
+| [板块1]  | [数量]   | [%]    | [股票]   |
+| [板块2]  | [数量]   | [%]    | [股票]   |</p>
+<p><strong>维度3：强度分析</strong></p>
+<ul>
+<li>数据来源：<code>npx daxiapi-cli@latest stock pattern &lt;pattern&gt;</code></li>
+<li>最强标的：[股票名称]，RPS=[值]，SCTR=[值]</li>
+<li>强度趋势：[强度变化描述]</li>
+<li>数据支撑：[引用具体数据]</li>
+</ul>
+<h4>四、投资建议（必填）</h4>
+<p>[根据筛选结果给出的关注建议，注意避免绝对化表述]</p>
+<h4>五、后续关注点（可选，精简输出）</h4>
+<ul>
+<li>[需要持续跟踪的形态演变]</li>
+<li>[可能出现的买卖信号]</li>
+</ul>
+<h4>六、风险提示（可选，精简输出）</h4>
+<ul>
+<li>形态失效风险：技术形态可能失败，需设置止损</li>
+<li>市场环境变化：系统性风险可能影响个股表现</li>
+<li>流动性风险：小盘股可能存在流动性不足</li>
+<li>本分析仅供参考，不构成投资建议</li>
+</ul>
+<hr>
+<h4>七、免责声明（必填）</h4>
+<p>本报告使用大虾皮(daxiapi.com)数据 + AI 生成，仅供参考，不构成投资建议。</p>
+<h2>Quality Checks（质量检查）</h2>
+<h3>Red Flags（危险信号）</h3>
+<p>| 危险信号        | 说明                   | 处理方式                   |
+| --------------- | ---------------------- | -------------------------- |
+| 🔴 数据缺失     | 形态股票数据无法获取   | 明确说明，建议稍后重试     |
+| 🔴 数据过期     | 数据非当日更新         | 提醒用户数据时效性         |
+| 🔴 绝对化表述   | 使用"一定涨"等词汇     | 改为"可能"、"大概率"       |
+| 🔴 免责声明缺失 | 未包含免责声明         | 强制补充免责声明           |
+| 🔴 风险提示缺失 | 未提示技术形态风险     | 强制补充风险提示           |</p>
+<h3>Verification（验证要求）</h3>
+<p><strong>必须验证</strong>：</p>
+<ul>
+<li>[ ] 包含核心结论</li>
+<li>[ ] 包含关键数据（股票数量、板块分布等）</li>
+<li>[ ] 包含分析维度（股票清单、板块分布、强度分析）</li>
+<li>[ ] 包含免责声明</li>
+<li>[ ] 数据来源已标注</li>
+<li>[ ] 风险提示已包含</li>
+</ul>
+<h2>Common Pitfalls（常见陷阱）</h2>
+<p>| 陷阱           | 说明                       | 避免方法                   |
+| -------------- | -------------------------- | -------------------------- |
+| 形态误用       | 在不适合的市场环境使用形态 | 结合大盘环境判断形态有效性 |
+| 单一形态依赖   | 只依赖单一形态选股         | 结合多个形态交叉验证       |
+| 绝对化表述     | 使用"肯定涨"等表述         | 改为"可能"、"大概率"       |
+| 忽视风险提示   | 只讲机会不讲风险           | 强制补充技术形态风险提示   |
+| 过度预测       | 预测股价走势               | 改为情景分析或概率判断     |
+| 数据时效忽视   | 使用非当日数据做判断       | 明确标注数据更新时间       |</p>
+<h2>Gotchas（避坑案例）</h2>
+<ul>
+<li>
+<p><strong>401 认证失败（Token 缺失或失效）</strong></p>
+<ul>
+<li>错误表现：<code>401 Unauthorized</code> 或 <code>Authentication failed</code></li>
+<li>修复动作：执行 <code>npx daxiapi-cli@latest config get token</code> 检查配置；若为空或失效，执行 <code>npx daxiapi-cli@latest config set token YOUR_TOKEN_FROM_DAXIAPI</code> 重新配置</li>
+</ul>
+</li>
+<li>
+<p><strong>不支持的形态类型</strong></p>
+<ul>
+<li>错误表现：<code>不支持的形态类型: xxx</code></li>
+<li>修复动作：查看支持的形态列表，使用正确的形态代码</li>
+</ul>
+</li>
+<li>
+<p><strong>空数据返回（市场无符合形态的股票）</strong></p>
+<ul>
+<li>错误表现：返回空数组或无数据</li>
+<li>修复动作：向用户说明当前市场无符合该形态的股票，建议尝试其他形态或等待市场变化</li>
+</ul>
+</li>
+<li>
+<p><strong>429 请求频率超限</strong></p>
+<ul>
+<li>错误表现：<code>429 Too Many Requests</code></li>
+<li>修复动作：等待 30-60 秒后重试</li>
+</ul>
+</li>
+<li>
+<p><strong>多条件筛选无结果</strong></p>
+<ul>
+<li>错误表现：应用多个筛选条件后返回空结果</li>
+<li>修复动作：<!-- -->
+<ol>
+<li>检查筛选条件是否过于严格</li>
+<li>尝试减少二次筛选条件</li>
+<li>向用户说明当前市场无符合所有条件的股票</li>
+<li>建议用户放宽部分条件</li>
+</ol>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>筛选条件识别错误</strong></p>
+<ul>
+<li>错误表现：将二次筛选条件误认为主要筛选条件</li>
+<li>修复动作：参考"筛选条件分类表"，正确识别条件类型</li>
+</ul>
+</li>
+</ul>
+<h2>Key Principles（重要原则）</h2>
+<ol>
+<li><strong>形态适用性</strong>：结合市场环境判断形态有效性</li>
+<li><strong>结论先行</strong>：开头即给出筛选结果和核心推荐</li>
+<li><strong>风险提示</strong>：技术形态存在失效风险，必须提示</li>
+<li><strong>中性表述</strong>：不使用绝对化词汇</li>
+<li><strong>数据支撑</strong>：所有结论引用具体数据</li>
+<li><strong>免责声明</strong>：所有报告必须包含免责声明</li>
+</ol>
+<h2>Error Handling（错误处理）</h2>
+<h3>常见错误</h3>
+<p>| 错误码 | 说明             | 处理方式          |
+| ------ | ---------------- | ----------------- |
+| 401    | 认证失败         | 检查 Token 配置   |
+| 404    | 形态类型不支持   | 检查形态代码拼写  |
+| 429    | 请求频率超限     | 等待后重试        |
+| 500    | 服务器错误       | 稍后重试          |</p>
+<h3>错误报告格式</h3>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## ⚠️ 分析过程中遇到问题</span>
+
+<span class="hljs-strong">**错误类型**</span>：[错误类型]
+<span class="hljs-strong">**错误描述**</span>：[具体描述]
+<span class="hljs-strong">**建议**</span>：[解决方案]
+</code></pre>
+<h2>References</h2>
+<p>详细文档请参考：</p>
+<ul>
+<li><a href="../../skills/references/cli-commands.md/index.html">CLI 命令参考</a></li>
+<li><a href="../../skills/references/token-setup.md/index.html">Token 配置指南</a></li>
+<li><a href="../../skills/references/pattern-types.md/index.html">形态类型说明</a></li>
+<li><a href="../../daxiapi/references/field-descriptions.md/index.html">字段说明</a></li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.5</dd></div><div><dt>Skill 文件</dt><dd>5</dd></div><div><dt>未压缩大小</dt><dd>39.4 KB</dd></div><div><dt>更新于</dt><dd>2026-11-07 15:57:49</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

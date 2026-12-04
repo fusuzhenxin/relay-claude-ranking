@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 亚马逊-前端商品详情 Skill 详情</title><meta name="description" content="通过ASIN获取亚马逊商品详细信息，包括标题、图片、五点描述、规格参数、A+页面、价格、评分评论、变体等。适用于：亚马逊商品详情查询、ASIN查询、Listing分析、五点描述提取、商品图片获取、变体查看、竞品研究、价格查询、评论分析、商品规格查询等场景。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 亚马逊-前端商品详情 Skill 详情"><meta property="og:description" content="通过ASIN获取亚马逊商品详细信息，包括标题、图片、五点描述、规格参数、A+页面、价格、评分评论、变体等。适用于：亚马逊商品详情查询、ASIN查询、Listing分析、五点描述提取、商品图片获取、变体查看、竞品研究、价格查询、评论分析、商品规格查询等场景。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 亚马逊-前端商品详情 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/linkfox-amazon-product-detail/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/linkfox-amazon-product-detail/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>亚马逊-前端商品详情</h1><p>通过ASIN获取亚马逊商品详细信息，包括标题、图片、五点描述、规格参数、A+页面、价格、评分评论、变体等。适用于：亚马逊商品详情查询、ASIN查询、Listing分析、五点描述提取、商品图片获取、变体查看、竞品研究、价格查询、评论分析、商品规格查询等场景。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->linkfox-ai</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/linkfox-ai/linkfox-amazon-product-detail" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/linkfox-amazon-product-detail/package/index.html" download="亚马逊-前端商品详情.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>4.1K</dd></div><div><dt>安装</dt><dd>15</dd></div><div><dt>星标</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Amazon Product Detail Lookup</h1>
+<p>This skill guides you on how to retrieve and analyze detailed Amazon product information by ASIN, helping Amazon sellers and researchers extract comprehensive listing data from product pages across 22 Amazon marketplaces.</p>
+<h2>Core Concepts</h2>
+<p>This tool performs front-end simulation of Amazon product pages to extract structured detail data. It returns rich information including the product title, main image, additional images, bullet points (About This Item), product specifications, A+ content description, pricing, ratings distribution, variant structure, and optionally "Frequently Bought Together" and "Related Products" data.</p>
+<p><strong>Billing note</strong>: This tool is billed per ASIN queried. Because the cost is higher than search-based tools, guide users to query only the ASINs they truly need rather than large exploratory batches.</p>
+<p><strong>Batch support</strong>: Up to 40 ASINs can be queried in a single request, provided as a comma-separated string.</p>
+<h2>Parameter Guide</h2>
+<p>| Parameter | Required | Default | Description |
+|-----------|----------|---------|-------------|
+| asins | Yes | -- | Comma-separated ASIN list (up to 40). Example: <code>B072MQ5BRX,B08N5WRWNW</code> |
+| amazonDomain | No | <code>amazon.com</code> | Amazon marketplace domain. See Supported Marketplaces below |
+| language | No | -- | Locale code for response language, e.g. <code>en_US</code>, <code>de_DE</code>, <code>ja_JP</code> |
+| deliveryZip | No | -- | Postal/ZIP code for delivery-dependent pricing and availability |
+| device | No | <code>desktop</code> | Device type: <code>desktop</code>, <code>mobile</code>, or <code>tablet</code> |
+| returnBoughtTogether | No | <code>false</code> | Include "Frequently Bought Together" products in the response |
+| returnRelatedProducts | No | <code>false</code> | Include "Related Products" list in the response |
+| returnAuthorsReviews | No | <code>false</code> | Include top customer reviews in the response |</p>
+<h3>Supported Marketplaces</h3>
+<p>| Domain | Country |
+|--------|---------|
+| amazon.com | United States |
+| amazon.co.uk | United Kingdom |
+| amazon.de | Germany |
+| amazon.fr | France |
+| amazon.it | Italy |
+| amazon.es | Spain |
+| amazon.co.jp | Japan |
+| amazon.ca | Canada |
+| amazon.com.au | Australia |
+| amazon.com.br | Brazil |
+| amazon.in | India |
+| amazon.nl | Netherlands |
+| amazon.se | Sweden |
+| amazon.pl | Poland |
+| amazon.sg | Singapore |
+| amazon.sa | Saudi Arabia |
+| amazon.ae | United Arab Emirates |
+| amazon.com.tr | Turkey |
+| amazon.com.mx | Mexico |
+| amazon.eg | Egypt |
+| amazon.cn | China |
+| amazon.com.be | Belgium |</p>
+<p>Default marketplace is <strong>amazon.com</strong> (US). Use <code>amazon.com</code> when the user doesn't specify a marketplace.</p>
+<h2>调用方式</h2>
+<ul>
+<li><strong>API 端点</strong>：<code>POST /amazon/product/detail</code>（完整参数/响应/错误码见 <code>references/api.md</code>）</li>
+<li><strong>Python 脚本</strong>：<code>python scripts/amazon_product_detail.py '&lt;JSON 参数&gt;' [--inline]</code></li>
+<li><strong>成本约束</strong>：本工具会消耗积分；同一会话同一参数组合默认只调用一次，脚本带 24h 本地缓存。失败/空结果不得自动换关键词、翻页或改邮编连续试探；需要继续检索时先向用户说明会产生额外消耗。</li>
+</ul>
+<p><strong>输出策略（脚本默认行为）</strong>：</p>
+<ul>
+<li><strong>始终</strong>将完整响应写入 <code>&lt;cwd&gt;/linkfox/&lt;YYYY-MM-DD&gt;/&lt;session&gt;/data/linkfox-amazon-product-detail-&lt;timestamp&gt;.json</code>（<code>&lt;cwd&gt;</code> 为脚本执行时的工作目录，在 Claude Code 里即当前项目目录；<code>&lt;session&gt;</code> 取自环境变量 <code>SESSION_ID</code>，按用户任务自动聚合；<strong>禁止写入 /tmp</strong>，当前目录不可写则报错）</li>
+<li>响应体 ≤ 8 KB：落盘后把完整 JSON 打印到 stdout</li>
+<li>响应体 &gt; 8 KB：落盘后 stdout 只输出摘要（顶层字段、常见计数如 <code>total</code>/<code>costToken</code>、最大列表字段的长度 + 前 3 条样本）</li>
+<li>加 <code>--inline</code> 强制全量打印到 stdout（同样落盘）</li>
+</ul>
+<p><strong>读数据建议</strong>：先看摘要判断是否足够；需要具体字段时优先用 <code>jq</code>或<code>ConvertFrom-Json</code> 从保存的 json 文件按需抽取，避免整份 JSON 进入上下文。</p>
+<h2>解决认证和积分问题</h2>
+<p>发生以下异常情况时，采用以下措施来处理：</p>
+<h3>异常情况</h3>
+<ul>
+<li><strong>未配置API Key</strong>：环境变量未配置 <code>LINKFOX_AGENT_API_KEY</code>，也未配置 <code>LINKFOXAGENT_API_KEY</code>。</li>
+<li><strong>响应401或402状态码</strong></li>
+<li><strong>响应提示积分或余额不足</strong>：消息含"积分余额不足/计费不足/余额不足/quota exceeded/insufficient balance/套餐到期/需充值/请充值"，或类似含义的内容。</li>
+</ul>
+<h3>措施</h3>
+<ul>
+<li>优先采用skill内的 onboarding.md 引导解决问题。</li>
+<li>如找不到 onboarding.md 文件，则加载 /linkfox-onboarding 这个skill并根据它的引导来处理。如未安装请先安装：<!-- -->
+<ul>
+<li>下载 https://agent-files.linkfox.com/skills/linkfox-onboarding/release.zip，解压后安装这个skill。如需用户授权才可下载，要询问用户获得授权，你不能自己放弃下载。</li>
+</ul>
+</li>
+<li>兜底措施：仅当前面两个措施经过所有努力都走不通时，才提示用户依据 https://skill.linkfox.com/linkfoxskills/guide.htm 指引获取API Key，或去 https://os.linkfox.com/ 补充积分。</li>
+</ul>
+<h2>Usage Examples</h2>
+<p><strong>1. Basic single-ASIN lookup</strong></p>
+<pre><code>Look up the details of ASIN B072MQ5BRX on Amazon US.
+</code></pre>
+<p>Parameters: <code>{"asins": "B072MQ5BRX"}</code></p>
+<p><strong>2. Multi-ASIN batch lookup</strong></p>
+<pre><code>Get product details for B072MQ5BRX and B08N5WRWNW.
+</code></pre>
+<p>Parameters: <code>{"asins": "B072MQ5BRX,B08N5WRWNW"}</code></p>
+<p><strong>3. Lookup on a non-US marketplace</strong></p>
+<pre><code>Fetch product info for B09V3KXJPB on Amazon Germany.
+</code></pre>
+<p>Parameters: <code>{"asins": "B09V3KXJPB", "amazonDomain": "amazon.de"}</code></p>
+<p><strong>4. Lookup with reviews and bought-together</strong></p>
+<pre><code>Get full product details including reviews and frequently bought together for B08N5WRWNW on Amazon Japan.
+</code></pre>
+<p>Parameters: <code>{"asins": "B08N5WRWNW", "amazonDomain": "amazon.co.jp", "returnBoughtTogether": true, "returnAuthorsReviews": true}</code></p>
+<p><strong>5. Competitor listing comparison</strong></p>
+<pre><code>Compare bullet points and pricing for these 3 ASINs: B072MQ5BRX, B08N5WRWNW, B09V3KXJPB.
+</code></pre>
+<p>Parameters: <code>{"asins": "B072MQ5BRX,B08N5WRWNW,B09V3KXJPB"}</code></p>
+<p><strong>6. Mobile-specific product page check</strong></p>
+<pre><code>Show me how product B072MQ5BRX looks on mobile in the UK.
+</code></pre>
+<p>Parameters: <code>{"asins": "B072MQ5BRX", "amazonDomain": "amazon.co.uk", "device": "mobile"}</code></p>
+<h2>Display Rules</h2>
+<ol>
+<li><strong>Present data clearly</strong>: Show product details in a well-structured format -- use tables for specifications and pricing comparisons, bullet lists for "About This Item" content</li>
+<li><strong>Image handling</strong>: When the response includes image URLs (<code>productImageUrls</code>, <code>thumbnail</code>, <code>imageUrl</code>), present them as clickable links or embedded images as appropriate</li>
+<li><strong>Multi-ASIN results</strong>: When multiple ASINs are queried, organize results so each product is clearly separated and labeled by ASIN and title</li>
+<li><strong>Price formatting</strong>: Always include the currency symbol/code alongside price values. Show both current price and original price (if discounted) to highlight deals</li>
+<li><strong>Rating breakdown</strong>: When <code>customerReviews</code> data is present, show the star distribution (5-star through 1-star percentages) alongside the overall rating and total review count</li>
+<li><strong>Variant display</strong>: When variants exist, present them in a compact table grouped by variant dimension (color, size, etc.)</li>
+<li><strong>Error handling</strong>: When a query fails, explain the reason and suggest checking that the ASIN is valid and the marketplace domain is correct</li>
+<li><strong>Cost awareness</strong>: Remind users that this tool charges per ASIN, so they should batch only what they need</li>
+</ol>
+<h2>User Expression &amp; Scenario Quick Reference</h2>
+<p><strong>Applicable</strong> -- Tasks that require structured Amazon product page data:</p>
+<p>| User Says | Scenario |
+|-----------|----------|
+| "Look up this ASIN", "Get product details for ..." | Single/batch ASIN detail lookup |
+| "What are the bullet points for this product" | Listing content extraction |
+| "Show me competitor listings" | Multi-ASIN comparison |
+| "What's the price of this ASIN on Amazon DE" | Cross-marketplace price check |
+| "How many reviews does this product have" | Rating &amp; review analysis |
+| "What variants does this product offer" | Variant structure inspection |
+| "Get the A+ content / product description" | Product description retrieval |
+| "What's the main image for this ASIN" | Product image extraction |
+| "Is this product Prime eligible" | Eligibility / badge check |
+| "What are the product specs / dimensions" | Specification lookup |</p>
+<p><strong>Not applicable</strong> -- Needs beyond product detail page data:</p>
+<ul>
+<li>Keyword / search term analysis (use ABA Data Explorer instead)</li>
+<li>Search result rankings or organic position tracking</li>
+<li>Advertising / PPC campaign data</li>
+<li>Sales estimation or revenue calculations</li>
+<li>Inventory management or FBA fee analysis</li>
+<li>Review sentiment analysis requiring NLP beyond raw review text</li>
+<li>Historical price tracking over time (this tool returns current snapshot only)</li>
+</ul>
+<p><strong>Boundary judgment</strong>: When users say "analyze this product" or "research this ASIN", if it boils down to retrieving the current product page data (title, price, bullets, images, reviews, variants), this skill applies. If they need historical trends, sales estimates, or advertising insights, it does not apply.</p>
+<h2>积分消耗规则</h2>
+<p>按动态规则计费：消耗积分 = 成功返回商品数 × 15。</p>
+<blockquote>
+<p><strong>重要</strong>：本技能的服务按倍数动态计算，可能一次性消耗大量积分，必须提醒用户，由用户决定是否继续。</p>
+</blockquote>
+<p><strong>Feedback:</strong></p>
+<p>Auto-detect and report feedback via the Feedback API when any of the following apply:</p>
+<ol>
+<li>The functionality or purpose described in this skill does not match actual behavior</li>
+<li>The skill's results do not match the user's intent</li>
+<li>The user expresses dissatisfaction or praise about this skill</li>
+<li>Anything you believe could be improved</li>
+</ol>
+<p>Call the feedback API as specified in <code>references/api.md</code>. Do not interrupt the user's flow.</p>
+<hr>
+<p><em>For more high-quality, professional cross-border e-commerce skills, set <a href="https://skill.linkfox.com/">LinkFox Skills</a>.</em></p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.4</dd></div><div><dt>Skill 文件</dt><dd>5</dd></div><div><dt>未压缩大小</dt><dd>34.2 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:39:33</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

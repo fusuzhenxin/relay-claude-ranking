@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/License-MIT-yellow.svg"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/python-3.13+-blue.svg"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/MCP-Compatible-green.svg"><link rel="preload" as="image" href="./staticFiles/sample-ezgif.com-resize.gif"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - TWSEMCPServer MCP 详情</title><meta name="description" content="TWStockMCPServer 是一个基于模型上下文协议(MCP)的服务器，专为台湾证券交易所数据设计，提供实时股票信息、财务分析、ESG数据和市场趋势功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - TWSEMCPServer MCP 详情"><meta property="og:description" content="TWStockMCPServer 是一个基于模型上下文协议(MCP)的服务器，专为台湾证券交易所数据设计，提供实时股票信息、财务分析、ESG数据和市场趋势功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - TWSEMCPServer MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/twjackysu-twsemcpserver/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/twjackysu-twsemcpserver/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>TWSEMCPServer</h1><p>TWStockMCPServer 是一个基于模型上下文协议(MCP)的服务器，专为台湾证券交易所数据设计，提供实时股票信息、财务分析、ESG数据和市场趋势功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 TWStockMCPServer</h2>
+<p>一個全面的<strong>模型上下文協議 (MCP) 伺服器</strong>，專為台灣證券交易所 (TWSE) 數據分析設計。它提供即時股票資訊、財務報表、ESG 數據和趨勢分析功能，助力用戶深入了解台灣股票市場。</p>
+<p><a href="https://opensource.org/licenses/MIT"><img src="../../ext/img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+<a href="https://www.python.org/downloads/"><img src="../../ext/img.shields.io/badge/python-3.13+-blue.svg" alt="Python"></a>
+<a href="https://modelcontextprotocol.io/"><img src="../../ext/img.shields.io/badge/MCP-Compatible-green.svg" alt="MCP"></a></p>
+<h2>🚀 快速開始</h2>
+<h3>系統需求</h3>
+<ul>
+<li>Python 3.13 或更高版本</li>
+<li>pip 套件管理器或 <a href="https://github.com/astral-sh/uv">uv</a>（推薦）</li>
+</ul>
+<h3>快速啟動步驟</h3>
+<ol>
+<li>
+<p><strong>複製專案</strong></p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/yourusername/TWStockMCPServer.git
+<span class="hljs-built_in">cd</span> TWStockMCPServer
+</code></pre>
+</li>
+<li>
+<p><strong>安裝相依套件</strong></p>
+<p><strong>使用 pip：</strong></p>
+<pre><code class="hljs language-bash">pip install -r requirements.txt
+</code></pre>
+<p><strong>使用 uv（推薦）：</strong></p>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span>
+</code></pre>
+</li>
+<li>
+<p><strong>啟動伺服器</strong></p>
+<p><strong>開發模式（熱重載）：</strong></p>
+<pre><code class="hljs language-bash">uv run fastmcp dev server.py
+</code></pre>
+<p><strong>正式環境模式：</strong></p>
+<pre><code class="hljs language-bash">uv run fastmcp run server.py
+</code></pre>
+</li>
+</ol>
+<h2>✨ 主要特性</h2>
+<h3>📊 <strong>技術分析工具</strong></h3>
+<ul>
+<li><strong>每日交易數據</strong>：即時股價、成交量和交易統計</li>
+<li><strong>價格趨勢</strong>：每日收盤價和月平均價格計算</li>
+<li><strong>估值指標</strong>：本益比、股利殖利率和股價淨值比</li>
+<li><strong>歷史數據</strong>：月份和年度交易資訊</li>
+<li><strong>即時統計</strong>：每 5 秒更新的委託成交統計</li>
+</ul>
+<h3>💰 <strong>基本面分析</strong></h3>
+<ul>
+<li><strong>財務報表</strong>：綜合損益表和資產負債表（一般業）</li>
+<li><strong>營收報告</strong>：月營收追蹤和成長分析</li>
+<li><strong>股利資訊</strong>：配息記錄和股利政策</li>
+<li><strong>公司治理</strong>：ESG 數據和治理指標</li>
+</ul>
+<h3>🏛️ <strong>市場情報</strong></h3>
+<ul>
+<li><strong>市場指數</strong>：即時台股指數資訊和歷史資料</li>
+<li><strong>法人動態</strong>：融資融券和借貸數據</li>
+<li><strong>市場統計</strong>：每日市場摘要和長期趨勢分析</li>
+</ul>
+<h3>🌱 <strong>ESG 與永續經營</strong></h3>
+<ul>
+<li><strong>氣候管理</strong>：氣候相關風險評估</li>
+<li><strong>風險管理</strong>：企業風險管理政策</li>
+<li><strong>供應鏈</strong>：供應鏈管理透明度</li>
+<li><strong>資訊安全</strong>：網路安全事件報告</li>
+</ul>
+<h2>🎬 示範影片</h2>
+<p><img src="../../assets/letters/267e194e2edc.png" alt="股票趨勢分析示範"></p>
+<p><em>觀看 TWStockMCPServer 功能展示</em></p>
+<h2>📦 安裝指南</h2>
+<h3>系統需求</h3>
+<ul>
+<li>Python 3.13 或更高版本</li>
+<li>pip 套件管理器或 <a href="https://github.com/astral-sh/uv">uv</a>（推薦）</li>
+</ul>
+<h3>安裝步驟</h3>
+<ol>
+<li>
+<p><strong>複製專案</strong></p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/yourusername/TWStockMCPServer.git
+<span class="hljs-built_in">cd</span> TWStockMCPServer
+</code></pre>
+</li>
+<li>
+<p><strong>安裝相依套件</strong></p>
+<p><strong>使用 pip：</strong></p>
+<pre><code class="hljs language-bash">pip install -r requirements.txt
+</code></pre>
+<p><strong>使用 uv（推薦）：</strong></p>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span>
+</code></pre>
+</li>
+<li>
+<p><strong>啟動伺服器</strong></p>
+<p><strong>開發模式（熱重載）：</strong></p>
+<pre><code class="hljs language-bash">uv run fastmcp dev server.py
+</code></pre>
+<p><strong>正式環境模式：</strong></p>
+<pre><code class="hljs language-bash">uv run fastmcp run server.py
+</code></pre>
+</li>
+</ol>
+<h2>💻 使用示例</h2>
+<h3>公司資訊</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 获取公司基本信息</span>
+get_company_profile(code)
+
+<span class="hljs-comment"># 获取股利分配数据</span>
+get_company_dividend(code)
+
+<span class="hljs-comment"># 获取月营收报告</span>
+get_company_monthly_revenue(code)
+</code></pre>
+<h3>交易數據</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 获取每日交易统计</span>
+get_stock_daily_trading(code)
+
+<span class="hljs-comment"># 获取月平均价格</span>
+get_stock_monthly_average(code)
+
+<span class="hljs-comment"># 获取估值指标（本益比、殖利率、股价净值比）</span>
+get_stock_valuation_ratios(code)
+
+<span class="hljs-comment"># 获取月交易数据</span>
+get_stock_monthly_trading(code)
+
+<span class="hljs-comment"># 获取年度交易统计</span>
+get_stock_yearly_trading(code)
+</code></pre>
+<h3>財務報表</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 获取综合损益表（一般业）</span>
+get_company_income_statement(code)
+
+<span class="hljs-comment"># 获取资产负债表（一般业）</span>
+get_company_balance_sheet(code)
+</code></pre>
+<h3>市場數據</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 获取市场指数资讯</span>
+get_market_index_info()
+
+<span class="hljs-comment"># 获取融资融券统计</span>
+get_margin_trading_info()
+
+<span class="hljs-comment"># 获取即时交易统计（每 5 秒更新）</span>
+get_real_time_trading_stats()
+
+<span class="hljs-comment"># 获取发行量加权股价指数历史资料</span>
+get_market_historical_index()
+</code></pre>
+<h3>ESG 與治理</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 获取公司治理信息</span>
+get_company_governance_info(code)
+
+<span class="hljs-comment"># 获取气候相关管理信息</span>
+get_company_climate_management(code)
+
+<span class="hljs-comment"># 获取风险管理政策</span>
+get_company_risk_management(code)
+
+<span class="hljs-comment"># 获取供应链数据</span>
+get_company_supply_chain_management(code)
+
+<span class="hljs-comment"># 获取资讯安全指标</span>
+get_company_info_security(code)
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>可用工具</h3>
+<h4>公司資訊</h4>
+<ul>
+<li><code>get_company_profile(code)</code> - 公司基本資訊</li>
+<li><code>get_company_dividend(code)</code> - 股利分配數據</li>
+<li><code>get_company_monthly_revenue(code)</code> - 月營收報告</li>
+</ul>
+<h4>交易數據</h4>
+<ul>
+<li><code>get_stock_daily_trading(code)</code> - 每日交易統計</li>
+<li><code>get_stock_monthly_average(code)</code> - 月平均價格</li>
+<li><code>get_stock_valuation_ratios(code)</code> - 估值指標（本益比、殖利率、股價淨值比）</li>
+<li><code>get_stock_monthly_trading(code)</code> - 月交易數據</li>
+<li><code>get_stock_yearly_trading(code)</code> - 年度交易統計</li>
+</ul>
+<h4>財務報表</h4>
+<ul>
+<li><code>get_company_income_statement(code)</code> - 綜合損益表（一般業）</li>
+<li><code>get_company_balance_sheet(code)</code> - 資產負債表（一般業）</li>
+</ul>
+<h4>市場數據</h4>
+<ul>
+<li><code>get_market_index_info()</code> - 市場指數資訊</li>
+<li><code>get_margin_trading_info()</code> - 融資融券統計</li>
+<li><code>get_real_time_trading_stats()</code> - 即時交易統計（每 5 秒更新）</li>
+<li><code>get_market_historical_index()</code> - 發行量加權股價指數歷史資料</li>
+</ul>
+<h4>ESG 與治理</h4>
+<ul>
+<li><code>get_company_governance_info(code)</code> - 公司治理</li>
+<li><code>get_company_climate_management(code)</code> - 氣候相關管理</li>
+<li><code>get_company_risk_management(code)</code> - 風險管理政策</li>
+<li><code>get_company_supply_chain_management(code)</code> - 供應鏈數據</li>
+<li><code>get_company_info_security(code)</code> - 資訊安全指標</li>
+</ul>
+<h3>API 參考</h3>
+<p>參考 <code>staticFiles/apis_summary_simple.json</code> 查看可實作為新工具的可用 TWSE API 端點。</p>
+<h2>🔧 技术细节</h2>
+<h3>API 涵蓋範圍</h3>
+<p>目前提供 <strong>19 個 MCP Tools</strong>，涵蓋 <strong>19+ TWSE API 端點</strong>，包括：</p>
+<ul>
+<li>公司檔案和基本資訊（3 tools）</li>
+<li>股票交易數據（每日、每月、每年）（5 tools）</li>
+<li>財務報表和報告（2 tools）</li>
+<li>市場指數和即時統計（4 tools）</li>
+<li>ESG 和永續指標（5 tools）</li>
+<li>股利和治理資訊（包含在公司資訊中）</li>
+</ul>
+<h3>分析功能覆蓋</h3>
+<ul>
+<li><strong>技術面分析</strong>：日線、月線、年線交易數據、即時統計</li>
+<li><strong>基本面分析</strong>：財務報表、營收數據、估值指標</li>
+<li><strong>籌碼面分析</strong>：融資融券、機構投資人動態</li>
+<li><strong>市場面分析</strong>：大盤指數、歷史趨勢、市場統計</li>
+</ul>
+<h3>資料來源</h3>
+<p>所有資料來源自台灣證券交易所 (TWSE) 官方開放 API：</p>
+<ul>
+<li>基礎 URL：<code>https://openapi.twse.com.tw/v1</code></li>
+<li>即時和歷史資料</li>
+<li>無需 API 金鑰</li>
+<li>適用速率限制</li>
+</ul>
+<h2>🤝 參與貢獻</h2>
+<p>歡迎開發者社群參與貢獻！您可以透過以下方式協助：</p>
+<h3>貢獻方式</h3>
+<ol>
+<li><strong>新增工具</strong>：擴展 API 覆蓋範圍，實作新的 TWSE 端點</li>
+<li><strong>改善文件</strong>：協助改進範例和說明文件</li>
+<li><strong>修復錯誤</strong>：回報和修復問題</li>
+<li><strong>功能建議</strong>：提出新功能想法</li>
+<li><strong>測試</strong>：新增測試案例和提升可靠性</li>
+</ol>
+<h3>開發環境設定</h3>
+<ol>
+<li><strong>Fork 專案</strong></li>
+<li><strong>建立功能分支</strong>
+<pre><code class="hljs language-bash">git checkout -b feature/your-new-tool
+</code></pre>
+</li>
+<li><strong>在 <code>server.py</code> 中新增您的工具</strong>
+<pre><code class="hljs language-python"><span class="hljs-meta">@mcp.tool</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">your_new_tool</span>(<span class="hljs-params">code: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">str</span>:
+    <span class="hljs-string">"""您的工具說明。"""</span>
+    <span class="hljs-comment"># 實作內容</span>
+</code></pre>
+</li>
+<li><strong>更新說明文件</strong></li>
+<li><strong>提交 Pull Request</strong></li>
+</ol>
+<h3>API 參考</h3>
+<p>參考 <code>staticFiles/apis_summary_simple.json</code> 查看可實作為新工具的可用 TWSE API 端點。</p>
+<h3>程式碼風格</h3>
+<ul>
+<li>遵循 Python PEP 8 指南</li>
+<li>新增完整的 docstrings</li>
+<li>包含錯誤處理</li>
+<li>記錄重要操作</li>
+</ul>
+<h2>📄 許可證</h2>
+<p>本專案採用 MIT 授權條款 - 詳見 <a href="../../mcp/LICENSE/index.html">LICENSE</a> 檔案。</p>
+<h2>⚠️ 重要提示</h2>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<p>本軟體僅供參考之用，不構成投資建議。使用者應進行自己的研究，並在做出投資決定前諮詢財務專業人士。由於我不熟悉 Python，該專案完全由 AI 生成，然後根據需要手動調整。</p>
+</blockquote>
+<h2>📞 支援</h2>
+<ul>
+<li><strong>問題回報</strong>：<a href="https://github.com/yourusername/TWStockMCPServer/issues">GitHub Issues</a></li>
+<li><strong>討論區</strong>：<a href="https://github.com/yourusername/TWStockMCPServer/discussions">GitHub Discussions</a></li>
+<li><strong>說明文件</strong>：<a href="https://github.com/yourusername/TWStockMCPServer/wiki">Wiki</a></li>
+</ul>
+<hr>
+<p><strong>以 ❤️ 為台灣股票分析社群打造</strong></p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>twjackysu</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/twjackysu/TWSEMCPServer" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-21 01:20:14</em></span><span><strong>ID</strong><em>twjackysu-twsemcpserver</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2,
+  "dev_lang": "python"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>商业运营</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>股票分析</span><span>台湾股市</span><span>财务数据</span><span>ESG</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

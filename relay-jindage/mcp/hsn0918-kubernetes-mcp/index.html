@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - kubernetes-mcp MCP 详情</title><meta name="description" content="Kubernetes MCP是一个基于Go语言实现的模型上下文协议服务器，专为与Kubernetes集群交互设计。它通过MCP协议提供丰富的Kubernetes资源管理功能，支持多种传输方式，并包含集群指标监控、日志分析等高级特性。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - kubernetes-mcp MCP 详情"><meta property="og:description" content="Kubernetes MCP是一个基于Go语言实现的模型上下文协议服务器，专为与Kubernetes集群交互设计。它通过MCP协议提供丰富的Kubernetes资源管理功能，支持多种传输方式，并包含集群指标监控、日志分析等高级特性。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - kubernetes-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/hsn0918-kubernetes-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/hsn0918-kubernetes-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>kubernetes-mcp</h1><p>Kubernetes MCP是一个基于Go语言实现的模型上下文协议服务器，专为与Kubernetes集群交互设计。它通过MCP协议提供丰富的Kubernetes资源管理功能，支持多种传输方式，并包含集群指标监控、日志分析等高级特性。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>16</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Kubernetes MCP 使用文档</h2>
+<p>Kubernetes 多集群平台（MCP）是一个用于统一管理多个 Kubernetes 集群的控制台。借助该平台，用户能够便捷地管理和操作分布在不同地区的 Kubernetes 集群。</p>
+<h2>🚀 快速开始</h2>
+<ol>
+<li>注册并登录 Kubernetes MCP 平台。</li>
+<li>添加你的 Kubernetes 集群信息。</li>
+<li>在多集群视图中查看所有集群的状态和资源使用情况。</li>
+<li>开始对集群进行基本操作，如部署应用、扩展 pod 等。</li>
+</ol>
+<h2>✨ 主要特性</h2>
+<h3>资源管理</h3>
+<ul>
+<li><strong>多集群视图</strong>：可在一个界面上查看和管理所有注册的 Kubernetes 集群。</li>
+<li><strong>资源监控</strong>：能实时监控各个集群的资源使用情况，涵盖 CPU、内存、存储等。</li>
+<li><strong>日志收集与分析</strong>：收集并分析集群中的日志信息，支持错误模式识别、时间分布分析等功能。</li>
+</ul>
+<h3>操作控制</h3>
+<ul>
+<li><strong>集群操作</strong>：提供创建、删除、扩容、缩容等基本操作。</li>
+<li><strong>应用部署</strong>：支持 YAML 文件的上传和部署，实现无代码的应用发布。</li>
+<li><strong>灰度发布</strong>：通过逐步 rollout 的方式确保新版本稳定上线。</li>
+</ul>
+<h3>安全管理</h3>
+<ul>
+<li><strong>角色权限控制</strong>：基于 RBAC 实现细粒度的权限管理。</li>
+<li><strong>认证与授权</strong>：支持多种身份验证机制，如 OAuth、LDAP 等。</li>
+<li><strong>审计日志</strong>：记录所有用户操作，便于安全审计。</li>
+</ul>
+<h3>自动化</h3>
+<ul>
+<li><strong>自动扩缩</strong>：根据资源使用情况自动调整集群规模。</li>
+<li><strong>自愈系统</strong>：监控集群健康状态，自动修复出现的问题。</li>
+<li><strong>定期维护</strong>：执行系统更新、补丁安装等自动化任务。</li>
+</ul>
+<h2>📦 安装指南</h2>
+<p>文档未提及安装相关内容，跳过此章节。</p>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>创建一个新集群</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 使用 kubectl 命令行工具创建一个新的 Kubernetes 集群</span>
+kubectl create cluster --name my-new-cluster --region us-east-1
+</code></pre>
+<h4>部署应用</h4>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">apiVersion:</span> <span class="hljs-string">apps/v1</span>
+<span class="hljs-attr">kind:</span> <span class="hljs-string">Deployment</span>
+<span class="hljs-attr">metadata:</span>
+  <span class="hljs-attr">name:</span> <span class="hljs-string">nginx-deployment</span>
+<span class="hljs-attr">spec:</span>
+  <span class="hljs-attr">replicas:</span> <span class="hljs-number">3</span>
+  <span class="hljs-attr">template:</span>
+    <span class="hljs-attr">metadata:</span>
+      <span class="hljs-attr">labels:</span>
+        <span class="hljs-attr">app:</span> <span class="hljs-string">nginx</span>
+    <span class="hljs-attr">spec:</span>
+      <span class="hljs-attr">containers:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">nginx</span>
+        <span class="hljs-attr">image:</span> <span class="hljs-string">nginx:latest</span>
+        <span class="hljs-attr">ports:</span>
+        <span class="hljs-bullet">-</span> <span class="hljs-attr">containerPort:</span> <span class="hljs-number">80</span>
+</code></pre>
+<h4>扩容 pod</h4>
+<pre><code class="hljs language-bash">kubectl scale deployment nginx-deployment --replicas=5
+</code></pre>
+<h4>获取日志</h4>
+<pre><code class="hljs language-bash">kubectl logs -n my-namespace pods/nginx-deployment-56789-fdcsv
+</code></pre>
+<h3>高级用法</h3>
+<p>文档未提及高级使用场景，此部分暂缺。</p>
+<h2>📚 详细文档</h2>
+<h3>具体功能使用</h3>
+<h4>资源监控</h4>
+<ul>
+<li><strong>节点 metrics</strong>：获取每个节点的 CPU 和内存使用情况。</li>
+<li><strong>pod metrics</strong>：监控具体 pod 的资源消耗情况。</li>
+<li><strong>整体资源统计</strong>：查看整个集群的资源使用概况，包括存储和 pod 数量。</li>
+</ul>
+<h4>日志分析</h4>
+<ul>
+<li><strong>错误模式识别</strong>：识别常见的错误类型及其发生频率。</li>
+<li><strong>时间分布分析</strong>：分析错误随时间的变化趋势。</li>
+<li><strong>HTTP 状态码跟踪</strong>：监控不同 HTTP 状态码的出现情况。</li>
+<li><strong>性能指标</strong>：跟踪响应时间和资源使用统计。</li>
+</ul>
+<h4>集群操作</h4>
+<ul>
+<li><strong>创建集群</strong>：通过平台提供的向导轻松添加新的 Kubernetes 集群。</li>
+<li><strong>删除集群</strong>：安全地移除不再需要的集群。</li>
+<li><strong>扩容/缩容</strong>：根据负载需求动态调整集群规模。</li>
+</ul>
+<h3>API 文档</h3>
+<h4>基本操作</h4>
+<ul>
+<li><strong>List resources</strong>：获取资源列表，支持按命名空间和标签过滤。</li>
+<li><strong>Get resource</strong>：通过名称获取特定资源的 YAML 配置。</li>
+<li><strong>Describe resource</strong>：查看资源的详细描述信息。</li>
+<li><strong>Create resource</strong>：使用 YAML 文件创建新资源。</li>
+<li><strong>Update resource</strong>：更新现有资源配置。</li>
+<li><strong>Delete resource</strong>：删除指定资源。</li>
+</ul>
+<h4>特殊操作</h4>
+<ul>
+<li><strong>Get Pod logs</strong>：获取特定 pod 中容器的日志信息。</li>
+<li><strong>List namespaces</strong>：查看集群中的所有命名空间。</li>
+<li><strong>List nodes</strong>：获取所有节点及其状态信息。</li>
+</ul>
+<h3>配置选项</h3>
+<h4>全局选项</h4>
+<ul>
+<li><strong>Config file</strong>：<code>--kubeconfig</code>（指定 Kubernetes 配置文件路径）</li>
+<li><strong>Log level</strong>：<code>--log-level</code>（日志级别：debug/info/warn/error）</li>
+<li><strong>Log format</strong>：<code>--log-format</code>（日志格式：console/json）</li>
+</ul>
+<h4>SSE 传输特定选项</h4>
+<ul>
+<li><strong>Port</strong>：<code>--port</code>（默认 8080）</li>
+<li><strong>Health check port</strong>：<code>--health-port</code>（默认 8081）</li>
+<li><strong>Base URL</strong>：<code>--base-url</code>（客户端连接到服务器的 URL）</li>
+<li><strong>CORS allowed origins</strong>：<code>--allow-origins</code>（允许的 CORS 域名，逗号分隔或 "*" 表示全部）</li>
+</ul>
+<h2>🔧 技术细节</h2>
+<h3>结构化工具</h3>
+<ul>
+<li><strong>GET_CLUSTER_INFO</strong>：获取集群信息和版本详情。</li>
+<li><strong>GET_API_RESOURCES</strong>：列出集群中可用的 API 资源。</li>
+<li><strong>SEARCH_RESOURCES</strong>：搜索命名空间和资源类型中的内容。</li>
+<li><strong>EXPLAIN_RESOURCE</strong>：获取资源结构和字段详细信息。</li>
+<li><strong>APPLY_MANIFEST</strong>：将 YAML 文件应用到集群。</li>
+<li><strong>VALIDATE_MANIFEST</strong>：验证 YAML 文件格式。</li>
+<li><strong>DIFF_MANIFEST</strong>：比较 YAML 与现有集群资源的差异。</li>
+</ul>
+<h3>提示系统</h3>
+<ul>
+<li><strong>KUBERNETES MCP 提示</strong>：获取关于 Kubernetes 集群管理的提示信息。</li>
+</ul>
+<h2>⚠️ 故障排除</h2>
+<h3>无法连接到集群</h3>
+<ul>
+<li>检查网络配置，确保所有端点可达。</li>
+<li>验证 API 证书的有效性。</li>
+</ul>
+<h3>应用部署失败</h3>
+<ul>
+<li>查看事件日志：<code>kubectl describe deployment nginx-deployment</code></li>
+<li>检查 pods 的状态：<code>kubectl get pods -n my-namespace</code></li>
+</ul>
+<h2>🛡️ 安全注意事项</h2>
+<h3>访问控制</h3>
+<ul>
+<li>使用强密码策略。</li>
+<li>定期审查和更新权限配置。</li>
+</ul>
+<h3>备份与恢复</h3>
+<ul>
+<li>定期备份集群配置和数据。</li>
+<li>制定灾难恢复计划。</li>
+</ul>
+<h2>📖 扩展阅读</h2>
+<h3>文档资源</h3>
+<ul>
+<li><a href="https://kubernetes.io/docs/">Kubernetes 官方文档</a></li>
+<li><a href="https://github.com/your-org/mcp/blob/master/README.md">MCP 平台开发者指南</a></li>
+</ul>
+<h3>交流社区</h3>
+<ul>
+<li>加入 Kubernetes MCP 用户群。</li>
+<li>参与社区讨论，分享使用经验。</li>
+</ul>
+<p>通过以上内容，您可以全面了解和掌握 Kubernetes 多集群平台（MCP）的使用方法及相关功能。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>HSn0918</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/HSn0918/kubernetes-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 05:15:58</em></span><span><strong>ID</strong><em>hsn0918-kubernetes-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "go"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>K8s管理</span><span>协议服务</span><span>集群交互</span><span>资源监控</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>Prompt工程是什么？AI听不懂“人话”的原因及新手提示词入门 - 金大哥</title><meta name="description" content=" 还在抱怨AI“胡说八道”？金大哥用大白话带你揭秘Prompt工程，为什么AI听不懂“人话”？一篇文让你掌握新手提示词技巧，轻松驾驭AI！"><meta name="keywords" content="Prompt工程, AI提示词, AI听不懂人话, 提示词入门, 如何与AI沟通, AI沟通技巧, 金大哥Prompt教程"><meta property="og:title" content="Prompt工程是什么？AI听不懂“人话”的原因及新手提示词入门 - 金大哥"><meta property="og:description" content=" 还在抱怨AI“胡说八道”？金大哥用大白话带你揭秘Prompt工程，为什么AI听不懂“人话”？一篇文让你掌握新手提示词技巧，轻松驾驭AI！"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-05-21T00:38:33.000Z"><meta property="article:modified_time" content="2025-05-21T00:38:33.000Z"><meta property="article:section" content="新手入门"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Prompt工程是什么？AI听不懂“人话”的原因及新手提示词入门 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4040/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4040/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/beginner-start/index.html">新手入门</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">Prompt工程是什么？AI听不懂“人话”的原因及新手提示词入门</span></nav><header class="wordpress-article-header"><h1>Prompt工程是什么？AI听不懂“人话”的原因及新手提示词入门</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-05-21 08:38:33"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年5月21日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>1334<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">嘿，各位金粉宝宝们！我是你们的金大哥。最近是不是经常听到“Prompt工程”这个词？是不是觉得有点高大上，像是什么只有程序员才懂的神秘代码？别挠头了，今天金大哥就用大白话，让你彻底明白...</p></header><div class="wordpress-content"><!-- wp:image {"id":4041,"sizeSlug":"full","linkDestination":"none","align":"center"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>嘿，各位金粉宝宝们！我是你们的金大哥。最近是不是经常听到“Prompt工程”这个词？是不是觉得有点高大上，像是什么只有程序员才懂的神秘代码？别挠头了，今天金大哥就用大白话，让你彻底明白这玩意儿到底是个啥。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>先问你个问题：你平时跟朋友聊天，是不是想啥说啥，随心所欲？嗯，大概是这样。但如果让你去指挥一个机器人完成任务，比如“帮我泡杯咖啡”，你会怎么说？是不是会更明确一点：“请把咖啡豆磨好，用热水冲泡，加两块方糖，送到我的书房。”？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>看到了吗？这就是我们今天的主题——<strong>Prompt工程</strong>的雏形！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>一、AI真的“听不懂人话”吗？</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>你可能会觉得奇怪，AI明明能跟我聊天，能写诗，能画画，怎么会“听不懂人话”呢？其实啊，与其说它“听不懂人话”，不如说它<strong>听不懂“含糊不清的人话”</strong>。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>想想看，当你说“给我写个报告”时，你脑子里可能有一万个细节：关于什么主题、多长、什么风格、给谁看……但AI它不知道啊！它只是个超级强大的“鹦鹉学舌机”加上“联想大师”。它没有常识，没有感情，它只是根据你给的**“提示”**（也就是Prompt），在它学习过的海量数据里，找到最符合你描述的“模式”和“关联”，然后生成内容。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>所以，当你的Prompt像一团浆糊时，AI输出的结果也可能是一团浆糊，甚至“胡说八道”，这我们管它叫“AI幻觉”。这不是AI故意和你作对，而是你给的“指令”不够清晰，它只能“瞎猜”了。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>二、Prompt工程：AI的“说明书”和“方向盘”</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>那“Prompt工程”究竟是啥？简单来说，它就是一门**“教你如何高效地跟AI沟通”的学问和技术**。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>你可以把AI想象成一个超级厉害但有点“呆萌”的实习生。他学富五车，啥都知道，但就是不会揣摩你的心思。Prompt工程，就是你给他写一份<strong>详尽的“工作说明书”</strong>，告诉他：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>你要做什么？</strong>（任务目标）</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>你希望怎么做？</strong>（风格、格式、语气）</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>你有什么参考资料？</strong>（背景信息、例子）</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>你希望结果是什么样子的？</strong>（具体要求）</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>这份“说明书”写得越清楚，越具体，实习生（AI）完成的任务就越符合你的预期，越让你满意。这不就是把“点菜”变成“做菜”，把“模糊的愿望”变成“具体的指令”吗？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>所以，“Prompt工程”其实就是<strong>精心设计和优化你给AI的“提示词”或“指令”</strong>，让AI能够更准确、更高效地理解你的意图，从而生成你想要的高质量内容。它是你驾驭AI这辆“超跑”的**“方向盘”**，帮你把AI带到你想要去的地方。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>三、为啥我们都需要学点Prompt工程？</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>你可能会说，我就是个普通用户，用AI写写周报，画个头像，有必要学这些“工程”吗？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当然有必要！就像你买了辆豪车，总不能只会踩油门刹车吧？了解一点方向盘和档位的配合，能让你开得更稳，跑得更快。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>学点Prompt工程，能帮你：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol><!-- wp:list-item -->
+<li><strong>告别“胡说八道”：</strong> 让AI生成的内容更精准，减少不必要的修改和返工。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>解锁AI潜力：</strong> 发现AI更多隐藏功能和玩法，让它成为你真正的“超级助手”。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>提升效率：</strong> 节省你来回修改Prompt的时间，一次出好活。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>掌握未来技能：</strong> 在AI时代，能高效与AI协作，本身就是一种核心竞争力。</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3>四、Prompt入门小贴士（金大哥的私房菜）</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>金大哥今天就先给你几道“开胃小菜”，让你对Prompt工程有个初步的感受：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>开门见山：</strong> 直接告诉AI你要它做什么。比如，不要说“给我写点东西”，而是“请帮我撰写一篇关于XX主题的博客文章。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>限定角色：</strong> 让AI扮演一个角色，它会更好地理解你的意图。比如，“你是一名资深市场营销专家，请为一款智能音箱撰写广告文案。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>明确要求：</strong> 给出具体的要求，比如字数、语气（幽默、专业）、格式（列表、段落）、关键词等。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>提供示例：</strong> 如果你对输出有明确的偏好，直接给AI一个例子，它会学习你的风格。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>逐步细化：</strong> 如果任务复杂，可以一步一步引导AI，而不是一次性抛出所有要求。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>怎么样？听金大哥这么一说，Prompt工程是不是没那么神秘了？它不是什么高深的编程，更像是一种**“如何与AI高效对话的艺术”**。掌握了这门艺术，你就能更好地驾驭AI，让它真正为你所用！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>好了，今天的“金大哥小课堂”就到这里。下次我们聊聊更具体的Prompt技巧，比如怎么让AI思维更严谨，怎么让它更有创意！期待你的反馈和疑问，我们评论区见！ 来源</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/4728/index.html"><strong>AI工具隐私保护指南：5个技巧，安全使用AI不泄密</strong><span>我们正处在一个AI的“大航海时代”，不是吗？ 每天都有新的、令人兴奋的AI工具像雨后春笋一样冒出来。它们就像一个个被解锁的“魔法技能”：有的能帮你一秒钟写出滴水不漏的营销文案，有的能把你...</span></a><a class="wordpress-related-card" href="../../archives/4697/index.html"><strong>告别AI味儿：5个让AI“说人话”的写作技巧，让文章充满灵魂</strong><span>你有没有过这种感觉？你兴冲冲地把一个想法扔给AI，期待它能妙笔生花，结果得到的却是一篇语法完美、结构完整，但读起来却像一块被机器精准切割、毫无味道的白豆腐。每个字都认识，每个句子...</span></a><a class="wordpress-related-card" href="../../archives/4565/index.html"><strong>AI大模型能否替代人类创作？从效率到情感表达的全面分析</strong><span>随着人工智能的快速发展，AI大模型（如GPT系列和其他类似的模型）在各种领域中显示出了巨大的潜力，尤其是在创作领域。越来越多的创作者开始尝试使用AI来生成内容，从文章到诗歌、小说再到营...</span></a><a class="wordpress-related-card" href="../../archives/4278/index.html"><strong>我该如何开始使用AI工具？给AI新手的5个超实用建议，助你轻松迈出智能探索第一步！</strong><span>在当下这个由人工智能（AI）主导的数字时代，我们几乎每天都能听到关于AI的各种惊人进展。AI不再是科幻电影里的遥远概念，它已经融入到我们生活的方方面面，从智能手机到办公软件，再到我们...</span></a><a class="wordpress-related-card" href="../../archives/4144/index.html"><strong>10个你必须知道的AI常用术语解释（小白秒懂版）</strong><span>最近AI这么火，是不是经常听到什么“大模型”、“算法”、“Prompt”、“幻觉”之类的词，感觉自己像在听天书？想跟上AI的潮流，却总被这些专业名词卡住？ 别怕！今天金大哥就来当你的“AI词典”，专门...</span></a><a class="wordpress-related-card" href="../../archives/4042/index.html"><strong>秒懂LLM与AI绘画：大语言模型与Diffusion模型核心技术揭秘</strong><span>嘿，金粉宝宝们！我是你们的金大哥。最近AI是不是把你给整蒙了？一边是ChatGPT跟你侃侃而谈，另一边是Midjourney、Stable Diffusion画出各种惊艳图片。你是不是好奇：这些AI到底是怎么做到这...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/4036/index.html"><span>上一篇</span><strong>万能小in：开启智能工作新纪元</strong></a><a class="wordpress-adjacent-post" href="../../archives/4042/index.html"><span>下一篇</span><strong>秒懂LLM与AI绘画：大语言模型与Diffusion模型核心技术揭秘</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,378 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,014 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,937 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,771 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,795 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

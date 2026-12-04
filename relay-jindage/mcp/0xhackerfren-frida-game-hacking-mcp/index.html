@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://img.shields.io/badge/MCP-Compatible-blue"><link rel="preload" as="image" href="https://img.shields.io/badge/Python-3.10+-green"><link rel="preload" as="image" href="https://img.shields.io/badge/Frida-16.0+-orange"><link rel="preload" as="image" href="https://img.shields.io/badge/License-MIT-yellow"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - frida-game-hacking-mcp MCP 详情</title><meta name="description" content="一个基于Frida的游戏黑客MCP服务器，提供类似Cheat Engine的内存扫描、数值修改、函数钩子和代码注入能力，支持AI助手进行游戏修改和逆向工程分析。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - frida-game-hacking-mcp MCP 详情"><meta property="og:description" content="一个基于Frida的游戏黑客MCP服务器，提供类似Cheat Engine的内存扫描、数值修改、函数钩子和代码注入能力，支持AI助手进行游戏修改和逆向工程分析。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - frida-game-hacking-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/0xhackerfren-frida-game-hacking-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/0xhackerfren-frida-game-hacking-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>frida-game-hacking-mcp</h1><p>一个基于Frida的游戏黑客MCP服务器，提供类似Cheat Engine的内存扫描、数值修改、函数钩子和代码注入能力，支持AI助手进行游戏修改和逆向工程分析。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Frida Game Hacking MCP</h2>
+<p>Frida Game Hacking MCP 是一个模型上下文协议（MCP）服务器，借助 <a href="https://frida.re/">Frida</a> 为游戏破解提供 <strong>类似 Cheat Engine 的功能</strong>。它能让 AI 助手和自动化工具进行内存扫描、数值修改、模式匹配、函数挂钩和代码注入。</p>
+<p><img src="../../ext/img.shields.io/badge/MCP-Compatible-blue.svg" alt="MCP">
+<img src="../../ext/img.shields.io/badge/Python-3.10+-green" alt="Python">
+<img src="../../ext/img.shields.io/badge/Frida-16.0+-orange" alt="Frida">
+<img src="../../ext/img.shields.io/badge/License-MIT-yellow.svg" alt="License"></p>
+<h2>✨ 主要特性</h2>
+<h3>内存操作（类似 Cheat Engine）</h3>
+<ul>
+<li><strong>数值扫描</strong>：按类型（int8 - 64、float、double、string）在内存中查找数值。</li>
+<li><strong>扫描细化</strong>：使用 <code>scan_next</code>、<code>scan_changed</code>、<code>scan_unchanged</code> 缩小扫描结果范围。</li>
+<li><strong>模式扫描</strong>：支持通配符（<code>??</code>）的字节数组（AoB）扫描。</li>
+<li><strong>内存读写</strong>：能感知类型地读取和修改内存。</li>
+</ul>
+<h3>函数挂钩与代码注入</h3>
+<ul>
+<li><strong>拦截函数</strong>：使用 <code>onEnter</code>/<code>onLeave</code> JavaScript 回调进行挂钩。</li>
+<li><strong>替换函数</strong>：使函数返回自定义值。</li>
+<li><strong>模块挂钩</strong>：通过 <code>module!function</code> 名称进行挂钩。</li>
+<li><strong>符号解析</strong>：将导出解析为地址。</li>
+</ul>
+<h3>进程管理</h3>
+<ul>
+<li><strong>进程枚举</strong>：列出并过滤正在运行的进程。</li>
+<li><strong>附加/分离</strong>：连接到正在运行的进程或从当前进程分离。</li>
+<li><strong>启动与恢复</strong>：以挂起状态启动进程，便于早期挂钩。</li>
+</ul>
+<h3>调试</h3>
+<ul>
+<li><strong>断点</strong>：通过挂钩设置软件断点。</li>
+<li><strong>寄存器访问</strong>：在断点处读取 CPU 寄存器。</li>
+<li><strong>模块分析</strong>：列出模块、导出和导入。</li>
+</ul>
+<h3>窗口交互（Windows）</h3>
+<ul>
+<li><strong>截图捕获</strong>：截取游戏窗口的屏幕截图。</li>
+<li><strong>键盘输入</strong>：向游戏窗口发送按键。</li>
+<li><strong>窗口管理</strong>：列出、聚焦和与窗口交互。</li>
+</ul>
+<h2>📦 安装指南</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 即将支持从 PyPI 安装</span>
+pip install frida-game-hacking-mcp
+
+<span class="hljs-comment"># 或者从源代码安装</span>
+git <span class="hljs-built_in">clone</span> https://github.com/0xhackerfren/frida-game-hacking-mcp.git
+<span class="hljs-built_in">cd</span> frida-game-hacking-mcp
+pip install -e .
+</code></pre>
+<h3>要求</h3>
+<ul>
+<li>Python 3.10 及以上版本</li>
+<li>Frida 16.0 及以上版本</li>
+<li>pywin32、pillow（Windows 系统，用于截图功能）</li>
+</ul>
+<pre><code class="hljs language-bash">pip install frida frida-tools mcp pillow
+<span class="hljs-comment"># 在 Windows 系统上，还需安装：</span>
+pip install pywin32
+</code></pre>
+<h2>🚀 快速开始</h2>
+<h3>运行 MCP 服务器</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 直接运行</span>
+python -m frida_game_hacking_mcp
+
+<span class="hljs-comment"># 或者使用入口点</span>
+frida-game-hacking-mcp
+</code></pre>
+<h3>与 Claude Desktop 进行配置</h3>
+<p>在 <code>claude_desktop_config.json</code> 中添加以下内容：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"frida-game-hacking"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"python"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"-m"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"frida_game_hacking_mcp"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>与其他 MCP 客户端进行配置</h3>
+<p>服务器默认使用标准输入输出传输。使用以下方式连接：</p>
+<ul>
+<li>命令：<code>python -m frida_game_hacking_mcp</code></li>
+<li>传输方式：标准输入输出</li>
+</ul>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>Cheat Engine 工作流程：查找并修改生命值</h4>
+<pre><code>1. 列出进程并找到你的游戏
+   &gt; list_processes("game")
+   
+2. 附加到游戏进程
+   &gt; attach("game.exe")
+   
+3. 初始扫描当前生命值（例如，100）
+   &gt; scan_value(100, "int32")
+   找到：58,869 个地址
+   
+4. 在游戏中受到伤害（生命值变为 95）
+   &gt; scan_next(95)
+   缩小到：1,419 个地址
+   
+5. 重复操作直到找到地址
+   &gt; scan_next(90)
+   缩小到：3 个地址
+   
+6. 获取结果并修改
+   &gt; get_scan_results()
+   &gt; write_memory("0x12345678", "E7030000")  # 小端序表示的 999
+</code></pre>
+<h4>字节数组模式扫描</h4>
+<pre><code># 查找代码模式（适用于游戏更新）
+&gt; attach("game.exe")
+&gt; scan_pattern("89 47 44 ?? ?? 5B 7A", "r-x")
+找到：2 个匹配项
+
+# ?? = 通配字节
+# "r-x" = 可执行内存区域
+</code></pre>
+<h3>高级用法</h3>
+<h4>函数挂钩</h4>
+<pre><code># 挂钩一个函数并记录调用
+&gt; hook_function("0x401234",
+    on_enter="console.log('Args:', args[0], args[1]);",
+    on_leave="console.log('Return:', retval);")
+
+# 使一个函数始终返回成功
+&gt; replace_function("0x401234", 1)
+
+# 通过模块和函数名进行挂钩
+&gt; intercept_module_function("game.dll", "CheckLicense",
+    on_leave="retval.replace(1);")
+</code></pre>
+<h4>早期挂钩（挂起启动）</h4>
+<pre><code># 以挂起状态启动进程
+&gt; spawn("C:/Games/game.exe")
+
+# 在代码运行前设置挂钩
+&gt; hook_function("0x401234", on_enter="...")
+
+# 恢复执行
+&gt; resume()
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>可用工具（共 42 个）</h3>
+<h4>进程管理（6 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>list_processes</code> | 枚举正在运行的进程 |
+| <code>attach</code> | 通过名称或 PID 附加到进程 |
+| <code>detach</code> | 从当前进程分离 |
+| <code>spawn</code> | 以挂起状态启动进程 |
+| <code>resume</code> | 恢复已启动的进程 |
+| <code>get_session_info</code> | 获取当前会话状态 |</p>
+<h4>内存操作（10 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>read_memory</code> | 读取地址处的字节 |
+| <code>write_memory</code> | 向地址写入字节/值 |
+| <code>scan_value</code> | 初始扫描精确值 |
+| <code>scan_next</code> | 使用新值缩小扫描范围 |
+| <code>scan_changed</code> | 查找已更改的值 |
+| <code>scan_unchanged</code> | 查找未更改的值 |
+| <code>scan_pattern</code> | 带通配符的 AoB 模式扫描 |
+| <code>get_scan_results</code> | 获取当前扫描结果 |
+| <code>clear_scan</code> | 重置扫描状态 |
+| <code>list_memory_regions</code> | 列出内存区域 |</p>
+<h4>模块信息（5 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>list_modules</code> | 列出已加载的模块/DLL |
+| <code>get_module_info</code> | 获取模块详细信息 |
+| <code>get_module_exports</code> | 列出模块导出 |
+| <code>get_module_imports</code> | 列出模块导入 |
+| <code>resolve_symbol</code> | 将符号解析为地址 |</p>
+<h4>函数挂钩（6 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>hook_function</code> | 使用回调进行挂钩 |
+| <code>unhook_function</code> | 移除挂钩 |
+| <code>replace_function</code> | 替换函数返回值 |
+| <code>hook_native_function</code> | 使用调用约定进行挂钩 |
+| <code>list_hooks</code> | 列出活动挂钩 |
+| <code>intercept_module_function</code> | 通过 module!function 进行挂钩 |</p>
+<h4>调试（4 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>set_breakpoint</code> | 设置软件断点 |
+| <code>remove_breakpoint</code> | 移除断点 |
+| <code>list_breakpoints</code> | 列出断点 |
+| <code>read_registers</code> | 读取 CPU 寄存器 |</p>
+<h4>脚本管理（3 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>load_script</code> | 加载自定义 Frida JS 脚本 |
+| <code>unload_script</code> | 卸载脚本 |
+| <code>call_rpc</code> | 调用脚本的 RPC 导出 |</p>
+<h4>窗口交互（5 个，仅适用于 Windows）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>list_windows</code> | 枚举可见窗口 |
+| <code>screenshot_window</code> | 将窗口截图保存为 PNG 或 base64 格式 |
+| <code>screenshot_screen</code> | 截取屏幕或区域 |
+| <code>send_key_to_window</code> | 向窗口发送按键 |
+| <code>focus_window</code> | 将窗口置于前台 |</p>
+<h4>标准 MCP（3 个）</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>list_capabilities</code> | 列出所有工具 |
+| <code>get_documentation</code> | 获取帮助和示例 |
+| <code>check_installation</code> | 验证 Frida 是否安装 |</p>
+<h3>值类型</h3>
+<p>| 类型 | 大小 | 描述 |
+|------|------|-------------|
+| <code>int8</code> | 1 字节 | 有符号字节 |
+| <code>uint8</code> | 1 字节 | 无符号字节 |
+| <code>int16</code> | 2 字节 | 有符号短整型 |
+| <code>uint16</code> | 2 字节 | 无符号短整型 |
+| <code>int32</code> | 4 字节 | 有符号整型（最常用） |
+| <code>uint32</code> | 4 字节 | 无符号整型 |
+| <code>int64</code> | 8 字节 | 有符号长整型 |
+| <code>uint64</code> | 8 字节 | 无符号长整型 |
+| <code>float</code> | 4 字节 | 单精度浮点型 |
+| <code>double</code> | 8 字节 | 双精度浮点型 |
+| <code>string</code> | 可变 | 以空字符结尾的字符串 |</p>
+<h3>扫描区域</h3>
+<p>| 区域 | 描述 |
+|--------|-------------|
+| <code>rw-</code> | 读写数据（堆、栈、全局变量） - 值扫描的默认区域 |
+| <code>r-x</code> | 可执行代码 - 模式扫描的默认区域 |
+| <code>rwx</code> | 读写执行（罕见，常可被利用） |
+| <code>r--</code> | 只读数据 |</p>
+<h3>平台支持</h3>
+<ul>
+<li><strong>Windows</strong>：原生支持</li>
+<li><strong>Linux</strong>：原生支持</li>
+<li><strong>macOS</strong>：原生支持</li>
+<li><strong>Android</strong>：通过 frida-server 支持</li>
+<li><strong>iOS</strong>：通过 frida-server（越狱设备）支持</li>
+</ul>
+<h3>使用场景</h3>
+<ul>
+<li><strong>游戏破解</strong>：内存编辑、数值修改、辅助工具开发</li>
+<li><strong>安全研究</strong>：漏洞分析、漏洞利用开发</li>
+<li><strong>逆向工程</strong>：运行时分析、API 挂钩</li>
+<li><strong>软件测试</strong>：故障注入、行为修改</li>
+<li><strong>恶意软件分析</strong>：沙箱环境中的动态分析</li>
+</ul>
+<h2>🔧 技术细节</h2>
+<h3>安全注意事项</h3>
+<p>本工具仅用于以下目的：</p>
+<ul>
+<li>教育用途</li>
+<li>对自己拥有或获得测试许可的软件进行安全研究</li>
+<li>单机/离线游戏的模组开发</li>
+</ul>
+<p><strong>请勿用于以下行为</strong>：</p>
+<ul>
+<li>在线多人游戏作弊</li>
+<li>非法绕过软件保护</li>
+<li>任何恶意目的</li>
+</ul>
+<h3>贡献</h3>
+<p>欢迎贡献代码！请按以下步骤操作：</p>
+<ol>
+<li>分叉仓库</li>
+<li>创建功能分支</li>
+<li>提交拉取请求</li>
+</ol>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证，请参阅 <a href="../../mcp/LICENSE/index.html">LICENSE</a> 文件。</p>
+<h3>致谢</h3>
+<ul>
+<li>基于 Ole Andre Vadla Ravnas 开发的 <a href="https://frida.re/">Frida</a> 构建</li>
+<li>MCP 协议由 <a href="https://github.com/anthropics/anthropic-cookbook/tree/main/misc/model_context_protocol">Anthropic</a> 提供</li>
+<li>受 Dark Byte 开发的 <a href="https://www.cheatengine.org/">Cheat Engine</a> 启发</li>
+</ul>
+<h3>链接</h3>
+<ul>
+<li><a href="https://frida.re/docs/">Frida 文档</a></li>
+<li><a href="https://spec.modelcontextprotocol.io/">MCP 规范</a></li>
+<li><a href="https://github.com/0xhackerfren/frida-game-hacking-mcp/issues">报告问题</a></li>
+</ul>
+<hr>
+<p><em>专为 AI 辅助游戏破解和安全研究而构建。</em></p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>0xhackerfren</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/0xhackerfren/frida-game-hacking-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 09:03:09</em></span><span><strong>ID</strong><em>0xhackerfren-frida-game-hacking-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "python",
+  "mcp_install": {
+    "mcpServers": {
+      "frida-game-hacking": {
+        "args": [
+          "-m",
+          "frida_game_hacking_mcp"
+        ],
+        "command": "python"
+      }
+    }
+  }
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>内容与媒体</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>游戏黑客</span><span>内存修改</span><span>逆向工程</span><span>动态分析</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

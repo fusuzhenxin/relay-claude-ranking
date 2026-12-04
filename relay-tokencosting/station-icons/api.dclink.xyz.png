@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">DCLink</title>
+  <desc id="desc">A rounded triangular mark in white on a black square.</desc>
+  <rect width="512" height="512" fill="#000000"/>
+  <path fill="#FFFFFF" d="M256 134C280 134 286 150 297 171C322 214 344 255 366 297C371 307 376 318 376 326C376 343 360 357 339 357C317 357 276 338 256 338C236 338 195 357 173 357C152 357 136 343 136 326C136 318 141 307 146 297C168 255 190 214 215 171C226 150 232 134 256 134Z"/>
+</svg>

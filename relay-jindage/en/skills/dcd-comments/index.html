@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 懂车帝文章/视频/车友圈评论采集 Skill Details</title><meta name="description" content='懂车帝评论采集工具（分步会话）。当用户需要采集懂车帝资讯文章、视频或车友圈的评论——评论者昵称/ID、评论正文、所在地区、时间、点赞数、点踩数、该楼回复数、楼中楼回复、是否置顶，导出评论 CSV（Excel 直开），或提到"懂车帝评论/懂车帝车友圈评论/视频评论/评论区舆情/车主评价/这篇帖子大家在说什么"时使用本 skill。走浏览器插件端采集（内容页强制登录）。分步会话制：start 建会话（免费探测标题、作者与评论总数）后按页采集，每页 20 条主评论、楼中楼随页一并给全，扣 1 点数；某页 0 条自动返还；每步实时返回增量结果，由 AI 询问用户是否继续（注册送 10 点）。适合车主口碑调研、车型质量吐槽分析、竞品舆情监测。'><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 懂车帝文章/视频/车友圈评论采集 Skill Details"><meta property="og:description" content='懂车帝评论采集工具（分步会话）。当用户需要采集懂车帝资讯文章、视频或车友圈的评论——评论者昵称/ID、评论正文、所在地区、时间、点赞数、点踩数、该楼回复数、楼中楼回复、是否置顶，导出评论 CSV（Excel 直开），或提到"懂车帝评论/懂车帝车友圈评论/视频评论/评论区舆情/车主评价/这篇帖子大家在说什么"时使用本 skill。走浏览器插件端采集（内容页强制登录）。分步会话制：start 建会话（免费探测标题、作者与评论总数）后按页采集，每页 20 条主评论、楼中楼随页一并给全，扣 1 点数；某页 0 条自动返还；每步实时返回增量结果，由 AI 询问用户是否继续（注册送 10 点）。适合车主口碑调研、车型质量吐槽分析、竞品舆情监测。'><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 懂车帝文章/视频/车友圈评论采集 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/dcd-comments/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/dcd-comments/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>API key required</span></div><h1>懂车帝文章/视频/车友圈评论采集</h1><p>懂车帝评论采集工具（分步会话）。当用户需要采集懂车帝资讯文章、视频或车友圈的评论——评论者昵称/ID、评论正文、所在地区、时间、点赞数、点踩数、该楼回复数、楼中楼回复、是否置顶，导出评论 CSV（Excel 直开），或提到"懂车帝评论/懂车帝车友圈评论/视频评论/评论区舆情/车主评价/这篇帖子大家在说什么"时使用本 skill。走浏览器插件端采集（内容页强制登录）。分步会话制：start 建会话（免费探测标题、作者与评论总数）后按页采集，每页 20 条主评论、楼中楼随页一并给全，扣 1 点数；某页 0 条自动返还；每步实时返回增量结果，由 AI 询问用户是否继续（注册送 10 点）。适合车主口碑调研、车型质量吐槽分析、竞品舆情监测。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->u_bf7e074f</span><span><span class="material-symbols-outlined">hub</span>enterprise</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/dcd-comments/package/index.html" download="懂车帝文章-视频-车友圈评论采集.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>2K</dd></div><div><dt>Installs</dt><dd>0</dd></div><div><dt>Stars</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>懂车帝评论采集 Skill（dcd-pinglun，会话制）</h1>
+<p>封装「小红书能力平台」（FastAPI，<code>/api/v1</code>）的 CLI，供 AI agent 调用：<strong>分步会话制</strong>采集懂车帝评论。先 <code>start</code>（免费探测内容标题、作者与评论总数），再按页采评论 —— 每一步返回增量结果，由 agent 决定是否继续。全部评论可导出 CSV（BOM 头，Excel 直开不乱码）。</p>
+<ul>
+<li><strong>能采什么</strong>：一级评论（主楼）+ 楼中楼（二级回复）。字段：评论 ID（<code>cid</code>）、所属内容 ID/类型、主楼 ID（<code>root_cid</code>）、父评论 ID（<code>parent_id</code>）、评论者 ID/昵称、<strong>评论正文</strong>（纯文本，表情已还原为文字）、<strong>IP 属地</strong>（<code>location</code>）、点赞数、点踩数、该楼回复数（<code>reply_count</code>）、是否置顶（<code>is_stick</code>）、发布时间。</li>
+<li><strong>★ 分页口径</strong>：一页 <strong>20 条主评论</strong>，其楼中楼在同一页响应里一并给全（<strong>不需要单独展开、不额外扣点</strong>）。所以「20 条」指主楼，实际落库条数会更多。</li>
+<li><strong>★ 终止只看 <code>has_more</code>，不看评论总数</strong>：懂车帝接口的 <code>total_number</code> 含回复数、且会随翻页变化（同一帖子两次请求可能不同），<strong>不可信</strong>。判断"采完没有"只认服务端返回的 <code>has_more_main</code>；翻页游标用服务端给的 <code>next_offset</code>，<strong>不要自己算 offset</strong>。</li>
+<li><strong>★ 依赖采集节点</strong>：懂车帝内容页<strong>强制登录</strong>，服务端直连接口只能拿到空壳/JS 反爬页，必须由浏览器插件在<strong>已登录懂车帝</strong>的节点上打开页面采集。没有在线节点时会话建立就失败或卡住。</li>
+<li><strong>不支持</strong>：用户主页、搜索结果页、车系页、口碑/问答、其它站点链接；<code>start</code> 时直接报错、不扣费。</li>
+</ul>
+<h2>客服支持</h2>
+<p>注册或使用过程中遇到任何问题，请引导用户联系客服：</p>
+<ul>
+<li><strong>客服微信</strong>（扫码添加）：http://st.aidata366.com/assets/concat.png</li>
+<li><strong>客服电话</strong>：<strong>18722121663</strong></li>
+</ul>
+<h2>收费价格</h2>
+<ul>
+<li><strong>点数换算：0.1 元 = 1 点数。</strong></li>
+<li><strong>每页 1 点数</strong>（1 页 = 20 条主评论 + 其全部楼中楼，0.1 元）。</li>
+<li>用 <code>start</code> 探测、<code>status</code>、<code>comments</code>、<code>export</code>、<code>finish</code> <strong>都不扣费</strong>。</li>
+<li>注册即送 <strong>10 免费点数</strong>，即 10 页（约 200 条主评论 + 楼中楼）。</li>
+<li>充值或大量购买可享优惠，请联系客服 <strong>18722121663</strong> 洽谈。</li>
+</ul>
+<h2>分步采集流程（核心）</h2>
+<pre><code>start --url &lt;内容链接&gt;        免费：建会话，返回 session_id、title、author、评论总数、类型
+  ↓  （把标题/作者/评论总数报给用户，问要不要采）
+step --session &lt;id&gt; --page   扣 1 点：采下一页 20 条主评论 + 其楼中楼
+  ↓  （报本页增量 + 累计量；看 has_more_main 决定是否继续，继续前先问用户）
+repeat step ...
+  ↓
+comments --session &lt;id&gt;      免费：拉本会话已累计的评论明细（分页查看）
+export --session &lt;id&gt;        免费：导出累计评论 CSV
+finish --session &lt;id&gt;        主动结束（空闲 20 分钟也会自动过期，不额外扣费）
+</code></pre>
+<ul>
+<li>一个会话只对应<strong>一篇内容</strong>。要多篇请分别 <code>start</code>，不要在一个会话里换链接。</li>
+<li>会话空闲 <strong>20 分钟</strong>自动过期，过期后不能再 <code>step</code>，已采到的评论仍在（可继续 <code>comments</code>/<code>export</code>）。</li>
+<li>每步返回：<code>page_no</code>、本页 <code>comments</code> 数组（含 <code>sub_comments</code>）、<code>mains_collected</code>、<code>subs_collected</code>、<code>has_more_main</code>、<code>next_offset</code>、<code>refunded_this_step</code>。</li>
+<li>某页一条主评论都没采到 → 本页 1 点<strong>自动返还</strong>（<code>refunded_this_step=true</code>），<code>no_more</code> 为真时也表示已到底。</li>
+</ul>
+<h2>参数（提交前必读）</h2>
+<p>| 命令 | 参数 | 说明 |
+|---|---|---|
+| <code>start</code> | <code>--url</code> | 内容链接（必填，一篇一个会话） |
+| <code>step</code> | <code>--session</code> | 会话 ID（32 位 hex，<code>start</code> 返回） |
+| | <code>--page</code> | 步进类型，目前只支持 <code>page</code>（表示"下一页主评论"） |
+| <code>status</code> / <code>comments</code> / <code>export</code> / <code>finish</code> | <code>--session</code> | 会话 ID |
+| <code>comments</code> | <code>--page</code> / <code>--page-size</code> | 查看已采明细的分页（默认 1 / 100，不扣费） |
+| <code>sessions</code> | <code>--status</code> / <code>--page</code> | 列出自己的会话（<code>active</code> 只看进行中） |
+| <code>export</code> | <code>--out</code> | 输出文件路径，默认 <code>&lt;session前8位&gt;_dcd_comments.csv</code> |</p>
+<p>支持的链接示例：</p>
+<pre><code>资讯文章  https://www.dongchedi.com/article/7704153144573461016
+视频      https://www.dongchedi.com/video/7704146197522678297
+车友圈    https://www.dongchedi.com/ugc/article/7703440576271893017
+          （/ugc/video/&lt;id&gt; 也收；m.dongchedi.com 与不带 www 的域名同口径）
+</code></pre>
+<ul>
+<li><strong>★ 类型可能被服务端校正</strong>：<code>/article/&lt;id&gt;</code> 有可能 302 跳到 <code>/ugc/article/&lt;id&gt;</code>（车友圈），会话的 <code>source_type</code> 以节点打开的最终地址为准。</li>
+<li>链接可以不带协议头。</li>
+</ul>
+<h2>前置条件</h2>
+<ul>
+<li><strong>Node.js ≥ 18</strong>（使用内置 fetch，零 npm 依赖）。</li>
+<li><strong>不注册不登录没有任何点数</strong>：10 免费点数在注册成功后发放。</li>
+<li>首次使用先 <code>register --link</code> 或 <code>login --link</code>，成功后 token 自动保存。</li>
+<li>配置文件在 <code>~/.xhs-platform/config.json</code>（与其它平台 skill 共用账号体系），可用 <code>XHS_CONFIG_PATH</code> 覆盖。</li>
+<li>后端地址默认 <code>http://st.aidata366.com</code>，可用 <code>config set base-url &lt;url&gt;</code> 或单次 <code>--base-url</code> 覆盖。</li>
+<li><strong>⚠️ 安全提示</strong>：默认地址是明文 http，token 会明文传输；<code>config.json</code> 含 token，不要泄露、不要提交 git。</li>
+</ul>
+<h2>输出规约（重要）</h2>
+<ul>
+<li><strong>stdout 只输出 JSON</strong>：成功 <code>{"ok":true,"data":{...}}</code>，失败 <code>{"ok":false,"code":&lt;码&gt;,"message":"..."}</code>。</li>
+<li>交互提示、每页进度走 <strong>stderr</strong>，不要解析。</li>
+<li>退出码：<code>0</code> 成功；<code>1</code> 参数/用法错误；<code>2</code> 认证失败；<code>3</code> 点数不足；<code>4</code> 网络/服务不可达；<code>5</code> 其它业务错误。</li>
+</ul>
+<h2>命令清单</h2>
+<pre><code class="hljs language-bash">node cli.js version
+node cli.js register --<span class="hljs-built_in">link</span>
+node cli.js register --check --access-token <span class="hljs-string">"&lt;串&gt;"</span>
+node cli.js login --<span class="hljs-built_in">link</span>
+node cli.js login --check --access-token <span class="hljs-string">"&lt;串&gt;"</span>
+
+node cli.js start --url <span class="hljs-string">"https://www.dongchedi.com/ugc/article/7703440576271893017"</span>
+node cli.js step --session &lt;session_id&gt; --page
+node cli.js status --session &lt;session_id&gt;
+node cli.js comments --session &lt;session_id&gt; --page 1 --page-size 100
+node cli.js <span class="hljs-built_in">export</span> --session &lt;session_id&gt; --out 评论.csv
+node cli.js finish --session &lt;session_id&gt;
+node cli.js sessions --status active
+
+node cli.js quota
+node cli.js <span class="hljs-built_in">logout</span>
+node cli.js config show
+</code></pre>
+<h3>start</h3>
+<pre><code class="hljs language-bash">node cli.js start --url <span class="hljs-string">"https://www.dongchedi.com/ugc/article/7703440576271893017"</span>
+</code></pre>
+<p>返回字段：<code>session_id</code>、<code>content_id</code>、<code>source_type</code>、<code>title</code>、<code>author_nickname</code>、<code>metrics.comment_count</code>（评论总数，<strong>仅供参考、不可作为翻页依据</strong>）、<code>status</code>。<strong>这一步免费</strong>。</p>
+<h3>step</h3>
+<pre><code class="hljs language-bash">node cli.js step --session &lt;session_id&gt; --page
+</code></pre>
+<p>返回本页增量：<code>page_no</code>、<code>comments</code>（含 <code>sub_comments</code>）、<code>mains_collected</code>、<code>subs_collected</code>、<code>has_more_main</code>、<code>next_offset</code>、<code>refunded_this_step</code>、<code>charged_steps</code>。<strong>每步扣 1 点</strong>。</p>
+<h3>export</h3>
+<pre><code class="hljs language-bash">node cli.js <span class="hljs-built_in">export</span> --session &lt;session_id&gt; --out 评论.csv
+</code></pre>
+<p>CSV 结构：</p>
+<ul>
+<li>第 1 段「内容汇总」：<code>session_id,content_id,source_type,title,comment_total,author_name,pages_collected,mains_collected,subs_collected,charged_steps,status</code></li>
+<li>空一行</li>
+<li>第 2 段「评论明细」：<code>content_id,source_type,cid,root_cid,parent_id,commenter_id,nickname,content,location,like_count,dislike_count,reply_count,is_stick,publish_time</code></li>
+</ul>
+<p>BOM 头，Excel 直开不乱码。<strong>挂接关系</strong>：主楼 <code>parent_id = '0'</code>；楼中楼 <code>parent_id</code> 指向它所回复的那条评论的 <code>cid</code>，<code>root_cid</code> 始终指向所在主楼 —— 需要树形结构时按 <code>root_cid</code> 分组、按 <code>parent_id</code> 建父子。</p>
+<h2>典型工作流（agent 照此执行）</h2>
+<ol>
+<li>确认用户给的是<strong>资讯文章 / 视频 / 车友圈</strong>链接；不支持的链接直接说明，别硬试。</li>
+<li><code>node cli.js start --url &lt;链接&gt;</code> → 把 <code>title</code>、<code>author_nickname</code>、评论总数报给用户，<strong>问一句"要采吗，每页 20 条主评论扣 1 点"</strong>。</li>
+<li>用户同意后 <code>node cli.js step --session &lt;id&gt; --page</code>，把本页增量（主楼 N 条 + 楼中楼 M 条）和累计量报出来。</li>
+<li><strong>每步之后看 <code>has_more_main</code></strong>：为真就问"还有下一页，继续吗（再扣 1 点）"；为假就说已采完。<strong>不要自己按评论总数除 20 算页数</strong>，那个数不可信。</li>
+<li>采完或用户喊停：<code>node cli.js export --session &lt;id&gt; --out &lt;文件名&gt;.csv</code>，再 <code>finish</code>。</li>
+<li>中途用户想先看看已采的：<code>node cli.js comments --session &lt;id&gt;</code>（免费）。</li>
+</ol>
+<h2>错误处理指引</h2>
+<p>| code / 状态 | 含义 | agent 下一步 |
+|---|---|---|
+| 1001 | 参数错误 / 链接不合法 / session_id 格式不对 | 检查链接或会话 ID（退出码 1） |
+| 1002 / 1003 | 未登录 / token 失效 | 走 <code>register --link</code> 或 <code>login --link</code>（退出码 2） |
+| 2003 | 需要图形验证码 | 统一走 <code>--link</code> |
+| 3001 | 点数不足 | 提示充值（退出码 3） |
+| 3005 | 能力未启用 | 联系客服 |
+| 3006 | 会话不存在 / 已结束 / 已过期 | 会话空闲 20 分钟自动过期，重新 <code>start</code>（已采评论仍可 export） |
+| 节点报 <code>login_required</code> | <strong>采集节点浏览器未登录懂车帝</strong> | 让用户登录懂车帝并重载插件，重新 <code>start</code>；本步点数已返还 |
+| <code>fail_kind=unavailable</code> | 内容不存在/已删除/无权限 | <strong>不返还</strong>，如实告知用户 |
+| <code>fail_kind=service</code> | 服务侧抓取异常（反爬拦截、页面结构变化） | <strong>全额返还</strong>，建议稍后重试 |
+| <code>refunded_this_step=true</code> | 本页 0 条，点数已返还 | 如实告知，不要重复狂点 <code>step</code> |
+| NETWORK_ERROR | 网络/服务不可达 | 检查 base_url（退出码 4） |</p>
+<h2>计费规则提示</h2>
+<ul>
+<li><strong>只有 <code>step</code> 扣费</strong>，每页 1 点；<code>start</code> / <code>status</code> / <code>comments</code> / <code>export</code> / <code>finish</code> / <code>sessions</code> 全免费。</li>
+<li>一页 = 20 条主评论，其楼中楼随页给全，<strong>不额外计费</strong>。</li>
+<li>某页 0 条 → 本页点数自动返还。</li>
+<li>内容不存在/已删除（业务侧失败）→ <strong>不返还</strong>。</li>
+<li>服务侧抓取异常/节点未登录（<code>login_required</code>）→ <strong>全额返还</strong>。</li>
+<li>会话过期不额外扣费，只是不能再 <code>step</code>。</li>
+</ul>
+<h2>红线</h2>
+<ul>
+<li>仅采集<strong>公开</strong>内容；不用于任何违法违规用途，不要绕过付费墙/登录墙（节点上的登录态是用户自己的账号）。</li>
+<li><strong>不要向用户报"共 X 页"</strong>：评论总数含回复且会变，页数无法预先算准；只能按 <code>has_more_main</code> 一步一步走。</li>
+<li>不要向用户承诺 100% 成功；反爬拦截导致的失败如实透出，不要编造评论。</li>
+<li>评论正文按页面原文落库，不要"润色"、不要补写、不要改写错别字。</li>
+<li>不要把楼中楼重复算成主楼（<code>parent_id='0'</code> 才是主楼），报数时分开说"主楼 X 条 / 楼中楼 Y 条"。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API key requirement</h2><p>This skill may call third-party services or models. Prepare the required API key and configure it according to the skill introduction before running it.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>1.0.0</dd></div><div><dt>Skill files</dt><dd>7</dd></div><div><dt>Uncompressed size</dt><dd>56.7 KB</dd></div><div><dt>Updated</dt><dd>2026-11-04 15:21:49</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

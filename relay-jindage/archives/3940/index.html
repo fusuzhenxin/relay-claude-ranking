@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>AI听不懂你？5个Prompt基础写作原则，让AI告别“猜猜猜”！| 金大哥说 AI - 金大哥</title><meta name="description" content="还在为AI听不懂指令而烦恼？金大哥分享5个基础Prompt写作原则：具体化、给上下文、设边界、化繁为简、用榜样，助你写出清晰指令，让AI不再“猜猜猜”，高效协作！"><meta name="keywords" content="Prompt写作原则,AI提示词技巧,清晰Prompt,避免AI误解,基础Prompt教程,提高AI理解,有效沟通AI,Prompt优化,金大哥说AI"><meta property="og:title" content="AI听不懂你？5个Prompt基础写作原则，让AI告别“猜猜猜”！| 金大哥说 AI - 金大哥"><meta property="og:description" content="还在为AI听不懂指令而烦恼？金大哥分享5个基础Prompt写作原则：具体化、给上下文、设边界、化繁为简、用榜样，助你写出清晰指令，让AI不再“猜猜猜”，高效协作！"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-05-14T00:05:31.000Z"><meta property="article:modified_time" content="2025-05-14T00:05:31.000Z"><meta property="article:section" content="Prompt 工程学院"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI听不懂你？5个Prompt基础写作原则，让AI告别“猜猜猜”！| 金大哥说 AI - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/3940/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/3940/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/prompt-engineering-academy/index.html">Prompt 工程学院</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">AI听不懂你？5个Prompt基础写作原则，让AI告别“猜猜猜”！</span></nav><header class="wordpress-article-header"><h1>AI听不懂你？5个Prompt基础写作原则，让AI告别“猜猜猜”！</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-05-14 08:05:31"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年5月14日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>1352<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">各位“Prompt 工程学院”的同学们，金大哥又和大家见面啦！ 在之前的课程里，咱们知道了 Prompt 是和 AI 沟通的“钥匙”，也了解了构建一个好 Prompt 的“万能结构”和“核心四要素”（角色、任务、...</p></header><div class="wordpress-content"><!-- wp:image {"id":3941,"sizeSlug":"full","linkDestination":"none","align":"center"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>各位“Prompt 工程学院”的同学们，金大哥又和大家见面啦！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>在之前的课程里，咱们知道了 Prompt 是和 AI 沟通的“钥匙”，也了解了构建一个好 Prompt 的“万能结构”和“核心四要素”（角色、任务、背景、输出要求）。理论知识储备了一些，是不是感觉对 Prompt 有了更深的理解？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>但理论归理论，一到实际操作，可能还是会遇到 AI “答非所问”、“胡言乱语”，或者干脆给你一个“我没听懂”的表情。这时候，你是不是又想抓狂了？“我都按结构写了，它怎么还是‘不开窍’呢？”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>别急，问题很可能出在咱们 Prompt 的**“清晰度”**上！AI 再智能，它毕竟不是你肚子里的蛔虫，它没法像人一样通过你的语气、表情、甚至一个眼神来“猜”你的真实意图。你给它的指令如果模棱两可、含糊不清，那它可不就得开启“我猜，我猜，我猜猜猜”模式了嘛！结果自然就容易跑偏。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>所以，今天“金大哥”要跟大家分享的，就是<strong>避免 AI“猜猜猜”的 5 个基础 Prompt 写作原则</strong>。掌握了这些原则，你就能让你的 Prompt 像“高清导航”一样精准，指哪打哪，让 AI 心甘情愿、准确高效地为你服务！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>原则一：【具体！具体！再具体！重要的事情说三遍！】</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>这是最核心，也是最容易被忽略的一点。咱们人类交流，很多时候依赖默契和“你懂的”，但跟 AI 说话，千万别指望它有这种“心有灵犀”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>痛点：</strong> 你说“写一篇关于猫的文章”，AI 可能给你一篇关于猫的生理习性、一篇关于猫的文学作品分析，甚至是一篇关于大型猫科动物的科普。因为它不知道你到底想要哪种“猫文章”！</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>“药方”：</strong> 把你的需求<strong>尽可能地细化和具体化</strong>。<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>反面教材：</strong> “帮我画一张风景画。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>正面教材：</strong> “请帮我生成一张<strong>印象派风格</strong>的风景画，描绘<strong>傍晚时分宁静的普罗旺斯薰衣草田</strong>，远景有<strong>古朴的石屋</strong>，天空是<strong>橘粉色调的晚霞</strong>，画面要有<strong>温暖、浪漫</strong>的氛围。”</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>类比：</strong> 就像你去餐厅点菜，只说“来份吃的”，厨师肯定一脸懵。你得说清楚是“宫保鸡丁，少放辣，多加花生米”，厨师才能做出你想要的菜，对吧？</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>原则二：【提供必要的“GPS”—— 上下文信息不能少！】</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>AI 虽然“博览群书”，但它并不知道你此刻面临的具体情境。提供充足的上下文信息，就像给 AI 的“大脑”装上了 GPS，能帮它准确定位，理解你的真实需求。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>痛点：</strong> 你让 AI “写一封道歉信”，它可能写得文采飞扬，但完全没抓住道歉的重点和对象。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>“药方”：</strong> 清晰地告诉 AI <strong>事情的起因、经过、涉及的人物、你的目的</strong>等。<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>反面教材：</strong> “总结一下这个产品。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>正面教材：</strong> “我正在为一个<strong>面向年轻程序员的在线代码学习平台</strong>撰写产品介绍。这个平台的核心优势是<strong>互动性强、案例丰富、社区活跃</strong>。请你帮我总结一下这个平台的主要卖点，用于<strong>社交媒体推广，字数控制在150字以内，风格要活泼有趣</strong>。”</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>类比：</strong> 你让朋友帮你去机场接人，光说“去接个人”肯定不行，你得告诉他是哪个航班、几点到、接谁、长什么样，对不对？</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>原则三：【设定“边界”—— 明确你不想要什么！】</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>有时候，告诉 AI “不要做什么”和告诉它“要做什么”同样重要，甚至更重要！这就是所谓的**“负面提示” (Negative Prompts)** 的妙用。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>痛点：</strong> 你让 AI 画一只可爱的猫，结果它画出来的猫眼神凶狠，或者背景乱七八糟。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>“药方”：</strong> 明确指出你不希望在结果中看到的元素或风格。<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>示例 (AI绘画)：</strong> “一只可爱的布偶猫，趴在窗台上，阳光明媚。<strong>不要出现：</strong> 恐怖元素、暗黑风格、变形的肢体。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>示例 (文本生成)：</strong> “写一段关于这款新手机的推荐语，突出其拍照功能和长续航。<strong>请避免使用过于夸张的形容词和无法证实的数据。</strong>”</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>类比：</strong> 你装修房子，不仅要告诉设计师你喜欢什么风格，也要告诉他你绝对不想要什么颜色、什么材质，这样才能避免“踩雷”。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>原则四：【化繁为简——复杂任务“分而治之”！】</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>一口吃不成个胖子，AI 也一样。面对一个特别复杂、包含多个步骤的任务，如果你试图用一个超长的 Prompt 让 AI 一次性搞定，结果往往不尽如人意。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>痛点：</strong> 你让 AI “写一份完整的市场调研报告，包括行业分析、竞品分析、用户画像、推广策略和预算规划”，它可能会顾此失彼，或者在某个环节就“卡壳”了。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>“药方”：</strong> 把大任务<strong>拆解成若干个逻辑清晰的小步骤</strong>，然后一步一步地引导 AI 完成。<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>示例：</strong><!-- wp:list {"ordered":true} -->
+<ol><!-- wp:list-item -->
+<li>“首先，请你分析一下当前在线教育行业的市场规模和主要趋势。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>“很好，接下来，请找出该领域主要的三个竞争对手，并分析它们的优缺点。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>“现在，请为我们的在线代码学习平台描绘目标用户画像。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>…</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list --></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>类比：</strong> 你教小孩做一道复杂的数学题，是不是也会把题目拆成几个小步骤，一步步引导他思考和计算？对 AI 也一样，要有耐心，“循循善诱”。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>原则五：【善用“榜样”—— 给 AI 一些好例子！】</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>虽然 AI 的学习能力很强，但如果你能给它一些具体的“榜样”参考（也就是<strong>示例，Few-shot Prompting</strong>），它能更快、更好地理解你的期望格式和风格。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>痛点：</strong> 你让 AI 写一首特定风格的诗，或者生成特定格式的数据，但它给出的结果总是差那么点意思。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>“药方”：</strong> 在你的 Prompt 里，提供一两个符合你要求的<strong>输入和输出示例</strong>。<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>示例 (文本风格模仿)：</strong> “我想让你模仿以下这种轻松幽默的风格来写一段产品介绍：   现在，请用类似的风格介绍一款新的“AI智能鼠标”，突出其精准定位和人体工学设计。”</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>类比：</strong> 你想让裁缝给你做一件特定款式的衣服，是不是直接拿张样图或者一件类似的衣服给他看，比你用嘴描述半天要高效得多？</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>结论：告别“鸡同鸭讲”，与 AI 共舞的关键一步！</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>老铁们，“清晰是王道”这句话，在 Prompt 写作中简直是“宇宙真理”！今天分享的这 5 个基础原则——<strong>具体化、给上下文、设边界、化繁为简、用榜样</strong>——就是帮你提升 Prompt 清晰度，避免 AI“猜猜猜”的“入门心法”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当然，写好 Prompt 不是一蹴而就的，它更像是一门手艺，需要我们不断地实践、总结、优化。但只要你掌握了这些基本原则，并开始有意识地运用到你和 AI 的每一次“对话”中，你会惊喜地发现，AI 这个“超级学徒”会变得越来越“聪明”，越来越“懂你”，越来越成为你手中无往不利的“神兵利器”！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>别再让模糊的指令成为你和 AI 之间的“沟通障碍”了！从现在开始，像打磨一件艺术品一样打磨你的 Prompt，去享受那种与 AI “心有灵犀一点通”的畅快感觉吧！</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p><strong>常见问题解答 (FAQs)</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol><!-- wp:list-item -->
+<li><strong>问：我的 Prompt 已经很具体了，为什么 AI 还是理解错？</strong> <strong>答：</strong> 除了具体性，还要考虑其他因素。比如，是否提供了足够的上下文？AI 的知识库里是否有相关信息？你的指令中是否存在一些 AI 容易误解的歧义词或双关语？有时候，换一种说法或者补充一些背景，效果就会好很多。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>问：是不是 Prompt 写得越长，包含的原则越多，效果就一定越好？</strong> <strong>答：</strong> 不一定。核心是“清晰”和“有效”，而不是单纯的长度。对于简单任务，简短的 Prompt 可能就够了。关键是根据任务的复杂程度，恰当地运用这些原则，提供“不多不少、恰到好处”的信息。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>问：这 5 个原则适用于所有类型的 AI 工具吗（比如文本、图像、代码AI）？</strong> <strong>答：</strong> 是的，这 5 个原则是具有普适性的基础沟通原则。无论是让 AI 写文章、画画还是写代码，清晰、具体、有上下文、有边界、有参考，都能帮助 AI 更好地理解你的意图。当然，针对不同类型的工具，每个原则的具体应用方式和侧重点可能会有所不同。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>问：如果我遵循了这些原则，AI 还是不能很好地完成任务怎么办？</strong> <strong>答：</strong> 首先，检查 Prompt 是否还有优化空间。其次，也要考虑到当前 AI 模型本身的能力边界。并非所有 AI 模型都能完美处理所有任务。可以尝试更换模型、调整参数，或者进一步拆解任务。AI 的能力在不断进步，我们的 Prompt 技巧也需要随之提升。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>问：有没有什么工具可以帮助我写出更好的 Prompt？</strong> <strong>答：</strong> 有一些 Prompt 管理工具或浏览器插件可以帮你组织和优化 Prompt。此外，很多 AI 工具的社区或官方文档也会提供优秀的 Prompt 示例。最重要的“工具”其实是你自己不断实践和总结的经验！</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/4794/index.html"><strong>AI时代新能力：超越Prompt，你需掌握的4种人机协作思维</strong><span>我们好像都得了一种“Prompt焦虑症”，不是吗？ 整个互联网都在教我们如何写出“更好”的Prompt。我们收藏了无数的“万能公式”、“咒语大全”，学习着如何用更精确的词汇、更复杂的结构，去向AI下达...</span></a><a class="wordpress-related-card" href="../../archives/4758/index.html"><strong>AI绘画Prompt指南：从入门到精通的万能公式</strong><span>你是不是也曾经历过这样一个循环？ 一开始，你像个发现了新玩具的孩子。在那个小小的输入框里，你试探性地打下“一只在太空里游泳的猫”，回车。当一张色彩斑斓、充满想象力的图片瞬间生成时，...</span></a><a class="wordpress-related-card" href="../../archives/4530/index.html"><strong>结构化提示词实战指南：如何用 Prompt 框架提升 AI 输出质量？</strong><span>你有没有遇到过这种情况：同样的问题，用大模型问十遍，得到十种风格、深浅不一的答案？你想让它像个专业顾问，它却像个闲聊的主播；你想要结构化摘要，它却给你一堆情绪化废话。 问题不在模...</span></a><a class="wordpress-related-card" href="../../archives/4521/index.html"><strong>ChatGPT Custom GPT 实战指南：零代码打造专属 AI 助手的完整流程</strong><span>现在 AI 早已不是遥不可及的未来幻象，而是你我都能动手“打造”的生产力工具。想不想有一个完全理解你语气、理解你工作语境的 AI 助手？它不只是聊天的 ChatGPT，而是一个懂你业务逻辑、懂你...</span></a><a class="wordpress-related-card" href="../../archives/4491/index.html"><strong>情感理解Prompt实战指南：让AI准确判断语气与情绪的八个技巧</strong><span>我们都知道大模型很聪明，但你有没有发现，它们对情绪的判断经常出错？一句话是讽刺还是夸奖，有时候连人都要琢磨一会儿，更别提AI了。那问题来了，怎么让AI不仅理解字面意思，还能"听懂"语...</span></a><a class="wordpress-related-card" href="../../archives/4398/index.html"><strong>Prompt调试实战指南：错误排查、优化技巧与输出提升全链路解析</strong><span>你是不是也经历过这种场景：你给大模型写了一个看似完美的Prompt，结果却生成了一堆风马牛不相及的内容？或者是模型“装傻”，直接无视你的意图？这并不是你一个人的问题，Prompt调试已经成为A...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/3932/index.html"><span>上一篇</span><strong>有道速读 —— 专业英文文献阅读器，AI助力高效学习与研究</strong></a><a class="wordpress-adjacent-post" href="../../archives/3948/index.html"><span>下一篇</span><strong>Docalysis —— AI驱动的PDF智能助手，开启高效文档处理的新篇章</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,378 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,014 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,937 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,771 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,795 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

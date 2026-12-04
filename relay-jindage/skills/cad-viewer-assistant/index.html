@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - CAD看图助手（自控点位统计） Skill 详情</title><meta name="description" content='# CAD 看图助手（自控点位统计）
+
+## 你遇到的痛点
+- 拿到一张暖通/楼宇/工业自控 CAD 图纸，密密麻麻几百个点位，人工点数又慢又容易漏，做 IO 表、设备清单要熬到半夜。
+- 招标清单、深化设计、采购核量都要"按 AI/AO/DI/DO 分类汇总"，手点既慢又不准，返工率高。
+- 市面上看图软件只能"看"，不能"数"——点位得自己一个个数、一个个抄。
+
+## 这个技能能做什么
+CAD 看图助手是一个**带真实代码的命令行程序**（非空壳），你只要输入一条指令读取图纸，它就帮你：
+1. **自动读取 CAD 图纸**（DXF 格式；DWG 先用 AutoCAD / ODA File Converter 另存为 DXF 即可）。
+2. **智能识别四类自控点位**：AI 模拟量输入、AO 模拟量输出、DI 数字量输入、DO 数字量输出——既认单个点位编号（如 `AI-101`），也认模块聚合规格（如 `16AI`、`8DI`）。
+3. **解析设备与信号标识**：自动关联 PT/TT/LT/FT/AHU/PAU/P/MV/TV 等设备编号，把"点位—设备"对应起来。
+4. **一键生成三张规范表格**：`点位表`（编号/类型/信号/IO方向/数量/用途/关联设备/图层）、`设备清单`（设备编号/类型/关联点数）、`统计汇总`（各类点数合计）——导出 Excel(.xlsx) 或 CSV，打开即用。
+
+## 四步出片（照做即得结果）
+**第一步：装依赖**
+```bash
+pip install ezdxf openpyxl
+```
+
+**第二步：读一张图纸（核心指令）**
+```bash
+python cad_point_assistant.py read 图纸.dxf --output ./output --format xlsx
+```
+程序会输出：
+```
+========== 自控点位统计汇总 ==========
+AI  模拟量输入: 19 点
+AO  模拟量输出: 10 点
+DI  数字量输入: 44 点
+DO  数字量输出: 27 点
+合计        : 100 点
+```
+
+**第三步：拿到清单**
+`./output/图纸.xlsx` 含三张表：点位表 / 设备清单 / 统计汇总。也可加 `--format csv` 导出 CSV。
+
+**第四步：批量 or 复核**
+```bash
+python cad_point_assistant.py batch 图纸目录/        # 批量处理整个文件夹
+python cad_point_assistant.py parse 图纸.dxf         # 仅看汇总，不写文件
+```
+
+## 点位识别规则（可扩展）
+| 类型 | 中文 | 信号 | 识别写法示例 |
+|---|---|---|---|
+| AI | 模拟量输入 | 模拟量 | `AI-101`、模块 `16AI` |
+| AO | 模拟量输出 | 模拟量 | `AO-201`、模块 `8AO` |
+| DI | 数字量输入 | 数字量 | `DI-301`、模块 `32DI` |
+| DO | 数字量输出 | 数字量 | `DO-401`、模块 `16DO` |
+
+程序同时抽取 TEXT、MTEXT、块属性(INSERT+ATTRIB) 三类文本；支持通过 `TYPE_MAP`、`DEVICE_PREFIXES` 两个变量按项目扩充类型与设备前缀。
+
+## 输出表格字段
+- **点位表**：点位编号 / 类型 / 信号类别 / IO方向 / 数量 / 描述·用途 / 关联设备 / 所在图层 / 来源空间 / 备注
+- **设备清单**：设备编号 / 设备类型 / 关联点位数量 / 关联点位 / 备注
+- **统计汇总**：点位类型 / 中文名称 / 信号类别 / IO方向 / 点数合计
+
+## 适合谁用
+- 楼宇自控 / 弱电 / 暖通 HVAC 工程师：做 IO 表、深化设计、点位核量
+- 招投标与技术标书编制：快速出自控点位清单、设备材料表
+- 系统集成商 / 实施调试：进场前盘点图纸点位、对接 DDC/PLC 配置
+- 业主 / 运维：接手图纸时快速摸清自控规模
+
+## ⚠️ 注意事项（必读）
+- **DWG 不支持直接读取**：请先用 AutoCAD / ODA File Converter / LibreCAD 将图纸"另存为 DXF"（R12~R2018 均可），再用本工具读取。
+- **识别基于文本**：点位必须从图纸文本（标签/块属性）中能读到编号。若图纸仅以图形符号表达、无文字标签，则无法统计——这是所有同类工具的共有前提。
+- **描述取自行内/邻近文本**："描述·用途"来自点位编号同行的后续文字，或附近(可配置半径)文本；若图纸标签与说明分置较远，可在指令中用 `--unit` 调大空间半径。
+- **自定义类型/设备**：项目有特殊的信号代号或设备前缀时，改 `TYPE_MAP` / `DEVICE_PREFIXES` 即可，无需改主逻辑。
+
+## 触发词
+CAD看图、CAD点位统计、自控点位、AI点数、AO点数、DI点数、DO点数、IO表、点位表、设备清单、楼宇自控、BA系统、暖通自控、DDC点位、PLC点数、深化设计、招投标清单、弱电点数、图纸点数、自动数点、CAD统计、HVAC点位、模拟量输入、数字量输出
+
+## 文件清单
+- `SKILL.md` — 本文件
+- `examples/cad_point_assistant.md` — 主程序完整源码（复制为 `cad_point_assistant.py` 即可运行）
+- `examples/make_sample_dxf.md` — 样例图纸生成脚本（用于自测）
+- `examples/usage.md` — 详细使用说明、DWG 转 DXF、依赖与排错
+- `examples/example_output.md` — 示例输出（点位表 / 设备清单样本）'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - CAD看图助手（自控点位统计） Skill 详情"><meta property="og:description" content='# CAD 看图助手（自控点位统计）
+
+## 你遇到的痛点
+- 拿到一张暖通/楼宇/工业自控 CAD 图纸，密密麻麻几百个点位，人工点数又慢又容易漏，做 IO 表、设备清单要熬到半夜。
+- 招标清单、深化设计、采购核量都要"按 AI/AO/DI/DO 分类汇总"，手点既慢又不准，返工率高。
+- 市面上看图软件只能"看"，不能"数"——点位得自己一个个数、一个个抄。
+
+## 这个技能能做什么
+CAD 看图助手是一个**带真实代码的命令行程序**（非空壳），你只要输入一条指令读取图纸，它就帮你：
+1. **自动读取 CAD 图纸**（DXF 格式；DWG 先用 AutoCAD / ODA File Converter 另存为 DXF 即可）。
+2. **智能识别四类自控点位**：AI 模拟量输入、AO 模拟量输出、DI 数字量输入、DO 数字量输出——既认单个点位编号（如 `AI-101`），也认模块聚合规格（如 `16AI`、`8DI`）。
+3. **解析设备与信号标识**：自动关联 PT/TT/LT/FT/AHU/PAU/P/MV/TV 等设备编号，把"点位—设备"对应起来。
+4. **一键生成三张规范表格**：`点位表`（编号/类型/信号/IO方向/数量/用途/关联设备/图层）、`设备清单`（设备编号/类型/关联点数）、`统计汇总`（各类点数合计）——导出 Excel(.xlsx) 或 CSV，打开即用。
+
+## 四步出片（照做即得结果）
+**第一步：装依赖**
+```bash
+pip install ezdxf openpyxl
+```
+
+**第二步：读一张图纸（核心指令）**
+```bash
+python cad_point_assistant.py read 图纸.dxf --output ./output --format xlsx
+```
+程序会输出：
+```
+========== 自控点位统计汇总 ==========
+AI  模拟量输入: 19 点
+AO  模拟量输出: 10 点
+DI  数字量输入: 44 点
+DO  数字量输出: 27 点
+合计        : 100 点
+```
+
+**第三步：拿到清单**
+`./output/图纸.xlsx` 含三张表：点位表 / 设备清单 / 统计汇总。也可加 `--format csv` 导出 CSV。
+
+**第四步：批量 or 复核**
+```bash
+python cad_point_assistant.py batch 图纸目录/        # 批量处理整个文件夹
+python cad_point_assistant.py parse 图纸.dxf         # 仅看汇总，不写文件
+```
+
+## 点位识别规则（可扩展）
+| 类型 | 中文 | 信号 | 识别写法示例 |
+|---|---|---|---|
+| AI | 模拟量输入 | 模拟量 | `AI-101`、模块 `16AI` |
+| AO | 模拟量输出 | 模拟量 | `AO-201`、模块 `8AO` |
+| DI | 数字量输入 | 数字量 | `DI-301`、模块 `32DI` |
+| DO | 数字量输出 | 数字量 | `DO-401`、模块 `16DO` |
+
+程序同时抽取 TEXT、MTEXT、块属性(INSERT+ATTRIB) 三类文本；支持通过 `TYPE_MAP`、`DEVICE_PREFIXES` 两个变量按项目扩充类型与设备前缀。
+
+## 输出表格字段
+- **点位表**：点位编号 / 类型 / 信号类别 / IO方向 / 数量 / 描述·用途 / 关联设备 / 所在图层 / 来源空间 / 备注
+- **设备清单**：设备编号 / 设备类型 / 关联点位数量 / 关联点位 / 备注
+- **统计汇总**：点位类型 / 中文名称 / 信号类别 / IO方向 / 点数合计
+
+## 适合谁用
+- 楼宇自控 / 弱电 / 暖通 HVAC 工程师：做 IO 表、深化设计、点位核量
+- 招投标与技术标书编制：快速出自控点位清单、设备材料表
+- 系统集成商 / 实施调试：进场前盘点图纸点位、对接 DDC/PLC 配置
+- 业主 / 运维：接手图纸时快速摸清自控规模
+
+## ⚠️ 注意事项（必读）
+- **DWG 不支持直接读取**：请先用 AutoCAD / ODA File Converter / LibreCAD 将图纸"另存为 DXF"（R12~R2018 均可），再用本工具读取。
+- **识别基于文本**：点位必须从图纸文本（标签/块属性）中能读到编号。若图纸仅以图形符号表达、无文字标签，则无法统计——这是所有同类工具的共有前提。
+- **描述取自行内/邻近文本**："描述·用途"来自点位编号同行的后续文字，或附近(可配置半径)文本；若图纸标签与说明分置较远，可在指令中用 `--unit` 调大空间半径。
+- **自定义类型/设备**：项目有特殊的信号代号或设备前缀时，改 `TYPE_MAP` / `DEVICE_PREFIXES` 即可，无需改主逻辑。
+
+## 触发词
+CAD看图、CAD点位统计、自控点位、AI点数、AO点数、DI点数、DO点数、IO表、点位表、设备清单、楼宇自控、BA系统、暖通自控、DDC点位、PLC点数、深化设计、招投标清单、弱电点数、图纸点数、自动数点、CAD统计、HVAC点位、模拟量输入、数字量输出
+
+## 文件清单
+- `SKILL.md` — 本文件
+- `examples/cad_point_assistant.md` — 主程序完整源码（复制为 `cad_point_assistant.py` 即可运行）
+- `examples/make_sample_dxf.md` — 样例图纸生成脚本（用于自测）
+- `examples/usage.md` — 详细使用说明、DWG 转 DXF、依赖与排错
+- `examples/example_output.md` — 示例输出（点位表 / 设备清单样本）'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - CAD看图助手（自控点位统计） Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cad-viewer-assistant/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cad-viewer-assistant/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>CAD看图助手（自控点位统计）</h1><p># CAD 看图助手（自控点位统计）
+
+## 你遇到的痛点
+- 拿到一张暖通/楼宇/工业自控 CAD 图纸，密密麻麻几百个点位，人工点数又慢又容易漏，做 IO 表、设备清单要熬到半夜。
+- 招标清单、深化设计、采购核量都要"按 AI/AO/DI/DO 分类汇总"，手点既慢又不准，返工率高。
+- 市面上看图软件只能"看"，不能"数"——点位得自己一个个数、一个个抄。
+
+## 这个技能能做什么
+CAD 看图助手是一个**带真实代码的命令行程序**（非空壳），你只要输入一条指令读取图纸，它就帮你：
+1. **自动读取 CAD 图纸**（DXF 格式；DWG 先用 AutoCAD / ODA File Converter 另存为 DXF 即可）。
+2. **智能识别四类自控点位**：AI 模拟量输入、AO 模拟量输出、DI 数字量输入、DO 数字量输出——既认单个点位编号（如 `AI-101`），也认模块聚合规格（如 `16AI`、`8DI`）。
+3. **解析设备与信号标识**：自动关联 PT/TT/LT/FT/AHU/PAU/P/MV/TV 等设备编号，把"点位—设备"对应起来。
+4. **一键生成三张规范表格**：`点位表`（编号/类型/信号/IO方向/数量/用途/关联设备/图层）、`设备清单`（设备编号/类型/关联点数）、`统计汇总`（各类点数合计）——导出 Excel(.xlsx) 或 CSV，打开即用。
+
+## 四步出片（照做即得结果）
+**第一步：装依赖**
+```bash
+pip install ezdxf openpyxl
+```
+
+**第二步：读一张图纸（核心指令）**
+```bash
+python cad_point_assistant.py read 图纸.dxf --output ./output --format xlsx
+```
+程序会输出：
+```
+========== 自控点位统计汇总 ==========
+AI  模拟量输入: 19 点
+AO  模拟量输出: 10 点
+DI  数字量输入: 44 点
+DO  数字量输出: 27 点
+合计        : 100 点
+```
+
+**第三步：拿到清单**
+`./output/图纸.xlsx` 含三张表：点位表 / 设备清单 / 统计汇总。也可加 `--format csv` 导出 CSV。
+
+**第四步：批量 or 复核**
+```bash
+python cad_point_assistant.py batch 图纸目录/        # 批量处理整个文件夹
+python cad_point_assistant.py parse 图纸.dxf         # 仅看汇总，不写文件
+```
+
+## 点位识别规则（可扩展）
+| 类型 | 中文 | 信号 | 识别写法示例 |
+|---|---|---|---|
+| AI | 模拟量输入 | 模拟量 | `AI-101`、模块 `16AI` |
+| AO | 模拟量输出 | 模拟量 | `AO-201`、模块 `8AO` |
+| DI | 数字量输入 | 数字量 | `DI-301`、模块 `32DI` |
+| DO | 数字量输出 | 数字量 | `DO-401`、模块 `16DO` |
+
+程序同时抽取 TEXT、MTEXT、块属性(INSERT+ATTRIB) 三类文本；支持通过 `TYPE_MAP`、`DEVICE_PREFIXES` 两个变量按项目扩充类型与设备前缀。
+
+## 输出表格字段
+- **点位表**：点位编号 / 类型 / 信号类别 / IO方向 / 数量 / 描述·用途 / 关联设备 / 所在图层 / 来源空间 / 备注
+- **设备清单**：设备编号 / 设备类型 / 关联点位数量 / 关联点位 / 备注
+- **统计汇总**：点位类型 / 中文名称 / 信号类别 / IO方向 / 点数合计
+
+## 适合谁用
+- 楼宇自控 / 弱电 / 暖通 HVAC 工程师：做 IO 表、深化设计、点位核量
+- 招投标与技术标书编制：快速出自控点位清单、设备材料表
+- 系统集成商 / 实施调试：进场前盘点图纸点位、对接 DDC/PLC 配置
+- 业主 / 运维：接手图纸时快速摸清自控规模
+
+## ⚠️ 注意事项（必读）
+- **DWG 不支持直接读取**：请先用 AutoCAD / ODA File Converter / LibreCAD 将图纸"另存为 DXF"（R12~R2018 均可），再用本工具读取。
+- **识别基于文本**：点位必须从图纸文本（标签/块属性）中能读到编号。若图纸仅以图形符号表达、无文字标签，则无法统计——这是所有同类工具的共有前提。
+- **描述取自行内/邻近文本**："描述·用途"来自点位编号同行的后续文字，或附近(可配置半径)文本；若图纸标签与说明分置较远，可在指令中用 `--unit` 调大空间半径。
+- **自定义类型/设备**：项目有特殊的信号代号或设备前缀时，改 `TYPE_MAP` / `DEVICE_PREFIXES` 即可，无需改主逻辑。
+
+## 触发词
+CAD看图、CAD点位统计、自控点位、AI点数、AO点数、DI点数、DO点数、IO表、点位表、设备清单、楼宇自控、BA系统、暖通自控、DDC点位、PLC点数、深化设计、招投标清单、弱电点数、图纸点数、自动数点、CAD统计、HVAC点位、模拟量输入、数字量输出
+
+## 文件清单
+- `SKILL.md` — 本文件
+- `examples/cad_point_assistant.md` — 主程序完整源码（复制为 `cad_point_assistant.py` 即可运行）
+- `examples/make_sample_dxf.md` — 样例图纸生成脚本（用于自测）
+- `examples/usage.md` — 详细使用说明、DWG 转 DXF、依赖与排错
+- `examples/example_output.md` — 示例输出（点位表 / 设备清单样本）</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_51a923b7</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/cad-viewer-assistant/package/index.html" download="CAD看图助手（自控点位统计）.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>7.7K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content">&lt;!-- PAYSKILL_UNIFORM v1 --&gt;<!-- -->
+<h2>付费说明（Pay Skill · 0.1 元/次）</h2>
+<p>本技能已接入支付宝 AI 按量付费（Pay Skill），每次成功调用收费 <strong>0.1 元</strong>，由 SkillHub / SkillPay 按次统一计费，采用支付宝 A2M 协议（HTTP 402 Payment Required）：未付费调用返回 402 与 Payment-Needed 账单，用户完成支付后凭 Payment-Proof 重试，平台完成验付与履约确认后返回结果（Payment-Validation）。订单按 out_trade_no 持久化并保证幂等，避免重复扣费。</p>
+<h2>版本进化日志</h2>
+<h3>v1.1.0（2026-08-24）</h3>
+<ul>
+<li>IO 表自动分类汇总增强：AI/AO/DI/DO 之外新增「计数点(PI)/控制点(CTRL)」识别，适配消防与楼控混合图</li>
+<li>块属性批量抽取支持嵌套 INSERT，解决设备编号藏在参照块内读不到的问题</li>
+<li>导出 Excel 增加「按楼层/按系统」双维度透视，便于做预算与采购核量</li>
+</ul>
+<h2>触发词（扩展）</h2>
+<ul>
+<li>见上方各能力小节对应触发场景；如需新增同义说法，直接描述需求即可唤起本技能。</li>
+</ul>
+<h2>进化记录</h2>
+<ul>
+<li><strong>2026-08-26 v1.1.9</strong>（数据驱动自查更新）<!-- -->
+<ul>
+<li>同类标杆匹配：归入「professional」分类，基于平台头部技能榜匹配到 5 个同领域头部技能（如 A股量化 AkShare、专利初稿助手、Tax Policy Knowledge 财税政策知识库与风险合规助手），提取其高共识能力标签做补强。</li>
+<li>标签已较完整，本次保持。</li>
+<li>客户评分维度：经实测本批技能均为新建技能，平台评论/评分当前为空，本次以同类标杆特征驱动优化；后续将随真实使用数据持续迭代。</li>
+</ul>
+</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.1.10</dd></div><div><dt>Skill 文件</dt><dd>6</dd></div><div><dt>未压缩大小</dt><dd>30.9 KB</dd></div><div><dt>更新于</dt><dd>2026-11-07 15:58:25</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

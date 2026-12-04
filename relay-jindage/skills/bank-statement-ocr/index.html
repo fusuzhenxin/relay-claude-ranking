@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 银行流水扫描件整理（律师整理银行流水神器！） Skill 详情</title><meta name="description" content="本Skill专注于银行流水扫描件的自动化处理，可以帮助律师将客户提供的大量不规范银行流水扫描件按照银行、开户人整理成可供筛选的Excel表格，经过多名律师实际使用，效率倍增！
+
+核心功能包括：
+
+
+
+
+
+多格式OCR识别：支持图片、PDF格式的银行流水自动读取，精准提取交易日期、金额、交易对手、摘要等核心字段
+
+
+
+数据标准化整理：将识别后的非结构化数据转化为规范的结构化格式，自动处理大小写金额、正负标记等细节
+
+
+
+Excel一键生成：直接输出符合财务规范的Excel表格，包含数据透视表、分类汇总等实用功能
+
+
+
+批量处理能力：支持多文件同时处理，大幅提升大批量流水数据的整理效率
+
+
+
+多Worker并行处理，效率大幅提升。
+
+注意：本Skill需要使用具有图像识别能力的大模型模型API，首次运行会要求填写。
+
+触发场景：当你需要整理银行流水、OCR识别银行流水图片/PDF、提取流水交易数据、生成标准化Excel报表，或者需要对批量流水文件进行自动化处理时，该技能会自动启动工作流。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 银行流水扫描件整理（律师整理银行流水神器！） Skill 详情"><meta property="og:description" content="本Skill专注于银行流水扫描件的自动化处理，可以帮助律师将客户提供的大量不规范银行流水扫描件按照银行、开户人整理成可供筛选的Excel表格，经过多名律师实际使用，效率倍增！
+
+核心功能包括：
+
+
+
+
+
+多格式OCR识别：支持图片、PDF格式的银行流水自动读取，精准提取交易日期、金额、交易对手、摘要等核心字段
+
+
+
+数据标准化整理：将识别后的非结构化数据转化为规范的结构化格式，自动处理大小写金额、正负标记等细节
+
+
+
+Excel一键生成：直接输出符合财务规范的Excel表格，包含数据透视表、分类汇总等实用功能
+
+
+
+批量处理能力：支持多文件同时处理，大幅提升大批量流水数据的整理效率
+
+
+
+多Worker并行处理，效率大幅提升。
+
+注意：本Skill需要使用具有图像识别能力的大模型模型API，首次运行会要求填写。
+
+触发场景：当你需要整理银行流水、OCR识别银行流水图片/PDF、提取流水交易数据、生成标准化Excel报表，或者需要对批量流水文件进行自动化处理时，该技能会自动启动工作流。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 银行流水扫描件整理（律师整理银行流水神器！） Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/bank-statement-ocr/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/bank-statement-ocr/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>银行流水扫描件整理（律师整理银行流水神器！）</h1><p>本Skill专注于银行流水扫描件的自动化处理，可以帮助律师将客户提供的大量不规范银行流水扫描件按照银行、开户人整理成可供筛选的Excel表格，经过多名律师实际使用，效率倍增！
+
+核心功能包括：
+
+
+
+
+
+多格式OCR识别：支持图片、PDF格式的银行流水自动读取，精准提取交易日期、金额、交易对手、摘要等核心字段
+
+
+
+数据标准化整理：将识别后的非结构化数据转化为规范的结构化格式，自动处理大小写金额、正负标记等细节
+
+
+
+Excel一键生成：直接输出符合财务规范的Excel表格，包含数据透视表、分类汇总等实用功能
+
+
+
+批量处理能力：支持多文件同时处理，大幅提升大批量流水数据的整理效率
+
+
+
+多Worker并行处理，效率大幅提升。
+
+注意：本Skill需要使用具有图像识别能力的大模型模型API，首次运行会要求填写。
+
+触发场景：当你需要整理银行流水、OCR识别银行流水图片/PDF、提取流水交易数据、生成标准化Excel报表，或者需要对批量流水文件进行自动化处理时，该技能会自动启动工作流。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_d2f40577</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/bank-statement-ocr/package/index.html" download="银行流水扫描件整理（律师整理银行流水神器！）.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3.1K</dd></div><div><dt>安装</dt><dd>18</dd></div><div><dt>星标</dt><dd>3</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Bank Statement OCR Workflow</h1>
+<p>Complete pipeline for converting bank statement PDFs into structured Excel files with per-bank sheets.</p>
+<h2>Prerequisites</h2>
+<p>Install dependencies in managed Python venv:</p>
+<pre><code>pip install PyMuPDF openpyxl Pillow requests
+</code></pre>
+<p>Set environment variables for OCR API:</p>
+<ul>
+<li><code>OCR_API_URL</code> or <code>OPENAI_BASE_URL</code>: Vision API endpoint</li>
+<li><code>OCR_API_KEY</code> or <code>OPENAI_API_KEY</code>: API key</li>
+<li><code>OCR_MODEL</code>: Model name (default: gpt-4o)</li>
+</ul>
+<h2>Workflow</h2>
+<h3>Step 0: Check API Configuration</h3>
+<p>Before starting any work, check if the user has configured the OCR API credentials.</p>
+<p><strong>Check environment variables</strong>:</p>
+<ul>
+<li><code>OCR_API_KEY</code> or <code>OPENAI_API_KEY</code></li>
+<li><code>OCR_API_URL</code> or <code>OPENAI_BASE_URL</code></li>
+<li><code>OCR_MODEL</code> (optional, defaults to <code>gpt-4o</code>)</li>
+</ul>
+<p>If any required variable is missing (especially API_KEY), <strong>ask the user to provide</strong> the following information using <code>ask_followup_question</code>:</p>
+<pre><code>请提供OCR识别所需的API配置信息：
+1. API Key（必填）：用于调用vision模型的密钥
+2. API URL（可选）：API端点地址，默认为 https://api.openai.com/v1/chat/completions
+3. Model（可选）：模型名称，默认为 gpt-4o
+</code></pre>
+<p>After receiving the user's input, set the environment variables for the current session (do NOT write them to any file or persist them):</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Set for current session only</span>
+<span class="hljs-variable">$env</span>:OCR_API_KEY = <span class="hljs-string">"user_provided_key"</span>
+<span class="hljs-variable">$env</span>:OCR_API_URL = <span class="hljs-string">"user_provided_url"</span>   <span class="hljs-comment"># if provided</span>
+<span class="hljs-variable">$env</span>:OCR_MODEL = <span class="hljs-string">"user_provided_model"</span>   <span class="hljs-comment"># if provided</span>
+</code></pre>
+<p><strong>Do NOT proceed to Step 1 until API_KEY is confirmed.</strong></p>
+<h3>Step 1: Prepare Workspace</h3>
+<p>Create directory structure in the workspace:</p>
+<pre><code>batch_v2/          # Will hold PNG images per PDF
+batch_v2_results/  # Will hold OCR JSON results
+</code></pre>
+<h3>Step 2: Convert PDFs to Images</h3>
+<p>Use PyMuPDF (fitz) to convert each PDF to PNG pages at 200 DPI.</p>
+<p>For each PDF file, create a subdirectory under <code>batch_v2/</code> (e.g., <code>pdf1/</code>, <code>pdf2/</code>) and save pages as <code>page_001.png</code>, <code>page_002.png</code>, etc.</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> fitz, os
+doc = fitz.<span class="hljs-built_in">open</span>(<span class="hljs-string">"input.pdf"</span>)
+out_dir = <span class="hljs-string">"batch_v2/pdf1"</span>
+os.makedirs(out_dir, exist_ok=<span class="hljs-literal">True</span>)
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-built_in">len</span>(doc)):
+    pix = doc[i].get_pixmap(dpi=<span class="hljs-number">200</span>)
+    pix.save(os.path.join(out_dir, <span class="hljs-string">f"page_<span class="hljs-subst">{i+<span class="hljs-number">1</span>:03d}</span>.png"</span>))
+doc.close()
+</code></pre>
+<p><strong>Important</strong>: If replacing an existing PDF's images, clear old PNGs first. Always verify actual page count matches PDF.</p>
+<h3>Step 3: Run OCR (Parallel Batch Worker)</h3>
+<p>Run <code>scripts/batch_worker.py</code> for each PDF label. The script supports <strong>auto-parallel mode</strong> — pages are distributed across multiple workers automatically.</p>
+<p><strong>Auto-parallel mode (recommended)</strong>:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Process all pages of a PDF (auto 3 workers)</span>
+python scripts/batch_worker.py &lt;label&gt; &lt;start_page&gt; &lt;end_page&gt;
+
+<span class="hljs-comment"># Example: process pages 1-59 with 3 workers (default)</span>
+python scripts/batch_worker.py pdf1 1 59
+
+<span class="hljs-comment"># Custom worker count</span>
+python scripts/batch_worker.py pdf1 1 59 --workers 5
+</code></pre>
+<p>Arguments: <code>label start_page end_page [--workers N]</code></p>
+<ul>
+<li>Pages are interleaved across workers for load balancing</li>
+<li>Default worker count: 3 (configurable via <code>OCR_WORKERS</code> env var)</li>
+<li>Progress, ETA, and error count are reported in real-time</li>
+</ul>
+<p><strong>Legacy single-worker mode</strong> (still supported):</p>
+<pre><code class="hljs language-bash">python scripts/batch_worker.py W1 pdf1 1 2 3 4
+</code></pre>
+<p><strong>Key behaviors</strong>:</p>
+<ul>
+<li>Each page result is appended to <code>batch_v2_results/{label}_ocr.json</code> immediately after processing</li>
+<li>Thread-safe file writes prevent corruption when multiple workers write simultaneously</li>
+<li>Bank/name/account fields are inherited from the latest previously-processed page (may be from a different worker)</li>
+<li><strong>Monitor progress</strong> — check for <code>type=error</code> pages. Re-process any failed pages after completion</li>
+</ul>
+<h3>Step 4: Verify OCR Results</h3>
+<p>After all pages are processed, verify by checking each page's bank name, record count, and error status:</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(<span class="hljs-string">"batch_v2_results/pdf1_ocr.json"</span>, <span class="hljs-string">"r"</span>, encoding=<span class="hljs-string">"utf-8"</span>) <span class="hljs-keyword">as</span> f:
+    data = json.load(f)
+<span class="hljs-keyword">for</span> p <span class="hljs-keyword">in</span> data:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"page <span class="hljs-subst">{p[<span class="hljs-string">'pdf_page'</span>]}</span>: bank=<span class="hljs-subst">{p.get(<span class="hljs-string">'bank'</span>,<span class="hljs-string">''</span>)}</span> type=<span class="hljs-subst">{p.get(<span class="hljs-string">'type'</span>,<span class="hljs-string">''</span>)}</span> records=<span class="hljs-subst">{<span class="hljs-built_in">len</span>(p.get(<span class="hljs-string">'records'</span>,[]))}</span>"</span>)
+</code></pre>
+<p><strong>Critical verification steps</strong>:</p>
+<ol>
+<li>Check for any <code>type=error</code> pages → re-process</li>
+<li>Check bank name consistency across pages</li>
+<li><strong>Always ask user to confirm the correct bank-per-page mapping</strong> before generating Excel</li>
+</ol>
+<p>Common OCR misidentification: CMB (招商银行) pages often get misidentified as CCB (建设银行) or ICBC (工商银行). See <code>references/troubleshooting.md</code> for details.</p>
+<h3>Step 5: Configure Overrides</h3>
+<p>Create <code>overrides.json</code> in workspace root to handle:</p>
+<ul>
+<li>Bank name corrections per page (when OCR misidentifies the bank)</li>
+<li>Page count limits (when PDF has more pages than actual content)</li>
+<li>PDF-to-filename mapping</li>
+</ul>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"pdf_config"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span><span class="hljs-attr">"key"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"pdf1"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"文件名"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"owner"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"默认户名"</span><span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"page_bank_override"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"pdf3_10"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"招商银行"</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"pdf_max_page"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"pdf2"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">12</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong><code>owner</code> field explanation</strong>: The <code>owner</code> in <code>pdf_config</code> is the <strong>default account holder name</strong> for the PDF. During Excel generation, the actual page-level account holder (<code>name</code> field from OCR) is used with <strong>forward-inheritance</strong>:</p>
+<ul>
+<li>If a page's OCR result has a <code>name</code> value, it becomes the current page's owner</li>
+<li>If a page has <strong>no</strong> <code>name</code> (empty), it inherits the owner from the <strong>previous page</strong></li>
+<li>If the first page has no <code>name</code>, the <code>owner</code> from <code>pdf_config</code> is used as fallback</li>
+<li>A single bank sheet may contain records from multiple owners (e.g., both spouses' accounts); all distinct owners are shown in the sheet title</li>
+</ul>
+<p>Key format for <code>page_bank_override</code>: <code>"{pdf_label}_{page_number}": "correct_bank_name"</code>.</p>
+<p><strong>Important</strong>: Always ask the user to confirm the correct bank-per-page mapping and identify the account holder(s) for each PDF before generating Excel.</p>
+<h3>Step 6: Generate Excel</h3>
+<p>Run <code>scripts/generate_excel.py</code>:</p>
+<pre><code class="hljs language-bash">python scripts/generate_excel.py --workspace /path/to/workspace
+</code></pre>
+<p>Output: One Excel file per PDF (named <code>{原PDF名}_AI整理.xlsx</code>), each containing:</p>
+<ul>
+<li>Per-bank sheets with all transactions</li>
+<li>Source page number column ("来源页码")</li>
+<li>Frozen headers, auto-filter, alternating row colors</li>
+<li>Summary statistics at bottom of each sheet</li>
+</ul>
+<h2>Output Format</h2>
+<p>Each Excel file contains sheets named by bank. Each sheet has:</p>
+<ul>
+<li>Title row: "{归属人} - {银行名} 流水明细"</li>
+<li>Source info row: "来源：{PDF名} | 共 N 条记录"</li>
+<li>Column headers at row 4: 日期, 摘要, 收入, 支出, 余额, 对方户名, etc.</li>
+<li>All records with 来源页码 as last column</li>
+<li>Statistics section: total count, income count, expense count, totals, net flow</li>
+</ul>
+<h2>Scripts</h2>
+<ul>
+<li><code>scripts/batch_worker.py</code>: OCR worker for processing PNG pages via vision API</li>
+<li><code>scripts/generate_excel.py</code>: Excel generator from OCR JSON results</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li><code>references/troubleshooting.md</code>: OCR misidentification patterns and solutions</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>31.8 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:44:35</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

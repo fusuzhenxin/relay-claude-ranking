@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - forgejo-mcp MCP 详情</title><meta name="description" content="一个MCP协议服务器，可将AI助手集成到Gitea/Forgejo代码仓库管理中，实现智能问题跟踪、自动分类、优先级排序等功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - forgejo-mcp MCP 详情"><meta property="og:description" content="一个MCP协议服务器，可将AI助手集成到Gitea/Forgejo代码仓库管理中，实现智能问题跟踪、自动分类、优先级排序等功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - forgejo-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/raohwork-forgejo-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/raohwork-forgejo-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>forgejo-mcp</h1><p>一个MCP协议服务器，可将AI助手集成到Gitea/Forgejo代码仓库管理中，实现智能问题跟踪、自动分类、优先级排序等功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Gitea/Forgejo MCP Server</h2>
+<p>这是一个 <a href="https://modelcontextprotocol.io/">模型上下文协议（Model Context Protocol，MCP）</a> 服务器，可让你通过 Claude、Gemini 和 Copilot 等 AI 助手来管理 Gitea/Forgejo 代码仓库。借助它，AI 能成为你的代码仓库管理助手。</p>
+<h2>🚀 快速开始</h2>
+<h3>为何使用 Forgejo MCP 服务器？</h3>
+<p>如果你有以下需求：</p>
+<ul>
+<li><strong>智能进度跟踪</strong>：让 AI 帮你跟踪项目进度并分析瓶颈。</li>
+<li><strong>自动问题分类</strong>：根据问题内容自动添加标签并设置里程碑。</li>
+<li><strong>优先级排序</strong>：让 AI 分析问题内容，帮助你对任务进行优先级排序。</li>
+<li><strong>代码审查辅助</strong>：在拉取请求（Pull Request）中获取 AI 的建议和见解。</li>
+<li><strong>项目文档整理</strong>：自动整理 Wiki 文档和发布说明。</li>
+</ul>
+<p>那么这个工具就是为你量身打造的！</p>
+<h2>✨ 主要特性</h2>
+<h3>问题管理</h3>
+<ul>
+<li>创建、编辑和查看问题。</li>
+<li>添加、移除和替换标签。</li>
+<li>管理问题评论和附件。</li>
+<li>设置问题依赖关系。</li>
+</ul>
+<h3>项目组织</h3>
+<ul>
+<li>管理标签（创建、编辑、删除）。</li>
+<li>管理里程碑（创建、编辑、删除）。</li>
+<li>仓库搜索和列表展示。</li>
+</ul>
+<h3>版本发布管理</h3>
+<ul>
+<li>管理版本发布。</li>
+<li>管理发布附件。</li>
+</ul>
+<h3>其他特性</h3>
+<ul>
+<li>查看拉取请求。</li>
+<li>管理 Wiki 页面。</li>
+<li>查看 Forgejo/Gitea Actions 任务。</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>方法一：使用 Docker（推荐）</h3>
+<p>如果你使用的是 STDIO 模式，可以直接跳到<strong>使用说明</strong>部分。
+如果你使用的是 SSE/可流式 HTTP 模式，在配置 MCP 客户端之前，你应该先将 <code>forgejo-mcp</code> 作为服务器运行。</p>
+<pre><code class="hljs language-bash">docker run -p 8080:8080 -e FORGEJOMCP_TOKEN=<span class="hljs-string">"my-forgejo-api-token"</span> ronmi/forgejo-mcp http --address :8080 --server https://git.example.com
+</code></pre>
+<h3>方法二：从源代码安装</h3>
+<pre><code class="hljs language-bash">go install github.com/raohwork/forgejo-mcp@latest
+</code></pre>
+<h3>方法三：下载预编译二进制文件</h3>
+<p>从 <a href="https://github.com/raohwork/forgejo-mcp/releases">发布页面</a> 下载适合你操作系统的版本。</p>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<p>本工具提供两种主要操作模式：用于本地集成的 <code>stdio</code> 模式和用于远程访问的 <code>http</code> 模式。
+在实际设置 MCP 客户端之前，你需要在 Forgejo/Gitea 服务器上创建一个访问令牌。</p>
+<ol>
+<li>登录到你的 Forgejo/Gitea 实例。</li>
+<li>转到<strong>设置</strong> → <strong>应用程序</strong> → <strong>访问令牌</strong>。</li>
+<li>点击<strong>生成新令牌</strong>。</li>
+<li>选择适当的权限范围（建议至少选择 <code>repository</code> 和 <code>issue</code> 的写入权限）。</li>
+<li>复制生成的令牌。</li>
+</ol>
+<blockquote>
+<p>💡 <strong>使用建议</strong></p>
+<p>为了安全起见，考虑使用环境变量而不是直接在配置中使用令牌：</p>
+</blockquote>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> FORGEJOMCP_SERVER=<span class="hljs-string">"https://your-forgejo-instance.com"</span>
+<span class="hljs-built_in">export</span> FORGEJOMCP_TOKEN=<span class="hljs-string">"your_access_token"</span>
+</code></pre>
+<h4>STDIO 模式（用于本地客户端）</h4>
+<p>这是与 Claude Desktop 或 Gemini CLI 等本地 AI 助手客户端集成的推荐模式。它使用标准输入/输出来进行直接通信。</p>
+<p>使用 Docker：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"forgejo"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"docker"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"--rm"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"ronmi/forgejo-mcp"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"stdio"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--server"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"https://your-forgejo-instance.com"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--token"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"your_access_token"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>从源代码或预构建二进制文件安装：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"forgejo"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"/path/to/forgejo-mcp"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"stdio"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--server"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"https://your-forgejo-instance.com"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--token"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"your_access_token"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>你可能需要查看<strong>安全建议</strong>部分以获取最佳实践。</p>
+<h4>HTTP 服务器模式（用于远程访问）</h4>
+<p>此模式启动一个 Web 服务器，允许远程客户端通过 HTTP 连接。它非常适合基于 Web 的服务或为多个用户设置中央网关。
+运行以下命令启动服务器：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 使用本地二进制文件</span>
+/path/to/forgejo-mcp http --address :8080 --server https://your-forgejo-instance.com
+
+<span class="hljs-comment"># 使用 Docker</span>
+docker run -p 8080:8080 -d --<span class="hljs-built_in">rm</span> ronmi/forgejo-mcp http --address :8080 --server https://your-forgejo-instance.com
+</code></pre>
+<p>服务器支持两种操作模式：</p>
+<ul>
+<li><strong>单用户模式</strong>：如果你在启动时提供了 <code>--token</code>（或环境变量 <code>FORGEJOMCP_TOKEN</code>），所有操作都将使用该令牌。
+<pre><code class="hljs language-bash">forgejo-mcp http --address :8080 --server https://git.example.com --token your_token
+</code></pre>
+</li>
+<li><strong>多用户模式</strong>：如果未提供令牌，服务器要求客户端在每个请求中发送 <code>Authorization: Bearer &lt;token&gt;</code> 头，从而安全地为多个用户提供服务。</li>
+</ul>
+<h5>客户端配置</h5>
+<p>对于支持通过 HTTP 连接到远程 MCP 服务器的客户端，你可以添加如下配置。此示例展示了如何连接到以多用户模式运行的服务器：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"forgejo-remote"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"sse"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:8080/sse"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"headers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"Authorization"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Bearer your_token"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>或者 <code>http</code> 类型（对于可流式 HTTP，在 URL 中使用不同的路径）</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"forgejo-remote"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:8080/"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"headers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"Authorization"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Bearer your_token"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>如果你连接的是以单用户模式运行的服务器，可以省略 <code>headers</code> 字段。</p>
+<h3>高级用法</h3>
+<p>配置完成后，你可以在 AI 助手中使用自然语言来管理你的代码仓库：</p>
+<pre><code>"Show me critical bug reports of this repo on my gitea server"
+
+"According to our discussion above, create a detailed issue about this bug, then leave a comment on the issue to describe how we will fix it."
+
+"Give me a report about current milestone. Recent progression in particular."
+
+"Analyze recent pull requests and tell me which ones need priority review"
+</code></pre>
+<h2>🔧 安全建议</h2>
+<ol>
+<li><strong>使用环境变量</strong>：设置 <code>FORGEJOMCP_SERVER</code> 和 <code>FORGEJOMCP_TOKEN</code>，然后从配置中移除 <code>--server</code> 和 <code>--token</code>。</li>
+<li><strong>限制令牌权限</strong>：仅授予必要的权限范围。</li>
+<li><strong>定期轮换令牌</strong>：定期更新访问令牌。</li>
+</ol>
+<h2>🤝 支持与贡献</h2>
+<ul>
+<li><strong>报告 Bug</strong>：<a href="https://github.com/raohwork/forgejo-mcp/issues">GitHub Issues</a></li>
+<li><strong>代码贡献</strong>：欢迎提交拉取请求！</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>本项目采用 <a href="../../mcp/LICENSE/index.html">Mozilla 公共许可证 2.0</a> 进行许可。</p>
+<hr>
+<p><strong>让 AI 成为你的代码仓库管理伙伴！</strong> 🚀</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>raohwork</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/raohwork/forgejo-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 08:08:29</em></span><span><strong>ID</strong><em>raohwork-forgejo-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "go",
+  "mcp_install": "{\n  \"mcpServers\": {\n    \"forgejo\": {\n      \"command\": \"docker\",\n      \"args\": [\n        \"--rm\",\n        \"ronmi/forgejo-mcp\",\n        \"stdio\",\n        \"--server\", \"https://your-forgejo-instance.com\",\n        \"--token\", \"your_access_token\"\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"forgejo\": {\n      \"command\": \"/path/to/forgejo-mcp\",\n      \"args\": [\n        \"stdio\",\n        \"--server\", \"https://your-forgejo-instance.com\",\n        \"--token\", \"your_access_token\"\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"forgejo-remote\": {\n      \"type\": \"sse\",\n      \"url\": \"http://localhost:8080/sse\",\n      \"headers\": {\n        \"Authorization\": \"Bearer your_token\"\n      }\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"forgejo-remote\": {\n      \"type\": \"http\",\n      \"url\": \"http://localhost:8080/\",\n      \"headers\": {\n        \"Authorization\": \"Bearer your_token\"\n      }\n    }\n  }\n}"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>代码管理</span><span>AI助手</span><span>智能跟踪</span><span>自动化</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-workspace"><div class="mcp-generator-controls"><div class="mcp-client-picker" role="tablist" aria-label="MCP 客户端配置生成器"><button type="button" role="tab" aria-selected="true" class="is-selected-client"><strong>Claude Desktop</strong><small>claude_desktop_config.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Cursor</strong><small>.cursor/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>VS Code</strong><small>.vscode/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Codex</strong><small>~/.codex/config.toml</small></button><button type="button" role="tab" aria-selected="false"><strong>Cherry Studio</strong><small>MCP 设置</small></button></div><div class="mcp-generator-ready"><span class="material-symbols-outlined">check</span>无需填写环境变量，可以直接复制</div></div><div class="mcp-generated-config"><div class="mcp-config-toolbar"><span>Claude Desktop</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制配置</button></div><pre><code>{
+  "mcpServers": {
+    "forgejo": {
+      "command": "docker",
+      "args": [
+        "--rm",
+        "ronmi/forgejo-mcp",
+        "stdio",
+        "--server",
+        "https://your-forgejo-instance.com",
+        "--token",
+        "your_access_token"
+      ]
+    }
+  }
+}</code></pre><div class="mcp-config-destination"><span>建议保存到</span><code>claude_desktop_config.json</code></div></div></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

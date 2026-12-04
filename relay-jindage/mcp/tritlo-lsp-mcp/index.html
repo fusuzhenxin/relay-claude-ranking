@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - LSP MCP 详情</title><meta name="description" content="LSP-MCP服务器是一个桥接服务，使LLM能够通过LSP协议查询代码悬停信息和补全建议"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - LSP MCP 详情"><meta property="og:description" content="LSP-MCP服务器是一个桥接服务，使LLM能够通过LSP协议查询代码悬停信息和补全建议"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - LSP MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/tritlo-lsp-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/tritlo-lsp-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>LSP</h1><p>LSP-MCP服务器是一个桥接服务，使LLM能够通过LSP协议查询代码悬停信息和补全建议</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>17</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 LSP - MCP 服务器</h2>
+<p>LSP - MCP 服务器是一个支持多语言的开发平台，它整合了 Language Server Protocol (LSP) 和 Model Context Protocol (MCP)，为开发者提供强大的代码管理和智能提示功能，极大提升开发效率。</p>
+<h2>🚀 快速开始</h2>
+<p>LSP - MCP 服务器通过整合 LSP 和 MCP，为开发者打造了强大的代码管理与智能提示功能。下面将详细介绍其安装、运行及使用的相关内容。</p>
+<h2>📦 安装指南</h2>
+<h3>安装步骤</h3>
+<ol>
+<li><strong>下载安装包</strong>：从官方仓库获取适用于目标语言的二进制文件。</li>
+<li><strong>配置环境变量</strong>：将 LSP - MCP 的可执行文件路径添加到系统 PATH 环境变量中。</li>
+<li><strong>启动服务器</strong>：
+<pre><code class="hljs language-bash">npx tritlo/lsp-mcp &lt;LANGUAGE&gt; &lt;LSP_EXECUTABLE_PATH&gt; &lt;MCP_ENDPOINT&gt;
+</code></pre>
+其中 <code>&lt;LANGUAGE&gt;</code> 是目标语言（如 <code>haskell</code>），<code>&lt;LSP_EXECUTABLE_PATH&gt;</code> 是 LSP 实现的可执行文件路径，<code>&lt;MCP_ENDPOINT&gt;</code> 是 MCP 服务的网络地址。</li>
+</ol>
+<h3>常用命令</h3>
+<ul>
+<li><strong>启动服务器</strong>：
+<pre><code class="hljs language-bash">npx tritlo/lsp-mcp haskell /path/to/haskell-language-server-wrapper lsp
+</code></pre>
+</li>
+<li><strong>停止服务器</strong>：使用 Ctrl + C 或发送 SIGINT 信号。</li>
+<li><strong>查看日志</strong>：通过配置文件指定日志输出路径，或在运行时启用调试模式。</li>
+</ul>
+<h2>✨ 主要特性</h2>
+<h3>开发者工具</h3>
+<h4>诊断工具</h4>
+<ol>
+<li><strong>获取错误信息</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-tool get-diagnostics --file /path/to/file
+</code></pre>
+</li>
+<li><strong>订阅诊断更新</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-tool subscribe resource/lsp-diagnostics://
+</code></pre>
+</li>
+</ol>
+<h4>悬浮提示工具</h4>
+<ol>
+<li><strong>查询代码信息</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-tool info-on-location --file /path/to/file --line 42 --column 10 --language_id haskell
+</code></pre>
+</li>
+<li><strong>订阅悬浮提示更新</strong>：目前不支持实时订阅。</li>
+</ol>
+<h4>补全工具</h4>
+<ol>
+<li><strong>获取代码补全建议</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-tool get-completions --file /path/to/file --line 42 --column 10 --language_id haskell
+</code></pre>
+</li>
+<li><strong>订阅补全更新</strong>：目前不支持实时订阅。</li>
+</ol>
+<h3>资源访问</h3>
+<h4>资源 URI 格式</h4>
+<ul>
+<li><strong>诊断资源</strong>：
+<pre><code>lsp-diagnostics://
+lsp-diagnostics:///path/to/file
+</code></pre>
+</li>
+<li><strong>悬浮提示资源</strong>：
+<pre><code>lsp-hover:///path/to/file?line={line}&amp;column={column}&amp;language_id={language_id}
+</code></pre>
+</li>
+<li><strong>补全资源</strong>：
+<pre><code>lsp-completions:///path/to/file?line={line}&amp;column={column}&amp;language_id={language_id}
+</code></pre>
+</li>
+</ul>
+<h4>资源订阅</h4>
+<ol>
+<li><strong>列出可用资源</strong>：使用 MCP <code>resources/list</code> 端点。</li>
+<li><strong>订阅诊断更新</strong>：使用 MCP <code>resources/subscribe</code> 端点。</li>
+</ol>
+<h3>扩展机制</h3>
+<h4>插件开发</h4>
+<ul>
+<li><strong>创建插件目录</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-plugin create my_plugin
+</code></pre>
+</li>
+<li><strong>注册插件</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-plugin register ./my_plugin
+</code></pre>
+</li>
+</ul>
+<h4>适配器开发</h4>
+<ul>
+<li><strong>编写适配器代码</strong>：实现 <code>LanguageAdapter</code> 接口。</li>
+<li><strong>注册适配器</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-adapter register MyAdapter
+</code></pre>
+</li>
+</ul>
+<h2>📚 详细文档</h2>
+<h3>故障排除</h3>
+<h4>常见问题</h4>
+<ol>
+<li><strong>无法启动服务器</strong>：检查环境变量配置和依赖项是否正确。</li>
+<li><strong>诊断信息缺失</strong>：确认目标文件已加载且语言适配器已启用。</li>
+<li><strong>补全功能异常</strong>：验证 MCP 端点连通性和 LSP 实现版本。</li>
+</ol>
+<h4>调试方法</h4>
+<ol>
+<li><strong>日志分析</strong>：
+<pre><code class="hljs language-bash">lsp-mcp-server --debug &gt; debug.log 2&gt;&amp;1
+</code></pre>
+</li>
+<li><strong>配置文件检查</strong>：确保 <code>config.json</code> 中的参数设置无误。</li>
+<li><strong>依赖项验证</strong>：确认所有必要库和工具均已正确安装。</li>
+</ol>
+<h3>文档扩展</h3>
+<h4>贡献指南</h4>
+<ol>
+<li><strong>提交问题</strong>：通过 GitHub 提交 issue 报告 bug 或提出建议。</li>
+<li><strong>编写文档</strong>：为项目添加中文或其他语言的文档说明。</li>
+<li><strong>参与开发</strong>： fork 代码仓库，克隆后进行功能开发和测试。</li>
+</ol>
+<h4>联系方式</h4>
+<ul>
+<li><strong>邮件支持</strong>：support@lsp - mcp.com</li>
+<li><strong>社区论坛</strong>：https://discussions.lsp - mcp.com</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>LSP - MCP 服务器遵循 MIT 许可证，允许用户自由使用、修改和分发代码。具体许可内容请参考项目仓库中的 <code>LICENSE</code> 文件。</p>
+<hr>
+<p>LSP - MCP 服务器凭借其强大功能和灵活的扩展机制，为开发者提供了高效、智能的代码管理环境。无论是诊断工具、悬浮提示还是代码补全功能，都能显著提升开发效率。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>tritlo</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/tritlo/lsp-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 03:13:46</em></span><span><strong>ID</strong><em>tritlo-lsp-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "pos": "localhost",
+  "rating": 2.5,
+  "dev_lang": "typescript"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>语言服务</span><span>代码分析</span><span>AI编程</span><span>协议桥接</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

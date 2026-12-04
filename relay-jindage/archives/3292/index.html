@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>MCP协议是什么？解读AI大模型与工具连接的未来标准 - 金大哥</title><meta name="description" content="全面解析Anthropic推出的MCP协议，揭示其如何让大语言模型与外部数据和工具无缝协作，推动AI走向自主执行与多工具联动的新时代。
+
+"><meta name="keywords" content="MCP,Model Context Protocol,AI智能体协议,大语言模型,MCP应用场景,AI工具调用,Anthropic,MCP标准接口"><meta property="og:title" content="MCP协议是什么？解读AI大模型与工具连接的未来标准 - 金大哥"><meta property="og:description" content="全面解析Anthropic推出的MCP协议，揭示其如何让大语言模型与外部数据和工具无缝协作，推动AI走向自主执行与多工具联动的新时代。
+
+"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-03-24T22:26:06.000Z"><meta property="article:modified_time" content="2025-03-24T22:26:06.000Z"><meta property="article:section" content="AI 核心知识库"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MCP协议是什么？解读AI大模型与工具连接的未来标准 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/3292/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/3292/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-tools/index.html">AI 核心知识库</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">MCP全解析：打造AI与工具无缝协作的未来标准接口</span></nav><header class="wordpress-article-header"><h1>MCP全解析：打造AI与工具无缝协作的未来标准接口</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-03-25 06:26:06"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年3月25日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>2412<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">随着大语言模型（LLMs）成为AI生态的中枢，如何打破模型与外部世界之间的壁垒，正成为AI发展的关键问题。2024年，Anthropic推出了MCP（Model Context Protocol），一套开放的模型上下文协议...</p></header><div class="wordpress-content"><!-- wp:paragraph -->
+<p>随着大语言模型（LLMs）成为AI生态的中枢，如何打破模型与外部世界之间的壁垒，正成为AI发展的关键问题。2024年，Anthropic推出了<strong>MCP（Model Context Protocol）</strong>，一套开放的模型上下文协议，彻底改变了LLM与数据、工具、服务之间的交互方式。本文将带你全面了解MCP的概念、技术原理、应用场景与未来前景。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>什么是MCP？</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>MCP，全称为<strong>Model Context Protocol（模型上下文协议）</strong>，是一种面向AI大模型的开放标准协议，旨在实现模型与外部工具、数据源、API之间的标准化连接。它让语言模型不仅“理解问题”，还能“使用工具”去解决问题。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>这项协议由Anthropic主导推出，借鉴了语言服务器协议（LSP）的结构设计，同时增强了AI模型对任务的自主决策和工具调度能力。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>MCP的核心理念</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3>1. 模型主动调用工具</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>传统的LLMs主要依赖训练数据进行推理和生成，而MCP赋予模型实时调用工具的能力。例如：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>查询数据库 → 使用Postgres MCP Server</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>执行Web搜索 → 接入Browsertools MCP</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>调用图表生成工具 → 自动创建数据可视化</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3>2. 自主任务规划</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>MCP让模型具备类似“智能体（Agent）”的能力：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>分析问题 → 拆分任务 → 调用不同工具 → 汇总结果 → 输出最终答案</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>每一步都可以自主判断是否需要调用外部资源、调用顺序以及参数设定</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3>3. 人机协作机制</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>MCP支持“人类在环”机制：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>用户可对模型的操作流程进行审批、干预或手动输入补充信息</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>提高可控性、降低AI误操作风险，提升信任感</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2>MCP如何工作？</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>一个典型的MCP交互流程如下：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li>模型接收到用户指令（如“查询某公司2023年财报”）</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>模型识别任务需要外部数据支持 → 调用Browsertool MCP检索网页 → 抽取关键数据</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>若需结构化分析 → 使用Postgres MCP运行SQL查询 → 整理表格</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>最终将多工具结果整合 → 呈现输出文本/图表/视频等内容</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2>应用场景</h2>
+<!-- /wp:heading -->
+
+<!-- wp:heading {"level":3} -->
+<h3>1. 开发者与IDE插件</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>开发者可通过MCP在代码编辑器中直接执行数据库查询、调试工具调用、函数说明检索等，大幅提高开发效率。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>2. 企业自动化流程</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>MCP可以连接CRM、ERP、客服系统等企业软件，让LLMs完成从数据查询、报表生成到业务流程优化的一体化任务执行。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>3. 智能搜索与知识检索</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>通过MCP，模型能够访问实时网页、私有文档库或多模态数据源，实现“具备知识广度与深度”的回答能力。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>4. 个性化AI助手</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>个人用户可通过MCP集成邮箱、日历、任务管理工具，让AI真正成为贴身秘书。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>开源实践推荐：MCP项目值得关注</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>为了帮助开发者快速上手并扩展MCP协议的应用生态，这里推荐两个在GitHub上star较高、活跃度较强的开源项目：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>1. <a target="_blank" rel="nofollow" href="https://github.com/modelcontextprotocol">Model Context Protocol 官方仓库</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>由Anthropic支持的官方MCP组织，提供了协议文档、SDK接口、参考实现等，是学习MCP的首选入口。内容包含：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>协议规范说明</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>MCP Server / Client 示例</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>与Claude、GPT等模型的连接实践</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3} -->
+<h3>2. <a target="_blank" rel="nofollow" href="https://github.com/nanbingxyz/5ire">5ire（支持MCP的多模态模型客户端）</a></h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>5ire 是一个通用模型客户端，支持包括GPT在内的大模型服务，近期新增了对MCP的支持。开发者可借助5ire：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>将本地文件、知识库、网页通过 MCP 暴露给大模型</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>快速构建具备插件系统的个性化助手</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>这两个项目的结合，不仅方便了模型调用外部工具，也为构建下一代AI应用提供了基础框架。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>开放标准</strong>：任何开发者都可创建兼容MCP的服务端</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>模块化设计</strong>：支持热插拔式工具接入，适配性强</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>模型无关性</strong>：可适配Anthropic Claude、OpenAI GPT等主流模型</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>安全可控</strong>：用户始终掌控流程与数据权限</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2>MCP的未来潜力</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>随着AI智能体的发展趋势愈发明显，MCP极有可能成为“下一代AI操作系统”的通信协议核心。它将推动：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>多模型协作（LLMs + Vision + Audio）</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>多智能体互联（Agent协同）</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>企业级AI架构的标准化</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2>结语</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>MCP的出现，代表了AI从“封闭回答器”迈向“开放执行者”的关键一步。它将AI模型的能力延展到真实世界中的数据、工具与业务逻辑中，为AI真正成为生产力工具打下基础。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>无论你是开发者、AI创业者还是内容创作者，理解并掌握MCP，或将决定你能否站在AI应用革新的前沿。</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5753/index.html"><strong>用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</strong><span>你书架上有多少本书？问自己一个问题：上一本读完的书，你现在还记得多少内容？大部分人能记住一两个观点，更多就说不出来了。 不是记忆力差，是方法不对。读书时划线、折角、批注，都是在“...</span></a><a class="wordpress-related-card" href="../../archives/5750/index.html"><strong>用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</strong><span>每年写年终总结，你是不是这样的：打开去年的文档，改改数字、换换项目名字、调调日期。领导看完说“跟去年差不多”，你也不知道哪里出了问题。 年终总结最怕的不是“写不出来”，是“写了跟没写...</span></a><a class="wordpress-related-card" href="../../archives/5747/index.html"><strong>用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</strong><span>你在网上买了个东西，有问题，找客服。客服说“亲，这个不影响使用哦”。你说影响，她说“补偿您5元优惠券”。你说不要，她说“那您申请退货吧，运费自理”。你气炸了，但不知道下一步怎么办。 这...</span></a><a class="wordpress-related-card" href="../../archives/5744/index.html"><strong>用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</strong><span>活动办完第二天，团队开复盘会。大家围成一圈，有人说“这次报名人数比上次多了”，有人说“现场签到有点乱”，有人说“下次可以再早点发通知”。两个小时过去，会议纪要写了好几页。一个月后办下...</span></a><a class="wordpress-related-card" href="../../archives/5741/index.html"><strong>用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</strong><span>装修过的人都知道一句话：预算就是用来超的。我身边的朋友装修，没有一个不超预算的。少的超两三万，多的翻一倍。不是因为买贵了，是因为“没想到要买”。 你算好了瓷砖的钱，没算美缝的钱。你...</span></a><a class="wordpress-related-card" href="../../archives/5738/index.html"><strong>用AI做法律文书阅读：从判决书到合同，一套普通人也能看懂法律文件的方案</strong><span>你有没有收到过一份法院寄来的判决书，打开一看几十页，从头翻到尾，只认识“原告”“被告”“本院认为”这几个词。你知道官司赢了还是输了，但不知道为什么赢、要不要赔钱、能不能上诉——你根本看...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/3283/index.html"><span>上一篇</span><strong>PublicPrompts.art：创意与技术的交汇点</strong></a><a class="wordpress-adjacent-post" href="../../archives/3296/index.html"><span>下一篇</span><strong>Jasper：营销人员的AI伙伴</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,378 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,014 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,937 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,771 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,795 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

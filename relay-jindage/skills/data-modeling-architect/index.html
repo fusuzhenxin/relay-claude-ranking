@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 数据建模架构师 Skill 详情</title><meta name="description" content='驾驭维度建模、Data Vault 与湖仓一体三把利剑，让数据资产"活"起来。本技能覆盖 Kimball 维度建模（星型模型/SCD六种策略/事实表四类型）、Inmon CIF 企业信息工厂、Data Vault 2.0（Hub/Link/Satellite）、数据分层架构（ODS→DWD→DWS→ADS）、拉链表实战、指标管理体系（原子→派生→复合）、dbt 数据建模工作流与数据血缘分析。配备 PostgreSQL + Metabase + DataHub 实验环境、DDL 生成器、血缘分析引擎与 SCD 处理引擎。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 数据建模架构师 Skill 详情"><meta property="og:description" content='驾驭维度建模、Data Vault 与湖仓一体三把利剑，让数据资产"活"起来。本技能覆盖 Kimball 维度建模（星型模型/SCD六种策略/事实表四类型）、Inmon CIF 企业信息工厂、Data Vault 2.0（Hub/Link/Satellite）、数据分层架构（ODS→DWD→DWS→ADS）、拉链表实战、指标管理体系（原子→派生→复合）、dbt 数据建模工作流与数据血缘分析。配备 PostgreSQL + Metabase + DataHub 实验环境、DDL 生成器、血缘分析引擎与 SCD 处理引擎。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 数据建模架构师 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-modeling-architect/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/data-modeling-architect/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>数据建模架构师</h1><p>驾驭维度建模、Data Vault 与湖仓一体三把利剑，让数据资产"活"起来。本技能覆盖 Kimball 维度建模（星型模型/SCD六种策略/事实表四类型）、Inmon CIF 企业信息工厂、Data Vault 2.0（Hub/Link/Satellite）、数据分层架构（ODS→DWD→DWS→ADS）、拉链表实战、指标管理体系（原子→派生→复合）、dbt 数据建模工作流与数据血缘分析。配备 PostgreSQL + Metabase + DataHub 实验环境、DDL 生成器、血缘分析引擎与 SCD 处理引擎。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_69009747</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/data-modeling-architect/package/index.html" download="数据建模架构师.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.7K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>数据建模架构师</h1>
+<blockquote>
+<p>驾驭维度建模、Data Vault 与湖仓一体三把利剑——让数据资产"活"起来。</p>
+</blockquote>
+<h2>一、数据建模全景图</h2>
+<pre><code>                            ┌──────────────────────────────┐
+                            │      数据建模方法论矩阵        │
+                            └──────────────┬───────────────┘
+                                           │
+         ┌──────────────┬─────────────────┼──────────────┬─────────────┐
+         ▼              ▼                  ▼             ▼             ▼
+    ┌─────────┐   ┌──────────┐      ┌──────────┐  ┌─────────┐  ┌──────────┐
+    │ Kimball │   │  Inmon   │      │  Data    │  │  Anchor │  │  OneData │
+    │ 维度建模 │   │ 企业信息 │      │  Vault   │  │  Modeling│  │  阿里    │
+    │ 星型模型 │   │ 工厂 CIF │      │  数据金库 │  │  锚建模  │  │ 数据建模 │
+    └────┬────┘   └────┬─────┘      └────┬─────┘  └────┬────┘  └────┬─────┘
+         │              │                │             │            │
+    ┌────┴──────────────┴────────────────┴─────────────┴────────────┘
+    │                  数据分层架构（ODS → DWD → DWS → ADS）          │
+    └────────────────────────────────────────────────────────────────┘
+</code></pre>
+<h2>二、三大方法论速查</h2>
+<h3>2.1 Kimball 维度建模（OLAP 首选）</h3>
+<pre><code>             ┌─────────────┐
+             │  dim_date   │
+             │  日期维度    │
+             └──────┬──────┘
+                    │
+    ┌───────────────┼───────────────┐
+    │               │               │
+┌───┴───────┐ ┌─────┴─────┐ ┌───────┴──────┐
+│dim_store  │ │ fact_sales│ │ dim_product  │
+│ 门店维度   │─│  销售事实  │─│  商品维度     │
+└───────────┘ └─────┬─────┘ └──────────────┘
+                    │
+            ┌───────┴───────┐
+            │               │
+      ┌─────┴─────┐ ┌───────┴──────┐
+      │dim_user   │ │ dim_channel  │
+      │ 用户维度   │ │  渠道维度     │
+      └───────────┘ └──────────────┘
+
+核心原则：
+  1. 事实表在中心，维度表围绕事实表（星型）
+  2. 事实表：业务过程度量值 + 外键（数字、可加）
+  3. 维度表：描述性属性（文本、层次）
+  4. 维度退化到事实表（如订单号，直接放事实表）
+</code></pre>
+<h3>2.2 Inmon CIF 企业信息工厂（数仓顶层设计）</h3>
+<pre><code>┌─────────────────────────────────────────────────┐
+│              Inmon CIF 架构                      │
+├─────────────────────────────────────────────────┤
+│                                                  │
+│  数据源 → ODS → Staging → 3NF EDW → 数据集市      │
+│  (各业务  (贴源)  (清洗)   (企业级    (部门级      │
+│   系统)                   3范式仓库)  维度建模)    │
+│                                                  │
+│  关键特征：                                       │
+│  · EDW 层严格 3NF，消除冗余                       │
+│  · 数据集市层按部门做维度建模（星型）               │
+│  · 自上而下设计，先建 EDW 再建 Mart               │
+│  · 适合：大型企业，多部门，长期规划                │
+└─────────────────────────────────────────────────┘
+
+Kimball vs Inmon:
+
+| 维度 | Kimball | Inmon |
+|:---|:---|:---|
+| **设计** | 自下而上（业务过程驱动） | 自上而下（企业全局驱动） |
+| **中心** | 数据集市（星型模型） | 企业数据仓库（3NF） |
+| **范式** | 维度建模（反范式） | 第三范式（规范化） |
+| **速度** | 快速交付（周/月） | 长周期（月/年） |
+| **耦合** | 业务过程紧耦合 | 数据松耦合 |
+| **适合** | 快速迭代、敏捷团队 | 大型企业、合规要求高 |
+</code></pre>
+<h3>2.3 Data Vault 2.0（敏捷数仓）</h3>
+<pre><code>┌─────────────────────────────────────────────────┐
+│          Data Vault 2.0 三件套                   │
+├─────────────────────────────────────────────────┤
+│                                                  │
+│  Hub（业务实体核心键）：                           │
+│    ┌─────────────────┐                           │
+│    │ Hub_Customer     │                           │
+│    │ ─────────────── │                           │
+│    │ customer_hash_key│  ← 业务主键的哈希         │
+│    │ customer_id      │  ← 业务主键               │
+│    │ load_date        │  ← 加载时间               │
+│    │ record_source    │  ← 数据来源               │
+│    └────────┬────────┘                           │
+│             │                                    │
+│    ┌────────┴────────┐                           │
+│    │ Link_Cust_Order  │  ← 实体间关系             │
+│    │ ─────────────── │                           │
+│    │ link_hash_key    │                           │
+│    │ customer_hash_key│                           │
+│    │ order_hash_key   │                           │
+│    │ load_date        │                           │
+│    └────────┬────────┘                           │
+│             │                                    │
+│    ┌────────┴────────┐                           │
+│    │ Sat_Customer     │  ← 描述性属性+时间线      │
+│    │ ─────────────── │                           │
+│    │ customer_hash_key│                           │
+│    │ load_date        │                           │
+│    │ customer_name    │                           │
+│    │ email            │                           │
+│    │ city             │                           │
+│    └─────────────────┘                           │
+│                                                  │
+│  优势：                                           │
+│  · 并行加载：Hub/Link/Sat 可独立写入              │
+│  · 可审计：每条记录带 load_date + record_source   │
+│  · 弹性扩展：新增数据源不破坏现有结构              │
+│  · 历史追溯：Sat 自动保留全部历史版本              │
+└─────────────────────────────────────────────────┘
+</code></pre>
+<h2>三、数据分层架构设计</h2>
+<h3>3.1 经典四层架构</h3>
+<pre><code>┌─────────────────────────────────────────────────────────┐
+│  ADS (Application Data Service)  应用数据服务层          │
+│  · 报表/大屏/KPI 指标                                   │
+│  · 高度汇总，面向具体应用                                │
+│  · 例：每日GMV大屏、用户留存报表                          │
+├─────────────────────────────────────────────────────────┤
+│  DWS (Data Warehouse Service)   数据仓库服务层           │
+│  · 轻度汇总（主题宽表）                                  │
+│  · 面向主题域：用户主题/商品主题/交易主题                 │
+│  · 例：用户日活宽表、商品SKU日汇总表                      │
+├─────────────────────────────────────────────────────────┤
+│  DWD (Data Warehouse Detail)    数据仓库明细层          │
+│  · 清洗后的明细数据                                      │
+│  · 维度退化、统一编码、去重去噪                           │
+│  · 例：订单事实表、用户行为日志明细                       │
+├─────────────────────────────────────────────────────────┤
+│  ODS (Operational Data Store)   操作数据存储层          │
+│  · 贴源层，原始数据不做处理                              │
+│  · 增量/全量同步，保留原始结构                           │
+│  · 例：MySQL binlog 同步、API 日志原始入湖               │
+└─────────────────────────────────────────────────────────┘
+</code></pre>
+<h3>3.2 分层落地 SQL</h3>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- =====================================================</span>
+<span class="hljs-comment">-- DWD 层：订单明细事实表（维度建模）</span>
+<span class="hljs-comment">-- 来源：ODS 层业务库多表 JOIN 清洗</span>
+<span class="hljs-comment">-- =====================================================</span>
+
+<span class="hljs-keyword">CREATE TABLE</span> dwd.fact_order_detail (
+    <span class="hljs-comment">-- 退化维度（直接放事实表）</span>
+    order_id            <span class="hljs-type">BIGINT</span>        COMMENT <span class="hljs-string">'订单ID（退化维度）'</span>,
+    order_no            <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">32</span>)   COMMENT <span class="hljs-string">'订单编号'</span>,
+
+    <span class="hljs-comment">-- 维度外键</span>
+    user_key            <span class="hljs-type">BIGINT</span>        COMMENT <span class="hljs-string">'用户维度键（代理键）'</span>,
+    product_key         <span class="hljs-type">BIGINT</span>        COMMENT <span class="hljs-string">'商品维度键'</span>,
+    store_key           <span class="hljs-type">BIGINT</span>        COMMENT <span class="hljs-string">'门店维度键'</span>,
+    date_key            <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'日期维度键 YYYYMMDD'</span>,
+    channel_key         <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'渠道维度键'</span>,
+
+    <span class="hljs-comment">-- 度量值（事实）</span>
+    order_amount        <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>) COMMENT <span class="hljs-string">'订单金额'</span>,
+    discount_amount     <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>) COMMENT <span class="hljs-string">'优惠金额'</span>,
+    actual_amount       <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>) COMMENT <span class="hljs-string">'实付金额'</span>,
+    product_quantity    <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'商品数量'</span>,
+    product_count       <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'SKU数'</span>,
+
+    <span class="hljs-comment">-- 可加事实（可跨维度聚合）</span>
+    is_first_order      TINYINT       COMMENT <span class="hljs-string">'是否首单 1-是 0-否'</span>,
+    is_coupon_used      TINYINT       COMMENT <span class="hljs-string">'是否用券'</span>,
+
+    <span class="hljs-comment">-- 审计字段</span>
+    etl_time            <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'ETL处理时间'</span>,
+    source_table        <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">64</span>)   COMMENT <span class="hljs-string">'来源表'</span>
+)
+<span class="hljs-keyword">PARTITION</span> <span class="hljs-keyword">BY</span> (date_key)
+COMMENT <span class="hljs-string">'订单明细事实表（DWD层）'</span>;
+
+
+<span class="hljs-comment">-- DWS 层：用户主题日汇总宽表</span>
+<span class="hljs-keyword">CREATE TABLE</span> dws.dws_user_daily (
+    user_key            <span class="hljs-type">BIGINT</span>,
+    date_key            <span class="hljs-type">INT</span>,
+
+    <span class="hljs-comment">-- 用户维度属性（退化到宽表）</span>
+    user_level          <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">16</span>)   COMMENT <span class="hljs-string">'用户等级'</span>,
+    city                <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">32</span>),
+    register_date       <span class="hljs-type">DATE</span>,
+
+    <span class="hljs-comment">-- 交易指标</span>
+    order_count         <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'订单数'</span>,
+    order_amount        <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>) COMMENT <span class="hljs-string">'订单金额'</span>,
+    actual_amount       <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>) COMMENT <span class="hljs-string">'实付金额'</span>,
+    avg_order_amount    <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>) COMMENT <span class="hljs-string">'客单价'</span>,
+    first_order_count   <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'首单数'</span>,
+
+    <span class="hljs-comment">-- 行为指标</span>
+    login_count         <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'登录次数'</span>,
+    browse_duration     <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'浏览时长(秒)'</span>,
+    add_cart_count      <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'加购次数'</span>,
+
+    <span class="hljs-comment">-- 衍生指标</span>
+    pay_conversion_rate <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">5</span>,<span class="hljs-number">4</span>)  COMMENT <span class="hljs-string">'支付转化率'</span>,
+    retention_day1      <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">5</span>,<span class="hljs-number">4</span>)  COMMENT <span class="hljs-string">'次日留存率'</span>,
+
+    etl_time            <span class="hljs-type">TIMESTAMP</span>
+)
+<span class="hljs-keyword">PARTITION</span> <span class="hljs-keyword">BY</span> (date_key)
+COMMENT <span class="hljs-string">'用户主题日汇总宽表（DWS层）'</span>;
+
+
+<span class="hljs-comment">-- ADS 层：流量转化漏斗</span>
+<span class="hljs-keyword">CREATE TABLE</span> ads.ads_conversion_funnel_daily (
+    date_key            <span class="hljs-type">INT</span>,
+    step_name           <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">32</span>)   COMMENT <span class="hljs-string">'漏斗步骤: 曝光/点击/加购/下单/支付'</span>,
+    user_count          <span class="hljs-type">BIGINT</span>        COMMENT <span class="hljs-string">'用户数'</span>,
+    step_rate           <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">5</span>,<span class="hljs-number">4</span>)  COMMENT <span class="hljs-string">'步骤转化率'</span>,
+    overall_rate        <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">5</span>,<span class="hljs-number">4</span>)  COMMENT <span class="hljs-string">'整体转化率'</span>
+)
+COMMENT <span class="hljs-string">'流量转化漏斗（ADS层）'</span>;
+</code></pre>
+<h2>四、缓慢变化维（SCD）</h2>
+<h3>4.1 六种策略</h3>
+<pre><code>┌────────────────────────────────────────────────────────┐
+│                缓慢变化维（SCD）策略                     │
+├────────┬─────────────┬─────────────────────────────────┤
+│ Type   │ 策略        │ 示例                            │
+├────────┼─────────────┼─────────────────────────────────┤
+│ Type 0 │ 保留原始值   │ 出生日期（永不变化）             │
+│ Type 1 │ 直接覆盖     │ 用户昵称（旧值不重要）           │
+│ Type 2 │ 新增行      │ 用户等级升级（需要历史）          │
+│ Type 3 │ 新增列      │ 部门更名（只保留前一个值）        │
+│ Type 4 │ 历史表分离   │ 用户地址（主表+历史表）          │
+│ Type 6 │ 混合(1+2+3) │ 自选属性（部分覆盖+部分新增行）   │
+└────────┴─────────────┴─────────────────────────────────┘
+</code></pre>
+<h3>4.2 Type 2 拉链表实现</h3>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- =====================================================</span>
+<span class="hljs-comment">-- SCD Type 2：用户维度表（拉链表）</span>
+<span class="hljs-comment">-- 每次属性变更 → 插入新行，旧行标记过期</span>
+<span class="hljs-comment">-- =====================================================</span>
+
+<span class="hljs-comment">-- 维度表结构</span>
+<span class="hljs-keyword">CREATE TABLE</span> dim.dim_user (
+    user_key            <span class="hljs-type">BIGINT</span>        COMMENT <span class="hljs-string">'代理键（自增，唯一）'</span>,
+    user_id             <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">32</span>)   COMMENT <span class="hljs-string">'业务主键'</span>,
+    user_name           <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">64</span>),
+    user_level          <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">16</span>)   COMMENT <span class="hljs-string">'普通/白银/黄金/钻石'</span>,
+    city                <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">32</span>),
+    phone               <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">20</span>),
+
+    <span class="hljs-comment">-- SCD Type 2 核心字段</span>
+    effective_date      <span class="hljs-type">DATE</span>          COMMENT <span class="hljs-string">'生效日期'</span>,
+    expire_date         <span class="hljs-type">DATE</span>          COMMENT <span class="hljs-string">'失效日期（9999-12-31=当前有效）'</span>,
+    is_current          TINYINT       COMMENT <span class="hljs-string">'是否当前版本 1-是 0-否'</span>,
+
+    etl_time            <span class="hljs-type">TIMESTAMP</span>
+);
+
+<span class="hljs-comment">-- 处理逻辑（每日 ETL）</span>
+<span class="hljs-comment">-- 1. 新用户 → 直接插入</span>
+<span class="hljs-keyword">INSERT INTO</span> dim.dim_user (user_id, user_name, user_level, city, phone,
+                          effective_date, expire_date, is_current)
+<span class="hljs-keyword">SELECT</span>
+    user_id, user_name, user_level, city, phone,
+    <span class="hljs-built_in">CURRENT_DATE</span>, <span class="hljs-string">'9999-12-31'</span>, <span class="hljs-number">1</span>
+<span class="hljs-keyword">FROM</span> ods.user
+<span class="hljs-keyword">WHERE</span> user_id <span class="hljs-keyword">NOT</span> <span class="hljs-keyword">IN</span> (<span class="hljs-keyword">SELECT</span> user_id <span class="hljs-keyword">FROM</span> dim.dim_user <span class="hljs-keyword">WHERE</span> is_current <span class="hljs-operator">=</span> <span class="hljs-number">1</span>);
+
+<span class="hljs-comment">-- 2. 属性变更 → 关闭旧版本 + 插入新版本</span>
+<span class="hljs-comment">-- Step 2a: 关闭过期版本</span>
+<span class="hljs-keyword">UPDATE</span> dim.dim_user
+<span class="hljs-keyword">SET</span> expire_date <span class="hljs-operator">=</span> <span class="hljs-built_in">CURRENT_DATE</span> <span class="hljs-operator">-</span> <span class="hljs-number">1</span>,
+    is_current <span class="hljs-operator">=</span> <span class="hljs-number">0</span>
+<span class="hljs-keyword">WHERE</span> user_id <span class="hljs-keyword">IN</span> (
+    <span class="hljs-keyword">SELECT</span> user_id <span class="hljs-keyword">FROM</span> ods.user
+    <span class="hljs-keyword">WHERE</span> CONCAT(user_name, user_level, city, phone)
+       <span class="hljs-operator">!=</span> (<span class="hljs-keyword">SELECT</span> CONCAT(user_name, user_level, city, phone)
+           <span class="hljs-keyword">FROM</span> dim.dim_user d
+           <span class="hljs-keyword">WHERE</span> d.user_id <span class="hljs-operator">=</span> ods.user.user_id <span class="hljs-keyword">AND</span> d.is_current <span class="hljs-operator">=</span> <span class="hljs-number">1</span>)
+)
+<span class="hljs-keyword">AND</span> is_current <span class="hljs-operator">=</span> <span class="hljs-number">1</span>;
+
+<span class="hljs-comment">-- Step 2b: 插入新版本</span>
+<span class="hljs-keyword">INSERT INTO</span> dim.dim_user (user_id, user_name, user_level, city, phone,
+                          effective_date, expire_date, is_current)
+<span class="hljs-keyword">SELECT</span>
+    u.user_id, u.user_name, u.user_level, u.city, u.phone,
+    <span class="hljs-built_in">CURRENT_DATE</span>, <span class="hljs-string">'9999-12-31'</span>, <span class="hljs-number">1</span>
+<span class="hljs-keyword">FROM</span> ods.user u
+<span class="hljs-keyword">JOIN</span> dim.dim_user d <span class="hljs-keyword">ON</span> u.user_id <span class="hljs-operator">=</span> d.user_id <span class="hljs-keyword">AND</span> d.is_current <span class="hljs-operator">=</span> <span class="hljs-number">1</span>
+<span class="hljs-keyword">WHERE</span> CONCAT(u.user_name, u.user_level, u.city, u.phone)
+   <span class="hljs-operator">!=</span> CONCAT(d.user_name, d.user_level, d.city, d.phone);
+
+<span class="hljs-comment">-- 查询技巧：</span>
+<span class="hljs-comment">-- 查当前用户 → is_current = 1</span>
+<span class="hljs-comment">-- 查历史快照 → 事实表 date_key BETWEEN effective_date AND expire_date</span>
+<span class="hljs-keyword">SELECT</span> f.<span class="hljs-operator">*</span>, d.user_level
+<span class="hljs-keyword">FROM</span> dwd.fact_order_detail f
+<span class="hljs-keyword">JOIN</span> dim.dim_user d
+  <span class="hljs-keyword">ON</span> f.user_key <span class="hljs-operator">=</span> d.user_key
+ <span class="hljs-keyword">AND</span> f.date_key <span class="hljs-keyword">BETWEEN</span> d.effective_date <span class="hljs-keyword">AND</span> d.expire_date;
+</code></pre>
+<h2>五、维度建模核心模式</h2>
+<h3>5.1 事实表类型</h3>
+<pre><code>┌──────────────────┬─────────────────────┬──────────────────┐
+│ 事实表类型       │ 粒度                │ 示例             │
+├──────────────────┼─────────────────────┼──────────────────┤
+│ 事务事实表       │ 一行=一次事务        │ 订单表、支付流水 │
+│ Transaction      │ 最细粒度            │                  │
+├──────────────────┼─────────────────────┼──────────────────┤
+│ 周期快照事实表   │ 一行=一个周期状态    │ 库存日快照       │
+│ Periodic Snapshot│ 定期采样            │ 账户余额日表     │
+├──────────────────┼─────────────────────┼──────────────────┤
+│ 累积快照事实表   │ 一行=实体全生命周期  │ 订单生命周期表   │
+│ Accumulating     │ 多状态日期列        │ 保险理赔全程表   │
+├──────────────────┼─────────────────────┼──────────────────┤
+│ 无事实事实表     │ 多对多关系          │ 学生选课事实表   │
+│ Factless         │ 只有外键无度量      │ 参会记录表       │
+└──────────────────┴─────────────────────┴──────────────────┘
+</code></pre>
+<h3>5.2 累积快照事实表（订单生命周期）</h3>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- 一行记录跟踪订单的完整生命周期</span>
+<span class="hljs-keyword">CREATE TABLE</span> dwd.fact_order_lifecycle (
+    order_id            <span class="hljs-type">BIGINT</span>,
+    user_key            <span class="hljs-type">BIGINT</span>,
+    product_key         <span class="hljs-type">BIGINT</span>,
+    date_key            <span class="hljs-type">INT</span>,
+
+    <span class="hljs-comment">-- 多状态日期列</span>
+    order_create_time   <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'下单时间'</span>,
+    order_pay_time      <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'支付时间'</span>,
+    order_ship_time     <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'发货时间'</span>,
+    order_deliver_time  <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'签收时间'</span>,
+    order_cancel_time   <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'取消时间'</span>,
+
+    <span class="hljs-comment">-- 时效度量</span>
+    pay_duration        <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'支付耗时（分钟）'</span>,
+    ship_duration       <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'发货耗时（小时）'</span>,
+    delivery_duration   <span class="hljs-type">INT</span>           COMMENT <span class="hljs-string">'配送耗时（小时）'</span>,
+    is_cancelled        TINYINT       COMMENT <span class="hljs-string">'是否取消'</span>,
+
+    <span class="hljs-comment">-- 金额</span>
+    order_amount        <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>),
+    actual_amount       <span class="hljs-type">DECIMAL</span>(<span class="hljs-number">18</span>,<span class="hljs-number">2</span>),
+
+    etl_time            <span class="hljs-type">TIMESTAMP</span>,
+    update_time         <span class="hljs-type">TIMESTAMP</span>     COMMENT <span class="hljs-string">'最后更新时间'</span>
+);
+<span class="hljs-comment">-- ETL: 每天用最新状态 UPDATE 对应列，而非 INSERT 新行</span>
+</code></pre>
+<h2>六、指标管理体系</h2>
+<h3>6.1 原子指标 → 派生指标 → 复合指标</h3>
+<pre><code>原子指标（不可拆分）：
+  支付金额、订单数、用户数、GMV
+
+派生指标（原子指标 + 维度 + 时间）：
+  最近7天 各品类 支付金额
+  本月 新用户 订单数
+
+复合指标（派生指标运算）：
+  客单价 = 支付金额 / 订单数
+  转化率 = 支付用户数 / 访问用户数
+  同比增长 = (本期 - 同期) / 同期
+</code></pre>
+<h3>6.2 指标定义规范（OneData）</h3>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- dbt 模型：指标标准化定义</span>
+<span class="hljs-comment">-- models/metrics/user_metrics.yml</span>
+
+metrics:
+  <span class="hljs-operator">-</span> name: dau
+    label: 日活跃用户数
+    description: 当日至少打开一次APP的去重用户数
+    type: simple
+    type_params:
+      measure: count_distinct_user
+    <span class="hljs-keyword">filter</span>: <span class="hljs-operator">|</span>
+      {{ dimension(<span class="hljs-string">'event_type'</span>) }} <span class="hljs-operator">=</span> <span class="hljs-string">'app_launch'</span>
+    time_grains: [<span class="hljs-keyword">day</span>, week, <span class="hljs-keyword">month</span>]
+
+  <span class="hljs-operator">-</span> name: gmv
+    label: 总交易额
+    description: 所有支付成功的订单金额总和
+    type: simple
+    type_params:
+      measure: sum_order_amount
+    <span class="hljs-keyword">filter</span>: <span class="hljs-operator">|</span>
+      {{ dimension(<span class="hljs-string">'order_status'</span>) }} <span class="hljs-operator">=</span> <span class="hljs-string">'paid'</span>
+
+  <span class="hljs-operator">-</span> name: conversion_rate
+    label: 下单转化率
+    description: 访问用户中完成下单的用户占比
+    type: ratio
+    type_params:
+      numerator: count_distinct_order_users
+      denominator: count_distinct_visit_users
+</code></pre>
+<h2>七、dbt 数据建模工作流</h2>
+<pre><code class="hljs language-yaml"><span class="hljs-comment"># models/</span>
+<span class="hljs-comment"># ├── staging/      # 基础层：ODS → Staging（重命名+类型转换）</span>
+<span class="hljs-comment"># ├── intermediate/ # 中间层：Staging → 业务实体</span>
+<span class="hljs-comment"># └── marts/        # 集市层：中间层 → 维度表/事实表</span>
+
+<span class="hljs-comment"># staging/stg_orders.sql</span>
+<span class="hljs-string">SELECT</span>
+    <span class="hljs-string">id</span>                       <span class="hljs-string">AS</span> <span class="hljs-string">order_id,</span>
+    <span class="hljs-string">user_id,</span>
+    <span class="hljs-string">CAST(amount</span> <span class="hljs-string">AS</span> <span class="hljs-string">DECIMAL(18,2))</span> <span class="hljs-string">AS</span> <span class="hljs-string">amount,</span>
+    <span class="hljs-string">status,</span>
+    <span class="hljs-string">created_at</span>               <span class="hljs-string">AS</span> <span class="hljs-string">order_create_time,</span>
+    <span class="hljs-string">_ingested_at</span>             <span class="hljs-string">AS</span> <span class="hljs-string">etl_time</span>
+<span class="hljs-string">FROM</span> {{ <span class="hljs-string">source('raw'</span>, <span class="hljs-string">'orders'</span><span class="hljs-string">)</span> }}
+
+<span class="hljs-comment"># marts/dim_user.sql</span>
+<span class="hljs-string">WITH</span> <span class="hljs-string">user_versions</span> <span class="hljs-string">AS</span> <span class="hljs-string">(</span>
+    <span class="hljs-string">SELECT</span> <span class="hljs-string">*,</span>
+        <span class="hljs-string">ROW_NUMBER()</span> <span class="hljs-string">OVER</span> <span class="hljs-string">(PARTITION</span> <span class="hljs-string">BY</span> <span class="hljs-string">user_id</span> <span class="hljs-string">ORDER</span> <span class="hljs-string">BY</span> <span class="hljs-string">updated_at</span> <span class="hljs-string">DESC)</span> <span class="hljs-string">AS</span> <span class="hljs-string">rn</span>
+    <span class="hljs-string">FROM</span> {{ <span class="hljs-string">ref('stg_users')</span> }}
+<span class="hljs-string">)</span>
+<span class="hljs-string">SELECT</span>
+    {{ <span class="hljs-string">dbt_utils.generate_surrogate_key(</span>[<span class="hljs-string">'user_id'</span>]<span class="hljs-string">)</span> }} <span class="hljs-string">AS</span> <span class="hljs-string">user_key,</span>
+    <span class="hljs-string">user_id,</span>
+    <span class="hljs-string">user_name,</span>
+    <span class="hljs-string">user_level,</span>
+    <span class="hljs-string">city,</span>
+    <span class="hljs-string">CURRENT_DATE</span> <span class="hljs-string">AS</span> <span class="hljs-string">effective_date,</span>
+    <span class="hljs-string">'9999-12-31'</span> <span class="hljs-string">AS</span> <span class="hljs-string">expire_date,</span>
+    <span class="hljs-literal">TRUE</span> <span class="hljs-string">AS</span> <span class="hljs-string">is_current</span>
+<span class="hljs-string">FROM</span> <span class="hljs-string">user_versions</span>
+<span class="hljs-string">WHERE</span> <span class="hljs-string">rn</span> <span class="hljs-string">=</span> <span class="hljs-number">1</span>
+
+<span class="hljs-comment"># marts/fact_sales_daily.sql</span>
+{{
+    <span class="hljs-string">config(</span>
+        <span class="hljs-string">materialized='incremental'</span>,
+        <span class="hljs-string">partition_by=</span>{<span class="hljs-attr">'field':</span> <span class="hljs-string">'date_key'</span>, <span class="hljs-attr">'data_type':</span> <span class="hljs-string">'int'</span>},
+        <span class="hljs-string">unique_key=</span>[<span class="hljs-string">'date_key'</span>, <span class="hljs-string">'user_key'</span>, <span class="hljs-string">'product_key'</span>]
+    <span class="hljs-string">)</span>
+}}
+<span class="hljs-string">SELECT</span>
+    <span class="hljs-string">DATE_FORMAT(order_create_time,</span> <span class="hljs-string">'%Y%m%d'</span><span class="hljs-string">)</span> <span class="hljs-string">AS</span> <span class="hljs-string">date_key,</span>
+    {{ <span class="hljs-string">dbt_utils.generate_surrogate_key(</span>[<span class="hljs-string">'user_id'</span>]<span class="hljs-string">)</span> }} <span class="hljs-string">AS</span> <span class="hljs-string">user_key,</span>
+    {{ <span class="hljs-string">dbt_utils.generate_surrogate_key(</span>[<span class="hljs-string">'product_id'</span>]<span class="hljs-string">)</span> }} <span class="hljs-string">AS</span> <span class="hljs-string">product_key,</span>
+    <span class="hljs-string">COUNT(DISTINCT</span> <span class="hljs-string">order_id)</span> <span class="hljs-string">AS</span> <span class="hljs-string">order_count,</span>
+    <span class="hljs-string">SUM(amount)</span>              <span class="hljs-string">AS</span> <span class="hljs-string">total_amount,</span>
+    <span class="hljs-string">COUNT(DISTINCT</span> <span class="hljs-string">user_id)</span>  <span class="hljs-string">AS</span> <span class="hljs-string">user_count</span>
+<span class="hljs-string">FROM</span> {{ <span class="hljs-string">ref('stg_orders')</span> }}
+<span class="hljs-string">WHERE</span> <span class="hljs-string">status</span> <span class="hljs-string">=</span> <span class="hljs-string">'paid'</span>
+{<span class="hljs-string">%</span> <span class="hljs-string">if</span> <span class="hljs-string">is_incremental()</span> <span class="hljs-string">%</span>}
+  <span class="hljs-string">AND</span> <span class="hljs-string">order_create_time</span> <span class="hljs-string">&gt;=</span> <span class="hljs-string">(SELECT</span> <span class="hljs-string">MAX(etl_time)</span> <span class="hljs-string">FROM</span> {{ <span class="hljs-string">this</span> }}<span class="hljs-string">)</span>
+{<span class="hljs-string">%</span> <span class="hljs-string">endif</span> <span class="hljs-string">%</span>}
+<span class="hljs-string">GROUP</span> <span class="hljs-string">BY</span> <span class="hljs-string">date_key,</span> <span class="hljs-string">user_key,</span> <span class="hljs-string">product_key</span>
+</code></pre>
+<h2>八、数据建模反模式</h2>
+<p>| 反模式 | 问题 | 正确做法 |
+|:---|:---|:---|
+| 大宽表几百列 | 更新锁、存储膨胀、维护难 | DWS 层做主题拆分 |
+| 用业务ID做关联 | 字符串 JOIN 极慢 | 统一用代理键（数字） |
+| 维度属性塞事实表 | 事实表膨胀、更新困难 | 事实表只放外键+度量 |
+| 拉链表不用代理键 | 无法区分历史版本 | user_id + user_key 分离 |
+| ODS 直接出报表 | 数据脏、计算重复 | 必经 DWD→DWS→ADS |
+| 多层 CROSS JOIN | 笛卡尔积爆炸 | 先聚合再 JOIN |
+| 分区键不用在 WHERE | 全表扫描 | WHERE 必须含分区键 |</p>
+<h2>九、技术选型决策树</h2>
+<pre><code>数据量 &lt; 100GB + 团队 &lt; 5人
+  → Kimball 维度建模 + dbt + 单机 MySQL/PostgreSQL
+
+数据量 100GB~10TB + 多业务线
+  → Kimball + Inmon 混合（DWD星型 + EDW 3NF）+ dbt + ClickHouse/Doris
+
+数据源频繁变化 + 需要完整审计
+  → Data Vault 2.0 + dbt + Snowflake/BigQuery
+
+超大规模 + 实时 + 半结构化
+  → 湖仓一体（Iceberg/Hudi） + dbt + Trino/Spark
+
+超大企业 + 严格合规
+  → Inmon CIF + Data Vault（ODS 层）+ Teradata/Snowflake
+</code></pre>
+<h2>十、建模产出物清单</h2>
+<pre><code>□ 业务过程矩阵（业务过程 × 维度）
+□ 总线矩阵（共享维度一致性）
+□ 概念数据模型（CDM）
+□ 逻辑数据模型（LDM）：实体关系图
+□ 物理数据模型（PDM）：DDL + 分区/索引策略
+□ ETL 映射文档（源表 → 目标表字段映射）
+□ 数据字典（表/字段/枚举值说明）
+□ 数据血缘图（dbt docs + lineage）
+□ 指标口径文档（原子指标→派生指标→复合指标）
+□ SCD 策略清单（每个维度的变更策略）
+*（内容由AI生成，仅供参考）*
+</code></pre></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>9</dd></div><div><dt>未压缩大小</dt><dd>64.5 KB</dd></div><div><dt>更新于</dt><dd>2026-10-22 15:52:58</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

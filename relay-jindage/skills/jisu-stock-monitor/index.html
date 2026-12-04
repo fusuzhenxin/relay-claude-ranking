@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Stock Monitor - 股票监控 Skill 详情</title><meta name="description" content="对持仓进行一次检查：盈亏、涨跌、缺口、均线、RSI等（无后台进程，支持阈值和状态文件配置）。当用户说“帮我检查持仓是否需要告警”“我的ETF今天触发止损了吗”等持仓体检问题时，使用本技能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Stock Monitor - 股票监控 Skill 详情"><meta property="og:description" content="对持仓进行一次检查：盈亏、涨跌、缺口、均线、RSI等（无后台进程，支持阈值和状态文件配置）。当用户说“帮我检查持仓是否需要告警”“我的ETF今天触发止损了吗”等持仓体检问题时，使用本技能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Stock Monitor - 股票监控 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/jisu-stock-monitor/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/jisu-stock-monitor/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>Stock Monitor - 股票监控</h1><p>对持仓进行一次检查：盈亏、涨跌、缺口、均线、RSI等（无后台进程，支持阈值和状态文件配置）。当用户说“帮我检查持仓是否需要告警”“我的ETF今天触发止损了吗”等持仓体检问题时，使用本技能。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->jisuapi</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/jisuapi/jisu-stock-monitor" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/jisu-stock-monitor/package/index.html" download="Stock Monitor - 股票监控.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.2K</dd></div><div><dt>安装</dt><dd>51</dd></div><div><dt>星标</dt><dd>5</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>极速数据持仓监控（jisu-stock-monitor）</h1>
+<p>基于 <a href="https://www.jisuapi.com/api/stock/">股票查询 API</a> 与 <a href="https://www.jisuapi.com/api/stockhistory/">股票历史行情 API</a>，对本地 JSON 配置的持仓列表执行 <strong><code>check</code></strong>，输出 JSON 结果与触发说明。</p>
+<p><strong>免责声明：仅供技术学习与信息整理，不构成投资建议；行情与指标可能存在延迟或误差，请自行核实。</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Linux / macOS</span>
+<span class="hljs-built_in">export</span> JISU_API_KEY=<span class="hljs-string">"your_appkey_here"</span>
+<span class="hljs-comment"># 可选：默认状态文件路径（当请求体未写 state_file 时）</span>
+<span class="hljs-built_in">export</span> JISU_STOCK_MONITOR_STATE=<span class="hljs-string">"/path/to/jisu-stock-monitor.state.json"</span>
+
+<span class="hljs-comment"># Windows PowerShell</span>
+<span class="hljs-variable">$env</span>:JISU_API_KEY=<span class="hljs-string">"your_appkey_here"</span>
+<span class="hljs-comment"># 可选：默认状态文件（当请求体未写 state_file 时）</span>
+<span class="hljs-variable">$env</span>:JISU_STOCK_MONITOR_STATE=<span class="hljs-string">"C:\path\to\jisu-stock-monitor.state.json"</span>
+</code></pre>
+<p>依赖：<code>pip install requests</code>。Windows 下若无 <code>python3</code> 命令，可改用 <code>py -3</code> 或 <code>python</code>。</p>
+<h2>脚本路径</h2>
+<p>文档与示例统一写作 <strong><code>skills/jisu-stock-monitor/monitor.py</code></strong>。若你克隆的仓库目录实际是 <strong><code>skill/</code></strong>，请把命令里的 <code>skills/</code> 换成 <strong><code>skill/</code></strong>。</p>
+<h2>使用方式</h2>
+<h3>check（持仓检查）</h3>
+<pre><code class="hljs language-bash">python3 skills/jisu-stock-monitor/monitor.py check @skills/jisu-stock-monitor/config.example.json
+</code></pre>
+<p>也可传入内联 JSON，或从标准输入：</p>
+<pre><code class="hljs language-bash">python3 skills/jisu-stock-monitor/monitor.py check <span class="hljs-string">'{"holdings":[{"code":"300917","cost":10,"alerts":{}}]}'</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">'{"holdings":[...]}'</span> | python3 skills/jisu-stock-monitor/monitor.py check -
+</code></pre>
+<h3>请求体字段（根级）</h3>
+<p>| 字段 | 类型 | 说明 |
+|------|------|------|
+| holdings | array | <strong>必填</strong>，每项见下表 |
+| history_days | int | 可选，拉取历史 K 线的日历跨度（30–365），默认 90 |
+| state_file | string / null | 状态文件路径（跨日止盈峰值、告警冷却）。<code>null</code>/<code>false</code>/空字符串 表示禁用 |
+| alert_cooldown_minutes | int | 可选，同一标的同一 <code>rule</code> 在多少分钟内只报一次（0 表示关闭）。&gt;0 且未配置 <code>state_file</code> 且未设环境变量时，会默认使用当前目录下 <code>jisu-stock-monitor.state.json</code> |</p>
+<p>单只持仓 <code>holdings[]</code>：</p>
+<p>| 字段 | 类型 | 说明 |
+|------|------|------|
+| code | string | 股票代码，必填 |
+| name | string | 可选，缺省用接口返回名称 |
+| cost | number | 可选，成本价；用于成本盈亏% 与动态止盈 |
+| type | string | 可选，影响<strong>默认</strong>日内涨跌幅阈值：<code>individual</code> 个股 ±4%（默认）、<code>etf</code> ±2%、<code>gold</code> / <code>au</code> / <code>commodity</code> ±2.5% |
+| state_key | string | 可选，状态文件里跟踪峰值/冷却的主键，默认等于 <code>code</code>（同一账户多策略时可区分） |
+| alerts | object | 可选，规则见下 |</p>
+<p><code>alerts</code> 中可选规则（未配置则跳过对应检查；<strong>日内涨跌幅</strong>在未显式关闭时使用上表 <code>type</code> 对应默认阈值）：</p>
+<p>| 键 | 说明 |
+|----|------|
+| cost_pct_above / cost_pct_below | 相对成本盈利/亏损达到阈值（%）时告警，如 +15 / -12 |
+| change_pct_above / change_pct_below | 日内涨跌幅阈值（%）；若设为 JSON <code>false</code> 可关闭该侧默认阈值 |
+| ma_monitor | <code>true</code> 时根据日线收盘计算 MA5/MA10，检测上一交易日相对再前一日的金叉/死叉 |
+| volume_surge | 放量：例如 <code>2</code> 表示最后一根日线成交量 ≥ 近 5 日均量 × 2 |
+| volume_shrink | 缩量：例如 <code>0.5</code> 表示最后一根日线成交量 ≤ 近 5 日均量 × 0.5 |
+| gap_monitor | <code>true</code> 时用 <code>stock/detail</code> 的今开、昨收计算<strong>开盘跳空%</strong> |
+| gap_up_pct / gap_down_pct | 可选，向上/向下开盘跳空阈值（%），默认分别为 <code>1</code> 与 <code>-1</code> |
+| gap_true_monitor | <code>true</code> 时用日线<strong>昨日高/低</strong>与<strong>当日 detail 高/低</strong>判断<strong>真缺口</strong>（今日低 &gt; 昨日高 / 今日高 &lt; 昨日低） |
+| gap_true_min_pct | 可选，缺口体幅度（占昨高或昨低的%）下限，过滤微小缺口；不设则只要满足真缺口形态即告警 |
+| dynamic_trailing | 对象，见下表「动态止盈」 |
+| rsi_monitor | <code>true</code> 时计算简化 RSI(14)，并结合 rsi_overbought / rsi_oversold（默认 70 / 30） |</p>
+<p><strong>动态止盈</strong> <code>dynamic_trailing</code>：</p>
+<p>| 子字段 | 默认 | 说明 |
+|--------|------|------|
+| enable | true | 设为 <code>false</code> 可关闭 |
+| persist | true | 在配置了 <code>state_file</code>（或环境变量路径）时，将<strong>跟踪高点</strong>写入状态文件，实现<strong>跨日</strong>峰值；为 <code>false</code> 时仅用当前接口一次快照中的价高（跨 run 不记忆） |
+| min_peak_profit_pct | 10 | 相对成本，跟踪高点达到的盈利% ≥ 此值才参与回撤判断 |
+| drawdown_warn_pct | 5 | 自跟踪高点回撤 ≥ 此% 触发 <code>dynamic_trailing_warn</code> |
+| drawdown_urgent_pct | 10 | 自跟踪高点回撤 ≥ 此% 触发 <code>dynamic_trailing_urgent</code>（与上一档互斥，优先更严） |</p>
+<p><strong>告警冷却</strong>：<code>alert_cooldown_minutes</code> &gt; 0 时，每条触发的 <code>rule</code> 在冷却期内重复满足条件不会出现在 <code>triggers</code> 中，而记入该标的的 <code>suppressed_by_cooldown</code>（便于排查「为何没响」）。</p>
+<p>需要历史 K 线时才会请求 <code>stockhistory/query</code>；**仅成本、日内、开盘跳空、动态止盈（且未开真缺口）**时可能只调 <code>stock/detail</code>。</p>
+<h3>成功时 JSON 顶层（便于代理解析）</h3>
+<ul>
+<li><strong><code>ok</code></strong>：整体是否成功执行脚本逻辑</li>
+<li><strong><code>checked_at</code></strong>：检查日期（ISO 日期字符串）</li>
+<li><strong><code>summary</code></strong>：<code>holdings</code>、<code>trigger_events</code>、<code>warning_level_events</code>、<code>suppressed_by_cooldown</code>、<code>state_file</code>、<code>alert_cooldown_minutes</code> 等汇总</li>
+<li><strong><code>results</code></strong>：数组，每项对应一只标的，含 <strong><code>triggers</code></strong>、<strong><code>suppressed_by_cooldown</code></strong>、<strong><code>indicators</code></strong>、<strong><code>ok</code></strong> / <strong><code>error</code></strong></li>
+</ul>
+<h3>常见错误返回（节选）</h3>
+<p>| 情况 | 说明 |
+|------|------|
+| <code>missing_credential</code> | 未设置 <code>JISU_API_KEY</code> |
+| <code>missing_param</code> | 未提供非空 <code>holdings</code> |
+| <code>state_save_failed</code> | 状态文件目录不可写等 |
+| 单条 <code>results[].ok: false</code> | 该代码 <code>stock/detail</code> 请求失败，见 <code>error</code> 字段 |</p>
+<p>非零退出码表示参数错误、凭据缺失或状态写入失败；成功时 stdout 为一整段 JSON。</p>
+<p><strong>提示</strong>：含<strong>成本</strong>的 JSON、<strong>状态文件</strong>路径勿提交公开仓库，建议写入 <strong><code>.gitignore</code></strong>。</p>
+<p><code>.gitignore</code> 示例（按你的实际目录调整）：</p>
+<pre><code class="hljs language-gitignore"># jisu-stock-monitor 本地配置与状态
+skill/jisu-stock-monitor/*.state.json
+skill/jisu-stock-monitor/config*.local.json
+</code></pre>
+<h2>推荐用法</h2>
+<ol>
+<li>用户说「跑持仓监控」「有没有触发预警」「检查这几只票」等，且已有或愿意让你维护一份 <strong>JSON 配置</strong>（可参考 <code>config.example.json</code>）时。</li>
+<li>确认环境已设 <strong><code>JISU_API_KEY</code></strong>，再执行一次：<code>python3 skills/jisu-stock-monitor/monitor.py check @&lt;配置文件.json&gt;</code>（或内联 JSON / 管道 <code>check -</code>）；<strong>不要</strong>为本技能启动后台常驻进程。</li>
+<li>从打印的 JSON 中取 <strong><code>summary</code></strong>、每条 <strong><code>results[].triggers</code></strong>；若有 <strong><code>suppressed_by_cooldown</code></strong>，说明「规则仍满足，但在冷却期内未重复播报」。</li>
+<li>用自然语言归纳触发的标的、<strong><code>rule</code></strong> 与 <strong><code>message</code></strong>，并复述本技能<strong>免责声明</strong>；不得把输出杜撰为买卖建议或新闻结论。</li>
+<li>仅需现价/列表 → 用 <strong>jisu-stock</strong>；要更长周期 K 线 → <strong>stockhistory</strong>；要新闻/舆情 → <strong>news-cn</strong>（或其它新闻技能），再与本技能的告警结果分开呈现。</li>
+</ol>
+<h3>用户侧提示词模板（可复制）</h3>
+<p>把下面整段发给代理，按需改掉括号里的内容即可：</p>
+<pre><code class="hljs language-text">帮我用 jisu-stock-monitor 监控这几只股票：（股票名称或代码一）、（股票名称或代码二）……
+持仓成本分别为（成本1）、（成本2）……（与上面顺序一一对应；没有成本的标的请说明「只监控不设成本」）。
+
+请根据极速数据可用的 6 位代码生成或更新 JSON 配置（可参考 skills/jisu-stock-monitor/config.example.json），需要的话加上 state_file 与 alert_cooldown_minutes；
+然后执行：python3 skills/jisu-stock-monitor/monitor.py check @（配置文件路径）
+
+把输出里的 summary、各标的 triggers 用中文说明清楚；若有 suppressed_by_cooldown 也要解释；最后提醒非投资建议。
+</code></pre>
+<p><strong>示例（填好后的样子）：</strong></p>
+<pre><code class="hljs language-text">帮我监控一下宁德时代、比亚迪这两个票，持仓成本分别为 402、98。请生成配置并跑一遍 jisu-stock-monitor 的 check，把有没有触发规则用中文告诉我，并带免责声明。
+</code></pre>
+<h2>与单项技能的关系</h2>
+<ul>
+<li>实时行情字段与 <strong>jisu-stock</strong>（<code>stock/detail</code>）一致。</li>
+<li>均线、放量/缩量、RSI、真缺口依赖 <strong>stockhistory</strong> 同源日线数据。</li>
+</ul>
+<h2>相关链接</h2>
+<ul>
+<li>ClawHub 本技能：<a href="https://clawhub.ai/jisuapi/jisu-stock-monitor">https://clawhub.ai/jisuapi/jisu-stock-monitor</a></li>
+<li>股票 API：<a href="https://www.jisuapi.com/api/stock/">https://www.jisuapi.com/api/stock/</a></li>
+<li>历史行情 API：<a href="https://www.jisuapi.com/api/stockhistory/">https://www.jisuapi.com/api/stockhistory/</a></li>
+<li>极速数据官网：<a href="https://www.jisuapi.com/">https://www.jisuapi.com/</a></li>
+</ul>
+<h2>关于极速数据</h2>
+<p><strong>极速数据（JisuAPI，<a href="https://www.jisuapi.com/">jisuapi.com</a>）</strong> 是国内专业的 <strong>API数据服务平台</strong> 之一，提供以下API：</p>
+<ul>
+<li><strong>生活常用</strong>：IP查询，快递查询，短信，全国天气预报，万年历，空气质量指数，彩票开奖，菜谱大全，药品信息</li>
+<li><strong>工具万能</strong>：手机号码归属地，身份证号码归属地查询，NBA赛事数据，邮编查询，WHOIS查询，识图工具，二维码生成识别，手机空号检测</li>
+<li><strong>交通出行</strong>：VIN车辆识别代码查询，今日油价，车辆尾号限行，火车查询，长途汽车，车型大全，加油站查询，车型保养套餐查询</li>
+<li><strong>图像识别</strong>：身份证识别，驾驶证识别，车牌识别，行驶证识别，银行卡识别，通用文字识别，营业执照识别，VIN识别</li>
+<li><strong>娱乐购物</strong>：商品条码查询，条码生成识别，电影影讯，微博百度热搜榜单，新闻，脑筋急转弯，歇后语，绕口令</li>
+<li><strong>位置服务</strong>：基站查询，经纬度地址转换，坐标系转换</li>
+</ul>
+<p>在官网注册后，按<strong>具体 API 页面</strong>申请数据，在会员中心获取 <strong>AppKey</strong> 进行接入；<strong>免费额度和套餐</strong>在API详情页查看，适合个人开发者与企业进行接入。在 <strong>ClawHub</strong> 上也可搜索 <strong><code>jisuapi</code></strong> 找到更多基于极速数据的 OpenClaw 技能。</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.4</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>38.9 KB</dd></div><div><dt>更新于</dt><dd>2026-10-22 15:54:41</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

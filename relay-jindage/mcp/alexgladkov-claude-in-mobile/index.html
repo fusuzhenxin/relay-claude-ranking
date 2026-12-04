@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - claude-in-mobile MCP 详情</title><meta name="description" content="Claude Mobile是一个MCP服务器，支持通过自然语言控制Android、iOS、Desktop和Aurora OS设备，提供统一的自动化操作、智能截图、权限管理和UI交互功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - claude-in-mobile MCP 详情"><meta property="og:description" content="Claude Mobile是一个MCP服务器，支持通过自然语言控制Android、iOS、Desktop和Aurora OS设备，提供统一的自动化操作、智能截图、权限管理和UI交互功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - claude-in-mobile MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/alexgladkov-claude-in-mobile/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/alexgladkov-claude-in-mobile/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>claude-in-mobile</h1><p>Claude Mobile是一个MCP服务器，支持通过自然语言控制Android、iOS、Desktop和Aurora OS设备，提供统一的自动化操作、智能截图、权限管理和UI交互功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Claude Mobile</h2>
+<p>Claude Mobile 是一款用于移动和桌面自动化的 MCP 服务器，支持 Android（通过 ADB）、iOS 模拟器（通过 simctl）、桌面（Compose Multiplatform）和 Aurora OS（通过 audb）。它就像 <a href="https://www.anthropic.com/news/claude-for-chrome">Claude in Chrome</a> 一样，但适用于移动设备和桌面应用程序。你可以通过 Claude 使用自然语言控制你的 Android 手机、模拟器、iOS 模拟器、桌面应用程序或 Aurora OS 设备。</p>
+<h2>🚀 快速开始</h2>
+<p>Claude Mobile 允许你通过自然语言控制多种平台的设备和应用程序。通过简单的命令，你可以执行诸如列出设备、截图、点击、输入文本等操作。</p>
+<h2>✨ 主要特性</h2>
+<ul>
+<li><strong>统一 API</strong>：相同的命令适用于 Android、iOS、桌面和 Aurora OS。</li>
+<li><strong>智能截图</strong>：自动压缩以实现最佳的大语言模型处理（不再有过大的图像！）</li>
+<li><strong>带注释的截图</strong>：带有彩色边界框和编号元素标签的截图，便于直观理解 UI。</li>
+<li><strong>权限管理</strong>：以编程方式授予、撤销和重置应用程序权限（Android 运行时权限、iOS 隐私服务）。</li>
+<li><strong>设备日志</strong>：通过过滤器读取 logcat/系统日志以进行调试。</li>
+<li><strong>UI 交互</strong>：通过坐标或元素文本进行点击、长按、滑动操作。</li>
+<li><strong>文本输入</strong>：在聚焦字段中输入文本。</li>
+<li><strong>应用控制</strong>：启动、停止和安装应用程序。</li>
+<li><strong>平台选择</strong>：明确指定目标平台为 Android、iOS、桌面或 Aurora OS。</li>
+<li><strong>桌面支持</strong>：通过窗口管理、剪贴板和性能指标测试 Compose Multiplatform 桌面应用程序。</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>一键安装（适用于任何客户端）</h3>
+<p>使用 <a href="https://github.com/neondatabase/add-mcp">add-mcp</a> 可自动检测已安装的客户端：</p>
+<pre><code class="hljs language-bash">npx add-mcp claude-in-mobile -y
+</code></pre>
+<p>或者指定特定的客户端：</p>
+<pre><code class="hljs language-bash">npx add-mcp claude-in-mobile -a claude-code -y
+npx add-mcp claude-in-mobile -a opencode -y
+npx add-mcp claude-in-mobile -a cursor -y
+</code></pre>
+<h3>Claude Code CLI</h3>
+<pre><code class="hljs language-bash">claude mcp add --transport stdio mobile -- npx -y claude-in-mobile
+</code></pre>
+<p>若要全局添加（在所有项目中可用）：</p>
+<pre><code class="hljs language-bash">claude mcp add --scope user --transport stdio mobile -- npx -y claude-in-mobile
+</code></pre>
+<h3>OpenCode</h3>
+<p>使用交互式设置：</p>
+<pre><code class="hljs language-bash">opencode mcp add
+</code></pre>
+<p>或者手动添加到 <code>opencode.json</code>（项目根目录或 <code>~/.config/opencode/opencode.json</code>）：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcp"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mobile"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"local"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"-y"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"claude-in-mobile"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"enabled"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>Cursor</h3>
+<p>添加到 <code>.cursor/mcp.json</code>：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mobile"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"-y"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"claude-in-mobile"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>任何 MCP 客户端</h3>
+<p>打印适用于你的客户端的配置片段：</p>
+<pre><code class="hljs language-bash">npx claude-in-mobile --init &lt;client-name&gt;
+<span class="hljs-comment"># 支持的客户端：opencode, cursor, claude-code</span>
+</code></pre>
+<h3>从 npm 安装</h3>
+<pre><code class="hljs language-bash">npx claude-in-mobile
+</code></pre>
+<h3>从源代码安装</h3>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/AlexGladkov/claude-in-mobile.git
+<span class="hljs-built_in">cd</span> claude-in-mobile
+npm install
+npm run build:all  <span class="hljs-comment"># 构建 TypeScript + 桌面配套应用</span>
+</code></pre>
+<blockquote>
+<p><strong>注意</strong>：若要支持桌面应用，你需要运行 <code>npm run build:desktop</code>（或 <code>build:all</code>）来编译桌面配套应用。</p>
+</blockquote>
+<h4>使用本地构建版本与 MCP 客户端配合</h4>
+<p>从源代码构建后，将你的 MCP 客户端指向本地的 <code>dist/index.js</code>，而不是使用 npx：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mobile"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"/path/to/claude-in-mobile/dist/index.js"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>对于 OpenCode（<code>opencode.json</code>）：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcp"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mobile"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"local"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"node"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"/path/to/claude-in-mobile/dist/index.js"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"enabled"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>手动配置</h3>
+<p>添加到你的 Claude Code 设置（<code>~/.claude.json</code> 或项目设置）：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mobile"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"-y"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"claude-in-mobile"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>Windows 系统</h3>
+<pre><code class="hljs language-bash">claude mcp add --transport stdio mobile -- cmd /c npx -y claude-in-mobile
+</code></pre>
+<h2>🔧 技术细节</h2>
+<h3>系统要求</h3>
+<h4>Android</h4>
+<ul>
+<li>已安装 ADB 并将其添加到系统路径。</li>
+<li>已连接的 Android 设备（启用 USB 调试）或模拟器。</li>
+</ul>
+<h4>iOS</h4>
+<ul>
+<li>安装了 Xcode 的 macOS 系统。</li>
+<li>iOS 模拟器（目前暂不支持物理设备）。</li>
+<li>若要进行完整的 UI 检查和基于元素的交互，需要 <strong>WebDriverAgent</strong>：
+<pre><code class="hljs language-bash">npm install -g appium
+appium driver install xcuitest
+</code></pre>
+或者将 <code>WDA_PATH</code> 环境变量设置为自定义的 WebDriverAgent 位置。</li>
+</ul>
+<h4>桌面</h4>
+<ul>
+<li>macOS 系统（计划支持 Windows/Linux）。</li>
+<li>用于构建桌面配套应用的 JDK 17+。</li>
+<li>待测试的 Compose Multiplatform 桌面应用程序。</li>
+</ul>
+<h4>Aurora OS</h4>
+<ul>
+<li>已安装 audb CLI 并将其添加到系统路径（<code>cargo install audb-client</code>）。</li>
+<li>已连接且启用 SSH 的 Aurora OS 设备。</li>
+<li>设备上需要安装 Python 以支持点击/滑动操作：<code>devel-su pkcon install python</code>。</li>
+</ul>
+<h3>可用工具</h3>
+<h4>核心工具（适用于所有平台）</h4>
+<p>| 工具 | Android | iOS | 桌面 | Aurora | 描述 |
+|------|---------|-----|---------|--------|-------------|
+| <code>list_devices</code> | ✅ | ✅ | ✅ | ✅ | 列出所有已连接的设备 |
+| <code>set_device</code> | ✅ | ✅ | ✅ | ✅ | 选择活动设备 |
+| <code>screenshot</code> | ✅ | ✅ | ✅ | ✅ | 截图 |
+| <code>tap</code> | ✅ | ✅ | ✅ | ⚠️ | 在指定坐标或通过文本/标签进行点击（iOS：元素点击需要 WebDriverAgent） |
+| <code>long_press</code> | ✅ | ✅ | ✅ | ✅ | 长按手势 |
+| <code>swipe</code> | ✅ | ✅ | ✅ | ⚠️ | 按方向或坐标滑动（Aurora 需要 Python） |
+| <code>input_text</code> | ✅ | ✅ | ✅ | ❌ | 输入文本 |
+| <code>press_key</code> | ✅ | ✅ | ✅ | ✅ | 按下硬件按钮 |
+| <code>launch_app</code> | ✅ | ✅ | ❌ | ✅ | 启动应用程序 |
+| <code>stop_app</code> | ✅ | ✅ | ❌ | ✅ | 停止应用程序 |
+| <code>install_app</code> | ✅ | ✅ | ❌ | ✅ | 安装 APK/.app/.rpm |
+| <code>list_apps</code> | ❌ | ❌ | ❌ | ✅ | 列出已安装的应用程序（仅适用于 Aurora） |
+| <code>get_ui</code> | ✅ | ✅ | ✅ | ❌ | 获取 UI 层次结构（iOS：需要 WebDriverAgent） |
+| <code>find_element</code> | ✅ | ✅ | ✅ | ❌ | 通过文本/ID/标签查找元素（iOS：需要 WebDriverAgent） |
+| <code>annotate_screenshot</code> | ✅ | ✅ | ❌ | ❌ | 带有彩色边界框和编号元素标签的截图 |
+| <code>grant_permission</code> | ✅ | ✅ | ❌ | ❌ | 授予应用程序权限（Android：运行时权限，iOS：隐私服务） |
+| <code>revoke_permission</code> | ✅ | ✅ | ❌ | ❌ | 撤销应用程序权限 |
+| <code>reset_permissions</code> | ✅ | ✅ | ❌ | ❌ | 重置应用程序的所有权限 |
+| <code>get_current_activity</code> | ✅ | ❌ | ❌ | ❌ | 获取前台活动 |
+| <code>open_url</code> | ✅ | ✅ | ❌ | ❌ | 在浏览器中打开 URL（Aurora 尚未实现） |
+| <code>shell</code> | ✅ | ✅ | ❌ | ✅ | 运行 shell 命令 |
+| <code>wait</code> | ✅ | ✅ | ✅ | ✅ | 等待指定时长 |
+| <code>get_logs</code> | ✅ | ✅ | ❌ | ✅ | 获取设备日志（logcat/系统日志） |
+| <code>clear_logs</code> | ✅ | ⚠️ | ❌ | ✅ | 清除日志缓冲区 |
+| <code>get_system_info</code> | ✅ | ❌ | ❌ | ✅ | 获取电池、内存信息 |
+| <code>wait_for_element</code> | ✅ | ✅ | ❌ | ❌ | 等待元素出现（轮询 + 超时） |
+| <code>assert_visible</code> | ✅ | ✅ | ❌ | ❌ | 断言元素可见（通过/失败） |
+| <code>assert_not_exists</code> | ✅ | ✅ | ❌ | ❌ | 断言元素不存在（通过/失败） |
+| <code>batch_commands</code> | ✅ | ✅ | ✅ | ✅ | 一次性执行多个命令 |
+| <code>get_webview</code> | ✅ | ❌ | ❌ | ❌ | 通过 Chrome DevTools 协议检查 WebView |
+| <code>push_file</code> | ❌ | ❌ | ❌ | ✅ | 上传文件（仅适用于 Aurora） |
+| <code>pull_file</code> | ❌ | ❌ | ❌ | ✅ | 下载文件（仅适用于 Aurora） |</p>
+<h4>桌面特定工具</h4>
+<p>| 工具 | 描述 |
+|------|-------------|
+| <code>set_target</code> | 设置目标平台（android/ios/desktop） |
+| <code>get_target</code> | 获取当前目标平台 |
+| <code>launch_desktop_app</code> | 启动 Compose 桌面应用程序 |
+| <code>stop_desktop_app</code> | 停止正在运行的桌面应用程序 |
+| <code>get_window_info</code> | 获取桌面窗口的位置和大小 |
+| <code>focus_window</code> | 将桌面窗口置于前台 |
+| <code>resize_window</code> | 调整桌面窗口的大小 |
+| <code>get_clipboard</code> | 获取系统剪贴板内容 |
+| <code>set_clipboard</code> | 设置系统剪贴板内容 |
+| <code>get_performance_metrics</code> | 获取桌面应用程序的 CPU/内存使用情况 |</p>
+<blockquote>
+<p>有关详细的桌面 API 文档，请参阅 <a href="../../mcp/docs/SPEC_DESKTOP.md/index.html">Desktop Specification</a></p>
+</blockquote>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<p>只需自然地与 Claude 对话：</p>
+<pre><code>"Show me all connected devices"
+"Take a screenshot of the Android emulator"
+"Take a screenshot on iOS"
+"Tap on Settings"
+"Swipe down to scroll"
+"Type 'hello world' in the search field"
+"Press the back button on Android"
+"Open Safari on iOS"
+"Switch to iOS simulator"
+"Run the app on both platforms"
+</code></pre>
+<h3>权限管理</h3>
+<pre><code>"Grant camera permission to com.example.app on Android"
+"Revoke location access from com.example.app"
+"Reset all permissions for com.apple.Maps on iOS"
+</code></pre>
+<h3>带注释的截图</h3>
+<pre><code>"Take an annotated screenshot"  → 带有绿色（可点击）和红色（不可点击）边界框 + 编号元素索引的截图
+</code></pre>
+<h3>平台选择</h3>
+<p>你可以明确指定平台：</p>
+<pre><code>"Screenshot on android"     → 使用 Android 设备
+"Screenshot on ios"         → 使用 iOS 模拟器
+"Screenshot on desktop"     → 使用桌面应用程序
+"Screenshot on aurora"      → 使用 Aurora OS 设备
+"Screenshot"                → 使用最后活动的设备
+</code></pre>
+<p>或者设置活动设备：</p>
+<pre><code>"Use the iPhone 15 simulator"
+"Switch to the Android emulator"
+"Switch to desktop"
+"Switch to Aurora device"
+</code></pre>
+<h3>桌面示例</h3>
+<pre><code>"Launch my desktop app from /path/to/app"
+"Take a screenshot of the desktop app"
+"Get window info"
+"Resize window to 1280x720"
+"Tap at coordinates 100, 200"
+"Get clipboard content"
+"Set clipboard to 'test text'"
+"Get performance metrics"
+"Stop the desktop app"
+</code></pre>
+<h3>Aurora 示例</h3>
+<pre><code>"List all Aurora devices"
+"Take a screenshot on Aurora"
+"Tap at coordinates 100, 200 on Aurora"
+"Launch ru.example.app on Aurora"
+"List installed apps on Aurora device"
+"Get logs from Aurora device"
+"Push file.txt to /home/defaultuser/ on Aurora device"
+</code></pre>
+<h2>原生 CLI</h2>
+<p>这是一个 2 MB 的原生 Rust 二进制文件，包含所有相同的命令，无需 Node.js 和依赖项。</p>
+<h3>安装 CLI</h3>
+<pre><code class="hljs language-bash">brew tap AlexGladkov/claude-in-mobile
+brew install claude-in-mobile
+</code></pre>
+<p>或者从 <a href="https://github.com/AlexGladkov/claude-in-mobile/releases">Releases</a> 下载。</p>
+<h3>与 MCP 相比的优势</h3>
+<ul>
+<li><strong>易于安装</strong>：使用 <code>brew install</code> 或复制单个 2 MB 的二进制文件。</li>
+<li><strong>无依赖项</strong>：无需 Node.js、npm 等。</li>
+<li><strong>可从终端使用</strong>：直接运行命令，无需 Claude Code 或 MCP 客户端。</li>
+<li><strong>测试自动化</strong>：编写适用于任何平台的通用 <code>.sh</code> 脚本，无需了解平台内部机制。</li>
+<li><strong>节省令牌</strong>：仅在使用时加载技能文档；MCP 在每个请求中加载所有工具模式，在会话中会快速累积。</li>
+<li><strong>速度快</strong>：命令启动时间约为 5ms（Rust），而 Node.js MCP 约为 500ms。</li>
+<li><strong>适用于 CI/CD</strong>：具有退出代码、标准输出/错误输出，可在任何环境中运行。</li>
+</ul>
+<h3>测试脚本示例</h3>
+<pre><code class="hljs language-bash"><span class="hljs-meta">#!/bin/bash</span>
+claude-in-mobile launch android com.example.app
+claude-in-mobile <span class="hljs-built_in">wait</span> 2000
+claude-in-mobile tap android 0 0 --text <span class="hljs-string">"Login"</span>
+claude-in-mobile input android <span class="hljs-string">"test@example.com"</span>
+claude-in-mobile screenshot android -o result.png
+claude-in-mobile ui-dump android | grep <span class="hljs-string">"Welcome"</span> &amp;&amp; <span class="hljs-built_in">echo</span> <span class="hljs-string">"PASS"</span> || <span class="hljs-built_in">echo</span> <span class="hljs-string">"FAIL"</span>
+</code></pre>
+<h3>Claude Code 插件</h3>
+<pre><code class="hljs language-bash">claude plugin marketplace add AlexGladkov/claude-in-mobile
+claude plugin install claude-in-mobile@claude-in-mobile
+</code></pre>
+<p>安装后，Claude Code 可以使用自然语言控制设备。技能仅在需要时加载到上下文中，不使用时不会产生令牌开销。</p>
+<p>有关完整的 CLI 文档，请参阅 <a href="../../mcp/cli/README.md/index.html">cli/README.md</a>。</p>
+<h2>iOS WebDriverAgent 设置</h2>
+<p>若要进行完整的 iOS UI 检查和基于元素的交互，需要 WebDriverAgent。它支持以下功能：</p>
+<ul>
+<li><code>get_ui</code> - JSON 可访问性树检查</li>
+<li>使用 <code>label</code> 或 <code>text</code> 参数的 <code>tap</code> - 基于元素的点击</li>
+<li><code>find_element</code> - 元素发现和查询</li>
+<li><code>swipe</code> - 改进的手势模拟</li>
+</ul>
+<h3>安装</h3>
+<p><strong>自动安装（通过 Appium）：</strong></p>
+<pre><code class="hljs language-bash">npm install -g appium
+appium driver install xcuitest
+</code></pre>
+<p><strong>手动安装：</strong>
+将 <code>WDA_PATH</code> 环境变量设置为你的 WebDriverAgent 位置：</p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> WDA_PATH=/path/to/WebDriverAgent
+</code></pre>
+<h3>首次使用</h3>
+<p>首次使用时，WebDriverAgent 将自动执行以下操作：</p>
+<ol>
+<li>从 Appium 安装或 <code>WDA_PATH</code> 中发现。</li>
+<li>使用 xcodebuild 进行构建（一次性，约 2 分钟）。</li>
+<li>在 iOS 模拟器上启动。</li>
+<li>通过端口 8100+ 的 HTTP 连接。</li>
+</ol>
+<h3>故障排除</h3>
+<p><strong>构建失败：</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 安装 Xcode 命令行工具</span>
+xcode-select --install
+
+<span class="hljs-comment"># 接受许可协议</span>
+<span class="hljs-built_in">sudo</span> xcodebuild -license accept
+
+<span class="hljs-comment"># 设置 Xcode 路径</span>
+<span class="hljs-built_in">sudo</span> xcode-select -s /Applications/Xcode.app
+</code></pre>
+<p><strong>会话失败：</strong></p>
+<ul>
+<li>确保模拟器已启动：<code>xcrun simctl list | grep Booted</code></li>
+<li>检查端口可用性：<code>lsof -i :8100</code></li>
+<li>尝试重启模拟器</li>
+</ul>
+<p><strong>手动测试：</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cd</span> ~/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent
+xcodebuild <span class="hljs-built_in">test</span> -project WebDriverAgent.xcodeproj \
+  -scheme WebDriverAgentRunner \
+  -destination <span class="hljs-string">'platform=iOS Simulator,id=&lt;DEVICE_UDID&gt;'</span>
+</code></pre>
+<h2>工作原理</h2>
+<pre><code>┌─────────────┐     ┌──────────────────┐     ┌─────────────────┐
+│ Claude Code │────▶│                  │────▶│  Android (ADB)  │
+├─────────────┤     │  Claude Mobile   │     └─────────────────┘
+│  OpenCode   │────▶│   MCP Server     │     ┌─────────────────┐
+├─────────────┤     │                  │────▶│ iOS (simctl+WDA)│
+│   Cursor    │────▶│  (auto-detects   │     └─────────────────┘
+├─────────────┤     │   client via     │     ┌─────────────────┐
+│  Any MCP    │────▶│   MCP protocol)  │────▶│ Desktop (Compose)│
+│   Client    │     │                  │     └─────────────────┘
+└─────────────┘     │                  │     ┌─────────────────┐
+                    │                  │────▶│ Aurora (audb)   │
+                    └──────────────────┘     └─────────────────┘
+</code></pre>
+<ol>
+<li>Claude 通过 MCP 协议发送命令。</li>
+<li>服务器将命令路由到适当的平台（ADB、simctl+WDA、桌面配套应用或 audb）。</li>
+<li>命令在你的设备或桌面应用程序上执行。</li>
+<li>结果（截图、UI 数据、指标）返回给 Claude。</li>
+</ol>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>alexgladkov</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/alexgladkov/claude-in-mobile" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 09:11:28</em></span><span><strong>ID</strong><em>alexgladkov-claude-in-mobile</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 3,
+  "dev_lang": "typescript",
+  "mcp_install": "{\n  \"mcpServers\": {\n    \"mobile\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"claude-in-mobile\"]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mobile\": {\n      \"command\": \"node\",\n      \"args\": [\"/path/to/claude-in-mobile/dist/index.js\"]\n    }\n  }\n}"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>移动自动化</span><span>跨平台控制</span><span>UI测试</span><span>设备管理</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-workspace"><div class="mcp-generator-controls"><div class="mcp-client-picker" role="tablist" aria-label="MCP 客户端配置生成器"><button type="button" role="tab" aria-selected="true" class="is-selected-client"><strong>Claude Desktop</strong><small>claude_desktop_config.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Cursor</strong><small>.cursor/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>VS Code</strong><small>.vscode/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Codex</strong><small>~/.codex/config.toml</small></button><button type="button" role="tab" aria-selected="false"><strong>Cherry Studio</strong><small>MCP 设置</small></button></div><div class="mcp-generator-ready"><span class="material-symbols-outlined">check</span>无需填写环境变量，可以直接复制</div></div><div class="mcp-generated-config"><div class="mcp-config-toolbar"><span>Claude Desktop</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制配置</button></div><pre><code>{
+  "mcpServers": {
+    "mobile": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "claude-in-mobile"
+      ]
+    }
+  }
+}</code></pre><div class="mcp-config-destination"><span>建议保存到</span><code>claude_desktop_config.json</code></div></div></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

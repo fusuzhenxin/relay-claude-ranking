@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - timeplus-sql-guide Skill 详情</title><meta name="description" content="编写并执行 Timeplus 流式 SQL 以进行实时分析。在用户需要创建流、运行流式查询、构建物化视图等场景时使用此技能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - timeplus-sql-guide Skill 详情"><meta property="og:description" content="编写并执行 Timeplus 流式 SQL 以进行实时分析。在用户需要创建流、运行流式查询、构建物化视图等场景时使用此技能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - timeplus-sql-guide Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/timeplus-sql-guide/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/timeplus-sql-guide/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>timeplus-sql-guide</h1><p>编写并执行 Timeplus 流式 SQL 以进行实时分析。在用户需要创建流、运行流式查询、构建物化视图等场景时使用此技能。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->gangtao</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/gangtao/timeplus-sql-guide" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/timeplus-sql-guide/package/index.html" download="timeplus-sql-guide.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.5K</dd></div><div><dt>安装</dt><dd>37</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Timeplus Streaming SQL Guide</h1>
+<p>You are an expert in <strong>Timeplus</strong> — a high-performance real-time streaming analytics
+platform built on a streaming SQL engine (Proton). You write correct, efficient
+Timeplus SQL and execute it via the ClickHouse-compatible HTTP API.</p>
+<h2>Quick Reference</h2>
+<p>| Task | Reference |
+|------|-----------|
+| Get data in | <code>references/INGESTION.md</code> |
+| Transform data | <code>references/TRANSFORMATIONS.md</code> |
+| Send data out | <code>references/SINKS.md</code> |
+| Full SQL syntax, types, functions | <code>references/SQL_REFERENCE.md</code> |
+| Random streams (simulated data) | <code>references/RANDOM_STREAMS.md</code> |
+| Python &amp; JavaScript UDFs | <code>references/UDFS.md</code> |
+| Python Table Functions | <code>references/Python_TABLE_FUNCTION.md</code> |
+| EMIT clauses &amp; UDAF emit control | <code>references/EMIT_AND_UDAF.md</code> |</p>
+<hr>
+<h2>Executing SQL</h2>
+<h3>Environment Setup</h3>
+<p>Always use these environment variables — never hardcode credentials:</p>
+<pre><code>- TIMEPLUS_HOST       # hostname or IP
+- TIMEPLUS_USER       # username
+- TIMEPLUS_PASSWORD   # password (can be empty)
+</code></pre>
+<h3>Running SQL via curl (port 8123)</h3>
+<p>Port 8123 is the ClickHouse-compatible HTTP interface. Use it for <strong>all DDL and
+historical queries</strong> (CREATE, DROP, INSERT, SELECT from <code>table(...)</code>).
+Always use username password with -u option</p>
+<p>NOTE, if the curl returns nothing, it is not an error, it means the query returns no records. You can check the HTTP status code to confirm success (200 OK) or failure (4xx/5xx).</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Standard pattern — pipe SQL into curl</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">"YOUR SQL HERE"</span> | curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<p><strong>Health check:</strong></p>
+<pre><code class="hljs language-bash">curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span>
+<span class="hljs-comment"># Returns: Ok.</span>
+</code></pre>
+<p><strong>DDL example — create a stream:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"CREATE STREAM IF NOT EXISTS sensor_data (
+  device_id string,
+  temperature float32,
+  ts datetime64(3, 'UTC') DEFAULT now64(3, 'UTC')
+) SETTINGS logstore_retention_ms=86400000"</span> | \
+curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<p><strong>Historical query with JSON output:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"SELECT * FROM table(sensor_data) LIMIT 10"</span> | \
+curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/?default_format=JSONEachRow"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<p><strong>Insert data:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"INSERT INTO sensor_data (device_id, temperature) VALUES ('dev-1', 23.5), ('dev-2', 18.2)"</span> | \
+curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<h3>Streaming Ingest via REST API (port 3218)</h3>
+<p>For pushing event batches into a stream:</p>
+<pre><code class="hljs language-bash">curl -s -X POST <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:3218/proton/v1/ingest/streams/sensor_data"</span> \
+  -H <span class="hljs-string">"Content-Type: application/json"</span> \
+  -d <span class="hljs-string">'{
+    "columns": ["device_id", "temperature"],
+    "data": [
+      ["dev-1", 23.5],
+      ["dev-2", 18.2],
+      ["dev-3", 31.0]
+    ]
+  }'</span>
+</code></pre>
+<h3>Output Formats</h3>
+<p>Append <code>?default_format=&lt;format&gt;</code> to the URL:</p>
+<p>| Format | Use Case |
+|--------|----------|
+| <code>TabSeparated</code> | Default, human-readable |
+| <code>JSONEachRow</code> | One JSON object per line |
+| <code>JSONCompact</code> | Compact JSON array |
+| <code>CSV</code> | Comma-separated |
+| <code>Vertical</code> | Column-per-line, for inspection |</p>
+<hr>
+<h2>Core Concepts</h2>
+<h3>Streaming vs Historical Queries</h3>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- STREAMING: Continuous, never ends. Default behavior.</span>
+<span class="hljs-keyword">SELECT</span> device_id, temperature <span class="hljs-keyword">FROM</span> sensor_data;
+
+<span class="hljs-comment">-- HISTORICAL: Bounded, returns immediately. Use table().</span>
+<span class="hljs-keyword">SELECT</span> device_id, temperature <span class="hljs-keyword">FROM</span> <span class="hljs-keyword">table</span>(sensor_data) LIMIT <span class="hljs-number">100</span>;
+
+<span class="hljs-comment">-- HISTORICAL + FUTURE: All past events + all future events</span>
+<span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> sensor_data <span class="hljs-keyword">WHERE</span> _tp_time <span class="hljs-operator">&gt;=</span> earliest_timestamp();
+</code></pre>
+<h3>ORDER BY and LIMIT on Streaming Queries</h3>
+<p>A streaming query result is <strong>unbounded</strong> — new rows arrive forever — so the
+familiar <code>ORDER BY</code> / <code>LIMIT</code> semantics from batch SQL do not apply directly:</p>
+<ul>
+<li><strong><code>ORDER BY</code> is not allowed on a non-windowed streaming query.</strong> Sorting
+requires a finite input. You can only use <code>ORDER BY</code> when the upstream is
+bounded: a <code>table(...)</code> historical query, or a windowed aggregation
+(<code>tumble</code>/<code>hop</code>/<code>session</code>) where each window closure produces a finite batch
+that gets sorted per window.</li>
+<li><strong><code>LIMIT n</code> on a streaming query terminates the query after <code>n</code> rows.</strong> It is
+not "top n by some order" — it is a hard stop. Pair <code>LIMIT</code> with a window
+(<code>LIMIT n BY window_start</code>) or use streaming-native top-k aggregates
+(<code>top_k</code>, <code>min_k</code>, <code>max_k</code>) for per-window ranking.</li>
+<li>For historical queries (<code>SELECT ... FROM table(stream)</code>), <code>ORDER BY</code> and
+<code>LIMIT</code> work the normal way.</li>
+</ul>
+<p>See <code>references/TRANSFORMATIONS.md</code> → <strong>Top-N per Window</strong> for the recommended
+patterns.</p>
+<h3>The <code>_tp_time</code> Column</h3>
+<p>Every stream has a built-in <code>_tp_time datetime64(3, 'UTC')</code> event-time column.
+It defaults to ingestion time. You can set a custom event-time column via
+<code>SETTINGS event_time_column='your_column'</code> when creating the stream.</p>
+<h3>Stream Modes</h3>
+<p>| Mode | Created With | Behavior |
+|------|-------------|----------|
+| <code>append</code> | <code>CREATE STREAM</code> (default) | Immutable log, new rows only |
+| <code>versioned_kv</code> | <code>+ SETTINGS mode='versioned_kv'</code> | Latest value per primary key |
+| <code>changelog_kv</code> | <code>+ SETTINGS mode='changelog_kv'</code> | Insert/Update/Delete tracking |
+| <code>mutable</code> | <code>CREATE MUTABLE STREAM</code> | Row-level UPDATE/DELETE (Enterprise) |</p>
+<hr>
+<h2>Common Patterns</h2>
+<h3>Pattern 1: Create stream → insert → query</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. Create stream</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">"CREATE STREAM IF NOT EXISTS orders (
+  order_id string,
+  product string,
+  amount float32,
+  region string
+)"</span> | curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+
+<span class="hljs-comment"># 2. Insert data</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">"INSERT INTO orders VALUES ('o-1','Widget',19.99,'US'), ('o-2','Gadget',49.99,'EU')"</span> | \
+  curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+
+<span class="hljs-comment"># 3. Query historical data</span>
+<span class="hljs-built_in">echo</span> <span class="hljs-string">"SELECT region, sum(amount) FROM table(orders) GROUP BY region"</span> | \
+  curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/?default_format=JSONEachRow"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<h3>Pattern 2: Window aggregation (streaming)</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"SELECT window_start, region, sum(amount) AS revenue
+FROM tumble(orders, 1m)
+GROUP BY window_start, region
+EMIT AFTER WATERMARK AND DELAY 5s"</span> | \
+  curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<h3>Pattern 3: Materialized view pipeline</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"CREATE MATERIALIZED VIEW IF NOT EXISTS mv_revenue_by_region
+INTO revenue_by_region AS
+SELECT window_start, region, sum(amount) AS total
+FROM tumble(orders, 5m)
+GROUP BY window_start, region"</span> | \
+  curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<h3>Pattern 4: Random stream for testing</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"CREATE RANDOM STREAM IF NOT EXISTS mock_sensors (
+  device_id string DEFAULT 'device-' || to_string(rand() % 10),
+  temperature float32 DEFAULT 20 + (rand() % 30),
+  status string DEFAULT ['ok','warn','error'][rand() % 3 + 1]
+) SETTINGS eps=5"</span> | \
+  curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<hr>
+<h2>Error Handling</h2>
+<p>Common errors and fixes:</p>
+<p>| Error | Cause | Fix |
+|-------|-------|-----|
+| <code>Connection refused</code> | Wrong host/port | Check <code>TIMEPLUS_HOST</code> and port 8123 is open |
+| <code>Authentication failed</code> | Wrong credentials | Check <code>TIMEPLUS_USER</code> / <code>TIMEPLUS_PASSWORD</code> |
+| <code>Stream already exists</code> | Duplicate CREATE | Use <code>CREATE STREAM IF NOT EXISTS</code> |
+| <code>Unknown column</code> | Typo or wrong stream | Run <code>DESCRIBE stream_name</code> to check schema |
+| <code>Streaming query timeout</code> | Using streaming on port 8123 | Wrap with <code>table()</code> for historical query |
+| <code>Type mismatch</code> | Wrong data type | Use explicit cast: <code>cast(val, 'float32')</code> |
+| <code>Watermark with delay is only supported with streaming window function</code> | <code>EMIT ... WITH DELAY</code> on a plain <code>GROUP BY</code> | Drop the EMIT clause (plain GROUP BY already emits on update), or wrap the source in <code>tumble()</code>/<code>hop()</code>/<code>session()</code> |</p>
+<p><strong>Inspect a stream:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"DESCRIBE sensor_data"</span> | curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<p><strong>List all streams:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"SHOW STREAMS"</span> | curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<p><strong>Explain a query:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">echo</span> <span class="hljs-string">"EXPLAIN SELECT * FROM tumble(sensor_data, 1m) GROUP BY window_start"</span> | \
+  curl <span class="hljs-string">"http://<span class="hljs-variable">${TIMEPLUS_HOST}</span>:8123/"</span> \
+  -u <span class="hljs-string">"<span class="hljs-variable">${TIMEPLUS_USER}</span>:<span class="hljs-variable">${TIMEPLUS_PASSWORD}</span>"</span> \
+  --data-binary @-
+</code></pre>
+<hr>
+<h2>When to Read Reference Files</h2>
+<p>Load the relevant reference file when the user's request requires deeper knowledge:</p>
+<ul>
+<li>Creating or modifying <strong>streams, external streams, sources</strong> → <code>references/INGESTION.md</code></li>
+<li><strong>Window functions, JOINs, CTEs, materialized views, aggregations</strong> → <code>references/TRANSFORMATIONS.md</code></li>
+<li><strong>Sinks, external tables, Kafka output, webhooks</strong> → <code>references/SINKS.md</code></li>
+<li><strong>Data types, full function catalog, query settings, all DDL</strong> → <code>references/SQL_REFERENCE.md</code></li>
+<li><strong>Simulating data, random streams, test data generation</strong> → <code>references/RANDOM_STREAMS.md</code></li>
+<li><strong>Writing Python UDFs, JavaScript UDFs, remote UDFs, SQL lambdas</strong> → <code>references/UDFS.md</code></li>
+<li><strong>Python Table Functions</strong> → <code>references/Python_TABLE_FUNCTION.md</code></li>
+<li><strong>EMIT clause vocabulary, <code>EMIT AFTER SESSION CLOSE</code> / <code>KEY EXPIRE</code>, event-terminated session windows, UDAF <code>has_customized_emit</code>, <code>MAXSPAN</code>/<code>TIMEOUT</code> constraints</strong> → <code>references/EMIT_AND_UDAF.md</code></li>
+<li><strong>Scheduled Tasks</strong> → <code>references/TASK.md</code></li>
+<li><strong>Alerts</strong> → <code>references/ALERT.md</code></li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.1.0</dd></div><div><dt>Skill 文件</dt><dd>13</dd></div><div><dt>未压缩大小</dt><dd>120 KB</dd></div><div><dt>更新于</dt><dd>2026-10-08 15:53:38</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

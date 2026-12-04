@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://mseep.net/pr/executeautomation-mcp-playwright-badge.png"><link rel="preload" as="image" href="https://archestra.ai/mcp-catalog/api/badge/quality/executeautomation/mcp-playwright"><link rel="preload" as="image" href="https://smithery.ai/badge/@executeautomation/playwright-mcp-server"><link rel="preload" as="image" href="https://glama.ai/mcp/servers/yh4lgtwgbe/badge"><link rel="preload" as="image" href="image/playwright_claude.png"><link rel="preload" as="image" href="https://img.shields.io/badge/VS_Code-VS_Code?style=flat-square&amp;label=Install%20Server&amp;color=0098FF"><link rel="preload" as="image" href="https://img.shields.io/badge/VS_Code_Insiders-VS_Code_Insiders?style=flat-square&amp;label=Install%20Server&amp;color=24bfa5"><link rel="preload" as="image" href="https://api.star-history.com/svg?repos=executeautomation/mcp-playwright&amp;type=Date"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Playwright浏览器自动化工具 MCP 详情</title><meta name="description" content="提供llm与网页交互能力，截取屏幕截图，生成测试代码，网页和在浏览器环境中执行JavaScript等功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Playwright浏览器自动化工具 MCP 详情"><meta property="og:description" content="提供llm与网页交互能力，截取屏幕截图，生成测试代码，网页和在浏览器环境中执行JavaScript等功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Playwright浏览器自动化工具 MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/mcp-playwright/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/mcp-playwright/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>Playwright浏览器自动化工具</h1><p>提供llm与网页交互能力，截取屏幕截图，生成测试代码，网页和在浏览器环境中执行JavaScript等功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>—</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><div align="center">
+  <table><tbody><tr><td style="text-align:center">
+        <a href="https://mseep.ai/app/executeautomation-mcp-playwright">
+          <img src="../../assets/letters/c63ae6dd4fc9.png" alt="MseeP.ai Security Assessment Badge" height="80">
+        </a>
+      </td></tr><tr><td style="text-align:center"><sub>MseeP.ai Security Assessment</sub></td></tr></tbody></table>
+</div>
+<hr>
+<h1>Playwright MCP Server 🎭</h1>
+<p><a href="https://archestra.ai/mcp-catalog/executeautomation__mcp-playwright"><img src="../../ext/archestra.ai/mcp-catalog/api/badge/quality/executeautomation/mcp-playwright.svg" alt="Trust Score"></a>
+<a href="https://smithery.ai/server/@executeautomation/playwright-mcp-server"><img src="../../assets/letters/a0f1490a20d0.png" alt="smithery badge"></a></p>
+<p>A Model Context Protocol server that provides browser automation capabilities using Playwright. This server enables LLMs to interact with web pages, take screenshots, generate test code, web scrapes the page and execute JavaScript in a real browser environment.</p>
+<p><a href="https://glama.ai/mcp/servers/yh4lgtwgbe"><img width="380" height="200" src="../../assets/letters/6b0d31c0d563.png" alt="mcp-playwright MCP server"></a></p>
+<h2>✨ What's New in v1.0.10</h2>
+<h3>🎯 Device Emulation with 143 Real Device Presets!</h3>
+<p>Test your web applications on <strong>real device profiles</strong> with a simple command:</p>
+<pre><code class="hljs language-javascript"><span class="hljs-comment">// Test on iPhone 13 with automatic user-agent, touch support, and device pixel ratio</span>
+<span class="hljs-keyword">await</span> <span class="hljs-title function_">playwright_resize</span>({ <span class="hljs-attr">device</span>: <span class="hljs-string">"iPhone 13"</span> });
+
+<span class="hljs-comment">// Switch to iPad with landscape orientation</span>
+<span class="hljs-keyword">await</span> <span class="hljs-title function_">playwright_resize</span>({ <span class="hljs-attr">device</span>: <span class="hljs-string">"iPad Pro 11"</span>, <span class="hljs-attr">orientation</span>: <span class="hljs-string">"landscape"</span> });
+
+<span class="hljs-comment">// Test desktop view</span>
+<span class="hljs-keyword">await</span> <span class="hljs-title function_">playwright_resize</span>({ <span class="hljs-attr">device</span>: <span class="hljs-string">"Desktop Chrome"</span> });
+</code></pre>
+<p><strong>Natural Language Support for AI Assistants:</strong></p>
+<ul>
+<li>"Test on iPhone 13"</li>
+<li>"Switch to iPad view"</li>
+<li>"Rotate to landscape"</li>
+</ul>
+<p><strong>Supports 143 devices:</strong> iPhone, iPad, Pixel, Galaxy, and Desktop browsers with proper emulation of viewport, user-agent, touch events, and device pixel ratios.</p>
+<p>📚 <a href="https://executeautomation.github.io/mcp-playwright/docs/playwright-web/Device-Quick-Reference">View Device Quick Reference</a> | <a href="https://executeautomation.github.io/mcp-playwright/docs/playwright-web/Resize-Prompts-Guide">Prompt Guide</a></p>
+<h2>Screenshot</h2>
+<p><img src="../../assets/letters/511993d3c997.png" alt="Playwright + Claude"></p>
+<h2><a href="https://executeautomation.github.io/mcp-playwright/">Documentation</a> | <a href="https://executeautomation.github.io/mcp-playwright/docs/playwright-web/Supported-Tools">API reference</a></h2>
+<h2>Installation</h2>
+<p>You can install the package using either npm, mcp-get, or Smithery:</p>
+<p>Using npm:</p>
+<pre><code class="hljs language-bash">npm install -g @executeautomation/playwright-mcp-server
+</code></pre>
+<p>Using mcp-get:</p>
+<pre><code class="hljs language-bash">npx @michaellatman/mcp-get@latest install @executeautomation/playwright-mcp-server
+</code></pre>
+<p>Using Smithery</p>
+<p>To install Playwright MCP for Claude Desktop automatically via <a href="https://smithery.ai/server/@executeautomation/playwright-mcp-server">Smithery</a>:</p>
+<pre><code class="hljs language-bash">npx @smithery/cli install @executeautomation/playwright-mcp-server --client claude
+</code></pre>
+<p>Using Claude Code:</p>
+<pre><code class="hljs language-bash">claude mcp add --transport stdio playwright npx @executeautomation/playwright-mcp-server
+</code></pre>
+<h4>Installation in VS Code</h4>
+<p>Install the Playwright MCP server in VS Code using one of these buttons:</p>
+<!-- -->
+<p><a href="https://insiders.vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522-y%2522%252C%2522%2540executeautomation%252Fplaywright-mcp-server%2522%255D%257D"><img src="../../ext/img.shields.io/badge/VS_Code-VS_Code_52f4e2ea.svg" alt="Install in VS Code"></a>
+<a href="https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522playwright%2522%252C%2522command%2522%253A%2522npx%2522%252C%2522args%2522%253A%255B%2522-y%2522%252C%2522%2540executeautomation%252Fplaywright-mcp-server%2522%255D%257D"><img alt="Install in VS Code Insiders" src="../../ext/img.shields.io/badge/VS_Code_Insiders-VS_Code_Insiders_bf993267.svg"></a></p>
+<p>Alternatively, you can install the Playwright MCP server using the VS Code CLI:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># For VS Code</span>
+code --add-mcp <span class="hljs-string">'{"name":"playwright","command":"npx","args":["@executeautomation/playwright-mcp-server"]}'</span>
+</code></pre>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># For VS Code Insiders</span>
+code-insiders --add-mcp <span class="hljs-string">'{"name":"playwright","command":"npx","args":["@executeautomation/playwright-mcp-server"]}'</span>
+</code></pre>
+<p>After installation, the ExecuteAutomation Playwright MCP server will be available for use with your GitHub Copilot agent in VS Code.</p>
+<h2>Browser Installation</h2>
+<h3>Automatic Installation (Recommended)</h3>
+<p>The Playwright MCP Server <strong>automatically installs browser binaries</strong> when you first use it. When the server detects that a browser is missing, it will:</p>
+<ol>
+<li>Automatically download and install the required browser (Chromium, Firefox, or WebKit)</li>
+<li>Display installation progress in the console</li>
+<li>Retry your request once installation completes</li>
+</ol>
+<p><strong>No manual setup required!</strong> Just start using the server, and it handles browser installation for you.</p>
+<h3>Manual Installation (Optional)</h3>
+<p>If you prefer to install browsers manually or encounter any issues with automatic installation:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Install all browsers</span>
+npx playwright install
+
+<span class="hljs-comment"># Or install specific browsers</span>
+npx playwright install chromium
+npx playwright install firefox
+npx playwright install webkit
+</code></pre>
+<h3>Browser Storage Location</h3>
+<p>Browsers are installed to:</p>
+<ul>
+<li><strong>Windows:</strong> <code>%USERPROFILE%\AppData\Local\ms-playwright</code></li>
+<li><strong>macOS:</strong> <code>~/Library/Caches/ms-playwright</code></li>
+<li><strong>Linux:</strong> <code>~/.cache/ms-playwright</code></li>
+</ul>
+<h2>Configuration to use Playwright Server</h2>
+<h3>Standard Mode (stdio)</h3>
+<p>This is the <strong>recommended mode for Claude Desktop</strong>.</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"playwright"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"npx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"-y"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"@executeautomation/playwright-mcp-server"</span><span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>Note:</strong> In stdio mode, logging is automatically directed to files only (not console) to maintain clean JSON-RPC communication. Logs are written to <code>~/playwright-mcp-server.log</code>.</p>
+<h3>HTTP Mode (Standalone Server)</h3>
+<p>When running headed browser on systems without display or from worker processes of IDEs, you can run the MCP server as a standalone HTTP server:</p>
+<blockquote>
+<p><strong>Note for Claude Desktop Users:</strong> Claude Desktop currently requires stdio mode (command/args configuration). HTTP mode is recommended for VS Code, custom clients, and remote deployments. See <a href="../../mcp/CLAUDE_DESKTOP_CONFIG.md/index.html">CLAUDE_DESKTOP_CONFIG.md</a> for details.</p>
+</blockquote>
+<h4>Starting the HTTP Server</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Using npx</span>
+npx @executeautomation/playwright-mcp-server --port 8931
+
+<span class="hljs-comment"># Or after global installation</span>
+playwright-mcp-server --port 8931
+</code></pre>
+<p>The server will start and display available endpoints:</p>
+<pre><code>==============================================
+Playwright MCP Server (HTTP Mode)
+==============================================
+Port: 8931
+
+ENDPOINTS:
+- SSE Stream:     GET  http://localhost:8931/sse
+- Messages:       POST http://localhost:8931/messages?sessionId=&lt;id&gt;
+- MCP (unified):  GET  http://localhost:8931/mcp
+- MCP (unified):  POST http://localhost:8931/mcp?sessionId=&lt;id&gt;
+- Health Check:   GET  http://localhost:8931/health
+==============================================
+</code></pre>
+<h4>Client Configuration for HTTP Mode</h4>
+<blockquote>
+<p><strong>⚠️ CRITICAL:</strong> The <code>"type": "http"</code> field is <strong>REQUIRED</strong> for HTTP/SSE transport!</p>
+</blockquote>
+<p><strong>For VS Code GitHub Copilot:</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"github.copilot.chat.mcp.servers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"playwright"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:8931/mcp"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>For Custom MCP Clients:</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"playwright"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:8931/mcp"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>Important:</strong> Without <code>"type": "http"</code>, the connection will fail.</p>
+<p><strong>For Claude Desktop:</strong> Use stdio mode instead (see Standard Mode above)</p>
+<h4>Use Cases for HTTP Mode</h4>
+<ul>
+<li>Running headed browsers on systems without display (e.g., remote servers)</li>
+<li>Integrating with VS Code GitHub Copilot</li>
+<li>Running the server as a background service</li>
+<li>Accessing the server from multiple clients</li>
+<li>Debugging with the <code>/health</code> endpoint</li>
+<li>Custom MCP client integrations</li>
+</ul>
+<p><strong>Monitoring:</strong> The server includes a monitoring system that starts on a dynamically allocated port (avoiding conflicts). Check the console output for the actual port.</p>
+<p><strong>Note:</strong> For Claude Desktop, continue using stdio mode (Standard Mode above) for now.</p>
+<h2>Troubleshooting</h2>
+<h3>"No transport found for sessionId" Error</h3>
+<p><strong>Symptom:</strong> 400 error with message "Bad Request: No transport found for sessionId"</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li>
+<p><strong>Check configuration includes <code>"type": "http"</code></strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:8931/mcp"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span>  <span class="hljs-comment">// ← This is REQUIRED!</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+</li>
+<li>
+<p><strong>Verify server logs show connection:</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Should see these in order:</span>
+<span class="hljs-comment"># 1. "Incoming request" - GET /mcp</span>
+<span class="hljs-comment"># 2. "Transport registered" - with sessionId</span>
+<span class="hljs-comment"># 3. "POST message received" - with same sessionId</span>
+</code></pre>
+</li>
+<li>
+<p><strong>Restart both server and client</strong></p>
+</li>
+</ol>
+<h3>Connection Issues</h3>
+<ul>
+<li><strong>Server not starting:</strong> Check if port 8931 is available</li>
+<li><strong>External access blocked:</strong> This is by design (security). Server binds to localhost only</li>
+<li><strong>For remote access:</strong> Use SSH tunneling:
+<pre><code class="hljs language-bash">ssh -L 8931:localhost:8931 user@remote-server
+</code></pre>
+</li>
+</ul>
+<h2>Testing</h2>
+<p>This project uses Jest for testing. The tests are located in the <code>src/__tests__</code> directory.</p>
+<h3>Running Tests</h3>
+<p>You can run the tests using one of the following commands:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Run tests using the custom script (with coverage)</span>
+node run-tests.cjs
+
+<span class="hljs-comment"># Run tests using npm scripts</span>
+npm <span class="hljs-built_in">test</span>           <span class="hljs-comment"># Run tests without coverage</span>
+npm run <span class="hljs-built_in">test</span>:coverage  <span class="hljs-comment"># Run tests with coverage</span>
+npm run <span class="hljs-built_in">test</span>:custom    <span class="hljs-comment"># Run tests with custom script (same as node run-tests.cjs)</span>
+</code></pre>
+<p>The test coverage report will be generated in the <code>coverage</code> directory.</p>
+<h3>Running evals</h3>
+<p>The evals package loads an mcp client that then runs the index.ts file, so there is no need to rebuild between tests. You can load environment variables by prefixing the npx command. Full documentation can be found <a href="https://www.mcpevals.io/docs">here</a>.</p>
+<pre><code class="hljs language-bash">OPENAI_API_KEY=your-key  npx mcp-eval src/evals/evals.ts src/tools/codegen/index.ts
+</code></pre>
+<h2>Contributing</h2>
+<p>When adding new tools, please be mindful of the tool name length. Some clients, like Cursor, have a 60-character limit for the combined server and tool name (<code>server_name:tool_name</code>).</p>
+<p>Our server name is <code>playwright-mcp</code>. Please ensure your tool names are short enough to not exceed this limit.</p>
+<h2>Star History</h2>
+<p><a href="https://star-history.com/#executeautomation/mcp-playwright&amp;Date"><img src="../../ext/api.star-history.com/svg_e97d2bfa.svg" alt="Star History Chart"></a></p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>executeautomation</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/executeautomation/mcp-playwright" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-11-10 00:01:12</em></span><span><strong>ID</strong><em>mcp-playwright</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label><label for="mcp-env-schema-tab" role="tab">env_schema</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "source_site": "github"
+}</code></pre></div><div class="mcp-config-pane env-schema"><div class="mcp-config-toolbar"><span>env_schema</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>[]</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span class="mcp-empty-chip">该区块暂无内容</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span class="mcp-empty-chip">该区块暂无内容</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

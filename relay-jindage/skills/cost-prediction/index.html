@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Cost Prediction Skill 详情</title><meta name="description" content="利用机器学习预测建筑工程造价。对历史项目数据应用线性回归、K近邻及随机森林模型，进行成本预测模型的训练、评估与部署。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Cost Prediction Skill 详情"><meta property="og:description" content="利用机器学习预测建筑工程造价。对历史项目数据应用线性回归、K近邻及随机森林模型，进行成本预测模型的训练、评估与部署。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Cost Prediction Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cost-prediction/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/cost-prediction/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Cost Prediction</h1><p>利用机器学习预测建筑工程造价。对历史项目数据应用线性回归、K近邻及随机森林模型，进行成本预测模型的训练、评估与部署。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->datadrivenconstruction</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/datadrivenconstruction/cost-prediction" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/cost-prediction/package/index.html" download="Cost Prediction.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3.6K</dd></div><div><dt>安装</dt><dd>156</dd></div><div><dt>星标</dt><dd>3</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Construction Cost Prediction with Machine Learning</h1>
+<h2>Overview</h2>
+<p>Based on DDC methodology (Chapter 4.5), this skill enables predicting construction project costs using historical data and machine learning algorithms. The approach transforms traditional expert-based estimation into data-driven prediction.</p>
+<p><strong>Book Reference:</strong> "Будущее: прогнозы и машинное обучение" / "Future: Predictions and Machine Learning"</p>
+<blockquote>
+<p>"Предсказания и прогнозы на основе исторических данных позволяют компаниям принимать более точные решения о стоимости и сроках проектов."
+— DDC Book, Chapter 4.5</p>
+</blockquote>
+<h2>Core Concepts</h2>
+<pre><code>Historical Data → Feature Engineering → ML Model → Cost Prediction
+    │                    │                │              │
+    ▼                    ▼                ▼              ▼
+Past projects      Prepare data      Train model    New project
+with costs         for ML            on history     cost forecast
+</code></pre>
+<h2>Quick Start</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> pandas <span class="hljs-keyword">as</span> pd
+<span class="hljs-keyword">from</span> sklearn.model_selection <span class="hljs-keyword">import</span> train_test_split
+<span class="hljs-keyword">from</span> sklearn.linear_model <span class="hljs-keyword">import</span> LinearRegression
+<span class="hljs-keyword">from</span> sklearn.metrics <span class="hljs-keyword">import</span> mean_absolute_error, r2_score
+
+<span class="hljs-comment"># Load historical project data</span>
+df = pd.read_csv(<span class="hljs-string">"historical_projects.csv"</span>)
+
+<span class="hljs-comment"># Features and target</span>
+X = df[[<span class="hljs-string">'area_m2'</span>, <span class="hljs-string">'floors'</span>, <span class="hljs-string">'complexity_score'</span>]]
+y = df[<span class="hljs-string">'total_cost'</span>]
+
+<span class="hljs-comment"># Split data</span>
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=<span class="hljs-number">0.2</span>)
+
+<span class="hljs-comment"># Train model</span>
+model = LinearRegression()
+model.fit(X_train, y_train)
+
+<span class="hljs-comment"># Predict</span>
+predictions = model.predict(X_test)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"R² Score: <span class="hljs-subst">{r2_score(y_test, predictions):<span class="hljs-number">.2</span>f}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"MAE: $<span class="hljs-subst">{mean_absolute_error(y_test, predictions):,<span class="hljs-number">.0</span>f}</span>"</span>)
+
+<span class="hljs-comment"># Predict new project</span>
+new_project = [[<span class="hljs-number">5000</span>, <span class="hljs-number">10</span>, <span class="hljs-number">3</span>]]  <span class="hljs-comment"># area, floors, complexity</span>
+cost = model.predict(new_project)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Predicted cost: $<span class="hljs-subst">{cost[<span class="hljs-number">0</span>]:,<span class="hljs-number">.0</span>f}</span>"</span>)
+</code></pre>
+<h2>Data Preparation</h2>
+<h3>Prepare Historical Dataset</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> pandas <span class="hljs-keyword">as</span> pd
+<span class="hljs-keyword">import</span> numpy <span class="hljs-keyword">as</span> np
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">prepare_cost_dataset</span>(<span class="hljs-params">df</span>):
+    <span class="hljs-string">"""Prepare historical project data for ML"""</span>
+    <span class="hljs-comment"># Select relevant features</span>
+    features = [
+        <span class="hljs-string">'area_m2'</span>,
+        <span class="hljs-string">'floors'</span>,
+        <span class="hljs-string">'building_type'</span>,
+        <span class="hljs-string">'location'</span>,
+        <span class="hljs-string">'year_completed'</span>,
+        <span class="hljs-string">'complexity_score'</span>,
+        <span class="hljs-string">'material_quality'</span>,
+        <span class="hljs-string">'total_cost'</span>
+    ]
+
+    df = df[features].copy()
+
+    <span class="hljs-comment"># Handle missing values</span>
+    df = df.dropna(subset=[<span class="hljs-string">'total_cost'</span>])
+    df[<span class="hljs-string">'complexity_score'</span>] = df[<span class="hljs-string">'complexity_score'</span>].fillna(df[<span class="hljs-string">'complexity_score'</span>].median())
+
+    <span class="hljs-comment"># Encode categorical variables</span>
+    df = pd.get_dummies(df, columns=[<span class="hljs-string">'building_type'</span>, <span class="hljs-string">'location'</span>])
+
+    <span class="hljs-comment"># Calculate derived features</span>
+    df[<span class="hljs-string">'cost_per_m2'</span>] = df[<span class="hljs-string">'total_cost'</span>] / df[<span class="hljs-string">'area_m2'</span>]
+    df[<span class="hljs-string">'cost_per_floor'</span>] = df[<span class="hljs-string">'total_cost'</span>] / df[<span class="hljs-string">'floors'</span>]
+
+    <span class="hljs-comment"># Adjust for inflation (to current year prices)</span>
+    current_year = <span class="hljs-number">2024</span>
+    inflation_rate = <span class="hljs-number">0.03</span>  <span class="hljs-comment"># 3% annual</span>
+    df[<span class="hljs-string">'years_ago'</span>] = current_year - df[<span class="hljs-string">'year_completed'</span>]
+    df[<span class="hljs-string">'adjusted_cost'</span>] = df[<span class="hljs-string">'total_cost'</span>] * (<span class="hljs-number">1</span> + inflation_rate) ** df[<span class="hljs-string">'years_ago'</span>]
+
+    <span class="hljs-keyword">return</span> df
+
+<span class="hljs-comment"># Usage</span>
+df = pd.read_csv(<span class="hljs-string">"projects_history.csv"</span>)
+df_prepared = prepare_cost_dataset(df)
+</code></pre>
+<h3>Feature Engineering</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">engineer_features</span>(<span class="hljs-params">df</span>):
+    <span class="hljs-string">"""Create additional features for better predictions"""</span>
+    <span class="hljs-comment"># Interaction features</span>
+    df[<span class="hljs-string">'area_x_floors'</span>] = df[<span class="hljs-string">'area_m2'</span>] * df[<span class="hljs-string">'floors'</span>]
+    df[<span class="hljs-string">'area_x_complexity'</span>] = df[<span class="hljs-string">'area_m2'</span>] * df[<span class="hljs-string">'complexity_score'</span>]
+
+    <span class="hljs-comment"># Polynomial features</span>
+    df[<span class="hljs-string">'area_squared'</span>] = df[<span class="hljs-string">'area_m2'</span>] ** <span class="hljs-number">2</span>
+
+    <span class="hljs-comment"># Log transforms (for skewed features)</span>
+    df[<span class="hljs-string">'log_area'</span>] = np.log1p(df[<span class="hljs-string">'area_m2'</span>])
+
+    <span class="hljs-comment"># Binned features</span>
+    df[<span class="hljs-string">'size_category'</span>] = pd.cut(
+        df[<span class="hljs-string">'area_m2'</span>],
+        bins=[<span class="hljs-number">0</span>, <span class="hljs-number">1000</span>, <span class="hljs-number">5000</span>, <span class="hljs-number">10000</span>, <span class="hljs-built_in">float</span>(<span class="hljs-string">'inf'</span>)],
+        labels=[<span class="hljs-string">'small'</span>, <span class="hljs-string">'medium'</span>, <span class="hljs-string">'large'</span>, <span class="hljs-string">'xlarge'</span>]
+    )
+
+    <span class="hljs-keyword">return</span> df
+</code></pre>
+<h2>Machine Learning Models</h2>
+<h3>Linear Regression</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> sklearn.linear_model <span class="hljs-keyword">import</span> LinearRegression
+<span class="hljs-keyword">from</span> sklearn.preprocessing <span class="hljs-keyword">import</span> StandardScaler
+<span class="hljs-keyword">from</span> sklearn.pipeline <span class="hljs-keyword">import</span> Pipeline
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">train_linear_model</span>(<span class="hljs-params">X_train, y_train</span>):
+    <span class="hljs-string">"""Train Linear Regression model with scaling"""</span>
+    pipeline = Pipeline([
+        (<span class="hljs-string">'scaler'</span>, StandardScaler()),
+        (<span class="hljs-string">'regressor'</span>, LinearRegression())
+    ])
+
+    pipeline.fit(X_train, y_train)
+
+    <span class="hljs-comment"># Feature importance (coefficients)</span>
+    coefficients = pd.DataFrame({
+        <span class="hljs-string">'feature'</span>: X_train.columns,
+        <span class="hljs-string">'coefficient'</span>: pipeline.named_steps[<span class="hljs-string">'regressor'</span>].coef_
+    }).sort_values(<span class="hljs-string">'coefficient'</span>, key=<span class="hljs-built_in">abs</span>, ascending=<span class="hljs-literal">False</span>)
+
+    <span class="hljs-keyword">return</span> pipeline, coefficients
+
+<span class="hljs-comment"># Usage</span>
+model, importance = train_linear_model(X_train, y_train)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">"Feature Importance:"</span>)
+<span class="hljs-built_in">print</span>(importance)
+</code></pre>
+<h3>K-Nearest Neighbors (KNN)</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> sklearn.neighbors <span class="hljs-keyword">import</span> KNeighborsRegressor
+<span class="hljs-keyword">from</span> sklearn.preprocessing <span class="hljs-keyword">import</span> StandardScaler
+<span class="hljs-keyword">from</span> sklearn.model_selection <span class="hljs-keyword">import</span> GridSearchCV
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">train_knn_model</span>(<span class="hljs-params">X_train, y_train</span>):
+    <span class="hljs-string">"""Train KNN model with optimal k"""</span>
+    <span class="hljs-comment"># Scale features</span>
+    scaler = StandardScaler()
+    X_scaled = scaler.fit_transform(X_train)
+
+    <span class="hljs-comment"># Find optimal k using cross-validation</span>
+    param_grid = {<span class="hljs-string">'n_neighbors'</span>: <span class="hljs-built_in">range</span>(<span class="hljs-number">3</span>, <span class="hljs-number">20</span>)}
+    knn = KNeighborsRegressor()
+    grid_search = GridSearchCV(knn, param_grid, cv=<span class="hljs-number">5</span>, scoring=<span class="hljs-string">'neg_mean_absolute_error'</span>)
+    grid_search.fit(X_scaled, y_train)
+
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Best k: <span class="hljs-subst">{grid_search.best_params_[<span class="hljs-string">'n_neighbors'</span>]}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Best MAE: $<span class="hljs-subst">{-grid_search.best_score_:,<span class="hljs-number">.0</span>f}</span>"</span>)
+
+    <span class="hljs-keyword">return</span> grid_search.best_estimator_, scaler
+
+<span class="hljs-comment"># Usage</span>
+knn_model, scaler = train_knn_model(X_train, y_train)
+</code></pre>
+<h3>Random Forest</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> sklearn.ensemble <span class="hljs-keyword">import</span> RandomForestRegressor
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">train_random_forest</span>(<span class="hljs-params">X_train, y_train</span>):
+    <span class="hljs-string">"""Train Random Forest model"""</span>
+    rf = RandomForestRegressor(
+        n_estimators=<span class="hljs-number">100</span>,
+        max_depth=<span class="hljs-number">10</span>,
+        min_samples_split=<span class="hljs-number">5</span>,
+        random_state=<span class="hljs-number">42</span>
+    )
+
+    rf.fit(X_train, y_train)
+
+    <span class="hljs-comment"># Feature importance</span>
+    importance = pd.DataFrame({
+        <span class="hljs-string">'feature'</span>: X_train.columns,
+        <span class="hljs-string">'importance'</span>: rf.feature_importances_
+    }).sort_values(<span class="hljs-string">'importance'</span>, ascending=<span class="hljs-literal">False</span>)
+
+    <span class="hljs-keyword">return</span> rf, importance
+
+<span class="hljs-comment"># Usage</span>
+rf_model, importance = train_random_forest(X_train, y_train)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">"Feature Importance:"</span>)
+<span class="hljs-built_in">print</span>(importance.head(<span class="hljs-number">10</span>))
+</code></pre>
+<h3>Gradient Boosting</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> sklearn.ensemble <span class="hljs-keyword">import</span> GradientBoostingRegressor
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">train_gradient_boosting</span>(<span class="hljs-params">X_train, y_train</span>):
+    <span class="hljs-string">"""Train Gradient Boosting model"""</span>
+    gb = GradientBoostingRegressor(
+        n_estimators=<span class="hljs-number">200</span>,
+        learning_rate=<span class="hljs-number">0.1</span>,
+        max_depth=<span class="hljs-number">5</span>,
+        random_state=<span class="hljs-number">42</span>
+    )
+
+    gb.fit(X_train, y_train)
+    <span class="hljs-keyword">return</span> gb
+
+<span class="hljs-comment"># Usage</span>
+gb_model = train_gradient_boosting(X_train, y_train)
+</code></pre>
+<h2>Model Evaluation</h2>
+<h3>Comprehensive Evaluation</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> sklearn.metrics <span class="hljs-keyword">import</span> mean_absolute_error, mean_squared_error, r2_score
+<span class="hljs-keyword">import</span> numpy <span class="hljs-keyword">as</span> np
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">evaluate_model</span>(<span class="hljs-params">model, X_test, y_test, model_name=<span class="hljs-string">"Model"</span></span>):
+    <span class="hljs-string">"""Comprehensive model evaluation"""</span>
+    predictions = model.predict(X_test)
+
+    metrics = {
+        <span class="hljs-string">'MAE'</span>: mean_absolute_error(y_test, predictions),
+        <span class="hljs-string">'RMSE'</span>: np.sqrt(mean_squared_error(y_test, predictions)),
+        <span class="hljs-string">'R²'</span>: r2_score(y_test, predictions),
+        <span class="hljs-string">'MAPE'</span>: np.mean(np.<span class="hljs-built_in">abs</span>((y_test - predictions) / y_test)) * <span class="hljs-number">100</span>
+    }
+
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"\n<span class="hljs-subst">{model_name}</span> Evaluation:"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"  MAE:  $<span class="hljs-subst">{metrics[<span class="hljs-string">'MAE'</span>]:,<span class="hljs-number">.0</span>f}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"  RMSE: $<span class="hljs-subst">{metrics[<span class="hljs-string">'RMSE'</span>]:,<span class="hljs-number">.0</span>f}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"  R²:   <span class="hljs-subst">{metrics[<span class="hljs-string">'R²'</span>]:<span class="hljs-number">.3</span>f}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"  MAPE: <span class="hljs-subst">{metrics[<span class="hljs-string">'MAPE'</span>]:<span class="hljs-number">.1</span>f}</span>%"</span>)
+
+    <span class="hljs-keyword">return</span> metrics, predictions
+
+<span class="hljs-comment"># Usage</span>
+metrics, predictions = evaluate_model(model, X_test, y_test, <span class="hljs-string">"Linear Regression"</span>)
+</code></pre>
+<h3>Compare Multiple Models</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">compare_models</span>(<span class="hljs-params">models, X_test, y_test</span>):
+    <span class="hljs-string">"""Compare multiple models"""</span>
+    results = []
+
+    <span class="hljs-keyword">for</span> name, model <span class="hljs-keyword">in</span> models.items():
+        metrics, _ = evaluate_model(model, X_test, y_test, name)
+        metrics[<span class="hljs-string">'Model'</span>] = name
+        results.append(metrics)
+
+    comparison = pd.DataFrame(results)
+    comparison = comparison.set_index(<span class="hljs-string">'Model'</span>)
+
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">"\nModel Comparison:"</span>)
+    <span class="hljs-built_in">print</span>(comparison.<span class="hljs-built_in">round</span>(<span class="hljs-number">2</span>))
+
+    <span class="hljs-keyword">return</span> comparison
+
+<span class="hljs-comment"># Usage</span>
+models = {
+    <span class="hljs-string">'Linear Regression'</span>: linear_model,
+    <span class="hljs-string">'KNN'</span>: knn_model,
+    <span class="hljs-string">'Random Forest'</span>: rf_model,
+    <span class="hljs-string">'Gradient Boosting'</span>: gb_model
+}
+comparison = compare_models(models, X_test, y_test)
+</code></pre>
+<h3>Cross-Validation</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> sklearn.model_selection <span class="hljs-keyword">import</span> cross_val_score
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">cross_validate_model</span>(<span class="hljs-params">model, X, y, cv=<span class="hljs-number">5</span></span>):
+    <span class="hljs-string">"""Perform cross-validation"""</span>
+    scores = cross_val_score(model, X, y, cv=cv, scoring=<span class="hljs-string">'neg_mean_absolute_error'</span>)
+    mae_scores = -scores
+
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Cross-Validation MAE: $<span class="hljs-subst">{mae_scores.mean():,<span class="hljs-number">.0</span>f}</span> (+/- $<span class="hljs-subst">{mae_scores.std():,<span class="hljs-number">.0</span>f}</span>)"</span>)
+    <span class="hljs-keyword">return</span> mae_scores
+
+<span class="hljs-comment"># Usage</span>
+cv_scores = cross_validate_model(rf_model, X, y)
+</code></pre>
+<h2>Prediction Pipeline</h2>
+<h3>Complete Prediction Function</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> joblib
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">create_prediction_pipeline</span>(<span class="hljs-params">model, feature_names, scaler=<span class="hljs-literal">None</span></span>):
+    <span class="hljs-string">"""Create a reusable prediction pipeline"""</span>
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">predict_cost</span>(<span class="hljs-params">project_data</span>):
+        <span class="hljs-string">"""
+        Predict cost for new project
+
+        Args:
+            project_data: dict with project features
+
+        Returns:
+            Predicted cost and confidence interval
+        """</span>
+        <span class="hljs-comment"># Create DataFrame from input</span>
+        df = pd.DataFrame([project_data])
+
+        <span class="hljs-comment"># Ensure all required features</span>
+        <span class="hljs-keyword">for</span> col <span class="hljs-keyword">in</span> feature_names:
+            <span class="hljs-keyword">if</span> col <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> df.columns:
+                df[col] = <span class="hljs-number">0</span>
+
+        df = df[feature_names]
+
+        <span class="hljs-comment"># Scale if necessary</span>
+        <span class="hljs-keyword">if</span> scaler:
+            df = scaler.transform(df)
+
+        <span class="hljs-comment"># Predict</span>
+        prediction = model.predict(df)[<span class="hljs-number">0</span>]
+
+        <span class="hljs-comment"># Confidence interval (simple estimation)</span>
+        confidence = <span class="hljs-number">0.15</span>  <span class="hljs-comment"># 15% margin</span>
+        lower = prediction * (<span class="hljs-number">1</span> - confidence)
+        upper = prediction * (<span class="hljs-number">1</span> + confidence)
+
+        <span class="hljs-keyword">return</span> {
+            <span class="hljs-string">'predicted_cost'</span>: prediction,
+            <span class="hljs-string">'lower_bound'</span>: lower,
+            <span class="hljs-string">'upper_bound'</span>: upper,
+            <span class="hljs-string">'confidence_level'</span>: <span class="hljs-string">f"<span class="hljs-subst">{(<span class="hljs-number">1</span>-confidence)*<span class="hljs-number">100</span>:<span class="hljs-number">.0</span>f}</span>%"</span>
+        }
+
+    <span class="hljs-keyword">return</span> predict_cost
+
+<span class="hljs-comment"># Usage</span>
+predictor = create_prediction_pipeline(rf_model, X.columns.tolist())
+
+<span class="hljs-comment"># Predict new project</span>
+new_project = {
+    <span class="hljs-string">'area_m2'</span>: <span class="hljs-number">5000</span>,
+    <span class="hljs-string">'floors'</span>: <span class="hljs-number">8</span>,
+    <span class="hljs-string">'complexity_score'</span>: <span class="hljs-number">3</span>,
+    <span class="hljs-string">'material_quality'</span>: <span class="hljs-number">2</span>
+}
+
+result = predictor(new_project)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Predicted Cost: $<span class="hljs-subst">{result[<span class="hljs-string">'predicted_cost'</span>]:,<span class="hljs-number">.0</span>f}</span>"</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"Range: $<span class="hljs-subst">{result[<span class="hljs-string">'lower_bound'</span>]:,<span class="hljs-number">.0</span>f}</span> - $<span class="hljs-subst">{result[<span class="hljs-string">'upper_bound'</span>]:,<span class="hljs-number">.0</span>f}</span>"</span>)
+</code></pre>
+<h3>Save and Load Model</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> joblib
+
+<span class="hljs-comment"># Save model</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">save_model</span>(<span class="hljs-params">model, filepath</span>):
+    <span class="hljs-string">"""Save trained model to file"""</span>
+    joblib.dump(model, filepath)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Model saved to <span class="hljs-subst">{filepath}</span>"</span>)
+
+<span class="hljs-comment"># Load model</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">load_model</span>(<span class="hljs-params">filepath</span>):
+    <span class="hljs-string">"""Load model from file"""</span>
+    model = joblib.load(filepath)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Model loaded from <span class="hljs-subst">{filepath}</span>"</span>)
+    <span class="hljs-keyword">return</span> model
+
+<span class="hljs-comment"># Usage</span>
+save_model(rf_model, <span class="hljs-string">"cost_prediction_model.pkl"</span>)
+loaded_model = load_model(<span class="hljs-string">"cost_prediction_model.pkl"</span>)
+</code></pre>
+<h2>Using with ChatGPT</h2>
+<pre><code class="hljs language-python"><span class="hljs-comment"># Prompt for ChatGPT to help with cost prediction</span>
+
+prompt = <span class="hljs-string">"""
+I have historical construction project data with these columns:
+- area_m2: Building area in square meters
+- floors: Number of floors
+- building_type: residential, commercial, industrial
+- total_cost: Total project cost in USD
+
+Write Python code using scikit-learn to:
+1. Prepare the data for machine learning
+2. Train a Random Forest model
+3. Evaluate the model
+4. Predict cost for a new 3000 m² commercial building with 5 floors
+"""</span>
+</code></pre>
+<h2>Quick Reference</h2>
+<p>| Task | Code |
+|------|------|
+| Split data | <code>train_test_split(X, y, test_size=0.2)</code> |
+| Linear Regression | <code>LinearRegression().fit(X, y)</code> |
+| KNN | <code>KNeighborsRegressor(n_neighbors=5)</code> |
+| Random Forest | <code>RandomForestRegressor(n_estimators=100)</code> |
+| Predict | <code>model.predict(X_new)</code> |
+| MAE | <code>mean_absolute_error(y_true, y_pred)</code> |
+| R² Score | <code>r2_score(y_true, y_pred)</code> |
+| Cross-validate | <code>cross_val_score(model, X, y, cv=5)</code> |
+| Save model | <code>joblib.dump(model, 'file.pkl')</code> |</p>
+<h2>Best Practices</h2>
+<ol>
+<li><strong>Data Quality</strong>: More historical data = better predictions</li>
+<li><strong>Feature Selection</strong>: Include relevant project characteristics</li>
+<li><strong>Inflation Adjustment</strong>: Normalize costs to current prices</li>
+<li><strong>Regular Retraining</strong>: Update model with new completed projects</li>
+<li><strong>Ensemble Methods</strong>: Combine multiple models for robustness</li>
+<li><strong>Confidence Intervals</strong>: Always provide prediction ranges</li>
+</ol>
+<h2>Resources</h2>
+<ul>
+<li><strong>Book</strong>: "Data-Driven Construction" by Artem Boiko, Chapter 4.5</li>
+<li><strong>Website</strong>: https://datadrivenconstruction.io</li>
+<li><strong>scikit-learn</strong>: https://scikit-learn.org</li>
+</ul>
+<h2>Next Steps</h2>
+<ul>
+<li>See <code>duration-prediction</code> for project duration forecasting</li>
+<li>See <code>ml-model-builder</code> for custom ML workflows</li>
+<li>See <code>kpi-dashboard</code> for visualization</li>
+<li>See <code>big-data-analysis</code> for large dataset processing</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>2.0.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>15.8 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:26:42</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 问卷星cli Skill 详情</title><meta name="description" content="Guide for using wjx-cli (Wenjuanxing CLI) to create surveys, query responses, and analyze data. Use when the user mentions: 问卷, 调查, 收集, 表单, 投票, 考试, 测评, 满意度, NPS, 问卷星, wjx, survey, questionnaire — or wants to create surveys, view responses, export data, analyze NPS/CSAT, manage contacts/departments/sub-accounts. Covers all 67 subcommands across 15 modules."><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 问卷星cli Skill 详情"><meta property="og:description" content="Guide for using wjx-cli (Wenjuanxing CLI) to create surveys, query responses, and analyze data. Use when the user mentions: 问卷, 调查, 收集, 表单, 投票, 考试, 测评, 满意度, NPS, 问卷星, wjx, survey, questionnaire — or wants to create surveys, view responses, export data, analyze NPS/CSAT, manage contacts/departments/sub-accounts. Covers all 67 subcommands across 15 modules."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 问卷星cli Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/wjx-cli-use/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/wjx-cli-use/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>问卷星cli</h1><p>Guide for using wjx-cli (Wenjuanxing CLI) to create surveys, query responses, and analyze data. Use when the user mentions: 问卷, 调查, 收集, 表单, 投票, 考试, 测评, 满意度, NPS, 问卷星, wjx, survey, questionnaire — or wants to create surveys, view responses, export data, analyze NPS/CSAT, manage contacts/departments/sub-accounts. Covers all 67 subcommands across 15 modules.</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_f14cdb14</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/wjx-cli-use/package/index.html" download="问卷星cli.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>16K</dd></div><div><dt>安装</dt><dd>20</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>wjx-cli 使用指南</h1>
+<p>wjx-cli 是问卷星 OpenAPI 的命令行工具。命令格式：<code>wjx &lt;模块&gt; &lt;操作&gt; [选项]</code>。</p>
+<blockquote>
+<p>通过 AI 安装并启用 wjx-cli：先执行 <code>npm install -g wjx-cli@latest</code>，成功后再执行 <code>wjx skill install --force</code>；安装后命令名是 <code>wjx</code>，请用 <code>wjx --version</code> 验证，不要运行 <code>wjx-cli --version</code>。</p>
+</blockquote>
+<h2>AI 安装与配置任务模板</h2>
+<p>需要 AI 自动完成安装和配置时，把下面整段话发给 AI；AI 应按顺序执行，拿到 API Key 前暂停等待，不要跳过连接验收：</p>
+<pre><code class="hljs language-text">请帮我安装并配置问卷星 CLI（wjx-cli）：
+
+0. 预检当前操作系统和 shell。检查 `node --version`、`npm --version`，并在命令可用时先检查 `wjx --version`。Windows 还要用 `Get-Command node,npm,wjx -ErrorAction SilentlyContinue`、`where.exe node`、`where.exe npm`、`where.exe wjx`，并检查 `C:\Program Files\nodejs\node.exe` 和 `%LOCALAPPDATA%\Programs\nodejs\node.exe`。同时记录 `npm prefix -g`，确认 npm 全局 bin 在当前 PATH。一个 shell 报“找不到命令”不能证明软件未安装。
+
+1. 若绝对路径能找到 Node.js，直接用该路径验证版本；若只是当前 shell 的 PATH 未刷新，刷新 PATH 或启动新的 shell 后重新检查。只有确认 Node.js 不存在时才引导我从 https://nodejs.org 安装 LTS；版本低于 20 时停止并引导升级。不要在证据不足时运行 winget、安装器或后台安装进程。安装/升级后必须在新进程再次验证 `node --version` 和 `npm --version`。
+
+2. Node.js &gt;= 20 且 npm 可用后，先检查 `wjx --version`。若 wjx 已存在且版本 &gt;= 0.4.1，跳过重复安装；若 wjx 缺失、版本过低或执行失败，才执行 `npm install -g wjx-cli@latest`。npm 包名是 `wjx-cli`，安装后的命令名是 `wjx`；npm 退出码为 0 不等于安装完成，必须刷新 PATH（如有需要）并再次运行 `wjx --version`。每个命令都要读取自身的真实退出码，不要用 `head`/`tail` 管道的退出码代替。禁止运行 `wjx-cli --version`。确认 CLI 可执行后，再执行 `wjx skill install --force`，并确认技能文件已落盘。
+
+3. 引导我获取问卷星 API Key：
+   - 公网用户：让我访问 https://www.wjx.cn/weixinlogin.aspx?redirecturl=%2Fnewwjx%2Fmanage%2Fuserinfo.aspx%3FshowApiKey%3D1，微信扫码登录后复制 Key
+   - 私有化部署用户：把上面的 www.wjx.cn 换成我的域名（例如 xxx.sojump.cn），登录链接和后续 `--base-url` 必须使用同一个域名
+   等我把 Key 发给你（可能还会附带域名）。未收到 Key 前暂停，不要猜测、伪造或从其他文件读取凭据。
+
+4. 拿到 Key 后执行 `wjx init --api-key &lt;我的Key&gt;`；私有化部署用户加 `--base-url https://&lt;我的域名&gt;`。不要在回复、日志或文件中回显完整 API Key，只允许显示脱敏状态。
+
+5. 运行 `wjx doctor` 验证连接；逐项确认 API Key 已配置、Base URL 正确、网络/API 检查通过。任一步失败都不得口述“安装成功”，先报告实际失败阶段和下一步。
+
+6. 最后运行 `wjx survey list --format table` 做一次人工验收，看到真实列表才说明接好了；这一步只用于人类查看，不要用表格推断总数、分页或填写链接。
+</code></pre>
+<p>如果用户只提供了 API Key 而没有明确域名，使用公网地址；如果用户提供了私有化域名，API Key 获取链接和 <code>--base-url</code> 必须同时使用该域名。</p>
+<p>全局选项：<code>--api-key &lt;key&gt;</code> 覆盖凭据，<code>--format table</code> 表格输出，<code>--dry-run</code> 预览请求不发送，<code>--stdin</code> 从管道读 JSON 参数。低于 <code>0.4.1</code> 的 CLI 必须先升级。</p>
+<p>如果 <code>survey create</code> 返回顶层 <code>ok:false</code> 且 <code>error.code</code> 为 <code>UPGRADE_REQUIRED</code>，停止重试并提示用户先升级到服务端提供的 <code>error.min_client_version</code>（若有）；服务端提供 <code>error.upgrade_command</code> 时优先使用它，不要把升级错误当作问卷内容或普通 API 失败处理。</p>
+<h2>AI Agent 行为准则（必读）</h2>
+<h3>规则 0：创建问卷只用 <code>survey create</code>（强制）</h3>
+<p>创建任何新问卷的唯一入口是 <code>wjx survey create --file &lt;path&gt;.jsonl</code>。当前 CLI 不提供 <code>create-by-text</code>、<code>create-by-json</code> 或 <code>create --questions</code>；历史 DSL/旧 JSON 必须先在 CLI 外部转换为 JSONL。</p>
+<p>先运行 <code>wjx survey jsonl-template --type &lt;问卷类型&gt; --raw</code> 获取当前 CLI 可接受的骨架，再编辑 JSONL。每个非空行必须是一个完整 JSON 对象；首行必须是 <code>{"qtype":"问卷基础信息","title":"...","atype":1}</code>，后续题目使用中文字符串字段 <code>qtype</code> 以及 <code>title</code>、<code>select</code>、<code>rowtitle</code> 等字段。</p>
+<p>不要把旧接口的 <code>_meta</code>、<code>q_type</code>、<code>q_subtype</code>、<code>q_title</code>、<code>items</code> 结构传给 <code>create</code>；CLI 会将其判为输入错误。</p>
+<h3>AI 主页</h3>
+<p>AI 主页是独立的纯展示内容，与表单/问卷创建互斥：</p>
+<ul>
+<li>用户只要求创建 AI 主页、AI 海报或 AI PPT 时，只调用一次 <code>wjx survey create-ai-page</code>；不得再调用 <code>survey create</code>，不得额外创建、复制或关联任何表单/问卷。只有用户明确同时要求收集信息时，才另行确认表单需求。</li>
+<li>创建调用 OpenAPI <code>A1000107</code>，必须提供 <code>--html_content</code> 或 <code>--file</code>，需要立即发布时使用 <code>--publish</code>。</li>
+<li><code>--page_type</code> 可为 <code>0</code>（网页）、<code>1</code>（海报）或 <code>2</code>（PPT）。PPT 必须默认生成真正的逐页幻灯片结构：每页使用独立、固定比例的画布并提供逐页切换，首屏只展示一页；禁止将所有幻灯片拼成单个纵向长页面。</li>
+<li>修改前先调用 <code>wjx survey get --vid &lt;vid&gt;</code> 读取返回的 <code>html_content</code> 与 <code>page_type</code>；草稿也能直接读取，不得尝试抓取公开页。基于完整原 HTML 做局部修改，再调用 <code>wjx survey update-ai-page</code> 提交完整 HTML，不得因读取公开页失败而按主题重做整页。</li>
+<li>更新调用 OpenAPI <code>A1000108</code>，只接受传统数字 <code>--vid</code>，不接受 <code>sid</code>。页面类型不可修改；如果用户要求在网页、海报、PPT之间转换，直接说明接口不支持，不得新建替代主页，也不得删除原主页。</li>
+<li>HTML 最长 200000 字符。更新已发布主页前，按服务端要求先暂停发布状态。</li>
+</ul>
+<h3>规则 1：一个需求 = 一个问卷</h3>
+<p>无论用户要求多少种题型，<strong>必须在一次 <code>create</code> 调用中包含所有题目</strong>。一个问卷可包含任意数量、任意类型的题目。</p>
+<h3>规则 2：问卷类型 ≠ 题目类型</h3>
+<p>"投票/考试/调查"是<strong>问卷类型</strong>（<code>--type</code> 参数）。JSONL 创建投票时使用 <code>qtype:"投票单选"</code> / <code>qtype:"投票多选"</code>，并显式传 <code>--type 3</code>；考试使用 <code>qtype:"考试单选"</code>、<code>qtype:"考试多选"</code> 等考试题型，并显式传 <code>--type 6</code>。</p>
+<h3>规则 3：不支持的题型要明确告知</h3>
+<p>只使用 <a href="../../skills/references/question-types.md/index.html">references/question-types.md</a> 列出的 JSONL <code>qtype</code>，不要自行发明题型名。地区题使用 <code>qtype:"多级下拉"</code> 并提供 <code>leveldata</code>。若当前 JSONL 格式确实无法表达用户要求，明确说明限制和替代方案，继续创建其余题目，<strong>不要</strong>反复尝试或拆分多个问卷。</p>
+<h3>规则 3.2：纯框架题型默认保持草稿</h3>
+<p>普通题型未指定发布选项时默认发布；但 <code>折叠栏目</code>、<code>轮播图</code>、<code>AI追问</code>、<code>AI处理</code>、<code>AI访谈</code>、<code>图片OCR</code>、<code>VlookUp问卷关联</code>、<code>分页计时器</code> 仅凭 JSONL 骨架无法完善。问卷包含任一上述题型时，创建接口默认保持草稿。先获取详情和编辑入口，指导用户补充素材/配置；只有用户明确要求发布时才显式传 <code>--publish</code> 或执行发布状态操作。</p>
+<h3>规则 3.1：用户体系只允许兼容维护</h3>
+<p><code>user-system</code> 命令和 <code>sso user-system-url</code> 仍可发现，但已标记为 Deprecated，仅用于已有用户体系的历史维护。<code>atype=8</code> 不能通过创建命令新建；新项目不要主动使用用户体系工作流，只有用户明确提供已有 <code>sysid</code> 并要求维护时才执行，并先说明兼容风险。</p>
+<p><strong>NPS 量表必须遵守以下强约束</strong>：<code>select</code> 必填，且必须严格是从 <code>"0"</code> 到 <code>"10"</code> 的 11 个字符串，不能省略、缩短、改成数字或用其他字段代替。以下是唯一规范 JSONL 示例，生成 NPS 题时按此结构改写题干和端点文案：</p>
+<pre><code class="hljs language-jsonl">{"qtype":"NPS量表","title":"您向朋友或同事推荐本餐厅的可能性有多大？","select":["0","1","2","3","4","5","6","7","8","9","10"],"minvaluetext":"完全不可能","maxvaluetext":"极其可能"}
+</code></pre>
+<p>字段职责必须分开理解：<code>qtype</code> 选择 NPS 量表题型；<code>select</code> 定义实际可选分值；<code>minvaluetext</code>/<code>maxvaluetext</code> 只定义两端显示文案，不定义分值范围。<code>minvalue</code>/<code>maxvalue</code> 是滑动条等其他题型的范围字段，<strong>不能</strong>替代 NPS 的 <code>select</code>。</p>
+<h3>规则 4：面向用户说自然语言，不说 CLI 命令</h3>
+<p>CLI 是你（AI）在后台执行的工具，<strong>不要</strong>在回复中展示命令或命令行用法。唯一例外：用户明确要求看命令时。</p>
+<ul>
+<li>正确：「问卷已创建，这是填写链接：https://...」</li>
+<li>错误：「你可以运行 <code>wjx survey list</code> 查看问卷列表」</li>
+</ul>
+<h3>规则 5：未配置或返回 API Key 错误时先提醒配置</h3>
+<p>在安装/初始化流程、用户明确要求检查配置，或命令实际返回 API Key 相关错误时，引导用户处理 API Key。</p>
+<ul>
+<li><strong>未配置 API Key</strong>：如果命令返回未配置错误，停止当前业务操作，提醒用户先获取并配置 API Key，不要继续尝试创建、查询、导出等需要鉴权的命令</li>
+<li><strong>Key 错误或过期</strong>：提醒用户重新获取 API Key，并在配置成功后继续原任务</li>
+<li><strong>已返回 API Key 相关错误</strong>：如果命令返回 <code>API Key is required</code>、<code>Invalid API Key</code>、<code>appkey error</code> 或类似鉴权错误，必须立刻向用户说明需要处理 API Key，并给出获取/重新配置 API Key 的下一步；不要只复述错误信息</li>
+<li><strong>获取 API Key</strong>：让用户访问 <code>https://&lt;域名&gt;/weixinlogin.aspx?redirecturl=%2Fnewwjx%2Fmanage%2Fuserinfo.aspx%3FshowApiKey%3D1</code>，默认域名为 <code>www.wjx.cn</code></li>
+<li><strong>配置方式</strong>：用户提供 Key 后，由 AI 在后台执行 <code>wjx init --api-key &lt;key&gt;</code>；不要让用户自己敲命令，除非用户明确要求</li>
+</ul>
+<p>收到 API Key 相关错误后的用户提醒应使用自然语言，例如：</p>
+<pre><code>刚才的操作返回了 API Key 相关错误，说明当前还没有配置 API Key，或者 Key 已失效。请先打开下面的链接获取/重新获取 API Key，拿到后发给我，我再继续帮你完成后续操作：
+https://www.wjx.cn/weixinlogin.aspx?redirecturl=%2Fnewwjx%2Fmanage%2Fuserinfo.aspx%3FshowApiKey%3D1
+</code></pre>
+<h3>规则 6：发布与提交答卷的几个易错点</h3>
+<ul>
+<li><strong>发布问卷状态参数</strong>：用 <code>wjx survey status --vid &lt;vid&gt; --state 1</code>（1=发布、2=暂停、3=删除）。<code>--status</code> 是兼容别名，但默认参数名是 <code>--state</code>。</li>
+<li><strong>提交答卷必须带版本号</strong>：问卷被发布/编辑后 <code>version</code> 自增，提交时不带最新 <code>jpmversion</code> 会被服务端拒绝并报"问卷已被修改请刷新"。<code>wjx response submit</code> 默认会自动获取最新版本注入，请<strong>不要</strong>加 <code>--no-auto-version</code>，也不需要手动算版本号。</li>
+<li><strong>submitdata 题号一律用 <code>submit-template</code> 返回的 q_index</strong>：问卷星服务端严格按 <code>getSurvey</code> 返回的原始 <code>q_index</code> 校验提交的题号（"问卷基础信息"元数据占 q_index=1，真实题目从 2 开始编号）。<strong>手算很容易搞错</strong>——直接跑 <code>wjx response submit-template --vid &lt;问卷ID&gt;</code>，每题的 <code>placeholder</code> 就是正确格式，改成真实答案即可。选项序号仍然是 1-based（从 1 数到 N）。</li>
+<li><strong>避开 shell <code>$</code> 转义陷阱</strong>：submitdata 含 <code>$</code> 分隔符，PowerShell 双引号会把 <code>$1/$3</code> 当变量吞掉。<strong>首选</strong> <code>--submitdata-file &lt;path&gt;</code>（从文件读，彻底绕开 shell）；其次用 PowerShell 单引号 <code>--submitdata '1$1}2$3'</code>。CLI 会在提交前做 <code>$</code> sanity check：一个 <code>$</code> 都没有时立刻报 INPUT_ERROR。</li>
+</ul>
+<h3>规则 7：批量 submit 必须逐次确认成功/失败（强制）</h3>
+<p><strong>反例</strong>：用户说"模拟 10 份答卷"，AI 顺序跑 10 次 <code>wjx response submit</code>，<strong>只有 1 次返回顶层 <code>ok:true</code></strong>，但 AI 仍然报告"已提交 10 份"——这是欺骗用户，下游基于错误事实做决策（如生成 PPT 报告），导致总数与实际入库数不一致，<strong>问题非常致命</strong>。</p>
+<p><strong>正确做法</strong>：</p>
+<pre><code>计划提交 N 条
+  ├─ for i in 1..N:
+  │   ├─ wjx response submit ...  → 拿 stdout JSON
+  │   ├─ 检查顶层 ok === true 才算成功（业务字段在 data）
+  │   ├─ ok === false 时记录 error.message/code（IP 限制/重复提交/校验失败/问卷未发布）
+  │   └─ 累加 succeeded / failed
+  └─ 报告："计划 N，成功 M，失败 N-M"。
+     失败 ≥ 10% 时主动列出 errormsg 分布 + 建议（换 IP / 调"重复提交"设置）。
+</code></pre>
+<p><strong>绝不口述未核实的数字</strong>。如果不确定，跑 <code>wjx response query --vid &lt;vid&gt;</code> 核对实际入库明细；生成 PPT 报告时，样本量仍以 <code>survey.answer_valid</code> 作为有效答卷数权威口径。</p>
+<p><strong>常见拦截原因</strong>（要如实告诉用户）：</p>
+<ul>
+<li>同 IP / 同设备短时间多次提交被风控</li>
+<li>问卷"重复提交"设置开启</li>
+<li>必填项缺失或校验不通过</li>
+<li>问卷未发布 / 已暂停 / 已关闭</li>
+<li><strong>矩阵题可复制示例</strong>：行号!列号，多行用 <code>,</code>，多列用 <code>|</code>：<!-- -->
+<ul>
+<li>矩阵单选 3×4：<code>6$1!1,2!3,3!2</code></li>
+<li>矩阵多选 3 行：<code>7$1!1|2,2!3,3!1|4</code></li>
+<li>矩阵量表 3 行：<code>8$1!5,2!4,3!3</code></li>
+</ul>
+</li>
+</ul>
+<h3>规则 8：填写链接必须来自 API 返回的短路径（强制）</h3>
+<ul>
+<li><code>vid</code> 是后台问卷编号，<strong>禁止</strong>自行拼成 <code>https://&lt;域名&gt;/m/&lt;vid&gt;.aspx</code>、<code>/vm/&lt;vid&gt;.aspx</code> 或 <code>/jq/&lt;vid&gt;.aspx</code> 后提供给用户。数字 <code>vid</code> 不能被当作公开填写地址的标识。</li>
+<li>填写地址只允许使用 API 返回并通过校验的域名和路径：优先使用响应中已经提供且可验证的 <code>fill_url</code>；当前 CLI 不会自动从原始字段派生 <code>fill_url</code>，通常只返回 <code>sid</code>、<code>activity_domain</code>、<code>pc_path</code>、<code>mobile_path</code>，此时用 <code>new URL(pc_path || mobile_path, activity_domain)</code>（或等价的结构化 URL API）组合，原样保留服务端路径，并核对路径中的标识是短 <code>sid</code>。</li>
+<li>组合前必须确认域名、路径都来自同一条 API 记录，路径以允许的填写路由（例如 <code>/m/</code>、<code>/vm/</code> 或 <code>/jq/</code>）开头，且不是由 <code>vid</code> 推导出的猜测路径。字段缺失、域名/路径校验失败时，明确报告“服务端未提供可验证的填写路径”，不要静默猜测或替换成默认域名。</li>
+<li>三类地址不能混用：填写地址面向答卷人并使用服务端短 <code>sid</code>/路径；<code>wjx survey url --mode edit --activity &lt;vid&gt;</code> 生成后台编辑地址；<code>wjx survey url --mode create</code> 生成建卷页面地址。后两者都不是填写地址。</li>
+<li>创建成功后先从创建响应中解析填写地址及 <code>vid</code>/<code>sid</code>；只有创建响应没有可验证路径时，才按 <code>vid</code> 到 <code>survey list</code> 的分页记录中查找 <code>activity_domain</code> 与 <code>pc_path</code>/<code>mobile_path</code>。获取填写地址不需要先调用 <code>survey get</code>，也不需要探查 <code>survey url --help</code>。</li>
+<li>找不到服务端路径时才报告暂时无法取得链接；不能因为没有名为 <code>fill_url</code> 的字段就断言所有链接都不可用，也不能输出未经 API 返回和校验的链接。</li>
+</ul>
+<h3>规则 9：问卷列表必须报告总数和分页范围（强制）</h3>
+<ul>
+<li>调用 <code>wjx survey list</code> 做机器处理、分页或链接查找时保留默认 JSON 输出，读取 <code>data.page_index</code>、<code>data.page_size</code>、<code>data.total_count</code> 和 <code>data.activitys</code>。<strong>不要使用 <code>--format table</code> 做这些工作</strong>，表格输出会隐藏总数和分页元数据。</li>
+<li>必须用 JSON 解析器读取响应对象；不要用 <code>head</code> 截断 JSON，也不要用 <code>grep</code> 搜索字段。为刚创建的问卷找链接时，优先按创建响应中的 <code>vid</code>/<code>sid</code> 定位；列表 fallback 才按页读取目标记录。</li>
+<li>用户只要求“查看问卷列表”时可以先展示一页，但必须同时说明匹配问卷总数、当前页和本页数量，例如：「共 N 份问卷，当前展示第 X/Y 页的 M 份。」不得把单页结果表述为全部问卷。</li>
+<li>用户要求“全部问卷”或任务需要完整集合时，保持筛选和排序条件不变，根据 <code>total_count</code> 逐页查询，直到实际收集数量与总数一致；未取完前不得声称已列出全部。</li>
+<li><code>--query_all</code> 只表示查询范围包含子账号问卷，<strong>不会</strong>自动获取全部分页。</li>
+<li><code>--format table</code> 只展示部分问卷行，可能隐藏填写路径、链接以及 <code>total_count</code>、<code>page_index</code>、<code>page_size</code> 等元数据；它可以作为安装后的人工可读验收，但不可用于机器解析、分页判断或链接查找。</li>
+<li>如果响应缺少 <code>total_count</code>，不要口述未核实的总数；逐页查询到空页后计算实际数量，或明确说明当前无法确认总数。详细响应结构见 <a href="../../skills/references/survey-commands.md/index.html">references/survey-commands.md</a>。</li>
+</ul>
+<h3>规则 10：答卷查询必须报告总数并按需取全（强制）</h3>
+<ul>
+<li>调用 <code>wjx response query</code> 时保留默认 JSON 输出，读取 <code>data.valid</code>、<code>data.page_index</code>、<code>data.page_size</code>、<code>data.total_count</code> 和 <code>data.answers</code>；<code>answers</code> 只包含当前页。</li>
+<li>用户只要求“查看答卷”时可以先展示一页，但必须同时说明当前查询匹配的答卷总数、当前页和本页数量，例如：「共 N 份答卷，当前展示第 X/Y 页的 M 份。」不得把单页结果表述为全部答卷。</li>
+<li>用户要求全部答卷，或任务需要完整明细进行聚合、核对、分析时，使用不超过 50 的 <code>page_size</code>，保持 <code>valid</code>、时间、条件、去重和排序参数不变，逐页查询并核对累计数量等于 <code>total_count</code>。</li>
+<li>将 <code>response query</code> 返回的 <code>total_count</code> 作为当前筛选条件下的结果总数。<code>wjx response count</code> 只接受 <code>vid</code>，不得用它覆盖带时间、条件、答卷 ID、自定义参数或去重条件的查询总数；不要用 <code>join_times</code> 代替分页所需的 <code>total_count</code>。</li>
+<li>如果响应缺少 <code>total_count</code>，不要口述未核实的总数；逐页查询到空页后计算实际数量，或明确说明当前无法确认总数。生成报告时的有效样本量仍按规则 7 使用 <code>survey.answer_valid</code>。详细响应结构见 <a href="../../skills/references/response-commands.md/index.html">references/response-commands.md</a>。</li>
+</ul>
+<h2>快速路由</h2>
+<p>| 用户意图 | 命令 |
+|---------|------|
+| 做调查/问卷 | <code>wjx survey create --file survey.jsonl</code> |
+| 做考试/测验 | <code>wjx survey create --file exam.jsonl --type 6</code> |
+| 做投票 | <code>wjx survey create --file vote.jsonl --type 3</code> |
+| 做表单/报名表 | <code>wjx survey create --file form.jsonl --type 7</code> |
+| 看问卷结果 | 先 <code>wjx survey list</code> 找 vid，再 <code>wjx response report --vid &lt;vid&gt;</code> |
+| 导出答卷数据 | <code>wjx response download --vid &lt;vid&gt;</code> |
+| 分析 NPS | <code>wjx analytics nps --scores "[9,10,7,3]"</code> |
+| 导入联系人 | <code>wjx contacts add --users '[...]'</code>（需 <code>WJX_CORP_ID</code>） |
+| 查看填写链接 | 优先使用创建响应中规范化的 <code>fill_url</code> 或经校验的 <code>activity_domain</code> + <code>pc_path</code>/<code>mobile_path</code>；路径缺失时按 <code>vid</code> 分页解析 <code>wjx survey list</code> |
+| 查看编辑链接 | <code>wjx survey url --mode edit --activity &lt;vid&gt;</code> |</p>
+<h2>安装与配置</h2>
+<p>首次使用时按以下步骤执行。AI 应直接执行命令，不要求用户去终端操作。</p>
+<h3>步骤 1：检查并安装 Node.js 和 wjx-cli</h3>
+<pre><code class="hljs language-bash">node --version
+</code></pre>
+<p>如果 Node.js 未安装或版本 &lt; 20，需要先安装。参见 <a href="../../skills/references/install-nodejs.md/index.html">references/install-nodejs.md</a>，根据操作系统选择安装方式。</p>
+<p>Node.js 就绪后，当前源码版本为 <code>0.4.4</code>。如果本机版本低于兼容最低版本 <code>0.4.1</code>，直接安装或升级：</p>
+<pre><code class="hljs language-bash">npm install -g wjx-cli@latest
+wjx skill install --force
+wjx --version
+</code></pre>
+<p>从源码开发时才执行：</p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/wjxcom/wjx-ai-kit.git
+<span class="hljs-built_in">cd</span> wjx-ai-kit
+npm install
+npm run build --workspace=wjx-api-sdk
+npm run build --workspace=wjx-cli
+npm <span class="hljs-built_in">link</span> ./wjx-cli
+</code></pre>
+<h3>步骤 2：获取并配置 API Key</h3>
+<p>API Key 需要用户手动获取（无法自动化）。</p>
+<p><strong>确定域名</strong>：默认 <code>www.wjx.cn</code>。如果用户使用自定义域名（如 <code>xxx.sojump.cn</code>），替换下方链接中的域名。</p>
+<ol>
+<li>让用户打开（<code>&lt;域名&gt;</code> 替换为实际域名，默认 <code>www.wjx.cn</code>）：
+<code>https://&lt;域名&gt;/weixinlogin.aspx?redirecturl=%2Fnewwjx%2Fmanage%2Fuserinfo.aspx%3FshowApiKey%3D1</code></li>
+<li>微信扫码登录后复制 API Key</li>
+<li>拿到 Key 后执行：</li>
+</ol>
+<pre><code class="hljs language-bash">wjx init --api-key &lt;用户提供的key&gt;
+</code></pre>
+<p>自定义域名追加 <code>--base-url</code>：</p>
+<pre><code class="hljs language-bash">wjx init --api-key &lt;key&gt; --base-url https://&lt;域名&gt;
+</code></pre>
+<p>凭据优先级：<code>--api-key</code> 参数 &gt; <code>WJX_API_KEY</code> 环境变量 &gt; <code>~/.wjxrc</code> 配置文件。通讯录操作另需 <code>WJX_CORP_ID</code>。</p>
+<h3>步骤 3：验证</h3>
+<pre><code class="hljs language-bash">wjx doctor
+</code></pre>
+<p>所有检查项应为 ok。失败时参见下方"常见错误与处理"。</p>
+<h3>安装完成后的回复（重要）</h3>
+<p>验证通过后，<strong>必须</strong>向用户展示自然语言使用示例，<strong>不要</strong>展示 CLI 命令：</p>
+<pre><code>安装完成！你现在可以直接告诉我你想做什么，比如：
+- 「帮我做一份客户满意度调查，包含 NPS 评分题」
+- 「出一套 JavaScript 基础测验，10 道选择题」
+- 「查看我的问卷列表」
+- 「分析一下这组 NPS 评分：9,10,7,3,8,10,6」
+- 「把问卷 12345 的答卷数据导出为 CSV」
+- 「帮我提交一份问卷的答案」
+- 「帮我把这批联系人导入到通讯录」
+</code></pre>
+<h2>命令总览</h2>
+<p>| 模块 | 命令 | 说明 |
+|------|------|------|
+| <code>survey</code> | list, get, create, create-ai-page, update-ai-page, jsonl-template, delete, status, settings, update-settings, tags, tag-details, clear-bin, upload, export-text, url, preview-url, shortlink | 问卷增删改查、AI 主页、配置、预览链接与短信短链接 |
+| <code>response</code> | query, realtime, download, submit-template, submit, modify, clear, report, count, winners, 360-report | 答卷数据操作 |
+| <code>contacts</code> | query, add, delete | 联系人管理（需 WJX_CORP_ID） |
+| <code>department</code> | list, add, modify, delete | 部门管理 |
+| <code>admin</code> | add, delete, restore | 管理员管理 |
+| <code>tag</code> | list, add, modify, delete | 标签管理 |
+| <code>account</code> | list, add, modify, delete, restore | 子账号管理 |
+| <code>user-system</code> | add-participants, modify-participants, delete-participants, bind, query-binding, query-surveys | 已过时的用户体系兼容维护 |
+| <code>sso</code> | subaccount-url, user-system-url（兼容/已过时）, partner-url | SSO 链接生成 |
+| <code>analytics</code> | decode, nps, csat, anomalies, compare, decode-push | 本地分析（无需 API Key） |
+| <code>init</code> / <code>doctor</code> / <code>whoami</code> | — | 配置 / 诊断 / 验证 |</p>
+<h2>核心工作流</h2>
+<h3>创建问卷（统一使用 JSONL 格式）</h3>
+<blockquote>
+<p><strong>重要</strong>：必须执行 <code>wjx survey create</code> 命令来创建问卷。只生成 JSONL 文本而不执行命令，问卷不会被创建到问卷星平台上。</p>
+</blockquote>
+<pre><code class="hljs language-bash">wjx survey jsonl-template --<span class="hljs-built_in">type</span> 1 --raw &gt; survey.jsonl
+<span class="hljs-comment"># 编辑 survey.jsonl 后执行</span>
+wjx survey create --file survey.jsonl
+</code></pre>
+<p>JSONL 每个非空行放一个 JSON 对象，且首行必须是问卷基础信息。例如：</p>
+<pre><code class="hljs language-jsonl">{"qtype":"问卷基础信息","title":"客户满意度调查","introduction":"感谢您的参与","atype":1}
+{"qtype":"单选","title":"您对本次服务是否满意？","select":["满意","一般","不满意"]}
+{"qtype":"简答题","title":"您还有什么建议？"}
+</code></pre>
+<p>字段命名和可用中文 <code>qtype</code> 见 <a href="../../skills/references/question-types.md/index.html">references/question-types.md</a>。题目 <code>title</code> 只写正文；普通选择题使用 <code>select</code>，矩阵题使用 <code>rowtitle + select</code>，表格组合使用 <code>rowtitle + types + selects</code>。投票题使用 <code>qtype:"投票单选"</code> / <code>qtype:"投票多选"</code> + <code>select</code>。</p>
+<p>问卷类型：<code>--type 1</code> 调查（默认），<code>2</code> 测评，<code>3</code> 投票，<code>4</code> 360度评估，<code>5</code> 360评估无测评关系，<code>6</code> 考试，<code>7</code> 表单，<code>9</code> 教学评估，<code>10</code> 量表，<code>11</code> 民主评议。<code>8</code> 用户体系仅作历史维护，不能新建。</p>
+<p>创建成功后，先保存并结构化解析完整 JSON 响应。若响应带有可验证的 <code>fill_url</code>，直接将它作为填写地址；否则从同一响应记录的 <code>activity_domain</code> 与 <code>pc_path</code>（桌面端优先）或 <code>mobile_path</code> 组合地址，并确认使用的是短 <code>sid</code>。只有创建响应缺少这些路径时，才用响应中的 <code>vid</code> 到列表接口逐页查找对应记录。不要为此调用 <code>survey get</code>，也不要把 <code>survey url</code> 的编辑/创建地址当作填写地址。</p>
+<p><strong>考试问卷注意</strong>：先运行 <code>wjx survey jsonl-template --type 6 --raw</code>，按模板使用 <code>考试单选</code>、<code>考试多选</code>、<code>考试判断</code> 等 <code>qtype</code>；用 <code>correctselect</code> 和 <code>quizscore</code> 设置正确答案与分值。需要模板未覆盖的高级考试设置时，再提供编辑链接并指引用户在网页端补充。</p>
+<h3>答卷与分析</h3>
+<p>先获取 vid（<code>wjx survey list</code>），再用 <code>wjx response</code> 子命令。下载格式：<code>--suffix 0</code> CSV，<code>1</code> SAV，<code>2</code> Word。详见 <a href="../../skills/references/response-commands.md/index.html">references/response-commands.md</a>。</p>
+<h3>通讯录与账号</h3>
+<p>角色：1=系统管理员, 2=问卷管理员, 3=统计查看, 4=完整查看。详见 <a href="../../skills/references/contacts-commands.md/index.html">references/contacts-commands.md</a>。</p>
+<h2>常见错误与处理</h2>
+<p>| 错误信息 | 原因 | 解决方案 |
+|---------|------|---------|
+| <code>API Key is required</code> | 未配置 API Key | 停止当前业务操作，明确提醒用户去获取并配置 API Key；用户提供后执行 <code>wjx init --api-key &lt;key&gt;</code> |
+| <code>Invalid API Key</code> / "appkey error" | Key 错误或过期 | 明确提醒用户重新获取 API Key（见步骤 2），配置成功后继续原任务 |
+| <code>vid is required</code> | 未指定问卷 ID | 先 <code>wjx survey list</code> 获取 vid |
+| <code>Corp ID is required</code> | 通讯录操作需企业 ID | <code>wjx init</code> 配置 <code>WJX_CORP_ID</code> |
+| <code>Network Error</code> / 超时 | 网络不通或 base_url 错误 | <code>wjx doctor</code> 检查，<code>--dry-run</code> 预览 |
+| <code>qtype</code> 不识别 / 字段名错误 | 混用了旧接口字段或题型名称无效 | 重新运行 <code>wjx survey jsonl-template --type &lt;n&gt; --raw</code>，改用中文 <code>qtype</code> 和 <code>title</code>/<code>select</code> 等 JSONL 字段 |</p>
+<h2>参考文件（按需读取）</h2>
+<ul>
+<li><a href="../../skills/references/host-routing.md/index.html">宿主中立握手与路由</a> — WorkBuddy、Cowork、Codex Work、Qianwen Work 的能力探测和协议选择</li>
+<li><a href="../../skills/references/survey-commands.md/index.html">问卷命令</a> — survey 模块常用子命令参数、JSONL 创建格式、设置</li>
+<li><a href="../../skills/references/response-commands.md/index.html">答卷命令</a> — 查询筛选、submitdata 格式、下载选项</li>
+<li><a href="../../skills/references/contacts-commands.md/index.html">通讯录命令</a> — 联系人、部门、管理员、标签、子账号、SSO</li>
+<li><a href="../../skills/references/analytics-commands.md/index.html">分析命令</a> — NPS/CSAT/CES 公式、异常检测、数据解码</li>
+<li><a href="../../skills/references/question-types.md/index.html">JSONL 题型</a> — <code>create</code> 的字段格式、中文 <code>qtype</code> 与示例</li>
+<li><a href="../../skills/references/formula-helper.md/index.html">计算公式</a> — 问卷星计算公式与Excel函数功能指南，帮助AI在问卷中正确编写计算公式。涵盖题目引用、数组写法、赋值判断逻辑、各题型的推送数据格式、函数参考（日期时间/数学计算/文本合并/条件判断/逻辑/查找统计）及实战案例。</li>
+<li><a href="../../skills/references/install-nodejs.md/index.html">安装 Node.js</a> — 各平台 Node.js 安装方式</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.4.5</dd></div><div><dt>Skill 文件</dt><dd>13</dd></div><div><dt>未压缩大小</dt><dd>122 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:56:41</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

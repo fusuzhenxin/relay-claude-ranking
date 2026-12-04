@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - mcp_forge MCP 详情</title><meta name="description" content="一个基于FastAPI的企业级MCP服务器开发框架，支持将传统API自动转换为AI可调用工具，提供标准化开发流程和依赖注入设计。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - mcp_forge MCP 详情"><meta property="og:description" content="一个基于FastAPI的企业级MCP服务器开发框架，支持将传统API自动转换为AI可调用工具，提供标准化开发流程和依赖注入设计。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - mcp_forge MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/mlzoo-mcp-forge/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/mlzoo-mcp-forge/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>mcp_forge</h1><p>一个基于FastAPI的企业级MCP服务器开发框架，支持将传统API自动转换为AI可调用工具，提供标准化开发流程和依赖注入设计。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>145</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 使用 FastAPI 和 FastAPI-MCP 开发 MCP 服务器框架</h2>
+<p>本项目借助 FastAPI 和 FastAPI-MCP 构建 MCP 服务器框架，可在多个云平台协调管理计算任务，提供丰富 API 接口，支持多协议与集成方案，适用于复杂云环境。</p>
+<h2>🚀 快速开始</h2>
+<p>要开始使用 FastAPI 和 FastAPI-MCP 创建一个基本的 MCP 服务器，请按照以下步骤操作：</p>
+<ol>
+<li>
+<p><strong>安装必要的依赖项</strong>：</p>
+<pre><code class="hljs language-bash">pip install fastapi fastapi_mcp uvicorn
+</code></pre>
+</li>
+<li>
+<p><strong>创建主应用文件 (main.py)</strong>：</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> FastAPI
+<span class="hljs-keyword">from</span> fastapi_mcp <span class="hljs-keyword">import</span> FastApiMCP
+
+app = FastAPI()
+
+<span class="hljs-comment"># 定义一个标准的 FastAPI 端点</span>
+<span class="hljs-meta">@app.post(<span class="hljs-params"><span class="hljs-string">"/predict"</span>, operation_id=<span class="hljs-string">"predict_sentiment"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">predict_sentiment</span>(<span class="hljs-params">text: <span class="hljs-built_in">str</span></span>):
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"sentiment"</span>: <span class="hljs-string">"positive"</span>, <span class="hljs-string">"confidence"</span>: <span class="hljs-number">0.92</span>}
+
+<span class="hljs-comment"># 创建并挂载 MCP 服务，自动将上面的端点转换为 MCP 工具</span>
+mcp = FastApiMCP(
+    app,
+    name=<span class="hljs-string">"sentiment-analysis"</span>,
+    description=<span class="hljs-string">"情感分析服务"</span>,
+    base_url=<span class="hljs-string">"http://localhost:5000"</span>,
+    include_operations=[<span class="hljs-string">"predict_sentiment"</span>]
+)
+
+<span class="hljs-comment"># 挂载 MCP 服务到指定路径</span>
+mcp.mount(mount_path=<span class="hljs-string">"/mcp"</span>)
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">"__main__"</span>:
+    uvicorn.run(app, host=<span class="hljs-string">"0.0.0.0"</span>, port=<span class="hljs-number">8000</span>)
+</code></pre>
+</li>
+<li>
+<p><strong>运行应用</strong>：</p>
+<pre><code class="hljs language-bash">python main.py
+</code></pre>
+</li>
+<li>
+<p><strong>访问服务</strong>：</p>
+<ul>
+<li>访问 FastAPI 端点：<code>http://localhost:5000/predict</code></li>
+<li>访问 MCP 工具：<code>http://localhost:5000/mcp</code></li>
+</ul>
+</li>
+</ol>
+<h2>✨ 主要特性</h2>
+<h3>核心功能</h3>
+<ul>
+<li><strong>跨云平台兼容性</strong>：支持 AWS、GCP、Azure 等主流云服务提供商。</li>
+<li><strong>负载均衡与故障转移</strong>：自动分配任务到不同的云实例，确保高可用性。</li>
+<li><strong>日志与监控集成</strong>：内置对 Prometheus 和 Grafana 的支持，方便实时监控和分析。</li>
+<li><strong>安全认证</strong>：支持 OAuth2、JWT 等多种身份验证机制，保障数据安全。</li>
+</ul>
+<h3>高级功能</h3>
+<ul>
+<li><strong>分布式事务管理</strong>：确保跨云服务的事务一致性。</li>
+<li><strong>缓存与加速</strong>：集成 Redis 或 Memcached 进行结果缓存，提升响应速度。</li>
+<li><strong>动态扩展</strong>：根据负载自动调整资源使用，优化成本。</li>
+<li><strong>智能路由</strong>：基于地理位置或策略分配请求到最佳可用节点。</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>环境要求</h3>
+<ul>
+<li><strong>操作系统</strong>：Linux (推荐) 或 macOS</li>
+<li><strong>Python 版本</strong>：3.6+</li>
+<li><strong>依赖管理工具</strong>：poetry/pipenv (可选)</li>
+<li><strong>额外工具</strong>：Docker, kubectl (如需容器化部署)</li>
+</ul>
+<h3>安装步骤</h3>
+<ol>
+<li>
+<p>克隆项目仓库：</p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/yourusername/mcp-server.git
+<span class="hljs-built_in">cd</span> mcp-server
+</code></pre>
+</li>
+<li>
+<p>创建虚拟环境并安装依赖：</p>
+<pre><code class="hljs language-bash">python -m venv .venv
+<span class="hljs-built_in">source</span> .venv/bin/activate  <span class="hljs-comment"># 在 macOS/Linux 下</span>
+pip install -r requirements.txt
+</code></pre>
+</li>
+<li>
+<p>配置项目：</p>
+<ul>
+<li>修改 <code>config.py</code> 中的云服务提供商凭证和 API 端点。</li>
+<li>更新日志记录配置，确保输出到合适的位置。</li>
+</ul>
+</li>
+<li>
+<p>启动服务器：</p>
+<pre><code class="hljs language-bash">uvicorn main:app --host 0.0.0.0 --port 8000
+</code></pre>
+</li>
+</ol>
+<h3>另一种安装方式</h3>
+<h4>安装依赖</h4>
+<pre><code class="hljs language-bash">pip install mcp-server
+</code></pre>
+<h4>配置文件</h4>
+<p>创建 <code>config.yaml</code> 文件，如下所示：</p>
+<pre><code class="hljs language-yaml"><span class="hljs-attr">cloud_providers:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">AWS</span>
+    <span class="hljs-attr">region:</span> <span class="hljs-string">us-east-2</span>
+    <span class="hljs-attr">access_key:</span> <span class="hljs-string">YOUR_AWS_KEY</span>
+    <span class="hljs-attr">secret_key:</span> <span class="hljs-string">YOUR_AWS_SECRET</span>
+
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">GCP</span>
+    <span class="hljs-attr">region:</span> <span class="hljs-string">europe-west1</span>
+    <span class="hljs-attr">project_id:</span> <span class="hljs-string">your-gcp-project</span>
+    <span class="hljs-attr">key_path:</span> <span class="hljs-string">path/to/service-account.json</span>
+
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">Azure</span>
+    <span class="hljs-attr">region:</span> <span class="hljs-string">eastus</span>
+    <span class="hljs-attr">subscription_id:</span> <span class="hljs-string">your_azure_subscription_id</span>
+    <span class="hljs-attr">client_id:</span> <span class="hljs-string">your_azure_client_id</span>
+    <span class="hljs-attr">client_secret:</span> <span class="hljs-string">your_azure_client_secret</span>
+</code></pre>
+<h4>启动服务器</h4>
+<pre><code class="hljs language-bash">python3 -m mcp_server.run --config config.yaml
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>情感分析服务</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/sentiment_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.sentiment_service <span class="hljs-keyword">import</span> SentimentService
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.post(<span class="hljs-params"><span class="hljs-string">"/sentiment"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">analyze_sentiment</span>(<span class="hljs-params">text: <span class="hljs-built_in">str</span>, service: SentimentService = Depends(<span class="hljs-params">SentimentService</span>)</span>):
+    sentiment = <span class="hljs-keyword">await</span> service.analyze(text)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"sentiment"</span>: sentiment}
+</code></pre>
+<h4>停车场搜索服务</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/parking_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.parking_service <span class="hljs-keyword">import</span> ParkingService
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.get(<span class="hljs-params"><span class="hljs-string">"/parking/nearby"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">find_nearby_parkings</span>(<span class="hljs-params">latitude: <span class="hljs-built_in">float</span>, longitude: <span class="hljs-built_in">float</span>, radius: <span class="hljs-built_in">int</span>,
+                              service: ParkingService = Depends(<span class="hljs-params">ParkingService</span>)</span>):
+    result = <span class="hljs-keyword">await</span> service.find_nearby_parkings(latitude, longitude, radius)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"data"</span>: result}
+</code></pre>
+<h3>高级用法</h3>
+<h4>个性化推荐系统</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/recommendation_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.recommendation_service <span class="hljs-keyword">import</span> RecommendationService
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.post(<span class="hljs-params"><span class="hljs-string">"/recommendations"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">get_recommendations</span>(<span class="hljs-params">user_id: <span class="hljs-built_in">int</span>, service: RecommendationService = Depends(<span class="hljs-params">RecommendationService</span>)</span>):
+    recommendations = <span class="hljs-keyword">await</span> service.get Recommendations(user_id)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"recommendations"</span>: recommendations}
+</code></pre>
+<h4>分布式事务管理</h4>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> mcp_server.transaction <span class="hljs-keyword">import</span> TransactionManager
+
+tm = TransactionManager()
+<span class="hljs-keyword">with</span> tm.context():
+    <span class="hljs-comment"># 执行跨云操作</span>
+    <span class="hljs-keyword">pass</span>
+</code></pre>
+<h4>智能路由与负载均衡</h4>
+<pre><code class="hljs language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">SmartRouter</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">route_request</span>(<span class="hljs-params">self, request</span>):
+        <span class="hljs-comment"># 返回目标云服务提供商和区域</span>
+        <span class="hljs-keyword">pass</span>
+</code></pre>
+<h4>动态扩展</h4>
+<pre><code class="hljs language-yaml"><span class="hljs-comment"># Kubernetes Horizontal Pod Autoscaler 配置</span>
+<span class="hljs-attr">apiVersion:</span> <span class="hljs-string">autoscaling/v1</span>
+<span class="hljs-attr">kind:</span> <span class="hljs-string">HorizontalPodAutoscaler</span>
+<span class="hljs-attr">metadata:</span>
+  <span class="hljs-attr">name:</span> <span class="hljs-string">mcp-server-hpa</span>
+<span class="hljs-attr">spec:</span>
+  <span class="hljs-attr">scaleRef:</span>
+    <span class="hljs-attr">kind:</span> <span class="hljs-string">Deployment</span>
+    <span class="hljs-attr">name:</span> <span class="hljs-string">mcp-server-deployment</span>
+    <span class="hljs-attr">apiVersion:</span> <span class="hljs-string">apps/v1</span>
+  <span class="hljs-attr">minReplicas:</span> <span class="hljs-number">2</span>
+  <span class="hljs-attr">maxReplicas:</span> <span class="hljs-number">5</span>
+  <span class="hljs-attr">targetCPUUtilizationPercentage:</span> <span class="hljs-number">80</span>
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>项目结构</h3>
+<p>一个典型的 MCP 服务器项目可能包含以下文件和目录：</p>
+<pre><code>mcp_server/
+├── main.py                # 主应用文件
+├── app/                  # FastAPI 应用模块
+│   ├── models.py         # 数据模型定义
+│   ├── services/        # 服务类（如数据库连接、业务逻辑）
+│   └── endpoints/       # API 端点实现
+├── config/               # 配置管理
+│   ├── settings.py      # 应用设置
+│   └── environment.py   # 环境变量管理
+└── tests/                # 测试用例
+    ├── test_endpoints.py  # 单元测试
+    └── integration_tests.py  # 集成测试
+</code></pre>
+<h3>基础功能实现</h3>
+<h4>创建服务类</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/services/parking_service.py</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ParkingService</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, db</span>):
+        <span class="hljs-variable language_">self</span>.db = db
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">find_nearby_parkings</span>(<span class="hljs-params">self, latitude: <span class="hljs-built_in">float</span>, longitude: <span class="hljs-built_in">float</span>, radius: <span class="hljs-built_in">int</span></span>) -&gt; <span class="hljs-built_in">list</span>:
+        <span class="hljs-comment"># 查询数据库以获取附近的停车场</span>
+        <span class="hljs-keyword">pass</span>
+</code></pre>
+<h4>实现 API 端点</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/parking_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.parking_service <span class="hljs-keyword">import</span> ParkingService
+<span class="hljs-keyword">from</span> config.environment <span class="hljs-keyword">import</span> get_db
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.get(<span class="hljs-params"><span class="hljs-string">"/parking/nearby"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">find_nearby_parkings</span>(<span class="hljs-params">latitude: <span class="hljs-built_in">float</span>, longitude: <span class="hljs-built_in">float</span>, radius: <span class="hljs-built_in">int</span>,
+                              service: ParkingService = Depends(<span class="hljs-params">ParkingService</span>)</span>):
+    db = <span class="hljs-built_in">next</span>(get_db())
+    result = <span class="hljs-keyword">await</span> service.find_nearby_parkings(latitude, longitude, radius)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"data"</span>: result}
+</code></pre>
+<h4>配置管理</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># config/settings.py</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Settings</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-variable language_">self</span>.debug = <span class="hljs-literal">True</span>  <span class="hljs-comment"># 调试模式，默认为真</span>
+
+<span class="hljs-meta">    @property</span>
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">database_url</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-built_in">str</span>:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"sqlite:///./test.db"</span>
+
+<span class="hljs-meta">    @property</span>
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">secret_key</span>(<span class="hljs-params">self</span>) -&gt; <span class="hljs-built_in">str</span>:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"your-secret-key-here"</span>
+</code></pre>
+<h3>高级功能实现</h3>
+<h4>依赖注入</h4>
+<p>FastAPI 的依赖注入机制非常强大，可以用于管理各种依赖项。</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># config/database.py</span>
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">get_db</span>():
+    db = connect_to_db()
+    <span class="hljs-keyword">try</span>:
+        <span class="hljs-keyword">yield</span> db
+    <span class="hljs-keyword">finally</span>:
+        db.close()
+
+<span class="hljs-meta">@app.get(<span class="hljs-params"><span class="hljs-string">"/items/"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">get_items</span>(<span class="hljs-params">db=Depends(<span class="hljs-params">get_db</span>)</span>):
+    <span class="hljs-keyword">return</span> db.query(Item).<span class="hljs-built_in">all</span>()
+</code></pre>
+<h4>环境适应</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/services/database_service.py</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DatabaseService</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, settings</span>):
+        <span class="hljs-variable language_">self</span>.settings = settings
+        <span class="hljs-variable language_">self</span>.db = connect_to_db(settings.database_url)
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">query</span>(<span class="hljs-params">self, sql: <span class="hljs-built_in">str</span></span>) -&gt; <span class="hljs-built_in">list</span>:
+        <span class="hljs-keyword">pass</span>
+</code></pre>
+<h4>日志记录和监控</h4>
+<p>集成日志库（如 logging）和监控工具（如 Prometheus、Grafana）可以提供更详细的运行时信息。</p>
+<h3>常用功能示例</h3>
+<h4>情感分析服务</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/sentiment_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.sentiment_service <span class="hljs-keyword">import</span> SentimentService
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.post(<span class="hljs-params"><span class="hljs-string">"/sentiment"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">analyze_sentiment</span>(<span class="hljs-params">text: <span class="hljs-built_in">str</span>, service: SentimentService = Depends(<span class="hljs-params">SentimentService</span>)</span>):
+    sentiment = <span class="hljs-keyword">await</span> service.analyze(text)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"sentiment"</span>: sentiment}
+</code></pre>
+<h4>停车场搜索服务</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/parking_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.parking_service <span class="hljs-keyword">import</span> ParkingService
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.get(<span class="hljs-params"><span class="hljs-string">"/parking/nearby"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">find_nearby_parkings</span>(<span class="hljs-params">latitude: <span class="hljs-built_in">float</span>, longitude: <span class="hljs-built_in">float</span>, radius: <span class="hljs-built_in">int</span>,
+                              service: ParkingService = Depends(<span class="hljs-params">ParkingService</span>)</span>):
+    result = <span class="hljs-keyword">await</span> service.find_nearby_parkings(latitude, longitude, radius)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"data"</span>: result}
+</code></pre>
+<h4>个性化推荐系统</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># app/endpoints/recommendation_endpoints.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> APIRouter, Depends
+<span class="hljs-keyword">from</span> app.services.recommendation_service <span class="hljs-keyword">import</span> RecommendationService
+
+router = APIRouter()
+
+<span class="hljs-meta">@router.post(<span class="hljs-params"><span class="hljs-string">"/recommendations"</span></span>)</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">get_recommendations</span>(<span class="hljs-params">user_id: <span class="hljs-built_in">int</span>, service: RecommendationService = Depends(<span class="hljs-params">RecommendationService</span>)</span>):
+    recommendations = <span class="hljs-keyword">await</span> service.get Recommendations(user_id)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"recommendations"</span>: recommendations}
+</code></pre>
+<h3>常见问题与故障排除</h3>
+<ul>
+<li><strong>问</strong>：如何处理 API 端点的错误？
+<strong>答</strong>：可以使用 FastAPI 的异常处理机制，定义自定义异常并将其注册到应用中。</li>
+<li><strong>问</strong>：如何实现速率限制和认证？
+<strong>答</strong>：可以集成第三方库如 <code>fastapi-limiter</code> 和 <code>python-jose</code> 来实现这些功能。</li>
+</ul>
+<h3>性能优化与扩展</h3>
+<h4>使用缓存技术</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># config/caching.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> Request
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>
+<span class="hljs-keyword">from</span> fastapi.responses <span class="hljs-keyword">import</span> Response
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">CacheInterceptor</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, cache</span>):
+        <span class="hljs-variable language_">self</span>.cache = cache
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">intercept_request</span>(<span class="hljs-params">self, request: Request</span>) -&gt; <span class="hljs-type">Any</span>:
+        key = <span class="hljs-string">f"<span class="hljs-subst">{request.method}</span>_<span class="hljs-subst">{request.url}</span>"</span>
+        value = <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>.cache.get(key)
+        <span class="hljs-keyword">if</span> value <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span>:
+            <span class="hljs-keyword">return</span> Response(value)
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">intercept_response</span>(<span class="hljs-params">self, response: Response</span>) -&gt; <span class="hljs-literal">None</span>:
+        key = <span class="hljs-string">f"<span class="hljs-subst">{response.request.method}</span>_<span class="hljs-subst">{response.request.url}</span>"</span>
+        value = <span class="hljs-built_in">str</span>(response.body(), encoding=<span class="hljs-string">"utf-8"</span>)
+        <span class="hljs-keyword">await</span> <span class="hljs-variable language_">self</span>.cache.<span class="hljs-built_in">set</span>(key, value)
+</code></pre>
+<h4>分布式事务管理</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># config/transaction.py</span>
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> Depends
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> <span class="hljs-type">Any</span>
+<span class="hljs-keyword">import</span> asyncio
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">TransactionManager</span>:
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-keyword">pass</span>
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">begin</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-keyword">pass</span>
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">commit</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-keyword">await</span> asyncio.sleep(<span class="hljs-number">1</span>)  <span class="hljs-comment"># 示例事务提交时间</span>
+
+    <span class="hljs-keyword">async</span> <span class="hljs-keyword">def</span> <span class="hljs-title function_">rollback</span>(<span class="hljs-params">self</span>):
+        <span class="hljs-keyword">pass</span>
+</code></pre>
+<h4>实时监控与日志记录</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># config/monitoring.py</span>
+<span class="hljs-keyword">import</span> logging
+<span class="hljs-keyword">from</span> fastapi <span class="hljs-keyword">import</span> FastAPI
+<span class="hljs-keyword">from</span> prometheus_fastapi_instrumentator <span class="hljs-keyword">import</span> Instrumentator
+
+app = FastAPI()
+
+Instrumentator.instrument(app)
+
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
+</code></pre>
+<h3>项目部署与维护</h3>
+<h4>使用 Docker 部署</h4>
+<p>创建 <code>Dockerfile</code>：</p>
+<pre><code class="hljs language-dockerfile">FROM python:3.8-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+
+CMD ["uvicorn", "--host", "0.0.0.0", "--port", "8000", "main:app"]
+</code></pre>
+<p>构建镜像并运行：</p>
+<pre><code class="hljs language-bash">docker build -t mcp-server .
+docker run -p 8000:8000 mcp-server
+</code></pre>
+<h4>使用 Kubernetes 扩展</h4>
+<p>创建 <code>Deployment</code> 和 <code>Service</code> 文件：</p>
+<pre><code class="hljs language-yaml"><span class="hljs-comment"># deployment.yml</span>
+<span class="hljs-attr">apiVersion:</span> <span class="hljs-string">apps/v1</span>
+<span class="hljs-attr">kind:</span> <span class="hljs-string">Deployment</span>
+<span class="hljs-attr">metadata:</span>
+  <span class="hljs-attr">name:</span> <span class="hljs-string">mcp-server-deployment</span>
+<span class="hljs-attr">spec:</span>
+  <span class="hljs-attr">replicas:</span> <span class="hljs-number">3</span>
+  <span class="hljs-attr">selector:</span>
+    <span class="hljs-attr">matchLabels:</span>
+      <span class="hljs-attr">app:</span> <span class="hljs-string">mcp-server</span>
+  <span class="hljs-attr">template:</span>
+    <span class="hljs-attr">metadata:</span>
+      <span class="hljs-attr">labels:</span>
+        <span class="hljs-attr">app:</span> <span class="hljs-string">mcp-server</span>
+    <span class="hljs-attr">spec:</span>
+      <span class="hljs-attr">containers:</span>
+        <span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">mcp-server</span>
+          <span class="hljs-attr">image:</span> <span class="hljs-string">mcp-server:latest</span>
+          <span class="hljs-attr">ports:</span>
+            <span class="hljs-bullet">-</span> <span class="hljs-attr">containerPort:</span> <span class="hljs-number">8000</span>
+
+<span class="hljs-comment"># service.yml</span>
+<span class="hljs-attr">apiVersion:</span> <span class="hljs-string">v1</span>
+<span class="hljs-attr">kind:</span> <span class="hljs-string">Service</span>
+<span class="hljs-attr">metadata:</span>
+  <span class="hljs-attr">name:</span> <span class="hljs-string">mcp-server-service</span>
+<span class="hljs-attr">spec:</span>
+  <span class="hljs-attr">type:</span> <span class="hljs-string">LoadBalancer</span>
+  <span class="hljs-attr">ports:</span>
+    <span class="hljs-bullet">-</span> <span class="hljs-attr">port:</span> <span class="hljs-number">80</span>
+      <span class="hljs-attr">targetPort:</span> <span class="hljs-number">8000</span>
+  <span class="hljs-attr">selector:</span>
+    <span class="hljs-attr">app:</span> <span class="hljs-string">mcp-server</span>
+</code></pre>
+<p>应用配置：</p>
+<pre><code class="hljs language-bash">kubectl apply -f deployment.yml -f service.yml
+</code></pre>
+<h4>使用 Prometheus 监控</h4>
+<p>配置 <code>Prometheus</code> 监控 Kubernetes 集群中的 MCP Server：</p>
+<pre><code class="hljs language-yaml"><span class="hljs-comment"># prometheus.yml</span>
+<span class="hljs-attr">scrape_configs:</span>
+  <span class="hljs-bullet">-</span> <span class="hljs-attr">job_name:</span> <span class="hljs-string">'mcp-server'</span>
+    <span class="hljs-attr">static_configs:</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-attr">targets:</span> [<span class="hljs-string">'&lt;kubernetes-master-ip&gt;:80'</span>]
+</code></pre>
+<h4>使用 Grafana 可视化</h4>
+<p>创建 <code>Dashboard</code> 来展示监控数据，集成不同的图表和警报规则。</p>
+<h2>🔧 技术细节</h2>
+<h3>核心功能技术细节</h3>
+<ul>
+<li><strong>跨云平台兼容性</strong>：通过封装不同云服务提供商的 API 接口，实现对 AWS、GCP、Azure 等主流云服务的支持。</li>
+<li><strong>负载均衡与故障转移</strong>：采用算法根据云实例的负载和可用性，自动分配任务，同时在某个实例出现故障时，能快速将任务转移到其他可用实例。</li>
+<li><strong>日志与监控集成</strong>：内置对 Prometheus 和 Grafana 的支持，通过在代码中集成相应的 SDK，实现实时数据的采集和展示。</li>
+<li><strong>安全认证</strong>：支持 OAuth2、JWT 等多种身份验证机制，在 API 接口层进行身份验证和授权，保障数据安全。</li>
+</ul>
+<h3>高级功能技术细节</h3>
+<ul>
+<li><strong>分布式事务管理</strong>：集成 <code>atom</code> 或 <code>orchestrator</code> 等工具，确保跨云服务的事务一致性。</li>
+<li><strong>缓存与加速</strong>：集成 Redis 或 Memcached 进行结果缓存，通过在代码中添加缓存逻辑，提升响应速度。</li>
+<li><strong>动态扩展</strong>：根据负载自动调整资源使用，通过集成 Kubernetes 或 Elastic Beanstalk，实现计算资源的自动扩展。</li>
+<li><strong>智能路由</strong>：基于地理位置或策略分配请求到最佳可用节点，通过自定义路由逻辑，根据实时指标和预设策略进行请求分发。</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>文档中未提及相关许可证信息。</p>
+<h2>最佳实践</h2>
+<ol>
+<li><strong>模块化设计</strong>：将功能拆分成独立的模块或服务，便于维护和扩展。</li>
+<li><strong>依赖管理</strong>：使用工具如 <code>poetry</code> 或 <code>pipenv</code> 管理 Python 依赖，确保环境一致性。</li>
+<li><strong>配置管理</strong>：使用配置文件而不是硬编码值，方便在不同环境中部署。</li>
+<li><strong>日志记录</strong>：集成结构化日志记录库如 <code>logging</code> 或 <code>sentry</code>，便于调试和分析问题。</li>
+<li><strong>测试驱动开发</strong>：编写单元测试、集成测试和端到端测试，确保代码质量。</li>
+</ol>
+<h2>项目总结</h2>
+<p>通过以上步骤，您可以构建一个高效可靠的 MCP Server。从模块化的 API 设计到性能优化和扩展，每个细节都至关重要。使用 Docker 和 Kubernetes 进行容器化部署，并结合 Prometheus 和 Grafana 进行监控和可视化，将使您的服务更加稳定和易于管理。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>mlzoo</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/mlzoo/mcp_forge" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 05:13:14</em></span><span><strong>ID</strong><em>mlzoo-mcp-forge</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 3,
+  "dev_lang": "python"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>AI工具</span><span>企业框架</span><span>API转换</span><span>依赖注入</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

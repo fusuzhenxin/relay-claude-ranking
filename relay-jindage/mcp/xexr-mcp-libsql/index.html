@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - mcp-libsql MCP 详情</title><meta name="description" content="一个为libSQL数据库提供安全访问的MCP服务器，支持通过Claude等客户端进行数据库操作，具备全面的安全验证和多种数据库管理功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - mcp-libsql MCP 详情"><meta property="og:description" content="一个为libSQL数据库提供安全访问的MCP服务器，支持通过Claude等客户端进行数据库操作，具备全面的安全验证和多种数据库管理功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - mcp-libsql MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/xexr-mcp-libsql/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/xexr-mcp-libsql/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>mcp-libsql</h1><p>一个为libSQL数据库提供安全访问的MCP服务器，支持通过Claude等客户端进行数据库操作，具备全面的安全验证和多种数据库管理功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 xexr的MCP libSQL</h2>
+<p>MCP libSQL 是一个用于 libSQL 数据库操作的模型上下文协议（MCP）服务器，它支持通过 Claude Desktop、Claude Code、Cursor 等兼容 MCP 的客户端安全地访问数据库。该项目基于 Node.js 运行，使用 TypeScript 编写。</p>
+<h2>🚀 快速开始</h2>
+<h3>安装</h3>
+<pre><code class="hljs language-bash">pnpm install -g @xexr/mcp-libsql
+</code></pre>
+<h3>本地测试</h3>
+<pre><code class="hljs language-bash">mcp-libsql --url file:///tmp/test.db --log-mode console
+</code></pre>
+<h3>配置 Claude Desktop</h3>
+<p>在 Claude Desktop 中配置 Node.js 路径和数据库 URL（配置示例见下文）。</p>
+<h2>✨ 主要特性</h2>
+<h3>项目状态</h3>
+<p>✅ <strong>完整的数据库管理能力</strong> - 已实现并测试全部 6 个核心工具。<br>
+✅ <strong>全面的安全验证</strong> - 进行了 67 项安全测试，覆盖所有注入向量。<br>
+✅ <strong>广泛的测试覆盖</strong> - 共 244 项测试（177 项单元测试 + 67 项安全测试），通过率达 100%。<br>
+✅ <strong>生产部署验证</strong> - 已成功与 MCP 客户端配合使用。<br>
+✅ <strong>强大的错误处理</strong> - 支持连接重试、优雅降级和审计日志记录。</p>
+<h3>可用工具</h3>
+<ul>
+<li><strong>read-query</strong>：执行 SELECT 查询，并进行全面的安全验证。</li>
+<li><strong>write-query</strong>：支持 INSERT/UPDATE/DELETE 操作，并提供事务支持。</li>
+<li><strong>create-table</strong>：执行创建表的 DDL 操作，并采取安全措施。</li>
+<li><strong>alter-table</strong>：修改表结构（ADD/RENAME/DROP 操作）。</li>
+<li><strong>list-tables</strong>：浏览数据库元数据，支持过滤选项。</li>
+<li><strong>describe-table</strong>：检查表结构，支持多种输出格式。</li>
+</ul>
+<h3>安全与可靠性</h3>
+<ul>
+<li><strong>多层 SQL 注入防护</strong>：通过全面的安全验证实现。</li>
+<li><strong>连接池</strong>：具备健康监控和自动重试逻辑。</li>
+<li><strong>事务支持</strong>：出错时自动回滚。</li>
+<li><strong>全面的审计日志</strong>：确保安全合规。</li>
+</ul>
+<blockquote>
+<p>🔐 <strong>安全详情</strong>：有关全面的安全特性和测试，请参阅 <a href="../../mcp/docs/SECURITY.md/index.html">docs/SECURITY.md</a>。</p>
+</blockquote>
+<h3>开发者体验</h3>
+<ul>
+<li><strong>美观的表格格式</strong>：具备正确的对齐和 NULL 处理。</li>
+<li><strong>性能指标展示</strong>：所有操作均显示性能指标。</li>
+<li><strong>清晰的错误信息</strong>：提供可操作的上下文。</li>
+<li><strong>参数化查询支持</strong>：安全处理数据。</li>
+<li><strong>开发模式</strong>：增强日志记录和热重载功能。</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>前提条件</h3>
+<ul>
+<li><strong>Node.js</strong> 20 及以上版本。</li>
+<li><strong>pnpm</strong>（或 npm）包管理器。</li>
+<li><strong>libSQL 数据库</strong>（基于文件或远程）。</li>
+<li><strong>Claude Desktop</strong>（用于 MCP 集成）。</li>
+</ul>
+<h3>平台要求</h3>
+<ul>
+<li><strong>macOS</strong>：需原生安装 Node.js。</li>
+<li><strong>Linux</strong>：需原生安装 Node.js。</li>
+<li><strong>Windows</strong>：需原生安装 Node.js 或在 WSL2 中安装 Node.js。</li>
+</ul>
+<h3>安装步骤</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 使用你选择的包管理器，如 npm、pnpm、bun 等</span>
+
+<span class="hljs-comment"># 全局安装</span>
+pnpm install -g @xexr/mcp-libsql
+mcp-libsql -v <span class="hljs-comment"># 检查版本</span>
+
+<span class="hljs-comment"># ...或从仓库构建</span>
+git <span class="hljs-built_in">clone</span> https://github.com/Xexr/mcp-libsql.git
+<span class="hljs-built_in">cd</span> mcp-libsql
+pnpm install <span class="hljs-comment"># 安装依赖</span>
+pnpm build <span class="hljs-comment"># 构建项目</span>
+node dist/index.js -v  <span class="hljs-comment"># 检查版本</span>
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>本地测试</h3>
+<p>以下假设为全局安装，若使用本地构建，请将 "mcp-libsql" 替换为 "node dist/index.js"。</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 使用文件数据库进行测试（默认：仅记录到文件）</span>
+mcp-libsql --url file:///tmp/test.db
+
+<span class="hljs-comment"># 使用 HTTP 数据库进行测试</span>
+mcp-libsql --url http://127.0.0.1:8080
+
+<span class="hljs-comment"># 使用 Turso 数据库进行测试（环境变量，也可导出环境变量）</span>
+LIBSQL_AUTH_TOKEN=<span class="hljs-string">"your-token"</span> mcp-libsql --url <span class="hljs-string">"libsql://your-db.turso.io"</span>
+
+<span class="hljs-comment"># 使用 Turso 数据库进行测试（CLI 参数）</span>
+mcp-libsql --url <span class="hljs-string">"libsql://your-db.turso.io"</span> --auth-token <span class="hljs-string">"your-token"</span>
+
+<span class="hljs-comment"># 开发模式，使用控制台日志记录</span>
+mcp-libsql --dev --log-mode console --url file:///tmp/test.db
+
+<span class="hljs-comment"># 使用不同的日志记录模式进行测试</span>
+mcp-libsql --url --log-mode both file:///tmp/test.db
+</code></pre>
+<h3>Claude Desktop 集成</h3>
+<p>根据操作系统在 Claude Desktop 中配置 MCP 服务器。</p>
+<h4>macOS 配置</h4>
+<ol>
+<li>在 <code>~/Library/Application Support/Claude/claude_desktop_config.json</code> 创建配置文件。</li>
+</ol>
+<p><strong>全局安装</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"mcp-libsql"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"file:///Users/username/database.db"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>本地构建安装的替代配置</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"/Users/username/projects/mcp-libsql/dist/index.js"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span> 
+        <span class="hljs-string">"file:///Users/username/database.db"</span>
+      <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>使用 nvm lts 进行全局安装的替代配置</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"zsh"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"-c"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"source ~/.nvm/nvm.sh &amp;&amp; nvm use --lts &gt; /dev/null &amp;&amp; mcp-libsql --url file:///Users/username/database.db"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>重要提示</strong>：建议使用全局安装方法，因为它会自动处理 PATH。</p>
+<h4>Linux 配置</h4>
+<ol>
+<li>在 <code>~/.config/Claude/claude_desktop_config.json</code> 创建配置文件。</li>
+</ol>
+<p><strong>全局安装</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"mcp-libsql"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"file:///home/username/database.db"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>本地构建安装的替代配置</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"/home/username/projects/mcp-libsql/dist/index.js"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"file:///home/username/database.db"</span>
+      <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>Windows (WSL2) 配置</h4>
+<ol>
+<li>在 <code>%APPDATA%\Claude\claude_desktop_config.json</code> 创建配置文件。</li>
+</ol>
+<p><strong>全局安装</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"wsl.exe"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"-e"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"bash"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"-c"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"mcp-libsql --url file:///home/username/database.db"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>本地构建安装的替代配置</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"wsl.exe"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"-e"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"bash"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"-c"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"/home/username/projects/mcp-libsql/dist/index.js --url file:///home/username/database.db"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>使用 nvm 进行全局安装的替代配置</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"wsl.exe"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"-e"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"bash"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"-c"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"source ~/.nvm/nvm.sh &amp;&amp; mcp-libsql --url file:///home/username/database.db"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>重要提示</strong>：使用 <code>wsl.exe -e</code>（而不仅仅是 <code>wsl.exe</code>）以确保正确处理命令，并避免 Windows 上服务器命令接收问题。</p>
+<h3>数据库认证</h3>
+<p>对于 Turso（和其他需要凭证的）数据库，你需要一个认证令牌。有两种安全的提供方式：</p>
+<p>以下展示的是全局安装示例，请根据你的设置进行相应调整。</p>
+<h4>方法 1：环境变量（推荐）</h4>
+<p><strong>使用环境变量配置 Claude Desktop</strong>（macOS/Linux 示例）</p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> LIBSQL_AUTH_TOKEN=<span class="hljs-string">"your-turso-auth-token-here"</span>
+</code></pre>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"mcp-libsql"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"libsql://your-database.turso.io"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>方法 2：CLI 参数</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"mcp-libsql"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"libsql://your-database.turso.io"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"--auth-token"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"your-turso-auth-token-here"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>获取 Turso 认证令牌</h4>
+<ol>
+<li><strong>安装 Turso CLI</strong></li>
+</ol>
+<pre><code class="hljs language-bash">curl -sSfL https://get.tur.so/install.sh | bash
+</code></pre>
+<ol start="2">
+<li><strong>登录 Turso</strong></li>
+</ol>
+<pre><code class="hljs language-bash">turso auth login
+</code></pre>
+<ol start="3">
+<li><strong>创建认证令牌</strong></li>
+</ol>
+<pre><code class="hljs language-bash">turso auth token create --name <span class="hljs-string">"mcp-libsql"</span>
+</code></pre>
+<ol start="4">
+<li><strong>获取数据库 URL</strong></li>
+</ol>
+<pre><code class="hljs language-bash">turso db show your-database-name --url
+</code></pre>
+<h4>安全最佳实践</h4>
+<ul>
+<li><strong>环境变量比 CLI 参数更安全</strong>（令牌不会出现在进程列表中）。</li>
+<li><strong>MCP 配置文件可能包含令牌</strong> - 确保它们不被提交到版本控制中。</li>
+<li><strong>考虑在生产环境中使用外部秘密管理</strong>。</li>
+<li><strong>使用具有最小必要权限的作用域令牌</strong>。</li>
+<li><strong>定期轮换令牌</strong>以增强安全性。</li>
+<li><strong>通过 Turso 仪表板监控令牌使用情况</strong>。</li>
+</ul>
+<h4>示例：完整的 Turso 设置</h4>
+<ol>
+<li><strong>创建并配置数据库</strong></li>
+</ol>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 创建数据库</span>
+turso db create my-app-db
+
+<span class="hljs-comment"># 获取数据库 URL</span>
+turso db show my-app-db --url
+<span class="hljs-comment"># 输出: libsql://my-app-db-username.turso.io</span>
+
+<span class="hljs-comment"># 创建认证令牌</span>
+turso auth token create --name <span class="hljs-string">"mcp-libsql-token"</span>
+<span class="hljs-comment"># 输出: your-long-auth-token-string</span>
+</code></pre>
+<ol start="2">
+<li><strong>配置 Claude Desktop</strong></li>
+</ol>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> LIBSQL_AUTH_TOKEN=<span class="hljs-string">"your-turso-auth-token-here"</span>
+</code></pre>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcp-libsql"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"mcp-libsql"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"--url"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-string">"libsql://my-app-db-username.turso.io"</span>
+      <span class="hljs-punctuation">]</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<ol start="3">
+<li><strong>测试连接</strong></li>
+</ol>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 先进行本地测试</span>
+mcp-libsql --url <span class="hljs-string">"libsql://my-app-db-username.turso.io"</span> --log-mode console
+</code></pre>
+<h4>配置说明</h4>
+<ul>
+<li><strong>文件路径</strong>：使用绝对路径以避免路径解析问题。</li>
+<li><strong>数据库 URL</strong>：
+<ul>
+<li>文件数据库：<code>file:///absolute/path/to/database.db</code></li>
+<li>HTTP 数据库：<code>http://hostname:port</code></li>
+<li>libSQL/Turso：<code>libsql://your-database.turso.io</code></li>
+</ul>
+</li>
+<li><strong>Node.js 路径</strong>：使用 <code>which node</code> 查找 Node.js 安装路径。</li>
+<li><strong>工作目录</strong>：设置 <code>cwd</code> 以确保相对路径正常工作。</li>
+<li><strong>认证</strong>：对于 Turso 数据库，使用环境变量安全处理令牌。</li>
+<li><strong>日志记录模式</strong>：
+<ul>
+<li>默认 <code>file</code> 模式可防止 MCP 协议中的 JSON 解析错误。</li>
+<li>使用 <code>--log-mode console</code> 进行开发调试。</li>
+<li>使用 <code>--log-mode both</code> 进行全面日志记录。</li>
+<li>使用 <code>--log-mode none</code> 禁用所有日志记录。</li>
+</ul>
+</li>
+</ul>
+<ol start="2">
+<li>
+<p><strong>更新配置后，完全重启 Claude Desktop</strong>。</p>
+</li>
+<li>
+<p><strong>通过要求 Claude 运行 SQL 查询来测试集成</strong></p>
+</li>
+</ol>
+<pre><code>Can you run this SQL query: SELECT 1 as test
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>可用工具</h3>
+<ul>
+<li><strong>read-query</strong>：执行 SELECT 查询，并进行安全验证。</li>
+<li><strong>write-query</strong>：支持 INSERT/UPDATE/DELETE 操作，并提供事务支持。</li>
+<li><strong>create-table</strong>：执行创建表的 DDL 操作，并采取安全措施。</li>
+<li><strong>alter-table</strong>：修改表结构（ADD/RENAME/DROP）。</li>
+<li><strong>list-tables</strong>：浏览数据库元数据和对象。</li>
+<li><strong>describe-table</strong>：检查表结构和架构。</li>
+</ul>
+<blockquote>
+<p>📖 <strong>详细 API 文档</strong>：有关完整的输入/输出示例和参数，请参阅 <a href="../../mcp/docs/API.md/index.html">docs/API.md</a>。</p>
+</blockquote>
+<h3>测试</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 运行所有测试</span>
+pnpm <span class="hljs-built_in">test</span>
+
+<span class="hljs-comment"># 以监视模式运行测试</span>
+pnpm <span class="hljs-built_in">test</span>:watch
+
+<span class="hljs-comment"># 运行带覆盖率的测试</span>
+pnpm <span class="hljs-built_in">test</span>:coverage
+
+<span class="hljs-comment"># 运行特定测试文件</span>
+pnpm <span class="hljs-built_in">test</span> security-verification
+
+<span class="hljs-comment"># 代码检查</span>
+pnpm lint
+
+<span class="hljs-comment"># 修复代码检查问题</span>
+pnpm lint:fix
+
+<span class="hljs-comment"># 类型检查</span>
+pnpm typecheck
+</code></pre>
+<p><strong>测试覆盖率</strong>：403 项测试覆盖所有功能，包括边缘情况、错误场景、CLI 参数、认证和全面的安全验证。</p>
+<h3>常见问题</h3>
+<h4>1. 构建失败</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 清理并重新构建</span>
+<span class="hljs-built_in">rm</span> -rf dist node_modules
+pnpm install &amp;&amp; pnpm build
+</code></pre>
+<h4>2. Node.js 版本问题（macOS）</h4>
+<pre><code>SyntaxError: Unexpected token '??='
+</code></pre>
+<p><strong>问题</strong>：Claude Desktop 可能默认使用系统中较旧的 Node.js 版本，该版本不支持所需的功能集。</p>
+<p><strong>解决方案</strong>：使用上述全局安装和 nvm 节点选择方法。</p>
+<h4>3. 服务器无法启动</h4>
+<ul>
+<li>全局安装：<code>pnpm install -g @xexr/mcp-libsql</code></li>
+<li>本地安装：确保运行了 <code>pnpm build</code> 且 <code>dist/index.js</code> 存在。</li>
+<li>本地测试：<code>mcp-libsql --url file:///tmp/test.db</code></li>
+<li>更改配置后重启 Claude Desktop。</li>
+</ul>
+<h4>4. 工具不可用</h4>
+<ul>
+<li>验证数据库 URL 是否可访问。</li>
+<li>检查 Claude Desktop 日志中的连接错误。</li>
+<li>使用简单的文件数据库进行测试：<code>file:///tmp/test.db</code>。</li>
+</ul>
+<h4>5. JSON 解析错误（已解决）</h4>
+<pre><code>Expected ',' or ']' after array element in JSON
+</code></pre>
+<p><strong>已解决</strong>：此问题由 stdout 控制台日志记录引起。<code>--log-mode</code> 选项现在默认使用 <code>file</code> 模式，可防止此问题。如果看到这些错误，请确保使用默认的 <code>--log-mode file</code> 或根本不指定 <code>--log-mode</code>。注意，此错误无害，如果需要控制台日志记录，工具仍然可以正常工作。</p>
+<h4>6. 数据库连接问题</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 测试数据库连接性</span>
+sqlite3 /tmp/test.db <span class="hljs-string">"SELECT 1"</span>
+
+<span class="hljs-comment"># 修复权限</span>
+<span class="hljs-built_in">chmod</span> 644 /path/to/database.db
+</code></pre>
+<blockquote>
+<p>🔧 <strong>完整的故障排除指南</strong>：有关所有问题的详细解决方案，请参阅 <a href="../../mcp/docs/TROUBLESHOOTING.md/index.html">docs/TROUBLESHOOTING.md</a>。</p>
+</blockquote>
+<h3>架构</h3>
+<p>该项目使用 TypeScript 和现代 Node.js 模式构建：</p>
+<ul>
+<li><strong>连接池</strong>：具备健康监控和重试逻辑。</li>
+<li><strong>基于工具的架构</strong>：具备一致的验证和错误处理。</li>
+<li><strong>安全优先设计</strong>：采用多层输入验证。</li>
+<li><strong>全面测试</strong>：244 项测试覆盖所有场景。</li>
+</ul>
+<h3>贡献</h3>
+<ol>
+<li>遵循 TypeScript 严格模式和现有代码模式。</li>
+<li>为新功能编写测试。</li>
+<li>维护安全措施。</li>
+<li>更新文档。</li>
+</ol>
+<p><strong>开发</strong>：<code>pnpm dev</code> • <strong>构建</strong>：<code>pnpm build</code> • <strong>测试</strong>：<code>pnpm test</code></p>
+<h2>🔧 技术细节</h2>
+<h3>项目状态</h3>
+<p>✅ <strong>完整的数据库管理能力</strong> - 所有 6 个核心工具都已实现并通过测试。<br>
+✅ <strong>全面的安全验证</strong> - 进行了 67 项安全测试，涵盖了所有可能的注入向量。<br>
+✅ <strong>广泛的测试覆盖</strong> - 总计 244 项测试（177 项单元测试 + 67 项安全测试），通过率达到 100%。<br>
+✅ <strong>生产部署验证</strong> - 已经在实际环境中与 MCP 客户端成功配合使用。<br>
+✅ <strong>强大的错误处理</strong> - 支持连接重试、优雅降级和审计日志记录，确保系统的稳定性和可靠性。</p>
+<h3>安全与可靠性</h3>
+<ul>
+<li><strong>多层 SQL 注入防护</strong>：通过全面的安全验证机制，对输入的 SQL 查询进行严格的检查和过滤，有效防止 SQL 注入攻击。</li>
+<li><strong>连接池</strong>：具备健康监控和自动重试逻辑，能够实时监测数据库连接的状态，当连接出现问题时，自动进行重试，确保系统的高可用性。</li>
+<li><strong>事务支持</strong>：在执行 INSERT/UPDATE/DELETE 等操作时，支持事务处理，并在出现错误时自动回滚，保证数据的一致性和完整性。</li>
+<li><strong>全面的审计日志</strong>：记录所有与数据库交互的操作，包括操作的时间、用户、内容等信息，方便进行安全审计和合规性检查。</li>
+</ul>
+<h3>开发者体验</h3>
+<ul>
+<li><strong>美观的表格格式</strong>：在显示查询结果时，采用了美观的表格格式，具备正确的对齐和 NULL 处理，提高了数据的可读性。</li>
+<li><strong>性能指标展示</strong>：在执行所有操作时，都会显示相应的性能指标，如查询执行时间、资源消耗等，帮助开发者优化代码和提高系统性能。</li>
+<li><strong>清晰的错误信息</strong>：当出现错误时，会提供清晰的错误信息，并附带可操作的上下文，方便开发者快速定位和解决问题。</li>
+<li><strong>参数化查询支持</strong>：支持参数化查询，能够安全地处理用户输入的数据，避免 SQL 注入风险。</li>
+<li><strong>开发模式</strong>：提供开发模式，增强日志记录和热重载功能，方便开发者在开发过程中进行调试和测试。</li>
+</ul>
+<h3>架构设计</h3>
+<ul>
+<li><strong>连接池</strong>：采用连接池技术，具备健康监控和重试逻辑，能够有效管理数据库连接，提高系统的性能和稳定性。</li>
+<li><strong>工具基于架构</strong>：采用工具基于架构，每个工具都有一致的验证和错误处理机制，方便开发者进行扩展和维护。</li>
+<li><strong>安全优先设计</strong>：在设计过程中，将安全放在首位，采用多层输入验证机制，确保系统的安全性和可靠性。</li>
+<li><strong>全面测试</strong>：进行了全面的测试，包括单元测试、安全测试等，共计 244 项测试，覆盖了所有可能的场景，确保系统的质量和稳定性。</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证，详情请参阅 <a href="../../mcp/LICENSE/index.html">LICENSE</a> 文件。</p>
+<h2>🔗 相关链接</h2>
+<ul>
+<li><a href="https://modelcontextprotocol.io/">模型上下文协议</a></li>
+<li><a href="https://github.com/modelcontextprotocol/typescript-sdk">MCP TypeScript SDK</a></li>
+<li><a href="https://docs.libsql.org/">libSQL 文档</a></li>
+<li><a href="https://claude.ai/desktop">Claude Desktop</a></li>
+</ul></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>xexr</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/xexr/mcp-libsql" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 07:06:29</em></span><span><strong>ID</strong><em>xexr-mcp-libsql</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "typescript",
+  "mcp_install": "{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"mcp-libsql\",\n      \"args\": [\n        \"--url\",\n        \"file:///Users/username/database.db\"\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"node\",\n      \"args\": [\n        \"/Users/username/projects/mcp-libsql/dist/index.js\",\n        \"--url\", \n        \"file:///Users/username/database.db\"\n      ],\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"zsh\",\n      \"args\": [\n        \"-c\",\n        \"source ~/.nvm/nvm.sh &amp;&amp; nvm use --lts &gt; /dev/null &amp;&amp; mcp-libsql --url file:///Users/username/database.db\",\n      ],\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"mcp-libsql\",\n      \"args\": [\n        \"--url\",\n        \"file:///home/username/database.db\"\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"node\",\n      \"args\": [\n        \"/home/username/projects/mcp-libsql/dist/index.js\",\n        \"--url\",\n        \"file:///home/username/database.db\"\n      ],\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"wsl.exe\",\n      \"args\": [\n        \"-e\",\n        \"bash\",\n        \"-c\",\n        \"mcp-libsql --url file:///home/username/database.db\",\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"wsl.exe\",\n      \"args\": [\n        \"-e\",\n        \"bash\",\n        \"-c\",\n        \"/home/username/projects/mcp-libsql/dist/index.js --url file:///home/username/database.db\",\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"wsl.exe\",\n      \"args\": [\n        \"-e\",\n        \"bash\",\n        \"-c\",\n        \"source ~/.nvm/nvm.sh &amp;&amp; mcp-libsql --url file:///home/username/database.db\",\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"mcp-libsql\",\n      \"args\": [\n        \"--url\",\n        \"libsql://your-database.turso.io\"\n      ]\n    }\n  }\n}\n\n{\n  \"mcpServers\": {\n    \"mcp-libsql\": {\n      \"command\": \"mcp-libsql\",\n      \"args\": [\n        \"--url\",\n        \"libsql://your-database.turso.io\",\n        \"--auth-token\",\n        \"your-turso-auth-token-here\"\n      ]\n    }\n  }\n}\n\n{\n      \"mcpServers\": {\n        \"mcp-libsql\": {\n          \"command\": \"mcp-libsql\",\n          \"args\": [\n            \"--url\",\n            \"libsql://my-app-db-username.turso.io\"\n          ]\n        }\n      }\n    }"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>搜索与数据</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>数据库工具</span><span>安全访问</span><span>MCP协议</span><span>SQL操作</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-workspace"><div class="mcp-generator-controls"><div class="mcp-client-picker" role="tablist" aria-label="MCP 客户端配置生成器"><button type="button" role="tab" aria-selected="true" class="is-selected-client"><strong>Claude Desktop</strong><small>claude_desktop_config.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Cursor</strong><small>.cursor/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>VS Code</strong><small>.vscode/mcp.json</small></button><button type="button" role="tab" aria-selected="false"><strong>Codex</strong><small>~/.codex/config.toml</small></button><button type="button" role="tab" aria-selected="false"><strong>Cherry Studio</strong><small>MCP 设置</small></button></div><div class="mcp-generator-ready"><span class="material-symbols-outlined">check</span>无需填写环境变量，可以直接复制</div></div><div class="mcp-generated-config"><div class="mcp-config-toolbar"><span>Claude Desktop</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制配置</button></div><pre><code>{
+  "mcpServers": {
+    "mcp-libsql": {
+      "command": "mcp-libsql",
+      "args": [
+        "--url",
+        "file:///Users/username/database.db"
+      ]
+    }
+  }
+}</code></pre><div class="mcp-config-destination"><span>建议保存到</span><code>claude_desktop_config.json</code></div></div></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

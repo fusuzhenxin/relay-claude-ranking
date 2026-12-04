@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168" height="20" role="img" aria-label="Archestra: MCP Catalog">
+    <title>Archestra: MCP Catalog</title>
+    <linearGradient id="s" x2="0" y2="100%">
+      <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+      <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+    <clipPath id="r">
+      <rect width="168" height="20" rx="3" fill="#fff"/>
+    </clipPath>
+    <g clip-path="url(#r)">
+      <rect width="87" height="20" fill="#555"/>
+      <rect x="87" width="81" height="20" fill="#7c3aed"/>
+      <rect width="168" height="20" fill="url(#s)"/>
+    </g>
+    <!-- Archestra Logo - only white elements, scaled 1.5x -->
+    <g transform="translate(-2, -2) scale(1.5, 1.5)">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M7.5 11.5C8.1 11.5 8.6 11.1 8.9 10.5L10.4 7C10.8 6.1 10.1 5 9.1 5C8.5 5 8 5.4 7.7 6L6.2 9.5C5.8 10.4 6.5 11.5 7.5 11.5Z" fill="white"/>
+      <ellipse cx="12.5" cy="9.5" rx="1.8" ry="1.7" fill="white"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+      <text aria-hidden="true" x="525" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)">Archestra</text>
+      <text x="525" y="140" transform="scale(.1)" fill="#fff">Archestra</text>
+      <text aria-hidden="true" x="1275" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)">MCP Catalog</text>
+      <text x="1275" y="140" transform="scale(.1)" fill="#fff">MCP Catalog</text>
+    </g>
+  </svg>

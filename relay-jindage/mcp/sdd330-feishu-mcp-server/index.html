@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - feishu-mcp-server MCP 详情</title><meta name="description" content="飞书MCP服务器是一个基于Model Context Protocol的服务，提供飞书API集成，使AI模型能够轻松与飞书服务交互。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - feishu-mcp-server MCP 详情"><meta property="og:description" content="飞书MCP服务器是一个基于Model Context Protocol的服务，提供飞书API集成，使AI模型能够轻松与飞书服务交互。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - feishu-mcp-server MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/sdd330-feishu-mcp-server/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/sdd330-feishu-mcp-server/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>feishu-mcp-server</h1><p>飞书MCP服务器是一个基于Model Context Protocol的服务，提供飞书API集成，使AI模型能够轻松与飞书服务交互。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>26</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 FeiShu 项目文档</h2>
+<p>这是一个用于与 FeiShu（飞书）集成的工具包，支持多种功能模块开发，能帮助开发者更便捷地与飞书进行交互。</p>
+<h2>🚀 快速开始</h2>
+<p>此工具包能让你轻松实现与飞书的集成，下面为你介绍安装和基本使用方法。</p>
+<h2>📦 安装指南</h2>
+<h3>安装依赖</h3>
+<pre><code class="hljs language-bash">npm install @feishu/abc123
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>初始化配置</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">FeiShuClient</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'@feishu/core'</span>;
+
+<span class="hljs-keyword">const</span> <span class="hljs-attr">config</span>: <span class="hljs-title class_">ClientConfig</span> = {
+  <span class="hljs-attr">appId</span>: <span class="hljs-string">'your_app_id'</span>,
+  <span class="hljs-attr">appSecret</span>: <span class="hljs-string">'your_app_secret'</span>
+};
+
+<span class="hljs-keyword">const</span> client = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FeiShuClient</span>(config);
+</code></pre>
+<h3>高级用法</h3>
+<h4>消息发送</h4>
+<h5>发送文本消息</h5>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">await</span> client.<span class="hljs-title function_">sendMessage</span>(<span class="hljs-string">'open_chat_id'</span>, <span class="hljs-string">'hello world'</span>);
+</code></pre>
+<h5>发送卡片消息</h5>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> card = {
+  <span class="hljs-attr">type</span>: <span class="hljs-string">'message_card'</span>,
+  <span class="hljs-attr">content</span>: [{
+    <span class="hljs-attr">type</span>: <span class="hljs-string">'text'</span>,
+    <span class="hljs-attr">text</span>: <span class="hljs-string">'卡片内容'</span>
+  }]
+};
+
+<span class="hljs-keyword">await</span> client.<span class="hljs-title function_">sendCardMessage</span>(<span class="hljs-string">'open_chat_id'</span>, card);
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>错误处理</h3>
+<p>所有 API 请求错误将通过 <code>FeiShuApiError</code> 类进行包装：</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">try</span> {
+  <span class="hljs-comment">// 执行 API 操作</span>
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> <span class="hljs-title class_">FeiShuApiError</span>) {
+    <span class="hljs-comment">// 处理特定的 API 错误</span>
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">`飞书 API 错误 (<span class="hljs-subst">${error.code}</span>): <span class="hljs-subst">${error.message}</span>`</span>);
+  } <span class="hljs-keyword">else</span> {
+    <span class="hljs-comment">// 处理通用错误</span>
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'意外错误:'</span>, error);
+  }
+  <span class="hljs-comment">// 转换为用户友好的消息</span>
+  <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">FeiShuApiError</span>(<span class="hljs-string">'操作失败'</span>, { <span class="hljs-attr">cause</span>: error });
+}
+</code></pre>
+<p>请参考错误处理文档：<a href="../../mcp/error_handling.md/index.html">错误处理指南</a></p>
+<h3>扩展指南</h3>
+<h4>添加新功能步骤</h4>
+<ol>
+<li><strong>创建客户端类</strong>
+在 <code>src/client/feature/</code> 目录下创建新客户端类：</li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// src/client/feature/feature-client.ts</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">FeatureClient</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_ inherited__">ApiClient</span> {
+  <span class="hljs-keyword">async</span> <span class="hljs-title function_">getFeatureData</span>(<span class="hljs-attr">id</span>: <span class="hljs-built_in">string</span>): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-title class_">FeatureData</span>&gt; {
+    <span class="hljs-keyword">return</span> <span class="hljs-variable language_">this</span>.<span class="hljs-property">request</span>&lt;<span class="hljs-title class_">FeatureResponse</span>&gt;(<span class="hljs-string">'/feature/get'</span>, { id });
+  }
+}
+</code></pre>
+<ol start="2">
+<li><strong>创建服务类</strong>
+在 <code>src/services/feature/</code> 目录下创建新服务类：</li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// src/services/feature/feature-service.ts</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">FeatureService</span> {
+  <span class="hljs-keyword">private</span> <span class="hljs-attr">client</span>: <span class="hljs-title class_">FeatureClient</span>;
+  
+  <span class="hljs-title function_">constructor</span>(<span class="hljs-params"><span class="hljs-attr">config</span>: <span class="hljs-title class_">ApiClientConfig</span></span>) {
+    <span class="hljs-variable language_">this</span>.<span class="hljs-property">client</span> = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FeatureClient</span>(config);
+  }
+  
+  <span class="hljs-keyword">async</span> <span class="hljs-title function_">getFeature</span>(<span class="hljs-attr">id</span>: <span class="hljs-built_in">string</span>): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-title class_">Feature</span>&gt; {
+    <span class="hljs-keyword">try</span> {
+      <span class="hljs-keyword">const</span> data = <span class="hljs-keyword">await</span> <span class="hljs-variable language_">this</span>.<span class="hljs-property">client</span>.<span class="hljs-title function_">getFeatureData</span>(id);
+      <span class="hljs-keyword">return</span> <span class="hljs-variable language_">this</span>.<span class="hljs-title function_">transformData</span>(data);
+    } <span class="hljs-keyword">catch</span> (error) {
+      <span class="hljs-title function_">handleError</span>(error);
+    }
+  }
+}
+</code></pre>
+<ol start="3">
+<li><strong>注册服务</strong>
+在 <code>src/services/index.ts</code> 中导出新服务：</li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// src/services/index.ts</span>
+<span class="hljs-keyword">export</span> { <span class="hljs-title class_">FeatureService</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'./feature/feature-service'</span>;
+</code></pre>
+<ol start="4">
+<li><strong>创建 MCP 工具</strong>
+在 <code>src/server/tools/feature-tools.ts</code> 中创建工具函数：</li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// src/server/tools/feature-tools.ts</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">createFeatureTool</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">return</span> {
+    <span class="hljs-attr">getFeature</span>: <span class="hljs-title function_">async</span> (<span class="hljs-attr">id</span>: <span class="hljs-built_in">string</span>) =&gt; {
+      <span class="hljs-keyword">const</span> service = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FeatureService</span>({ <span class="hljs-comment">/* 配置 */</span> });
+      <span class="hljs-keyword">return</span> <span class="hljs-keyword">await</span> service.<span class="hljs-title function_">getFeature</span>(id);
+    }
+  };
+}
+</code></pre>
+<ol start="5">
+<li><strong>使用新功能</strong></li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { createFeatureTool } <span class="hljs-keyword">from</span> <span class="hljs-string">'./tools/feature-tools'</span>;
+
+<span class="hljs-keyword">const</span> tool = <span class="hljs-title function_">createFeatureTool</span>();
+<span class="hljs-keyword">await</span> tool.<span class="hljs-title function_">getFeature</span>(<span class="hljs-string">'123'</span>);
+</code></pre>
+<h3>贡献指南</h3>
+<h4>提交代码规范</h4>
+<p>请遵循以下提交规范：</p>
+<ol>
+<li>每个提交必须有明确的提交信息</li>
+<li>保持代码格式统一</li>
+<li>提交前通过所有测试用例</li>
+</ol>
+<h4>创建新功能模块</h4>
+<ol>
+<li>在 <code>src/components/</code> 下创建新组件</li>
+<li>实现组件逻辑</li>
+<li>在示例页面中集成组件</li>
+</ol>
+<h3>项目结构</h3>
+<pre><code>project/
+├── src/
+│   ├── client/
+│   │   └── feature/
+│   │       └── feature-client.ts
+│   └── services/
+│       └── feature/
+│           └── feature-service.ts
+└── tools/
+    └── feature-tools.ts
+</code></pre>
+<h2>📄 许可证</h2>
+<p>本项目遵循 MIT 协议。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>sdd330</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/sdd330/feishu-mcp-server" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 10:15:06</em></span><span><strong>ID</strong><em>sdd330-feishu-mcp-server</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "pos": "remote",
+  "rating": 2.5,
+  "dev_lang": "typescript"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>飞书集成</span><span>MCP服务</span><span>API网关</span><span>文档处理</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

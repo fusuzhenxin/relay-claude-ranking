@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 图表生成skill Skill Details</title><meta name="description" content="架构图/流程图生成器，可直接用于汇报、技术文档、论文；
+支持多种图表：云架构图、拓扑图、流程图、思维导图、统计图表等。只需提供文字描述或示例图，即可实现图表生成，同时支持生成后再编辑！
+生成示例：https://wfiles.gtimg.cn/wupload/data/sginput_mall/048ebac84c81328be81f10e92d335783/5a3e11ba_BMS8vQUcb-ai_5fdvEpuFSLtx_Tihtov.png
+Tips:
+1 首次使用会自动安装依赖，可能需要几分钟，请耐心等待。
+2 codebuddy使用时最好指明skill，否则可能识别不到；例：用skill帮我生成一个流程图xxxx
+3 支持工具：
+| 场景 | 推荐工具 | 速度 | 质量 | 安装成本 |
+|------|---------|------|------|----------|
+| 云架构图 (AWS/GCP/Azure/K8s) | `diagrams` | ⚡ 快 | ★★★★ | 轻量 (~50MB) |
+| 数据图表 (折线/柱状/饼图) | `matplotlib` | ⚡ 快 | ★★★ | 轻量 |
+| 统计图表 (热力图/分布图) | `seaborn` | ⚡ 快 | ★★★★ | 轻量 |
+| 交互式图表 (Web/3D) | `plotly` | ⚡ 快 | ★★★★ | 轻量 |
+| 流程图/状态机 | `graphviz` | ⚡ 快 | ★★★ | 轻量 |
+| 网络拓扑/关系图 | `networkx` | ⚡ 快 | ★★★ | 轻量 |
+| **学术论文图** (神经网络/模型架构) | `TikZ` | 🐢 慢 | ★★★★★ | 重量 (~5GB) |
+| **学术论文图** (快速替代) | `matplotlib` | ⚡ 快 | ★★★ | 轻量 |
+
+
+持续优化中，欢迎反馈~"><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 图表生成skill Skill Details"><meta property="og:description" content="架构图/流程图生成器，可直接用于汇报、技术文档、论文；
+支持多种图表：云架构图、拓扑图、流程图、思维导图、统计图表等。只需提供文字描述或示例图，即可实现图表生成，同时支持生成后再编辑！
+生成示例：https://wfiles.gtimg.cn/wupload/data/sginput_mall/048ebac84c81328be81f10e92d335783/5a3e11ba_BMS8vQUcb-ai_5fdvEpuFSLtx_Tihtov.png
+Tips:
+1 首次使用会自动安装依赖，可能需要几分钟，请耐心等待。
+2 codebuddy使用时最好指明skill，否则可能识别不到；例：用skill帮我生成一个流程图xxxx
+3 支持工具：
+| 场景 | 推荐工具 | 速度 | 质量 | 安装成本 |
+|------|---------|------|------|----------|
+| 云架构图 (AWS/GCP/Azure/K8s) | `diagrams` | ⚡ 快 | ★★★★ | 轻量 (~50MB) |
+| 数据图表 (折线/柱状/饼图) | `matplotlib` | ⚡ 快 | ★★★ | 轻量 |
+| 统计图表 (热力图/分布图) | `seaborn` | ⚡ 快 | ★★★★ | 轻量 |
+| 交互式图表 (Web/3D) | `plotly` | ⚡ 快 | ★★★★ | 轻量 |
+| 流程图/状态机 | `graphviz` | ⚡ 快 | ★★★ | 轻量 |
+| 网络拓扑/关系图 | `networkx` | ⚡ 快 | ★★★ | 轻量 |
+| **学术论文图** (神经网络/模型架构) | `TikZ` | 🐢 慢 | ★★★★★ | 重量 (~5GB) |
+| **学术论文图** (快速替代) | `matplotlib` | ⚡ 快 | ★★★ | 轻量 |
+
+
+持续优化中，欢迎反馈~"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 图表生成skill Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/diagrams-generator/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/diagrams-generator/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Other</span><span>No API key required</span></div><h1>图表生成skill</h1><p>架构图/流程图生成器，可直接用于汇报、技术文档、论文；
+支持多种图表：云架构图、拓扑图、流程图、思维导图、统计图表等。只需提供文字描述或示例图，即可实现图表生成，同时支持生成后再编辑！
+生成示例：https://wfiles.gtimg.cn/wupload/data/sginput_mall/048ebac84c81328be81f10e92d335783/5a3e11ba_BMS8vQUcb-ai_5fdvEpuFSLtx_Tihtov.png
+Tips:
+1 首次使用会自动安装依赖，可能需要几分钟，请耐心等待。
+2 codebuddy使用时最好指明skill，否则可能识别不到；例：用skill帮我生成一个流程图xxxx
+3 支持工具：
+| 场景 | 推荐工具 | 速度 | 质量 | 安装成本 |
+|------|---------|------|------|----------|
+| 云架构图 (AWS/GCP/Azure/K8s) | `diagrams` | ⚡ 快 | ★★★★ | 轻量 (~50MB) |
+| 数据图表 (折线/柱状/饼图) | `matplotlib` | ⚡ 快 | ★★★ | 轻量 |
+| 统计图表 (热力图/分布图) | `seaborn` | ⚡ 快 | ★★★★ | 轻量 |
+| 交互式图表 (Web/3D) | `plotly` | ⚡ 快 | ★★★★ | 轻量 |
+| 流程图/状态机 | `graphviz` | ⚡ 快 | ★★★ | 轻量 |
+| 网络拓扑/关系图 | `networkx` | ⚡ 快 | ★★★ | 轻量 |
+| **学术论文图** (神经网络/模型架构) | `TikZ` | 🐢 慢 | ★★★★★ | 重量 (~5GB) |
+| **学术论文图** (快速替代) | `matplotlib` | ⚡ 快 | ★★★ | 轻量 |
+
+
+持续优化中，欢迎反馈~</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_373866c0</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/diagrams-generator/package/index.html" download="图表生成skill.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>3.9K</dd></div><div><dt>Installs</dt><dd>859</dd></div><div><dt>Stars</dt><dd>6</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>Diagrams Generator</h1>
+<p>Generate professional diagrams using the most suitable tool for each scenario.</p>
+<h2>工具选择矩阵</h2>
+<p>| 场景 | 推荐工具 | 速度 | 质量 | 安装成本 |
+|------|---------|------|------|----------|
+| 云架构图 (AWS/GCP/Azure/K8s) | <code>diagrams</code> | ⚡ 快 | ★★★★ | 轻量 (~50MB) |
+| 数据图表 (折线/柱状/饼图) | <code>matplotlib</code> | ⚡ 快 | ★★★ | 轻量 |
+| 统计图表 (热力图/分布图) | <code>seaborn</code> | ⚡ 快 | ★★★★ | 轻量 |
+| 交互式图表 (Web/3D) | <code>plotly</code> | ⚡ 快 | ★★★★ | 轻量 |
+| 流程图/状态机 | <code>graphviz</code> | ⚡ 快 | ★★★ | 轻量 |
+| 网络拓扑/关系图 | <code>networkx</code> | ⚡ 快 | ★★★ | 轻量 |
+| <strong>学术论文图</strong> (神经网络/模型架构) | <code>TikZ</code> | 🐢 慢 | ★★★★★ | 重量 (~4GB) |
+| <strong>学术论文图</strong> (快速替代) | <code>matplotlib</code> | ⚡ 快 | ★★★ | 轻量 |</p>
+<h2>Prerequisites (按需安装)</h2>
+<h3>基础工具 (大多数场景)</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Graphviz (diagrams 依赖)</span>
+brew install graphviz  <span class="hljs-comment"># macOS</span>
+apt-get install graphviz  <span class="hljs-comment"># Linux</span>
+
+<span class="hljs-comment"># Python 库</span>
+pip install diagrams matplotlib seaborn plotly networkx
+</code></pre>
+<h3>TikZ/LaTeX (学术论文级图表 - 可选)</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># macOS - 完整安装 (~4GB, 10-15分钟)</span>
+brew install --cask mactex
+
+<span class="hljs-comment"># macOS - 轻量安装 (~500MB)</span>
+brew install --cask basictex
+<span class="hljs-built_in">sudo</span> tlmgr install tikz-cd pgfplots standalone
+
+<span class="hljs-comment"># Linux</span>
+apt-get install texlive-full  <span class="hljs-comment"># 完整版</span>
+<span class="hljs-comment"># 或</span>
+apt-get install texlive-base texlive-pictures texlive-latex-extra  <span class="hljs-comment"># 轻量版</span>
+</code></pre>
+<h2>Workflow</h2>
+<h3>Phase 1: Requirement Understanding &amp; Tool Recommendation (MANDATORY)</h3>
+<p><strong>⚠️ CRITICAL: You MUST complete ALL steps in Phase 1 and receive explicit user confirmation BEFORE proceeding to Phase 2. DO NOT skip this phase or generate code without confirmation.</strong></p>
+<ol>
+<li>
+<p><strong>Receive input</strong>: User provides text description and/or reference image</p>
+</li>
+<li>
+<p><strong>Identify Scenario</strong>: 根据用户描述中的关键词，识别场景类型：</p>
+<p>| 检测关键词 | 场景判断 |
+|-----------|---------|
+| 架构/系统/微服务/AWS/GCP/K8s | → 云架构图 |
+| 数据/趋势/统计/柱状/折线/饼图 | → 数据图表 |
+| 交互/动态/Web/仪表板 | → 交互图表 |
+| 热力图/分布/相关性 | → 统计图表 |
+| 流程/状态机/决策树 | → 流程图 |
+| 网络/拓扑/节点/关系 | → 关系图 |
+| 论文/学术/神经网络/模型架构 | → 学术图 |</p>
+</li>
+<li>
+<p><strong>Analyze and extract</strong>:</p>
+<ul>
+<li>Components (services, databases, users, layers, etc.)</li>
+<li>Groupings/Clusters (VPC, regions, logical groups, network layers)</li>
+<li>Connections and data flows</li>
+<li>Labels and annotations</li>
+</ul>
+</li>
+<li>
+<p><strong>⚠️ MANDATORY OUTPUT - 输出以下结构化内容</strong>:</p>
+<p><strong>你必须按照以下格式输出，缺一不可：</strong></p>
+<hr>
+<p><strong>4.1 架构理解</strong> - Natural language summary of the architecture</p>
+<p><strong>4.2 组件清单</strong> - List all identified components by layer</p>
+<p><strong>4.3 连接关系</strong> - Describe all connections and data flows</p>
+<p><strong>4.4 Mermaid 预览</strong> - Provide Mermaid diagram code for quick visual preview</p>
+<p><strong>4.5 ⚠️ 工具选项表 (THIS IS REQUIRED - DO NOT SKIP)</strong></p>
+<p><strong>根据识别的场景，你必须输出对应的完整工具选项表格：</strong></p>
+<hr>
+<p><strong>场景: 云架构图 (AWS/GCP/Azure/K8s)</strong></p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>diagrams</code> | ⚡ 快 | ★★★★ | PNG/SVG | 云图标丰富，专业 |
+| <strong>B</strong> | <code>graphviz</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 通用流程图风格 |
+| <strong>C</strong> | <code>PlantUML</code> | ⚡ 快 | ★★★ | PNG/SVG | 需 Java 环境 |</p>
+<p><strong>💡 推荐</strong>: 方案 A (<code>diagrams</code>) - 专为云架构设计</p>
+<hr>
+<p><strong>场景: 数据图表 (折线/柱状/饼图/散点)</strong></p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>matplotlib</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 即开即用，最通用 |
+| <strong>B</strong> | <code>plotly</code> | ⚡ 快 | ★★★★ | HTML/PNG | 交互式，可缩放 |
+| <strong>C</strong> | <code>pyecharts</code> | ⚡ 快 | ★★★★ | HTML | 中文友好，样式丰富 |</p>
+<p><strong>💡 推荐</strong>: 静态图选 A，交互式选 B</p>
+<hr>
+<p><strong>场景: 学术论文图 (神经网络/模型架构/算法流程)</strong></p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>matplotlib</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 即开即用，适合初稿 |
+| <strong>B</strong> | <code>TikZ/LaTeX</code> | 🐢 慢 | ★★★★★ | PDF/PNG | 首次需下载 500MB-4GB |</p>
+<p><strong>💡 推荐</strong>: 赶时间选 A，正式发表选 B</p>
+<hr>
+<p><strong>场景: 流程图/状态机/决策树</strong></p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>graphviz</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 专业流程图 |
+| <strong>B</strong> | <code>mermaid-cli</code> | ⚡ 快 | ★★★ | PNG/SVG | 需 Node.js 环境 |
+| <strong>C</strong> | <code>PlantUML</code> | ⚡ 快 | ★★★ | PNG/SVG | 需 Java 环境 |</p>
+<p><strong>💡 推荐</strong>: 方案 A (<code>graphviz</code>) - 无额外依赖</p>
+<hr>
+<p><strong>场景: 网络拓扑/关系图/知识图谱</strong></p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>networkx</code> + <code>matplotlib</code> | ⚡ 快 | ★★★ | PNG/SVG | 静态图，轻量 |
+| <strong>B</strong> | <code>pyvis</code> | ⚡ 快 | ★★★★ | HTML | 交互式，可拖拽 |
+| <strong>C</strong> | <code>graphviz</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 层次布局清晰 |</p>
+<p><strong>💡 推荐</strong>: 静态选 A，交互式选 B</p>
+<hr>
+<p><strong>场景: 统计图表 (热力图/分布图/相关性矩阵)</strong></p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>seaborn</code> | ⚡ 快 | ★★★★ | PNG/SVG/PDF | 统计图专用 |
+| <strong>B</strong> | <code>matplotlib</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 更灵活，需手动配置 |
+| <strong>C</strong> | <code>plotly</code> | ⚡ 快 | ★★★★ | HTML/PNG | 交互式热力图 |</p>
+<p><strong>💡 推荐</strong>: 方案 A (<code>seaborn</code>) - 统计可视化首选</p>
+<hr>
+</li>
+<li>
+<p><strong>MANDATORY CONFIRMATION</strong> - 你必须询问用户确认：</p>
+<ul>
+<li>架构理解是否正确？</li>
+<li>组件/连接是否需要增减？</li>
+<li><strong>请选择工具方案: [A] / [B] / [C]？（或使用推荐方案）</strong></li>
+<li><strong>⚠️ DO NOT proceed to Phase 2 until user explicitly confirms AND chooses a tool</strong></li>
+</ul>
+</li>
+</ol>
+<p><strong>Required output format (MUST follow this structure):</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## 1. 架构理解</span>
+
+我理解你需要的架构图包含以下内容：[简要描述]
+
+<span class="hljs-section">## 2. 组件清单</span>
+
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**用户层**</span>: Business Analyst, Developer
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**应用层**</span>: Cloud Run (wiki-interface, evaluator)
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**数据层**</span>: Redis (Memorystore), Cloud SQL
+
+<span class="hljs-section">## 3. 连接关系</span>
+
+<span class="hljs-bullet">-</span> User → wiki-interface → evaluator
+<span class="hljs-bullet">-</span> evaluator → Redis (缓存)
+
+<span class="hljs-section">## 4. Mermaid 预览</span>
+
+<span class="hljs-code">```mermaid
+graph LR
+    User --&gt; wiki[wiki-interface]
+    wiki --&gt; eval[evaluator]
+    eval --&gt; Redis
+</span></code></pre>
+<h2>5. ⚠️ 工具选项表</h2>
+<p><strong>检测到场景</strong>: 云架构图</p>
+<p>| 方案 | 工具 | 速度 | 质量 | 输出格式 | 说明 |
+|------|------|------|------|----------|------|
+| <strong>A</strong> | <code>diagrams</code> | ⚡ 快 | ★★★★ | PNG/SVG | 云图标丰富，专业 |
+| <strong>B</strong> | <code>graphviz</code> | ⚡ 快 | ★★★ | PNG/SVG/PDF | 通用流程图风格 |
+| <strong>C</strong> | <code>PlantUML</code> | ⚡ 快 | ★★★ | PNG/SVG | 需 Java 环境 |</p>
+<p><strong>💡 推荐</strong>: 方案 A (<code>diagrams</code>) - 专为云架构设计，图标更专业</p>
+<hr>
+<h2>请确认</h2>
+<ol>
+<li>架构理解是否正确？组件是否需要增减？</li>
+<li>连接关系是否准确？</li>
+<li>布局方向偏好（左右 LR / 上下 TB）？</li>
+<li><strong>请选择工具方案: [A] / [B] / [C]？（直接回复字母，或回复"用推荐"）</strong></li>
+</ol>
+<p>确认后我将生成专业的架构图。</p>
+<pre><code>
+### Phase 2: Code Generation &amp; Execution
+
+After user confirms, generate Python code following these rules:
+
+#### Output Configuration
+```python
+with Diagram(
+    "Diagram Name",
+    filename="./pic/{subfolder}/{name}",  # Output to pic subdirectory
+    outformat=["png", "svg"],              # Both formats
+    show=False,                            # Don't auto-open
+    direction="LR"                         # Left-to-right by default
+):
+</code></pre>
+<h4>Directory Setup</h4>
+<p>Before execution, ensure output directory exists:</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> os
+os.makedirs(<span class="hljs-string">"./pic/{subfolder}"</span>, exist_ok=<span class="hljs-literal">True</span>)
+</code></pre>
+<h4>Code Structure Template</h4>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> diagrams <span class="hljs-keyword">import</span> Diagram, Cluster, Edge
+<span class="hljs-comment"># Import nodes based on cloud provider</span>
+<span class="hljs-comment"># from diagrams.gcp.compute import Run, ComputeEngine</span>
+<span class="hljs-comment"># from diagrams.aws.compute import EC2, Lambda</span>
+<span class="hljs-comment"># from diagrams.k8s.compute import Pod, Deployment</span>
+
+<span class="hljs-keyword">import</span> os
+output_dir = <span class="hljs-string">"./pic/{diagram_name}"</span>
+os.makedirs(output_dir, exist_ok=<span class="hljs-literal">True</span>)
+
+<span class="hljs-keyword">with</span> Diagram(
+    <span class="hljs-string">"{Diagram Title}"</span>,
+    filename=<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/<span class="hljs-subst">{diagram_name}</span>"</span>,
+    outformat=[<span class="hljs-string">"png"</span>, <span class="hljs-string">"svg"</span>],
+    show=<span class="hljs-literal">False</span>,
+    direction=<span class="hljs-string">"LR"</span>
+):
+    <span class="hljs-comment"># Define clusters and nodes</span>
+    <span class="hljs-keyword">with</span> Cluster(<span class="hljs-string">"Cluster Name"</span>):
+        node1 = ServiceType(<span class="hljs-string">"Label"</span>)
+    
+    <span class="hljs-comment"># Define connections</span>
+    node1 &gt;&gt; Edge(label=<span class="hljs-string">"description"</span>) &gt;&gt; node2
+</code></pre>
+<h3>Phase 3: Save Code &amp; Result Feedback</h3>
+<p>After execution:</p>
+<ol>
+<li><strong>Save the Python source code</strong> to <code>./pic/{name}/{name}.py</code> (same folder as generated images)</li>
+<li>Report generated file paths:<!-- -->
+<ul>
+<li><code>./pic/{name}/{name}.py</code> (source code)</li>
+<li><code>./pic/{name}/{name}.png</code></li>
+<li><code>./pic/{name}/{name}.svg</code></li>
+</ul>
+</li>
+<li>If errors occur, analyze and fix automatically</li>
+</ol>
+<h2>Node Import Reference</h2>
+<p>See <a href="../../../en/skills/references/diagrams-api.md/index.html">references/diagrams-api.md</a> for complete node import paths.</p>
+<h3>Quick Reference - Common Providers</h3>
+<p>| Provider | Import Pattern | Example |
+|----------|---------------|---------|
+| GCP | <code>diagrams.gcp.{category}</code> | <code>from diagrams.gcp.compute import Run</code> |
+| AWS | <code>diagrams.aws.{category}</code> | <code>from diagrams.aws.compute import EC2</code> |
+| Azure | <code>diagrams.azure.{category}</code> | <code>from diagrams.azure.compute import VM</code> |
+| K8s | <code>diagrams.k8s.{category}</code> | <code>from diagrams.k8s.compute import Pod</code> |
+| Generic | <code>diagrams.generic.{category}</code> | <code>from diagrams.generic.compute import Rack</code> |
+| On-Premise | <code>diagrams.onprem.{category}</code> | <code>from diagrams.onprem.database import PostgreSQL</code> |</p>
+<h3>Common Categories</h3>
+<ul>
+<li><code>compute</code>: EC2, Run, Pod, VM</li>
+<li><code>database</code>: RDS, SQL, PostgreSQL, Redis</li>
+<li><code>network</code>: ELB, VPC, DNS, CDN</li>
+<li><code>storage</code>: S3, GCS, PersistentDisk</li>
+<li><code>analytics</code>: BigQuery, Dataflow</li>
+<li><code>ml</code>: SageMaker, VertexAI</li>
+<li><code>security</code>: IAM, KMS, WAF</li>
+<li><code>client</code>: User, Users, Client</li>
+</ul>
+<h2>扩展能力：多种 Python 绑图库支持</h2>
+<p>除了 <code>diagrams</code> 库用于架构图，本 Skill 支持根据用户需求动态选择合适的 Python 绘图库：</p>
+<p>| 场景 | 推荐库 | 安装命令 | 适用场景 |
+|------|--------|----------|----------|
+| 云架构图 | <code>diagrams</code> | <code>pip install diagrams</code> | AWS/GCP/Azure/K8s 架构可视化 |
+| 数据可视化 | <code>matplotlib</code> | <code>pip install matplotlib</code> | 折线图、柱状图、散点图、饼图等 |
+| 统计图表 | <code>seaborn</code> | <code>pip install seaborn</code> | 高级统计图、热力图、分布图 |
+| 交互式图表 | <code>plotly</code> | <code>pip install plotly</code> | 可交互的 Web 图表、3D 图 |
+| 流程图/思维导图 | <code>graphviz</code> | <code>pip install graphviz</code> | 流程图、状态机、决策树 |
+| 网络拓扑图 | <code>networkx</code> + <code>matplotlib</code> | <code>pip install networkx</code> | 网络关系图、图论可视化 |
+| 甘特图/时序图 | <code>plotly</code> / <code>matplotlib</code> | - | 项目管理、时间线 |</p>
+<h3>动态选择策略</h3>
+<p>在 Phase 1 需求理解阶段，根据用户描述判断最适合的绘图库：</p>
+<ul>
+<li><strong>"架构图"、"系统图"、"云服务"</strong> → 使用 <code>diagrams</code></li>
+<li><strong>"数据图表"、"趋势图"、"统计"</strong> → 使用 <code>matplotlib</code> / <code>seaborn</code></li>
+<li><strong>"交互式"、"Web展示"、"可缩放"</strong> → 使用 <code>plotly</code></li>
+<li><strong>"流程图"、"状态图"、"决策树"</strong> → 使用 <code>graphviz</code></li>
+<li><strong>"关系图"、"网络拓扑"、"节点连接"</strong> → 使用 <code>networkx</code></li>
+</ul>
+<h3>示例：matplotlib 数据可视化</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> matplotlib.pyplot <span class="hljs-keyword">as</span> plt
+<span class="hljs-keyword">import</span> os
+
+output_dir = <span class="hljs-string">"./pic/data-chart"</span>
+os.makedirs(output_dir, exist_ok=<span class="hljs-literal">True</span>)
+
+<span class="hljs-comment"># 数据</span>
+months = [<span class="hljs-string">'Jan'</span>, <span class="hljs-string">'Feb'</span>, <span class="hljs-string">'Mar'</span>, <span class="hljs-string">'Apr'</span>, <span class="hljs-string">'May'</span>]
+values = [<span class="hljs-number">100</span>, <span class="hljs-number">150</span>, <span class="hljs-number">200</span>, <span class="hljs-number">180</span>, <span class="hljs-number">250</span>]
+
+plt.figure(figsize=(<span class="hljs-number">10</span>, <span class="hljs-number">6</span>))
+plt.bar(months, values, color=<span class="hljs-string">'steelblue'</span>)
+plt.title(<span class="hljs-string">'Monthly Sales'</span>)
+plt.xlabel(<span class="hljs-string">'Month'</span>)
+plt.ylabel(<span class="hljs-string">'Sales'</span>)
+plt.savefig(<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/sales-chart.png"</span>, dpi=<span class="hljs-number">150</span>, bbox_inches=<span class="hljs-string">'tight'</span>)
+plt.savefig(<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/sales-chart.svg"</span>, bbox_inches=<span class="hljs-string">'tight'</span>)
+plt.close()
+</code></pre>
+<h3>示例：plotly 交互式图表</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> plotly.express <span class="hljs-keyword">as</span> px
+<span class="hljs-keyword">import</span> os
+
+output_dir = <span class="hljs-string">"./pic/interactive-chart"</span>
+os.makedirs(output_dir, exist_ok=<span class="hljs-literal">True</span>)
+
+df = px.data.gapminder().query(<span class="hljs-string">"year == 2007"</span>)
+fig = px.scatter(df, x=<span class="hljs-string">"gdpPercap"</span>, y=<span class="hljs-string">"lifeExp"</span>, size=<span class="hljs-string">"pop"</span>, color=<span class="hljs-string">"continent"</span>,
+                 hover_name=<span class="hljs-string">"country"</span>, log_x=<span class="hljs-literal">True</span>, title=<span class="hljs-string">"GDP vs Life Expectancy"</span>)
+fig.write_html(<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/chart.html"</span>)
+fig.write_image(<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/chart.png"</span>)
+</code></pre>
+<h2>Design Best Practices</h2>
+<ol>
+<li><strong>Use Clusters</strong> for logical grouping (VPC, Region, Service Group)</li>
+<li><strong>Direction</strong>: Use <code>LR</code> (left-right) for wide diagrams, <code>TB</code> (top-bottom) for tall ones</li>
+<li><strong>Edge labels</strong>: Add <code>Edge(label="HTTP")</code> for connection descriptions</li>
+<li><strong>Consistent naming</strong>: Use clear, descriptive labels</li>
+<li><strong>Color coding</strong>: Leverage built-in provider colors for visual distinction</li>
+</ol>
+<h2>Example: GCP Architecture</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> diagrams <span class="hljs-keyword">import</span> Diagram, Cluster, Edge
+<span class="hljs-keyword">from</span> diagrams.gcp.compute <span class="hljs-keyword">import</span> Run
+<span class="hljs-keyword">from</span> diagrams.gcp.database <span class="hljs-keyword">import</span> Memorystore, SQL
+<span class="hljs-keyword">from</span> diagrams.gcp.network <span class="hljs-keyword">import</span> LoadBalancing
+<span class="hljs-keyword">from</span> diagrams.onprem.client <span class="hljs-keyword">import</span> Users
+<span class="hljs-keyword">import</span> os
+
+output_dir = <span class="hljs-string">"./pic/gcp-architecture"</span>
+os.makedirs(output_dir, exist_ok=<span class="hljs-literal">True</span>)
+
+<span class="hljs-keyword">with</span> Diagram(
+    <span class="hljs-string">"GCP Web Service"</span>,
+    filename=<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/gcp-architecture"</span>,
+    outformat=[<span class="hljs-string">"png"</span>, <span class="hljs-string">"svg"</span>],
+    show=<span class="hljs-literal">False</span>,
+    direction=<span class="hljs-string">"LR"</span>
+):
+    users = Users(<span class="hljs-string">"Users"</span>)
+    
+    <span class="hljs-keyword">with</span> Cluster(<span class="hljs-string">"Google Cloud Platform"</span>):
+        lb = LoadBalancing(<span class="hljs-string">"Load Balancer"</span>)
+        
+        <span class="hljs-keyword">with</span> Cluster(<span class="hljs-string">"Application Layer"</span>):
+            api = Run(<span class="hljs-string">"API Service"</span>)
+            worker = Run(<span class="hljs-string">"Worker Service"</span>)
+        
+        <span class="hljs-keyword">with</span> Cluster(<span class="hljs-string">"Data Layer"</span>):
+            cache = Memorystore(<span class="hljs-string">"Redis Cache"</span>)
+            db = SQL(<span class="hljs-string">"Cloud SQL"</span>)
+    
+    users &gt;&gt; lb &gt;&gt; api
+    api &gt;&gt; cache
+    api &gt;&gt; worker &gt;&gt; db
+</code></pre>
+<h2>TikZ 学术论文图 (Academic-Grade Figures)</h2>
+<p>TikZ 是 LaTeX 生态中的专业绘图工具，广泛用于顶级学术论文。适合绘制神经网络架构、模型结构、算法流程等。</p>
+<h3>检查 LaTeX 环境</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 检查是否已安装</span>
+pdflatex --version
+
+<span class="hljs-comment"># 如未安装，参考 Prerequisites 部分</span>
+</code></pre>
+<h3>TikZ 代码模板 - 神经网络</h3>
+<pre><code class="hljs language-latex">% neural_network.tex
+\documentclass[tikz,border=10pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds}
+
+\begin{document}
+\begin{tikzpicture}[
+    node distance=1.5cm,
+    layer/.style={rectangle, draw, minimum width=2cm, minimum height=0.8cm, align=center},
+    arrow/.style={-{Stealth[scale=1.2]}, thick}
+]
+
+% 输入层
+\node[layer, fill=blue!20] (input) {Input\\$x \in \mathbb{R}^{784}$};
+
+% 隐藏层
+\node[layer, fill=green!20, right=of input] (hidden1) {Hidden Layer\\ReLU, 256};
+\node[layer, fill=green!20, right=of hidden1] (hidden2) {Hidden Layer\\ReLU, 128};
+
+% 输出层
+\node[layer, fill=red!20, right=of hidden2] (output) {Output\\Softmax, 10};
+
+% 连接箭头
+\draw[arrow] (input) -- (hidden1);
+\draw[arrow] (hidden1) -- (hidden2);
+\draw[arrow] (hidden2) -- (output);
+
+\end{tikzpicture}
+\end{document}
+</code></pre>
+<h3>TikZ 代码模板 - Transformer 架构 (V5 最佳实践)</h3>
+<pre><code class="hljs language-latex">% transformer_v5.tex - 完整 Encoder-Decoder 架构
+\documentclass[tikz,border=15pt]{standalone}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+
+% ===== Material Design 配色 =====
+\definecolor{orange1}{HTML}{FFB74D}   % Attention
+\definecolor{blue1}{HTML}{64B5F6}     % FFN
+\definecolor{green1}{HTML}{81C784}    % Norm
+\definecolor{purple1}{HTML}{BA68C8}   % Embedding
+\definecolor{pink1}{HTML}{F48FB1}     % Softmax
+\definecolor{yellow1}{HTML}{FFF176}   % Positional
+\definecolor{gray1}{HTML}{BDBDBD}     % Linear
+
+\begin{document}
+\begin{tikzpicture}[
+    % ===== 样式系统：基础样式 + 继承 =====
+    box/.style={
+        rectangle, draw=black!70, line width=0.5pt,
+        minimum width=2.4cm, minimum height=0.7cm,
+        align=center, font=\footnotesize\sffamily, rounded corners=2pt,
+    },
+    attn/.style={box, fill=orange1},
+    ffn/.style={box, fill=blue1},
+    norm/.style={box, fill=green1!70, minimum height=0.55cm, font=\scriptsize\sffamily},
+    emb/.style={box, fill=purple1!60},
+    posenc/.style={box, fill=yellow1!80, minimum width=2cm, minimum height=0.5cm, font=\scriptsize\sffamily},
+    lin/.style={box, fill=gray1},
+    soft/.style={box, fill=pink1},
+    addcircle/.style={circle, draw=black!70, fill=white, inner sep=0pt, minimum size=14pt, font=\scriptsize},
+    % ===== 三级箭头系统 =====
+    arr/.style={-{Stealth[length=5pt, width=4pt]}, line width=0.5pt, black!70},
+    arrgray/.style={-{Stealth[length=4pt, width=3pt]}, line width=0.4pt, black!40},
+    arrblue/.style={-{Stealth[length=5pt, width=4pt]}, line width=0.7pt, blue!60},
+]
+
+% ===== 间距变量 =====
+\def\gap{0.45}
+\def\biggap{0.7}
+
+% ==================== ENCODER ====================
+\node[font=\small\sffamily] (inputs) at (0, 0) {Inputs};
+\node[emb, above=\biggap of inputs] (enc_emb) {Input Embedding};
+\node[addcircle, above=\gap of enc_emb] (enc_add) {$+$};
+\node[posenc, left=0.6cm of enc_add] (enc_pos) {\scriptsize Positional Encoding};
+
+\node[attn, above=\biggap of enc_add] (enc_mha) {Multi-Head\\Attention};
+\node[norm, above=\gap of enc_mha] (enc_n1) {Add \&amp; Norm};
+\node[ffn, above=\gap of enc_n1] (enc_ff) {Feed Forward};
+\node[norm, above=\gap of enc_ff] (enc_n2) {Add \&amp; Norm};
+
+% Encoder 连线
+\draw[arr] (inputs) -- (enc_emb);
+\draw[arr] (enc_emb) -- (enc_add);
+\draw[arr] (enc_pos) -- (enc_add);
+\draw[arr] (enc_add) -- (enc_mha);
+\draw[arr] (enc_mha) -- (enc_n1);
+\draw[arr] (enc_n1) -- (enc_ff);
+\draw[arr] (enc_ff) -- (enc_n2);
+
+% Encoder 残差连接 (微偏移 + 左右交替)
+\draw[arrgray] ($(enc_add.north)+(0.05,0)$) -- ++(0,0.25) -| ($(enc_mha.east)+(0.4,0)$) |- (enc_n1.east);
+\draw[arrgray] ($(enc_n1.north)+(0.05,0)$) -- ++(0,0.15) -| ($(enc_ff.west)+(-0.4,0)$) |- (enc_n2.west);
+
+% Encoder 框 (背景层 + 淡色)
+\begin{scope}[on background layer]
+\node[draw=black!40, line width=0.8pt, inner xsep=18pt, inner ysep=10pt, rounded corners=4pt, 
+      fit=(enc_mha)(enc_n1)(enc_ff)(enc_n2)] (enc_box) {};
+\end{scope}
+\node[font=\scriptsize\sffamily, anchor=west] at ($(enc_box.north east)+(0.1,-0.1)$) {$\times N$};
+
+% ==================== DECODER ====================
+\begin{scope}[xshift=5.5cm]
+\node[font=\small\sffamily, align=center] (outputs) at (0, 0) {Outputs\\[-3pt]{\tiny(shifted right)}};
+\node[emb, above=\biggap of outputs] (dec_emb) {Output Embedding};
+\node[addcircle, above=\gap of dec_emb] (dec_add) {$+$};
+\node[posenc, right=0.6cm of dec_add] (dec_pos) {\scriptsize Positional Encoding};
+
+\node[attn, above=\biggap of dec_add] (dec_mha1) {Masked\\Multi-Head Attention};
+\node[norm, above=\gap of dec_mha1] (dec_n1) {Add \&amp; Norm};
+\node[attn, above=\gap of dec_n1] (dec_mha2) {Multi-Head\\Attention};
+\node[norm, above=\gap of dec_mha2] (dec_n2) {Add \&amp; Norm};
+\node[ffn, above=\gap of dec_n2] (dec_ff) {Feed Forward};
+\node[norm, above=\gap of dec_ff] (dec_n3) {Add \&amp; Norm};
+
+% Decoder 连线
+\draw[arr] (outputs) -- (dec_emb);
+\draw[arr] (dec_emb) -- (dec_add);
+\draw[arr] (dec_pos) -- (dec_add);
+\draw[arr] (dec_add) -- (dec_mha1);
+\draw[arr] (dec_mha1) -- (dec_n1);
+\draw[arr] (dec_n1) -- (dec_mha2);
+\draw[arr] (dec_mha2) -- (dec_n2);
+\draw[arr] (dec_n2) -- (dec_ff);
+\draw[arr] (dec_ff) -- (dec_n3);
+
+% Decoder 残差连接
+\draw[arrgray] ($(dec_add.north)+(-0.05,0)$) -- ++(0,0.25) -| ($(dec_mha1.west)+(-0.4,0)$) |- (dec_n1.west);
+\draw[arrgray] ($(dec_n1.north)+(-0.05,0)$) -- ++(0,0.15) -| ($(dec_mha2.east)+(0.4,0)$) |- (dec_n2.east);
+\draw[arrgray] ($(dec_n2.north)+(-0.05,0)$) -- ++(0,0.15) -| ($(dec_ff.west)+(-0.4,0)$) |- (dec_n3.west);
+
+% Decoder 框
+\begin{scope}[on background layer]
+\node[draw=black!40, line width=0.8pt, inner xsep=18pt, inner ysep=10pt, rounded corners=4pt, 
+      fit=(dec_mha1)(dec_n1)(dec_mha2)(dec_n2)(dec_ff)(dec_n3)] (dec_box) {};
+\end{scope}
+\node[font=\scriptsize\sffamily, anchor=west] at ($(dec_box.north east)+(0.1,-0.1)$) {$\times N$};
+
+% Output 层
+\node[lin, above=\biggap of dec_n3] (linear) {Linear};
+\node[soft, above=\gap of linear] (softmax) {Softmax};
+\node[font=\small\sffamily, above=\gap of softmax] (outprob) {Output Probabilities};
+\draw[arr] (dec_n3) -- (linear);
+\draw[arr] (linear) -- (softmax);
+\draw[arr] (softmax) -- (outprob);
+\end{scope}
+
+% ==================== Encoder → Decoder (蓝色高亮) ====================
+\draw[arrblue] (enc_n2.north) -- ++(0,0.4) -| ++(1.8,0) |- (dec_mha2.west);
+
+% 标签 (灰色淡化)
+\node[font=\small\sffamily\bfseries, gray!80, above=0.15cm of enc_box.north] {Encoder};
+\node[font=\small\sffamily\bfseries, gray!80, above=0.15cm of dec_box.north] {Decoder};
+
+\end{tikzpicture}
+\end{document}
+</code></pre>
+<p><strong>V5 设计要点</strong>：</p>
+<ul>
+<li><strong>样式继承</strong>: <code>attn/.style={box, fill=orange1}</code> 避免重复代码</li>
+<li><strong>三级箭头</strong>: 主连接 / 残差 / 跨模块，主次分明</li>
+<li><strong>间距变量</strong>: <code>\gap</code> / <code>\biggap</code> 全局统一</li>
+<li><strong>残差偏移</strong>: <code>+(0.05,0)</code> 微偏移避免重叠，左右交替绕行</li>
+<li><strong>背景层框</strong>: <code>on background layer</code> + <code>black!40</code> 淡色不抢眼</li>
+</ul>
+<h3>TikZ 编译与输出</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 生成 PDF (矢量图，推荐，直接用于论文)</span>
+pdflatex neural_network.tex
+</code></pre>
+<h3>TikZ 完整工作流</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> subprocess
+<span class="hljs-keyword">import</span> os
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">compile_tikz</span>(<span class="hljs-params">tex_file, output_dir=<span class="hljs-string">"./pic/tikz"</span></span>):
+    <span class="hljs-string">"""编译 TikZ 文件生成 PDF"""</span>
+    os.makedirs(output_dir, exist_ok=<span class="hljs-literal">True</span>)
+    
+    <span class="hljs-comment"># 编译 LaTeX</span>
+    result = subprocess.run(
+        [<span class="hljs-string">"pdflatex"</span>, <span class="hljs-string">"-output-directory"</span>, output_dir, tex_file],
+        capture_output=<span class="hljs-literal">True</span>, text=<span class="hljs-literal">True</span>
+    )
+    
+    <span class="hljs-keyword">if</span> result.returncode != <span class="hljs-number">0</span>:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">f"LaTeX 编译失败:\n<span class="hljs-subst">{result.stderr}</span>"</span>)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+    
+    <span class="hljs-comment"># 获取生成的 PDF 路径</span>
+    base_name = os.path.splitext(os.path.basename(tex_file))[<span class="hljs-number">0</span>]
+    pdf_path = os.path.join(output_dir, <span class="hljs-string">f"<span class="hljs-subst">{base_name}</span>.pdf"</span>)
+    
+    <span class="hljs-comment"># 清理临时文件</span>
+    <span class="hljs-keyword">for</span> ext <span class="hljs-keyword">in</span> [<span class="hljs-string">".aux"</span>, <span class="hljs-string">".log"</span>]:
+        tmp_file = os.path.join(output_dir, <span class="hljs-string">f"<span class="hljs-subst">{base_name}</span><span class="hljs-subst">{ext}</span>"</span>)
+        <span class="hljs-keyword">if</span> os.path.exists(tmp_file):
+            os.remove(tmp_file)
+    
+    <span class="hljs-keyword">return</span> pdf_path
+
+<span class="hljs-comment"># 使用示例</span>
+<span class="hljs-comment"># compile_tikz("neural_network.tex", "./pic/neural-net")</span>
+</code></pre>
+<h3>matplotlib 快速替代方案 (无需 LaTeX)</h3>
+<p>当用户选择快速方案时，使用 matplotlib 绘制学术风格图：</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> matplotlib.pyplot <span class="hljs-keyword">as</span> plt
+<span class="hljs-keyword">import</span> matplotlib.patches <span class="hljs-keyword">as</span> patches
+<span class="hljs-keyword">import</span> os
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">draw_neural_network_matplotlib</span>(<span class="hljs-params">output_dir=<span class="hljs-string">"./pic/nn-matplotlib"</span></span>):
+    <span class="hljs-string">"""使用 matplotlib 绘制神经网络架构图"""</span>
+    os.makedirs(output_dir, exist_ok=<span class="hljs-literal">True</span>)
+    
+    fig, ax = plt.subplots(figsize=(<span class="hljs-number">12</span>, <span class="hljs-number">6</span>))
+    ax.set_xlim(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>)
+    ax.set_ylim(<span class="hljs-number">0</span>, <span class="hljs-number">4</span>)
+    ax.axis(<span class="hljs-string">'off'</span>)
+    
+    <span class="hljs-comment"># 定义层的位置和颜色</span>
+    layers = [
+        {<span class="hljs-string">"x"</span>: <span class="hljs-number">1</span>, <span class="hljs-string">"label"</span>: <span class="hljs-string">"Input\n784"</span>, <span class="hljs-string">"color"</span>: <span class="hljs-string">"#a8d5e5"</span>},
+        {<span class="hljs-string">"x"</span>: <span class="hljs-number">3</span>, <span class="hljs-string">"label"</span>: <span class="hljs-string">"Hidden\n256"</span>, <span class="hljs-string">"color"</span>: <span class="hljs-string">"#b8e0b8"</span>},
+        {<span class="hljs-string">"x"</span>: <span class="hljs-number">5</span>, <span class="hljs-string">"label"</span>: <span class="hljs-string">"Hidden\n128"</span>, <span class="hljs-string">"color"</span>: <span class="hljs-string">"#b8e0b8"</span>},
+        {<span class="hljs-string">"x"</span>: <span class="hljs-number">7</span>, <span class="hljs-string">"label"</span>: <span class="hljs-string">"Hidden\n64"</span>, <span class="hljs-string">"color"</span>: <span class="hljs-string">"#b8e0b8"</span>},
+        {<span class="hljs-string">"x"</span>: <span class="hljs-number">9</span>, <span class="hljs-string">"label"</span>: <span class="hljs-string">"Output\n10"</span>, <span class="hljs-string">"color"</span>: <span class="hljs-string">"#f5b8b8"</span>},
+    ]
+    
+    <span class="hljs-comment"># 绘制层</span>
+    <span class="hljs-keyword">for</span> layer <span class="hljs-keyword">in</span> layers:
+        rect = patches.FancyBboxPatch(
+            (layer[<span class="hljs-string">"x"</span>] - <span class="hljs-number">0.5</span>, <span class="hljs-number">1.5</span>), <span class="hljs-number">1</span>, <span class="hljs-number">1.5</span>,
+            boxstyle=<span class="hljs-string">"round,pad=0.05,rounding_size=0.1"</span>,
+            facecolor=layer[<span class="hljs-string">"color"</span>], edgecolor=<span class="hljs-string">"black"</span>, linewidth=<span class="hljs-number">1.5</span>
+        )
+        ax.add_patch(rect)
+        ax.text(layer[<span class="hljs-string">"x"</span>], <span class="hljs-number">2.25</span>, layer[<span class="hljs-string">"label"</span>], ha=<span class="hljs-string">'center'</span>, va=<span class="hljs-string">'center'</span>, fontsize=<span class="hljs-number">10</span>, fontweight=<span class="hljs-string">'bold'</span>)
+    
+    <span class="hljs-comment"># 绘制箭头</span>
+    <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-built_in">len</span>(layers) - <span class="hljs-number">1</span>):
+        ax.annotate(<span class="hljs-string">''</span>, xy=(layers[i+<span class="hljs-number">1</span>][<span class="hljs-string">"x"</span>] - <span class="hljs-number">0.5</span>, <span class="hljs-number">2.25</span>), xytext=(layers[i][<span class="hljs-string">"x"</span>] + <span class="hljs-number">0.5</span>, <span class="hljs-number">2.25</span>),
+                    arrowprops=<span class="hljs-built_in">dict</span>(arrowstyle=<span class="hljs-string">'-&gt;'</span>, color=<span class="hljs-string">'gray'</span>, lw=<span class="hljs-number">1.5</span>))
+    
+    plt.title(<span class="hljs-string">"Neural Network Architecture"</span>, fontsize=<span class="hljs-number">14</span>, fontweight=<span class="hljs-string">'bold'</span>, pad=<span class="hljs-number">20</span>)
+    plt.tight_layout()
+    plt.savefig(<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/neural_network.png"</span>, dpi=<span class="hljs-number">150</span>, bbox_inches=<span class="hljs-string">'tight'</span>, facecolor=<span class="hljs-string">'white'</span>)
+    plt.savefig(<span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/neural_network.svg"</span>, bbox_inches=<span class="hljs-string">'tight'</span>, facecolor=<span class="hljs-string">'white'</span>)
+    plt.close()
+    
+    <span class="hljs-keyword">return</span> <span class="hljs-string">f"<span class="hljs-subst">{output_dir}</span>/neural_network.png"</span>
+
+<span class="hljs-comment"># 使用示例</span>
+<span class="hljs-comment"># draw_neural_network_matplotlib()</span>
+</code></pre>
+<h2>输出格式指南</h2>
+<p>| 格式 | 适用场景 | 工具支持 |
+|------|---------|---------|
+| <strong>PNG</strong> | 通用展示、PPT、网页 | 所有工具 |
+| <strong>SVG</strong> | 网页嵌入、可缩放 | matplotlib, diagrams, plotly |
+| <strong>PDF</strong> | 论文插图、打印 | TikZ (原生), matplotlib |
+| <strong>HTML</strong> | 交互式展示 | plotly |</p>
+<h3>按需转换</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># PNG → 其他格式 (使用 Pillow)</span>
+<span class="hljs-keyword">from</span> PIL <span class="hljs-keyword">import</span> Image
+img = Image.<span class="hljs-built_in">open</span>(<span class="hljs-string">"diagram.png"</span>)
+img.save(<span class="hljs-string">"diagram.jpg"</span>, quality=<span class="hljs-number">95</span>)
+
+<span class="hljs-comment"># PDF → PNG (使用 pdf2image)</span>
+<span class="hljs-keyword">from</span> pdf2image <span class="hljs-keyword">import</span> convert_from_path
+images = convert_from_path(<span class="hljs-string">"diagram.pdf"</span>, dpi=<span class="hljs-number">300</span>)
+images[<span class="hljs-number">0</span>].save(<span class="hljs-string">"diagram.png"</span>, <span class="hljs-string">"PNG"</span>)
+
+<span class="hljs-comment"># SVG → PNG (使用 cairosvg)</span>
+<span class="hljs-keyword">import</span> cairosvg
+cairosvg.svg2png(url=<span class="hljs-string">"diagram.svg"</span>, write_to=<span class="hljs-string">"diagram.png"</span>, scale=<span class="hljs-number">2</span>)
+</code></pre>
+<h2>TikZ 学术图表美化指南</h2>
+<p>详见 <a href="../../../en/skills/references/styling-guide.md/index.html">references/styling-guide.md</a>，涵盖：</p>
+<p>| 章节 | 内容 |
+|------|------|
+| 配色策略 | Material Design 7色方案、透明度微调 |
+| 样式系统 | 继承机制、尺寸区分 |
+| 字体层级 | <code>\small</code> → <code>\footnotesize</code> → <code>\scriptsize</code> → <code>\tiny</code> |
+| 间距系统 | <code>\gap</code> / <code>\biggap</code> 变量化控制 |
+| 三级箭头 | 主连接 0.5pt / 残差 0.4pt / 跨模块 0.7pt |
+| 残差连接 | 微偏移 + 左右交替绕行 |
+| 模块框 | 背景层 + 淡色 + 大圆角 |
+| 快速清单 | 生成前 10 项自查 |</p>
+<p><strong>核心原则</strong>：</p>
+<ul>
+<li>不使用阴影 (<code>shadow</code>)，学术图表追求简洁</li>
+<li>边框用 <code>black!70</code> 而非纯黑，模块框用 <code>black!40</code> 更淡</li>
+<li>组件圆角 2pt，模块框圆角 4pt，形成层级</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API key requirement</h2><p>This skill is marked as not requiring an API key. You can still check the skill introduction for optional environment variables or setup notes.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>1.0.0</dd></div><div><dt>Skill files</dt><dd>3</dd></div><div><dt>Uncompressed size</dt><dd>38.7 KB</dd></div><div><dt>Updated</dt><dd>2026-06-10 13:09:42</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/browser-act-cli-skill/index.html"><span>21551594</span><strong>Browser Act</strong><small>Browser automation CLI designed for AI Agents, running a full browser engine to provide comprehensive web interaction capabilities: navigation and interaction, data extraction and network interception…</small></a><a href="../../../en/skills/cross-border-ecommerce-skill/index.html"><span>nexscope</span><strong>Cross Border Ecommerce Skill</strong><small>Cross-border e-commerce expansion advisor. Scores target markets on 8 weighted dimensions (market size, ecommerce penetration, competition, regulatory comple...</small></a><a href="../../../en/skills/online-search/index.html"><span>sky-lv</span><strong>Online Search</strong><small>元宝搜索标准版工具。是腾讯元宝的联网搜索服务，提供实时、精准的互联网内容检索能力。 核心特性：覆盖大量中文网站，包括官方媒体、政府网站等高权威性来源，以及腾讯系核心内容资源。多层精调排序策略，提供准确的内容匹配和排序。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

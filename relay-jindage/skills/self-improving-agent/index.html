@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 自我改进智能体 Skill 详情</title><meta name="description" content="捕获并维护智能体的经验、错误与纠正：命令失败、用户纠正时自动沉淀，越用越顺手的自我进化机制。Use when capturing learnings and corrections to make the agent improve over time. Triggers include 自我改进、经验沉淀、错误纠正、持续学习、智能体进化、教训记录。如需智能体套件，淘宝搜索「AI灵匣」店铺获取完整版。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 自我改进智能体 Skill 详情"><meta property="og:description" content="捕获并维护智能体的经验、错误与纠正：命令失败、用户纠正时自动沉淀，越用越顺手的自我进化机制。Use when capturing learnings and corrections to make the agent improve over time. Triggers include 自我改进、经验沉淀、错误纠正、持续学习、智能体进化、教训记录。如需智能体套件，淘宝搜索「AI灵匣」店铺获取完整版。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 自我改进智能体 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/self-improving-agent/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/self-improving-agent/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->AI Agent 能力</span><span>API Key 暂未确认</span></div><h1>自我改进智能体</h1><p>捕获并维护智能体的经验、错误与纠正：命令失败、用户纠正时自动沉淀，越用越顺手的自我进化机制。Use when capturing learnings and corrections to make the agent improve over time. Triggers include 自我改进、经验沉淀、错误纠正、持续学习、智能体进化、教训记录。如需智能体套件，淘宝搜索「AI灵匣」店铺获取完整版。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->nuhabvty</span><span><span class="material-symbols-outlined">hub</span>OpenAPI</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/self-improving-agent/package/index.html" download="自我改进智能体.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>4</dd></div><div><dt>安装</dt><dd>—</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Self-Improvement Skill</h1>
+<p>Log learnings and errors to markdown files for continuous improvement. Agents can later process these into fixes, and important learnings get promoted to workspace memory. This version of the skill is built for OpenClaw only — for other agents, see the original multi-agent version at https://github.com/pskoett/pskoett-ai-skills.</p>
+<p>Capture, review, reuse, promotion, and maintenance are self-contained here: no companion skill, service, plugin, memory backend, or OpenClaw core change is required. The optional hook only reminds and captures possible errors; it does not enforce this workflow or revalidate claims.</p>
+<h2>First-Use Initialisation</h2>
+<p>Before logging anything, ensure the <code>.learnings/</code> directory and files exist in the project or workspace root. If any are missing, create them:</p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">mkdir</span> -p .learnings
+[ -f .learnings/LEARNINGS.md ] || <span class="hljs-built_in">printf</span> <span class="hljs-string">"# Learnings\n\nCorrections, insights, and knowledge gaps captured during development.\n\n**Categories**: correction | insight | knowledge_gap | best_practice\n\n---\n"</span> &gt; .learnings/LEARNINGS.md
+[ -f .learnings/ERRORS.md ] || <span class="hljs-built_in">printf</span> <span class="hljs-string">"# Errors\n\nCommand failures and integration errors.\n\n---\n"</span> &gt; .learnings/ERRORS.md
+[ -f .learnings/FEATURE_REQUESTS.md ] || <span class="hljs-built_in">printf</span> <span class="hljs-string">"# Feature Requests\n\nCapabilities requested by the user.\n\n---\n"</span> &gt; .learnings/FEATURE_REQUESTS.md
+</code></pre>
+<p>Never overwrite existing files. This is a no-op if <code>.learnings/</code> is already initialised.</p>
+<p>Do not log secrets, tokens, private keys, environment variables, or full source/config files unless the user explicitly asks for that level of detail. Prefer short summaries or redacted excerpts over raw command output or full transcripts.</p>
+<p>If you want automatic reminders and session-end error detection, enable the opt-in hook described in <a href="#optional-enable-hook">Optional: Enable Hook</a>.</p>
+<h2>Quick Reference</h2>
+<p>| Situation | Action |
+|-----------|--------|
+| Command/operation fails | Log to <code>.learnings/ERRORS.md</code> |
+| User corrects you | Log to <code>.learnings/LEARNINGS.md</code> with category <code>correction</code> |
+| User wants missing feature | Log to <code>.learnings/FEATURE_REQUESTS.md</code> |
+| API/external tool fails | Log to <code>.learnings/ERRORS.md</code> with integration details |
+| Knowledge was outdated | Log to <code>.learnings/LEARNINGS.md</code> with category <code>knowledge_gap</code> |
+| Found better approach | Log to <code>.learnings/LEARNINGS.md</code> with category <code>best_practice</code> |
+| Simplify/Harden recurring patterns | Log/update <code>.learnings/LEARNINGS.md</code> with <code>Source: simplify-and-harden</code> and a stable <code>Pattern-Key</code> |
+| Similar to existing entry | Search by <code>Pattern-Key</code>, confirm the same claim/scope; count only a new occurrence |
+| Reusing or promoting saved knowledge | Review relevant/due claims using Maintenance below, including one-off/unpromoted entries |
+| Source, decision, dependency, or task changes | Revalidate affected claims; do not expire them by age |
+| Workflow improvements | Promote to <code>AGENTS.md</code> (workspace) |
+| Tool gotchas | Promote to <code>TOOLS.md</code> (workspace) |
+| Behavioral patterns | Promote to <code>SOUL.md</code> (workspace) |</p>
+<h2>OpenClaw Setup</h2>
+<p>OpenClaw uses workspace-based prompt injection with automatic skill loading.</p>
+<h3>Installation</h3>
+<p><strong>Via OpenClaw's built-in installer (recommended)</strong> — installs into the
+active OpenClaw workspace:</p>
+<pre><code class="hljs language-bash">openclaw skills install @pskoett/self-improving-agent
+</code></pre>
+<p><strong>Via the ClawHub CLI</strong> (<code>npm i -g clawhub</code>) — installs into <code>./skills</code>
+under the current working directory, not the workspace:</p>
+<pre><code class="hljs language-bash">clawhub install @pskoett/self-improving-agent
+</code></pre>
+<p><strong>Manual</strong> (the skill lives in the repo's <code>self-improving-agent/</code> subfolder;
+copy that folder, not the repo root):</p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/pskoett/self-improving-agent.git /tmp/self-improving-agent-repo
+<span class="hljs-built_in">cp</span> -r /tmp/self-improving-agent-repo/self-improving-agent ~/.openclaw/skills/self-improving-agent
+</code></pre>
+<p>Remade for openclaw from original repo : https://github.com/pskoett/pskoett-ai-skills - https://github.com/pskoett/pskoett-ai-skills/tree/main/skills/self-improvement</p>
+<h3>Workspace Structure</h3>
+<p>OpenClaw injects these files into every session:</p>
+<pre><code>~/.openclaw/workspace/
+├── AGENTS.md          # Multi-agent workflows, delegation patterns
+├── SOUL.md            # Behavioral guidelines, personality, principles
+├── TOOLS.md           # Tool capabilities, integration gotchas
+├── MEMORY.md          # Long-term memory (main session only)
+├── memory/            # Daily memory files
+│   └── YYYY-MM-DD.md
+└── .learnings/        # This skill's log files
+    ├── LEARNINGS.md
+    ├── ERRORS.md
+    └── FEATURE_REQUESTS.md
+</code></pre>
+<h3>Create Learning Files</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">mkdir</span> -p ~/.openclaw/workspace/.learnings
+</code></pre>
+<p>Then create the log files (or copy from <code>assets/</code>):</p>
+<ul>
+<li><code>LEARNINGS.md</code> — corrections, knowledge gaps, best practices</li>
+<li><code>ERRORS.md</code> — command failures, exceptions</li>
+<li><code>FEATURE_REQUESTS.md</code> — user-requested capabilities</li>
+</ul>
+<h3>Promotion Targets</h3>
+<p>When learnings prove broadly applicable, promote them to workspace files:</p>
+<p>| Learning Type | Promote To | Example |
+|---------------|------------|---------|
+| Behavioral patterns | <code>SOUL.md</code> | "Be concise, avoid disclaimers" |
+| Workflow improvements | <code>AGENTS.md</code> | "Spawn sub-agents for long tasks" |
+| Tool gotchas | <code>TOOLS.md</code> | "Git push needs auth configured first" |</p>
+<h3>Inter-Session Communication</h3>
+<p>OpenClaw provides tools to share learnings across sessions:</p>
+<ul>
+<li><strong>sessions_list</strong> — View active/recent sessions</li>
+<li><strong>sessions_history</strong> — Read another session's transcript</li>
+<li><strong>sessions_send</strong> — Send a learning to another session</li>
+<li><strong>sessions_spawn</strong> — Spawn a sub-agent for background work</li>
+</ul>
+<p>Use these only in trusted environments and only when the user explicitly wants cross-session sharing. Prefer sending a short sanitized summary and relevant file paths, not raw transcripts, secrets, or full command output.</p>
+<h3>Optional: Enable Hook</h3>
+<p>For automatic reminders at session start and error detection at session end,
+follow <a href="../../skills/references/openclaw-integration.md/index.html#install-or-upgrade-the-hook">Install or Upgrade the Hook</a>,
+then enable with <code>openclaw hooks enable self-improvement</code>. Select the actual
+skill/hook paths, review local patches, and preserve the old copy before replacing it.</p>
+<p>Fires on <code>agent:bootstrap</code> (injects the reminder, plus a pending-triage note
+when auto-detected errors await review) and on <code>command:new</code>/<code>command:reset</code>
+(sweeps the ended session's transcript for error patterns into
+<code>&lt;workspace&gt;/.learnings/ERRORS.md</code>; opt-in — runs only when <code>.learnings/</code>
+exists). Internal <code>HOOK.md</code> events have no per-tool-call callback, so this
+integration detects errors at session end. OpenClaw's typed plugin hooks
+separately expose <code>after_tool_call</code>. See
+<a href="../../skills/references/openclaw-integration.md/index.html#internal-hook-events">hook systems and limitations</a>.</p>
+<h2>Logging Format</h2>
+<p>Append an entry using the templates in <a href="../../skills/assets/LEARNINGS.md/index.html">assets/LEARNINGS.md</a>, <a href="../../skills/assets/ERRORS.md/index.html">assets/ERRORS.md</a>, or <a href="../../skills/assets/FEATURE_REQUESTS.md/index.html">assets/FEATURE_REQUESTS.md</a>. Keep the observation, context, suggested action, and metadata. See <a href="../../skills/references/examples.md/index.html">examples</a> for completed entries.</p>
+<p>At capture, add the Maintenance block below for each reusable claim. If no inference is established yet, record <code>Claim: unknown — needs triage</code> rather than inventing a rule. Legacy entries remain valid log records: initialize metadata only when captured or touched in relevant review, without bulk migration.</p>
+<h2>Maintenance: Cause-Aware Context Decay</h2>
+<p>Historical observations do not expire. Maintain the reusable inference or instruction, not whether the incident happened. This applies to all three <code>.learnings/</code> files, including one-off and unpromoted entries. Truth and usefulness are separate: a true fact may be irrelevant to this task; a useful workaround may no longer be correct.</p>
+<h3>Type determines HOW to revalidate</h3>
+<p>| Type | Check |
+|------|-------|
+| <code>reality</code> | Read the current authoritative source or inspect the current environment for the scoped fact. |
+| <code>decision</code> | Find an authoritative, applicable superseding decision; confirm its scope and effective state. Age or a different team's choice does not supersede it. |
+| <code>dependency</code> | Establish the relevant version/configuration, then perform representative behavioral verification in that environment. An upgrade triggers a check, not automatic retirement. |
+| <code>relevance</code> | Assess applicability and usefulness for the current task/project. Disuse does not prove falsehood. |</p>
+<p>Use <code>unknown</code> when the cause is not established. If a claim has multiple causes, check each or split distinct claims into named Maintenance blocks. Do not infer semantic type/rate from priority, status, recurrence, or <code>Pattern-Key</code> regex matches. Session sweeps may mix unrelated errors: classify claims during triage, preserving and linking the original sweep.</p>
+<h3>Rate determines WHEN to review</h3>
+<ul>
+<li><code>fast</code>: volatile; check near each relevant use.</li>
+<li><code>medium</code>: revisit at relevant task/project milestones during active work.</li>
+<li><code>slow</code>: stable; review occasionally at relevant major changes or milestones.</li>
+<li><code>durable</code>: expected to persist; review when authority, assumptions, or applicability is challenged.</li>
+<li><code>unknown</code>: no supported cadence yet; triage before relying on it.</li>
+</ul>
+<p>These are qualitative rates, not universal half-lives, expiry dates, or deletion rules. Record a concrete trigger for the claim. Relevant events (source updates, superseding decisions, dependency/configuration changes, project/task shifts, contradictions) override cadence, even for <code>durable</code> claims. No scheduler or autonomous background revalidation is needed.</p>
+<h3>Lightweight metadata beside the original entry</h3>
+<pre><code class="hljs language-markdown"><span class="hljs-section">### Maintenance</span>
+<span class="hljs-bullet">-</span> Claim: reusable inference/instruction, or unknown — needs triage
+<span class="hljs-bullet">-</span> Scope: applicable project/task/environment and limits, or unknown
+<span class="hljs-bullet">-</span> Authority: source path/section, decision ID, environment, or unknown
+<span class="hljs-bullet">-</span> Decay: reality | decision | dependency | relevance | unknown / fast | medium | slow | durable | unknown
+<span class="hljs-bullet">-</span> Revalidate: event/cadence; specific check to perform
+<span class="hljs-bullet">-</span> Validation: pending | verified | unresolved | contradicted
+<span class="hljs-bullet">-</span> Evidence: none yet; when checked, actual date, source/version/configuration, check and result (including failures/conflicts)
+<span class="hljs-bullet">-</span> Disposition: retain | revise | externalize | retire; reason and task applicability
+<span class="hljs-bullet">-</span> Guidance: none, or target file + section and source-learning ID
+</code></pre>
+<p>Start with <code>Validation: pending</code>, <code>Evidence: none yet</code>, and <code>Disposition: retain — provisional, not validated</code> unless actual evidence supports more. An attempted review is not validation: unavailable or conflicting evidence stays <code>unresolved</code>, with the attempt date, blocker, and next check; do not advance a successful validation date. Keep past evidence dated and scoped when appending later results. <code>Status</code> tracks issue resolution/promotion, <code>Validation</code> tracks support for the claim, and <code>Disposition</code> tracks active guidance; none implies the others.</p>
+<h3>Review, reuse, and promotion loop</h3>
+<ol>
+<li><strong>Select</strong> entries relevant to the current task by area, files, keywords, or source IDs, plus affected/due claims at natural breakpoints. Do not audit the whole log every turn or select only pending/promoted/repeated entries.</li>
+<li><strong>Triage</strong> legacy/mixed entries: identify the reusable claim, scope, authority, type/rate, and trigger. Keep unknowns explicit. A resolved incident, successful recovery, or repeated occurrence does not prove a universally valid rule.</li>
+<li><strong>Check</strong> applicability and whether the trigger fired or evidence is due before reuse or promotion. Run the type-appropriate check when needed; record actual evidence, not an intended command. If evidence is missing/conflicting, do not present or promote the claim as verified. State uncertainty and seek the source or use an appropriately scoped fallback; do not remove safeguards while blocked.</li>
+<li><strong>Choose</strong> <code>retain</code> (supported and useful, or explicitly provisional while blocked), <code>revise</code> (correct/narrow with evidence), <code>externalize</code> (replace volatile detail with a usable retrieval instruction), or <code>retire</code> (exclude from active guidance with an evidenced reason). Externalization names where to look, what to read/test, and what to do if inaccessible/conflicting; a vague “check docs” is insufficient. Verify that the retrieval path is usable before treating it as validated.</li>
+<li><strong>Record and propagate</strong>: append a dated review note with the outcome, reason, evidence, and old → new claim when changed. Preserve original observations, resolution, promotion targets/dates, and prior reviews. Update affected promoted guidance using its source link; keep its source-learning ID beside the revised rule (or a retirement note pointing to the preserved history). Never inflate <code>Recurrence-Count</code>/<code>Last-Seen</code> just because a review ran.</li>
+</ol>
+<p>Never erase learning/promotion history or delete by age. Never change user preferences, weaken security policies, or rewrite skill assets merely because they are old or unused. Skill creation/modification requires explicit scoped approval; approval for this integration does not authorize future skill rewrites. If a needed target edit is outside granted scope, record the proposed change as pending in the source entry and report the still-active guidance rather than silently claiming it is updated.</p>
+<p>For worked review outcomes and provenance, read <a href="../../skills/references/examples.md/index.html#maintenance-examples">maintenance examples</a>.
+To evaluate the maintenance instructions, use the isolated scenarios in
+<a href="../../skills/references/maintenance-evals.md/index.html">maintenance behavioral evaluations</a>.
+These are evaluation fixtures, not checks to run during ordinary learning capture.</p>
+<h2>ID Generation</h2>
+<p>Format: <code>TYPE-YYYYMMDD-XXX</code></p>
+<ul>
+<li>TYPE: <code>LRN</code> (learning), <code>ERR</code> (error), <code>FEAT</code> (feature)</li>
+<li>YYYYMMDD: Current date</li>
+<li>XXX: Sequential number or random 3 chars (e.g., <code>001</code>, <code>A7B</code>)</li>
+</ul>
+<p>Examples: <code>LRN-20250115-001</code>, <code>ERR-20250115-A3F</code>, <code>FEAT-20250115-002</code></p>
+<h2>Resolving Entries</h2>
+<p>When an issue is fixed, update the entry:</p>
+<ol>
+<li>Change <code>**Status**: pending</code> → <code>**Status**: resolved</code></li>
+<li>Add resolution block after Metadata:</li>
+</ol>
+<pre><code class="hljs language-markdown"><span class="hljs-section">### Resolution</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Resolved**</span>: 2025-01-16T09:00:00Z
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Commit/PR**</span>: abc123 or #42
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Notes**</span>: Brief description of what was done
+</code></pre>
+<p>Other status values:</p>
+<ul>
+<li><code>in_progress</code> - Actively being worked on</li>
+<li><code>wont_fix</code> - Decided not to address (add reason in Resolution notes)</li>
+<li><code>promoted</code> - Elevated to a workspace file (<code>SOUL.md</code>, <code>TOOLS.md</code>, <code>AGENTS.md</code>)</li>
+</ul>
+<p>Keep the Resolution block when promoting. A working fix establishes what happened in that incident; validate any reusable rule separately through Maintenance.</p>
+<h2>Promoting to Workspace Memory</h2>
+<p>When a learning is broadly applicable (not a one-off fix), promote it to a workspace file so every session inherits it.</p>
+<h3>When to Promote</h3>
+<ul>
+<li>Learning applies across multiple files/features</li>
+<li>Knowledge any contributor (human or AI) should know</li>
+<li>Prevents recurring mistakes</li>
+<li>Documents project-specific conventions</li>
+</ul>
+<h3>Promotion Targets</h3>
+<p>| Target | What Belongs There |
+|--------|-------------------|
+| <code>SOUL.md</code> | Behavioral guidelines, communication style, principles |
+| <code>TOOLS.md</code> | Tool capabilities, usage patterns, integration gotchas |
+| <code>AGENTS.md</code> | Workflows, delegation patterns, automation rules |</p>
+<p>When the learning is specific to a project repo you work in (not the
+workspace), promote to that project's own agent file (e.g. its <code>AGENTS.md</code>)
+instead.</p>
+<h3>How to Promote</h3>
+<ol>
+<li><strong>Review</strong> the scoped claim through Maintenance first. Promote only supported, useful guidance, not unresolved assumptions or recurrence alone.</li>
+<li><strong>Distill and add</strong> a concise scoped rule or usable retrieval instruction to the appropriate target. Include <code>Source: .learnings/&lt;file&gt;.md#&lt;entry-ID&gt;</code> beside it (use the actual relative path from the target; the ID is searchable even if the renderer's anchor differs).</li>
+<li><strong>Update</strong> the original entry: set <code>**Status**: promoted</code>, append the promotion date and target file/section, and set <code>Guidance</code> to that location. Preserve any resolution and earlier promotion history. Future revisions follow this two-way link.</li>
+</ol>
+<h3>Promotion Examples</h3>
+<p><strong>Learning</strong> (verbose):</p>
+<blockquote>
+<p>Project uses pnpm workspaces. Attempted <code>npm install</code> but failed.
+Lock file is <code>pnpm-lock.yaml</code>. Must use <code>pnpm install</code>.</p>
+</blockquote>
+<p><strong>In TOOLS.md</strong> (externalized after checking the retrieval path):</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## Build &amp; Dependencies</span>
+<span class="hljs-bullet">-</span> Before installing, read this repo's <span class="hljs-code">`package.json`</span> <span class="hljs-code">`packageManager`</span> field and lockfile. Use the declared manager; if missing or conflicting, consult the build instructions/maintainer before installing. Source: .learnings/LEARNINGS.md#LRN-20250115-002
+</code></pre>
+<p><strong>Learning</strong> (verbose):</p>
+<blockquote>
+<p>When modifying API endpoints, must regenerate TypeScript client.
+Forgetting this causes type mismatches at runtime.</p>
+</blockquote>
+<p><strong>In AGENTS.md</strong> (actionable):</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## After API Changes</span>
+<span class="hljs-bullet">1.</span> Regenerate client: <span class="hljs-code">`pnpm run generate:api`</span>
+<span class="hljs-bullet">2.</span> Check for type errors: <span class="hljs-code">`pnpm tsc --noEmit`</span>
+Source: .learnings/LEARNINGS.md#LRN-20250116-001 (scope: this repo's current generator/configuration)
+</code></pre>
+<h2>Pattern-Key Taxonomy</h2>
+<p><code>Pattern-Key</code> is the stable dedup and recurrence key for entries in all three
+log files: keyword grep misses semantically identical but differently-worded
+entries, a shared key does not — and reliable keys are what make
+<code>Recurrence-Count</code> and the promotion rule work.</p>
+<p><strong>Format</strong>: <code>area.symptom</code> — exactly two levels, lowercase, hyphenated
+(e.g. <code>deps.module-not-found</code>). Keep symptoms generic enough to recur: no
+file names, versions, or hostnames in keys.</p>
+<p>| Area | Scope | Example Keys |
+|------|-------|--------------|
+| <code>api</code> | External API/service behavior | <code>api.rate-limit</code>, <code>api.schema-mismatch</code>, <code>api.missing-endpoint</code> |
+| <code>auth</code> | Credentials, tokens, scopes | <code>auth.token-expired</code>, <code>auth.missing-scope</code> |
+| <code>build</code> | Compilation, bundling, CI | <code>build.type-error</code>, <code>build.missing-artifact</code> |
+| <code>config</code> | Config files, env vars, settings | <code>config.missing-env</code>, <code>config.invalid-json</code> |
+| <code>deps</code> | Package managers, dependencies | <code>deps.module-not-found</code>, <code>deps.npm-error</code>, <code>deps.version-conflict</code> |
+| <code>fs</code> | Filesystem | <code>fs.no-such-file</code>, <code>fs.permission-denied</code> |
+| <code>net</code> | Network connectivity | <code>net.connection-refused</code>, <code>net.timeout</code> |
+| <code>runtime</code> | Language/runtime errors not covered above | <code>runtime.type-error</code>, <code>runtime.python-exception</code> |
+| <code>shell</code> | Shell/CLI mechanics | <code>shell.command-not-found</code>, <code>shell.nonzero-exit</code> |
+| <code>vcs</code> | Git and other version control | <code>vcs.fatal-error</code>, <code>vcs.merge-conflict</code> |
+| <code>simplify</code> / <code>harden</code> | Code-quality patterns from the simplify-and-harden feed | <code>simplify.dead_code</code>, <code>harden.input_validation</code> |</p>
+<p><strong>Rules:</strong></p>
+<ol>
+<li><strong>Reuse before minting</strong>: <code>grep -rh "Pattern-Key:" .learnings/ | sort -u</code> —
+a near-match beats a new key.</li>
+<li><strong>One key per manual entry</strong>; auto-swept OpenClaw entries may carry
+several — triage unrelated claims separately and link to the preserved sweep.</li>
+<li><strong>Mint new areas sparingly</strong> — only when several entries would share one.</li>
+<li><strong>Generic sweep keys</strong> (<code>runtime.error</code>, <code>runtime.failure</code>) mean
+"unclassified" — replace with a specific key during triage.</li>
+</ol>
+<h2>Recurring Pattern Detection</h2>
+<p>If logging something similar to an existing entry:</p>
+<ol>
+<li><strong>Search by key first</strong>: <code>grep -n "Pattern-Key: area.symptom" .learnings/*.md</code>
+— this is the default dedup check and catches rewordings that keyword
+search misses</li>
+<li><strong>Fallback keyword search</strong>: <code>grep -ri "keyword" .learnings/</code> for entries
+logged without a key</li>
+<li><strong>Fold, don't duplicate</strong>: confirm the same claim and scope, not just a key
+match. For a genuinely new occurrence, bump <code>Recurrence-Count</code>, set
+<code>Last-Seen</code>, and link the evidence; review/re-reading is not recurrence</li>
+<li><strong>Bump priority</strong> if issue keeps recurring</li>
+<li><strong>Consider systemic fix</strong>: Recurring issues often indicate:<!-- -->
+<ul>
+<li>Missing knowledge (→ promote to <code>TOOLS.md</code> or <code>SOUL.md</code>)</li>
+<li>Missing automation (→ add to <code>AGENTS.md</code>)</li>
+<li>Architectural problem (→ create tech debt ticket)</li>
+</ul>
+</li>
+</ol>
+<h2>Simplify &amp; Harden Feed</h2>
+<p>If a task supplies simplify/harden candidates, ingest them here; no other skill
+is required. Manual capture uses the same recurrence and maintenance rules.</p>
+<h3>Ingestion Workflow</h3>
+<ol>
+<li>Read <code>simplify_and_harden.learning_loop.candidates</code> from the task summary.</li>
+<li>For each candidate, use <code>pattern_key</code> as the stable dedupe key.</li>
+<li>Search <code>.learnings/LEARNINGS.md</code> for an existing entry with that key:<!-- -->
+<ul>
+<li><code>grep -n "Pattern-Key: &lt;pattern_key&gt;" .learnings/LEARNINGS.md</code></li>
+</ul>
+</li>
+<li>If found:<!-- -->
+<ul>
+<li>Increment <code>Recurrence-Count</code> and update <code>Last-Seen</code> only for a new occurrence of the same scoped claim</li>
+<li>Add <code>See Also</code> links to related entries/tasks</li>
+</ul>
+</li>
+<li>If not found:<!-- -->
+<ul>
+<li>Create a new <code>LRN-...</code> entry</li>
+<li>Set <code>Source: simplify-and-harden</code></li>
+<li>Set <code>Pattern-Key</code>, <code>Recurrence-Count: 1</code>, and <code>First-Seen</code>/<code>Last-Seen</code></li>
+</ul>
+</li>
+</ol>
+<h3>Promotion Rule (System Prompt Feedback)</h3>
+<p>Consider recurring patterns for promotion when all are true:</p>
+<ul>
+<li><code>Recurrence-Count &gt;= 3</code></li>
+<li>Seen across at least 2 distinct tasks</li>
+<li>Occurred within a 30-day window</li>
+</ul>
+<p>These are candidate signals, not proof or expiry rules. Apply Maintenance before promotion; one-off learnings still receive maintenance without meeting these thresholds.</p>
+<p>Promotion targets: <code>SOUL.md</code>, <code>TOOLS.md</code>, or <code>AGENTS.md</code> (workspace), or the
+project's own agent file when the pattern is project-specific.</p>
+<p>Write promoted rules as short prevention rules (what to do before/while coding),
+not long incident write-ups.</p>
+<h2>Periodic Review</h2>
+<p>Review relevant/due claims using Maintenance at natural breakpoints; not the entire log every turn:</p>
+<h3>When to Review</h3>
+<ul>
+<li>Before starting a new major task</li>
+<li>After completing a feature</li>
+<li>When working in an area with past learnings</li>
+<li>Weekly during active development</li>
+</ul>
+<h3>Quick Status Check</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Count pending items</span>
+grep -h <span class="hljs-string">"Status\*\*: pending"</span> .learnings/*.md | <span class="hljs-built_in">wc</span> -l
+
+<span class="hljs-comment"># List pending high-priority items</span>
+grep -B5 <span class="hljs-string">"Priority\*\*: high"</span> .learnings/*.md | grep <span class="hljs-string">"^## \["</span>
+
+<span class="hljs-comment"># Find learnings for a specific area</span>
+grep -l <span class="hljs-string">"Area\*\*: backend"</span> .learnings/*.md
+</code></pre>
+<h3>Review Actions</h3>
+<ul>
+<li>Resolve fixed items</li>
+<li>Revalidate relevant/due claims of any status, including one-off/unpromoted learnings</li>
+<li>Retain, revise, externalize, or retire active guidance while preserving history</li>
+<li>Promote supported, applicable learnings with source links</li>
+<li>Link related entries</li>
+<li>Escalate recurring issues</li>
+</ul>
+<h2>Detection Triggers</h2>
+<p>Evaluate the event in context before logging. The phrases below are cues,
+not automatic logging commands; ordinary questions and follow-up tasks alone
+do not justify persistent entries.</p>
+<p><strong>Corrections</strong> (→ learning with <code>correction</code> category):</p>
+<ul>
+<li>"No, that's not right..."</li>
+<li>"Actually, it should be..."</li>
+<li>"You're wrong about..."</li>
+<li>"That's outdated..."</li>
+</ul>
+<p><strong>Feature Requests</strong> (→ feature request):</p>
+<ul>
+<li>Log only a requested capability shown to be missing from the relevant tool/version. Record evidence and limits.</li>
+<li>"Can you also..." or "Is there a way to..." is not evidence of a missing feature. Use existing capabilities normally; do not log ordinary follow-ups.</li>
+<li>If availability is unclear, check documentation or tool behavior, or ask. Do not create a feature request based on wording alone.</li>
+</ul>
+<p><strong>Knowledge Gaps</strong> (→ learning with <code>knowledge_gap</code> category):</p>
+<ul>
+<li>User provides information you didn't know</li>
+<li>Documentation you referenced is outdated</li>
+<li>API behavior differs from your understanding</li>
+</ul>
+<p><strong>Errors</strong> (→ error entry):</p>
+<ul>
+<li>Command returns non-zero exit code</li>
+<li>Exception or stack trace</li>
+<li>Unexpected output or behavior</li>
+<li>Timeout or connection failure</li>
+</ul>
+<h2>Priority Guidelines</h2>
+<p>| Priority | When to Use |
+|----------|-------------|
+| <code>critical</code> | Blocks core functionality, data loss risk, security issue |
+| <code>high</code> | Significant impact, affects common workflows, recurring issue |
+| <code>medium</code> | Moderate impact, workaround exists |
+| <code>low</code> | Minor inconvenience, edge case, nice-to-have |</p>
+<h2>Area Tags</h2>
+<p>Use to filter learnings by codebase region:</p>
+<p>| Area | Scope |
+|------|-------|
+| <code>frontend</code> | UI, components, client-side code |
+| <code>backend</code> | API, services, server-side code |
+| <code>infra</code> | CI/CD, deployment, Docker, cloud |
+| <code>tests</code> | Test files, testing utilities, coverage |
+| <code>docs</code> | Documentation, comments, READMEs |
+| <code>config</code> | Configuration files, environment, settings |</p>
+<h2>Best Practices</h2>
+<ol>
+<li><strong>Log immediately</strong> - context is freshest right after the issue</li>
+<li><strong>Be specific</strong> - future agents need to understand quickly</li>
+<li><strong>Include reproduction steps</strong> - especially for errors</li>
+<li><strong>Link related files</strong> - makes fixes easier</li>
+<li><strong>Suggest concrete fixes</strong> - not just "investigate"</li>
+<li><strong>Use consistent categories</strong> - enables filtering</li>
+<li><strong>Promote supported guidance</strong> - validate scope and usefulness first; preserve provenance</li>
+<li><strong>Review by cause and rate</strong> - age alone proves neither falsehood nor uselessness</li>
+</ol>
+<h2>Gitignore Options</h2>
+<p><strong>Keep learnings local</strong> (per-developer):</p>
+<pre><code class="hljs language-gitignore">.learnings/
+</code></pre>
+<p>This repo uses that default to avoid committing sensitive or noisy local logs by accident.</p>
+<p><strong>Track learnings in repo</strong> (team-wide):
+Don't add to .gitignore - learnings become shared knowledge.</p>
+<p><strong>Hybrid</strong> (track templates, ignore entries):</p>
+<pre><code class="hljs language-gitignore">.learnings/*.md
+!.learnings/.gitkeep
+</code></pre>
+<h2>Upgrading &amp; Uninstalling</h2>
+<p>Read <code>CHANGELOG.md</code> before upgrading — it carries per-version notes, and
+hook changes require re-copying the hook and restarting the gateway.
+To disable or remove the skill, follow <code>references/uninstall.md</code>:
+disabling and uninstalling preserve <code>.learnings/</code> and promoted workspace rules.
+Permanent data deletion or edits to promoted guidance require separate,
+explicit authorization; they are not part of uninstalling.</p>
+<h2>Skill Extraction (Approval Required)</h2>
+<p>When a learning may justify a reusable skill, use <a href="../../skills/assets/SKILL-TEMPLATE.md/index.html">assets/SKILL-TEMPLATE.md</a>. Extracting is optional, never a dependency of maintenance. Obtain explicit scoped approval before creating or modifying skill assets.</p>
+<p>The template includes candidate criteria, helper commands, quality gates, and two-way provenance. Review the scoped claim before extraction; a resolved incident or recurrence alone is not verification. Later asset changes require their own scoped approval.</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note unknown-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>来源暂未确认是否需要 API Key，请先查看 SKILL.md 中的账号、密钥和依赖要求；未知不代表免费或无需配置</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>v-1793458036</dd></div><div><dt>Skill 文件</dt><dd>21</dd></div><div><dt>未压缩大小</dt><dd>158.3 KB</dd></div><div><dt>更新于</dt><dd>2026-10-31 14:47:16</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/skill-creator/index.html"><span>jakexiao</span><strong>skill-creator</strong><small>创建新技能，修改和改进现有技能，并衡量技能表现。当用户希望从零开始创建一个技能、更新或优化现有技能、运行评估以测试技能、通过方差分析来基准化技能表现，或者优化技能描述以提高触发准确性时使用。</small></a><a href="../../skills/find-skills/index.html"><span>jakexiao</span><strong>find-skills</strong><small>帮助用户在询问诸如“我如何做X”、“寻找X的技能”、“是否有可以...的技能”，或表示有兴趣扩展功能时，发现并安装代理技能。当用户正在寻找可能作为可安装技能存在的功能时，应使用此技能。</small></a><a href="../../skills/HMHA-RYST/index.html"><span>xiaobingcode123</span><strong>HMHA-RYST</strong><small># HMHA-RYST 作品简介
+HMHA-RYST（High‑Performance Multi‑Heuristic Algorithm Runtime System）是一套面向大语言模型的高性能多启发式算法运行时系统，旨在从系统层面破解长文本推理、记忆瓶颈与复杂决策效率难题。其核心创意在于：将KV缓存压缩、推理加速、外部记忆、思维搜索、图神经网络等六大类共61种算法，通过统一的多启发式协同调度…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - vmware-mcp MCP 详情</title><meta name="description" content="通过REST API、vmrun和vmcli全面控制VMware Workstation Pro虚拟机的MCP服务器，提供117个工具覆盖虚拟机管理、快照、克隆、文件操作、网络配置等全部自动化功能"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - vmware-mcp MCP 详情"><meta property="og:description" content="通过REST API、vmrun和vmcli全面控制VMware Workstation Pro虚拟机的MCP服务器，提供117个工具覆盖虚拟机管理、快照、克隆、文件操作、网络配置等全部自动化功能"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - vmware-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/zacharyzcr-vmware-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/zacharyzcr-vmware-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>vmware-mcp</h1><p>通过REST API、vmrun和vmcli全面控制VMware Workstation Pro虚拟机的MCP服务器，提供117个工具覆盖虚拟机管理、快照、克隆、文件操作、网络配置等全部自动化功能</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 VMware Workstation Pro MCP Server</h2>
+<p>这是一个通过 REST API、vmrun 和 vmcli 控制 VMware Workstation Pro 虚拟机的 MCP 服务器，能充分发挥 VMware Workstation Pro 的自动化能力。</p>
+<h2>🚀 快速开始</h2>
+<p>在使用该 MCP 服务器前，请确保满足以下环境要求：</p>
+<ul>
+<li>VMware Workstation Pro 17+</li>
+<li>Python 3.10+</li>
+<li>vmrest 服务运行中（REST API 工具需要）</li>
+</ul>
+<h2>✨ 主要特性</h2>
+<p>本项目拥有 <strong>117 个工具</strong>，全面覆盖 VMware Workstation Pro 的自动化能力，具体分布如下：
+| 来源 | 工具数 | 描述 |
+|------|--------|------|
+| REST API | 20 | 可进行虚拟机管理、网卡设置、共享文件夹管理、端口转发等操作 |
+| vmrun | 54 | 涵盖电源控制、快照管理、克隆、客户机文件/进程操作、设备管理等功能 |
+| vmcli | 43 | 可对芯片组、磁盘、网卡、SATA、NVMe、串口、VProbes 等进行设置 |</p>
+<h2>📦 安装指南</h2>
+<p>按照以下步骤进行安装：</p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/ZacharyZcR/vmware-mcp.git
+<span class="hljs-built_in">cd</span> vmware-mcp
+pip install -e .
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>配置</h3>
+<h4>启动 vmrest 服务</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 首次配置</span>
+<span class="hljs-string">"C:\Program Files (x86)\VMware\VMware Workstation\vmrest.exe"</span> -C
+
+<span class="hljs-comment"># 启动服务</span>
+<span class="hljs-string">"C:\Program Files (x86)\VMware\VMware Workstation\vmrest.exe"</span>
+</code></pre>
+<h4>添加到 Claude Code</h4>
+<pre><code class="hljs language-bash">claude mcp add vmware-mcp \
+  -e VMWARE_USERNAME=your_username \
+  -e VMWARE_PASSWORD=your_password \
+  -- vmware-mcp
+</code></pre>
+<h3>工具列表</h3>
+<h4>REST API 工具</h4>
+<p>| 工具 | 描述 |
+|------|------|
+| <code>vm_list</code> | 列出所有虚拟机 |
+| <code>vm_get</code> | 获取虚拟机设置 |
+| <code>vm_create</code> | 克隆虚拟机 |
+| <code>vm_delete</code> | 删除虚拟机 |
+| <code>vm_update</code> | 更新虚拟机 CPU/内存 |
+| <code>vm_power_get</code> | 获取电源状态 |
+| <code>vm_power_set</code> | 设置电源状态（开/关/挂起/暂停） |
+| <code>vm_nic_list</code> | 列出网络适配器 |
+| <code>vm_nic_create</code> | 创建网络适配器 |
+| <code>vm_nic_delete</code> | 删除网络适配器 |
+| <code>vm_ip_get</code> | 获取虚拟机 IP 地址 |
+| <code>vm_folder_list</code> | 列出共享文件夹 |
+| <code>vm_folder_create</code> | 创建共享文件夹 |
+| <code>vm_folder_delete</code> | 删除共享文件夹 |
+| <code>network_list</code> | 列出虚拟网络 |
+| <code>network_create</code> | 创建虚拟网络 |
+| <code>network_portforward_list</code> | 列出端口转发 |
+| <code>network_portforward_set</code> | 设置端口转发 |
+| <code>network_portforward_delete</code> | 删除端口转发 |</p>
+<h4>vmrun 工具</h4>
+<p>| 工具 | 描述 |
+|------|------|
+| <code>vmrun_list</code> | 列出运行中的虚拟机 |
+| <code>vmrun_start</code> | 启动虚拟机 |
+| <code>vmrun_stop</code> | 停止虚拟机（软/硬） |
+| <code>vmrun_reset</code> | 重置虚拟机 |
+| <code>vmrun_suspend</code> | 挂起虚拟机 |
+| <code>vmrun_pause</code> | 暂停虚拟机 |
+| <code>vmrun_unpause</code> | 恢复暂停的虚拟机 |
+| <code>vmrun_clone</code> | 克隆虚拟机（完整/链接） |
+| <code>vmrun_upgrade</code> | 升级虚拟机格式 |
+| <code>vmrun_delete</code> | 删除虚拟机 |
+| <code>vmrun_snapshot_list</code> | 列出快照 |
+| <code>vmrun_snapshot_take</code> | 创建快照 |
+| <code>vmrun_snapshot_delete</code> | 删除快照 |
+| <code>vmrun_snapshot_revert</code> | 恢复快照 |
+| <code>vmrun_file_exists</code> | 检查客户机文件是否存在 |
+| <code>vmrun_dir_exists</code> | 检查目录是否存在 |
+| <code>vmrun_ls</code> | 列出客户机目录 |
+| <code>vmrun_mkdir</code> | 在客户机创建目录 |
+| <code>vmrun_rmdir</code> | 删除客户机目录 |
+| <code>vmrun_rm</code> | 删除客户机文件 |
+| <code>vmrun_rename</code> | 重命名客户机文件 |
+| <code>vmrun_copy_to</code> | 复制文件到客户机 |
+| <code>vmrun_copy_from</code> | 从客户机复制文件 |
+| <code>vmrun_temp_file</code> | 在客户机创建临时文件 |
+| <code>vmrun_run</code> | 在客户机运行程序 |
+| <code>vmrun_script</code> | 在客户机运行脚本 |
+| <code>vmrun_ps</code> | 列出客户机进程 |
+| <code>vmrun_kill</code> | 终止客户机进程 |
+| <code>vmrun_shared_enable</code> | 启用共享文件夹 |
+| <code>vmrun_shared_disable</code> | 禁用共享文件夹 |
+| <code>vmrun_shared_add</code> | 添加共享文件夹 |
+| <code>vmrun_shared_remove</code> | 移除共享文件夹 |
+| <code>vmrun_shared_set</code> | 设置共享文件夹状态 |
+| <code>vmrun_device_connect</code> | 连接设备 |
+| <code>vmrun_device_disconnect</code> | 断开设备 |
+| <code>vmrun_var_read</code> | 读取虚拟机变量 |
+| <code>vmrun_var_write</code> | 写入虚拟机变量 |
+| <code>vmrun_screenshot</code> | 截取屏幕 |
+| <code>vmrun_keystrokes</code> | 发送按键 |
+| <code>vmrun_tools_install</code> | 安装 VMware Tools |
+| <code>vmrun_tools_state</code> | 检查 Tools 状态 |
+| <code>vmrun_guest_ip</code> | 获取客户机 IP |
+| <code>vmrun_host_networks</code> | 列出主机网络 |
+| <code>vmrun_portforward_list</code> | 列出端口转发 |
+| <code>vmrun_portforward_set</code> | 设置端口转发 |
+| <code>vmrun_portforward_delete</code> | 删除端口转发 |</p>
+<h4>vmcli 工具</h4>
+<p>| 工具 | 描述 |
+|------|------|
+| <code>snapshot_list</code> | 列出快照 |
+| <code>snapshot_take</code> | 创建快照 |
+| <code>snapshot_revert</code> | 恢复快照 |
+| <code>snapshot_delete</code> | 删除快照 |
+| <code>snapshot_clone</code> | 从快照克隆 |
+| <code>guest_run</code> | 运行程序 |
+| <code>guest_ps</code> | 列出进程 |
+| <code>guest_kill</code> | 终止进程 |
+| <code>guest_ls</code> | 列出文件 |
+| <code>guest_mkdir</code> | 创建目录 |
+| <code>guest_rm</code> | 删除文件 |
+| <code>guest_rmdir</code> | 删除目录 |
+| <code>guest_copy_to</code> | 复制到客户机 |
+| <code>guest_copy_from</code> | 从客户机复制 |
+| <code>guest_env</code> | 获取环境变量 |
+| <code>mks_screenshot</code> | 截取屏幕 |
+| <code>mks_send_key</code> | 发送按键序列 |
+| <code>mks_query</code> | 查询 MKS 状态 |
+| <code>chipset_query</code> | 查询 CPU/内存配置 |
+| <code>chipset_set_cpu</code> | 设置 CPU 数量 |
+| <code>chipset_set_memory</code> | 设置内存大小 |
+| <code>chipset_set_cores</code> | 设置每插槽核心数 |
+| <code>tools_query</code> | 查询 Tools 状态 |
+| <code>tools_install</code> | 安装 Tools |
+| <code>tools_upgrade</code> | 升级 Tools |
+| <code>template_create</code> | 创建虚拟机模板 |
+| <code>template_deploy</code> | 部署虚拟机模板 |
+| <code>disk_query</code> | 查询磁盘配置 |
+| <code>disk_create</code> | 创建磁盘 |
+| <code>disk_extend</code> | 扩展磁盘 |
+| <code>config_query</code> | 查询配置参数 |
+| <code>config_set</code> | 设置配置参数 |
+| <code>power_query</code> | 查询电源状态 |
+| <code>power_start</code> | 启动虚拟机 |
+| <code>power_stop</code> | 停止虚拟机 |
+| <code>power_pause</code> | 暂停虚拟机 |
+| <code>power_unpause</code> | 恢复虚拟机 |
+| <code>power_reset</code> | 重置虚拟机 |
+| <code>power_suspend</code> | 挂起虚拟机 |
+| <code>ethernet_query</code> | 查询网卡配置 |
+| <code>ethernet_set_type</code> | 设置连接类型 |
+| <code>ethernet_set_present</code> | 设置适配器存在 |
+| <code>ethernet_set_connected</code> | 设置启动时连接 |
+| <code>ethernet_set_device</code> | 设置虚拟设备 |
+| <code>ethernet_set_network</code> | 设置网络名称 |
+| <code>ethernet_purge</code> | 移除适配器 |
+| <code>hgfs_query</code> | 查询共享文件夹 |
+| <code>hgfs_set_enabled</code> | 启用/禁用共享 |
+| <code>hgfs_set_path</code> | 设置主机路径 |
+| <code>hgfs_set_name</code> | 设置客户机名称 |
+| <code>hgfs_set_read</code> | 设置读取权限 |
+| <code>hgfs_set_write</code> | 设置写入权限 |
+| <code>serial_query</code> | 查询串口 |
+| <code>serial_set_present</code> | 设置串口存在 |
+| <code>serial_purge</code> | 移除串口 |
+| <code>sata_query</code> | 查询 SATA 配置 |
+| <code>sata_set_present</code> | 设置 SATA 存在 |
+| <code>sata_purge</code> | 移除 SATA 适配器 |
+| <code>nvme_query</code> | 查询 NVMe 配置 |
+| <code>nvme_set_present</code> | 设置 NVMe 存在 |
+| <code>nvme_purge</code> | 移除 NVMe 适配器 |
+| <code>vprobes_query</code> | 查询 VProbes |
+| <code>vprobes_enable</code> | 启用 VProbes |
+| <code>vprobes_load</code> | 加载 VProbes 脚本 |
+| <code>vprobes_reset</code> | 重置 VProbes |</p>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>zacharyzcr</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/zacharyzcr/vmware-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 08:12:28</em></span><span><strong>ID</strong><em>zacharyzcr-vmware-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "python"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>基础设施与安全</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>虚拟机管理</span><span>VMware控制</span><span>自动化运维</span><span>MCP服务</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

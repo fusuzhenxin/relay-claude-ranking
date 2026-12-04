@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 报表数据分析 Skill 详情</title><meta name="description" content="对 CSV / Markdown 表格格式的业务报表进行结构化分析，自动识别异常并输出亮点-异常-原因-建议四段式报告"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 报表数据分析 Skill 详情"><meta property="og:description" content="对 CSV / Markdown 表格格式的业务报表进行结构化分析，自动识别异常并输出亮点-异常-原因-建议四段式报告"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 报表数据分析 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/report-data-analysis/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/report-data-analysis/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>报表数据分析</h1><p>对 CSV / Markdown 表格格式的业务报表进行结构化分析，自动识别异常并输出亮点-异常-原因-建议四段式报告</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_d680b30f</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/report-data-analysis/package/index.html" download="报表数据分析.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>8.9K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>SKILL.md — 报表数据分析（v3.0）</h1>
+<blockquote>
+<p><strong>版本记录</strong>：v1.0（首次试跑）→ v1.1（增加 Markdown 表格支持 + 质量校验清单）→ v1.2（增加多维交叉分析 + 描述性统计）→ v2.0（三重复合异常检测 + 报表类型映射表 + 考勤/财务主题适配）→ <strong>v3.0（列名参数化映射 + 质量自检机制嵌入执行流程 + 标准差法假设说明 + 结构化 custom_calibration + TestBench 脚本）</strong></p>
+</blockquote>
+<hr>
+<h2>一、核心价值主张</h2>
+<p>本 Skill 将日常业务报表（销售/费用/考勤/用车等）的分析工作，从"每次手动看表"升级为"一键标准化报告输出"，核心解决以下问题：</p>
+<p>| 问题 | 解决方案 |
+|------|---------|
+| 异常靠肉眼找，容易遗漏 | 三重复合异常检测（阈值法 + 标准差法 + 突变检测）自动标红 |
+| 不同主题报表格式不同 | 列名自动识别 + 参数化映射表，兼容任意列名 |
+| 报告结构不统一，质量参差不齐 | 六章节强制规范 + 质量自检 Checklist |
+| 异常原因靠猜，建议不落地 | 数据驱动原因猜想 + 具体可执行建议（负责人 + 时限） |
+| 换报表主题后异常维度不匹配 | 报表类型 → 异常维度映射表覆盖运营/财务/行政三大主题 |</p>
+<hr>
+<h2>二、输入字段标准对照表（column_mapping 参考）</h2>
+<blockquote>
+<p><strong>v3.0 核心改进</strong>：不再硬编码列名，改为列名自动识别 + 显式参数化映射双轨机制。
+优先使用 column_mapping 参数显式声明；若未声明则按关键词模糊匹配。</p>
+</blockquote>
+<h3>2.1 运营主题（report_theme = 运营）</h3>
+<p>| 标准字段 | 自动识别关键词 | 说明 |
+|---------|-------------|------|
+| <code>date_col</code> | 日期、时间、period、周期 | 时间维度 |
+| <code>region_col</code> | 区域、大区、省份、城市 | 空间维度 |
+| <code>product_col</code> | 产品、产品线、类型、category | 产品维度 |
+| <code>metric_col</code> | 销售额、收入、金额、元、万 | 核心数值（默认分析对象） |
+| <code>yoy_col</code> | 同比、YoY、yoy、同比增长 | 同比增长率列（数值格式，支持小数或百分比） |
+| <code>qoq_col</code> | 环比、QoQ、qoq、上期 | 环比增长率列 |
+| <code>plan_col</code> | 计划、目标、预算、target | 计划销售额列 |
+| <code>deviation_col</code> | 偏差、deviation、差异、超计划 | 偏差率列（正=超计划，负=低于计划） |
+| <code>quantity_col</code> | 数量、单、笔、件、人次 | 销售数量列（用于描述性统计） |</p>
+<h3>2.2 财务主题（report_theme = 财务）</h3>
+<p>| 标准字段 | 自动识别关键词 | 说明 |
+|---------|-------------|------|
+| <code>date_col</code> | 日期、时间 | 时间维度 |
+| <code>dept_col</code> | 部门、中心、科室 | 费用归属部门 |
+| <code>category_col</code> | 类别、科目、项目、type | 费用类型（差旅/办公/招待等） |
+| <code>amount_col</code> | 费用、报销、支出、金额、元 | 实际报销金额 |
+| <code>budget_col</code> | 预算、额度、指标 | 预算金额 |
+| <code>deviation_col</code> | 偏差、超支、节余、deviation | 预算偏差率 |
+| <code>count_col</code> | 笔、单、人次 | 报销单数量 |</p>
+<h3>2.3 行政主题（report_theme = 行政）</h3>
+<p>| 标准字段 | 自动识别关键词 | 说明 |
+|---------|-------------|------|
+| <code>date_col</code> | 日期、时间 | 时间维度 |
+| <code>dept_col</code> | 部门、科室 | 部门维度 |
+| <code>entity_col</code> | 人员、司机、车牌、物品 | 具体对象（考勤=人员；用车=车辆/司机） |
+| <code>metric_col</code> | 出勤率、出车率、库存周转 | 核心效率指标 |
+| <code>target_col</code> | 计划、目标、出勤率目标 | 目标值 |
+| <code>deviation_col</code> | 偏差、deviation、差异 | 偏差率 |
+| <code>count_col</code> | 迟到、请假、出车、借用 | 计数型指标（软性参考，不触发异常） |</p>
+<h3>2.4 列名映射使用示例</h3>
+<p><strong>场景</strong>：用户报表的销售额列叫"实际营收（万元）"，偏差率列叫"执行偏差"，其他列名恰好匹配。</p>
+<pre><code>column_mapping = {
+  "metric_col": "实际营收（万元）",
+  "deviation_col": "执行偏差",
+  "yoy_col": "同比增长率"
+}
+</code></pre>
+<blockquote>
+<p><strong>提示</strong>：Agent 在执行 Step 1 时，先检查 column_mapping 是否显式传入；若有则直接使用字段映射；若没有则按关键词自动识别；若识别失败则在执行前向用户确认。</p>
+</blockquote>
+<hr>
+<h2>三、执行流程（v3.0 完整流程）</h2>
+<h3>Step 0：前置校验（新增 · 质量自检嵌入）</h3>
+<blockquote>
+<p><strong>v3.0 核心改进</strong>：将质量校验从"事后检查"变为"执行前阻断"，不合格不生成报告，直接报错并给出缺失清单。</p>
+</blockquote>
+<h4>0.1 数据基础校验</h4>
+<p>| 校验项 | 要求 | 不满足时的行为 |
+|--------|------|--------------|
+| 数据行数 | ≥ 30 行（不含表头） | quality_check_mode=auto/strict → 报错中止；loose → 生成参考报告并注明数据不足 |
+| 字段数 | ≥ 5 列 | 同上 |
+| 对比基准列存在 | 根据 baseline_type 校验对应列是否存在 | 报错并列出缺失列名 |
+| 列名可识别 | 至少识别出 date_col 和 metric_col | 若 column_mapping 未传且自动识别失败 → 中止并要求用户提供映射表 |
+| 数值格式 | 指标列和比率列必须为数值型（非文本） | 标注格式异常行，继续执行（loose 模式） |</p>
+<h4>0.2 质量标准校验（仅在 quality_check_mode=auto/strict 时执行）</h4>
+<p>| 质量维度 | 具体标准 | 不满足时的处理 |
+|---------|---------|--------------|
+| 数据完整性 | 缺失值比例 &lt; 10% | 输出警告，继续执行 |
+| 异常覆盖性 | 至少存在 1 个真实异常（即至少 1 行满足异常检测条件） | 输出警告，继续执行（防止全部正常导致报告空洞） |
+| 多维度性 | 至少存在 2 个不同维度（如区域+产品线；部门+月份） | 输出警告，继续执行 |
+| 时间跨度 | 时间列跨度 ≥ 5 天 | 输出警告，标准差法降级为阈值法 |</p>
+<p><strong>校验输出格式</strong>（不符合时输出）：</p>
+<pre><code class="hljs language-markdown">⚠️ 前置校验发现以下问题：
+<span class="hljs-bullet">1.</span> [ERROR] 数据行数为 {N} 行，不满足 ≥30 行要求 → 请补充数据
+<span class="hljs-bullet">2.</span> [WARN] 对比基准列"同比增长率"未找到 → 请检查 column<span class="hljs-emphasis">_mapping 或确认报表格式
+3. [INFO] 数据行数不足 20 行，标准差法将降级为阈值法
+
+执行策略：quality_</span>check<span class="hljs-emphasis">_mode={mode} → {继续执行 / 中止}
+</span></code></pre>
+<hr>
+<h3>Step 1：数据解析与列名标准化</h3>
+<p><strong>1.1 格式识别</strong></p>
+<ul>
+<li>若 report_data 首行包含逗号（<code>,</code>）且不以 <code>|</code> 开头 → 识别为 CSV</li>
+<li>若包含管道符（<code>|</code>）→ 识别为 Markdown 表格</li>
+<li>若两种都包含 → 优先 CSV，忽略 Markdown 格式的描述文字</li>
+</ul>
+<p><strong>1.2 列名标准化</strong></p>
+<ul>
+<li>若 column_mapping 已传入：直接使用映射关系，将原始列名重命名为标准字段名</li>
+<li>若未传入：按关键词自动识别（见第二节对照表），识别结果在报告中注明</li>
+<li>自动识别失败时：中止执行，要求用户补充 column_mapping</li>
+</ul>
+<p><strong>1.3 数据清洗</strong></p>
+<ul>
+<li>移除表头行后的纯数据行参与统计</li>
+<li>若 metric_col 或 yoy_col 等数值列出现文本值（如"无数据"、"N/A"），标记为缺失值</li>
+<li>偏差率计算规则：<!-- -->
+<ul>
+<li>若已存在 deviation_col：直接使用</li>
+<li>若无 deviation_col 但有 plan_col：计算 <code>偏差率 = (metric_col - plan_col) / plan_col</code></li>
+<li>若既无 deviation_col 也无 plan_col：仅做同比/环比分析，不计算偏差率</li>
+</ul>
+</li>
+</ul>
+<p><strong>v3.0 列名映射表示例（销售报表）</strong>：</p>
+<p>| 原始列名 | 映射后标准字段 |
+|---------|--------------|
+| 日期 | date_col |
+| 产品线 | product_col |
+| 区域 | region_col |
+| 销售额_元 | metric_col |
+| 销售数量 | quantity_col |
+| 环比增长率 | qoq_col |
+| 同比增长率 | yoy_col |
+| 计划销售额_元 | plan_col |
+| 偏差率 | deviation_col |</p>
+<hr>
+<h3>Step 2：描述性统计（工具计算）</h3>
+<blockquote>
+<p><strong>v3.0 改进</strong>：标准差法增加正态分布假设说明，明确适用条件。</p>
+</blockquote>
+<p>使用 Python 工具对所有数值列计算以下统计量：</p>
+<p>| 统计量 | 计算方法 | 说明 |
+|--------|---------|------|
+| n | COUNT | 有效数据行数 |
+| 均值 (μ) | SUM/n | 算术平均数 |
+| 标准差 (σ) | STDDEV(n) | 衡量数据离散程度 |
+| 最小值 | MIN | 数据下界 |
+| 最大值 | MAX | 数据上界 |
+| μ±2σ 区间 | μ±2σ | 标准差法异常判定区间 |</p>
+<p><strong>关于标准差法的正态分布假设说明（v3.0 新增）</strong>：</p>
+<blockquote>
+<p>⚠️ <strong>重要前提</strong>：标准差法的有效性依赖于数据近似服从正态分布（均值两侧数据大致对称）。若数据严重偏态（如收入分布右偏），标准差法结果可能失准。</p>
+<p><strong>不适用标准差法的典型场景</strong>：</p>
+<ul>
+<li>数据行数 &lt; 20（样本量不足，σ 估计不可靠）</li>
+<li>数据存在极端异常值（σ 被异常值放大，导致 μ±2σ 区间过宽，漏检真正的异常）</li>
+<li>数据明显非正态分布（如费用报表中少数大额订单拉高均值）</li>
+</ul>
+<p><strong>自动降级策略</strong>：若数据行数 &lt; std_min_rows（默认 20），自动跳过标准差法，仅使用阈值法；若 std_min_rows 已设置但 &lt; 20，强制使用 20 作为最小值。</p>
+<p><strong>替代建议</strong>：对于偏态数据，优先使用中位数 ± MAD（绝对离差中位数）法或直接使用阈值法，并注明"数据偏态，标准差法结果仅供参考"。</p>
+</blockquote>
+<hr>
+<h3>Step 3：异常检测（三重复合）</h3>
+<blockquote>
+<p><strong>v3.0 改进</strong>：支持 anomaly_params 参数覆盖默认阈值；明确异常检测优先顺序。</p>
+</blockquote>
+<h4>3.1 检测方法一：阈值法（所有主题均适用）</h4>
+<p>| 异常类型 | 判定条件 | 严重程度 |
+|---------|---------|---------|
+| 同比严重下降 | yoy_col ≤ yoy_threshold（默认 -0.30，即 -30%） | 🔴 极严重 |
+| 偏差率正向极端 | deviation_col ≥ deviation_threshold（默认 +0.30，即 +30%） | 🟠 异常偏高（正向警示） |
+| 偏差率负向极端 | deviation_col ≤ -deviation_threshold（默认 -0.15，即 -15%） | 🔴 极严重 |
+| 环比突变暴涨 | qoq_col ≥ mutation_threshold（默认 +0.50，即 +50%） | 🟡 注意（暴涨可能掩盖质量问题） |
+| 环比突变暴跌 | qoq_col ≤ -mutation_threshold（默认 -0.50，即 -50%） | 🟠 严重（暴跌需立即关注） |</p>
+<blockquote>
+<p><strong>阈值覆盖</strong>：通过 anomaly_params 参数可覆盖默认阈值，例如将同比阈值从 -30% 收紧到 -20%。</p>
+</blockquote>
+<h4>3.2 检测方法二：标准差法（行数 ≥ std_min_rows 时启用）</h4>
+<ul>
+<li>计算 metric_col 的均值 μ 和标准差 σ</li>
+<li>异常判定：<code>metric_col &lt; μ - std_sigma × σ</code> 或 <code>metric_col &gt; μ + std_sigma × σ</code>
+（std_sigma 默认值为 2，即 μ±2σ）</li>
+<li><strong>正向极端</strong>（超出上界）：标记为 ⚠️ 超常表现，不计入负面异常，但作为重要发现单独列出</li>
+<li><strong>负向极端</strong>（低于下界）：标记为 🔴 极严重异常</li>
+</ul>
+<h4>3.3 检测方法三：环比突变检测（所有主题均适用）</h4>
+<ul>
+<li>判定条件：<code>|qoq_col| &gt; mutation_threshold</code></li>
+<li>同时触发阈值法时，优先采用阈值法的严重程度评级</li>
+</ul>
+<h4>3.4 三种方法的优先级与合并规则</h4>
+<pre><code>优先级：阈值法 &gt; 标准差法 &gt; 环比突变检测
+
+合并规则：
+1. 若同一行同时被阈值法和标准差法检测 → 采用阈值法的严重程度
+2. 若同一行同时被阈值法和环比突变检测 → 采用阈值法的严重程度
+3. 异常汇总表列出每行触发的所有方法，供读者交叉验证
+4. 标准差法正向极端（metric_col &gt; μ + 2σ）→ ⚠️ 超常表现，单独分类，不计入负面异常统计
+</code></pre>
+<hr>
+<h3>Step 4：多维交叉定位</h3>
+<p>对每个 Top 异常，从以下维度进行交叉分析（若报表中存在该维度）：</p>
+<p>| 维度 | 分析方法 |
+|------|---------|
+| 区域维度 | 计算该区域所有行的指标均值，与全局均值对比 |
+| 产品维度 | 计算该产品线所有行的指标均值，与全局均值对比 |
+| 时间维度 | 检查该异常是否有连续性（同一区域+产品线是否多期异常） |
+| 基准维度 | 同时计算同比和偏差率，交叉验证异常是否双重触发 |</p>
+<p><strong>交叉定位输出格式</strong>：</p>
+<pre><code class="hljs language-markdown"><span class="hljs-strong">**多维度交叉定位：**</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**区域维度**</span>：{区域} 同比均值 {X}%（全局均值 {Y}%），{高于/低于} 全局 {Z} 个百分点
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**产品维度**</span>：{产品} 偏差率均值 {X}%（全局均值 {Y}%），{高于/低于} 全局 {Z} 个百分点
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**时间维度**</span>：{是否连续异常}（若是，列出连续异常日期）
+</code></pre>
+<hr>
+<h3>Step 5：报告生成（六章节强制规范）</h3>
+<blockquote>
+<p><strong>v3.0 改进</strong>：章节一增加列名映射说明章节；质量校验清单整合到执行流程末尾。</p>
+</blockquote>
+<hr>
+<h2>四、输出规范（六章节强制结构）</h2>
+<blockquote>
+<p><strong>质量标准</strong>：章节 &lt; 5 → 报告不完整；指标卡 &lt; 5 → 关键指标不足；异常项 &lt; 3 → 检测能力不足；具体建议 &lt; 3 → 建议无落地性。
+以上标准在 quality_check_mode=strict 时为强制要求；quality_check_mode=auto 时为警告要求。</p>
+</blockquote>
+<h3>第一章：数据概况</h3>
+<p><strong>必含内容</strong>：</p>
+<ul>
+<li>数据规模：总行数、有效数据行数、字段数、时间跨度</li>
+<li>维度拆解：列出识别出的所有维度（时间/区域/产品/目标等）及唯一值数量</li>
+<li>描述性统计：所有数值列的 n/μ/σ/最小值/最大值/μ±2σ 区间（工具计算）</li>
+<li><strong>v3.0 新增</strong>：列名映射说明（若使用 column_mapping，列出原始列名→标准字段的映射关系）</li>
+</ul>
+<p><strong>章节校验标准</strong>：字段数 ≥ 5，描述性统计覆盖所有数值列</p>
+<h3>第二章：关键指标卡（≥ 5 个）</h3>
+<p><strong>运营主题指标卡示例</strong>：</p>
+<p>| # | 指标卡 | 数值 | 说明 |
+|---|--------|------|------|
+| ① | 总销售额/总费用 | {计算值} | 累计值，工具计算 |
+| ② | 整体同比增长率（均值） | {μ(yoy)} | 低于/高于行业均值 {X}% |
+| ③ | 整体计划完成率（加权均值偏差率） | {μ(deviation)} | 整体{达标/不达标}，但个体分化严重 |
+| ④ | 超计划项数占比 | {占比}% | {N}/{总行数} 项超过计划 |
+| ⑤ | 异常率（阈值法） | {占比}% | {N} 项触发偏差率/同比阈值 |</p>
+<p><strong>财务主题指标卡示例</strong>：</p>
+<p>| # | 指标卡 | 数值 |
+|---|--------|------|
+| ① | 总费用 | {计算值} |
+| ② | 整体预算执行率（偏差率均值） | {μ(deviation)} |
+| ③ | 超预算部门数 | {N} 个 |
+| ④ | 最高单笔费用 | {max(amount_col)} |
+| ⑤ | 异常率（超预算比例） | {N} 笔 / {总笔数} |</p>
+<p><strong>行政主题指标卡示例</strong>：</p>
+<p>| # | 指标卡 | 数值 |
+|---|--------|------|
+| ① | 整体出勤率/出车率 | {μ(metric_col)} |
+| ② | 整体偏差率 | {μ(deviation)} |
+| ③ | 不达标部门数 | {N} 个 |
+| ④ | 迟到/请假总人次 | {sum(count_col)} |
+| ⑤ | 超标准部门数 | {N} 个 |</p>
+<h3>第三章：对比分析（按 baseline_type 自适应）</h3>
+<p>| baseline_type | 章节名称 | 必含内容 |
+|--------------|---------|---------|
+| 同比 | 同比增长率分布 | 同比增长率按维度交叉（区域×产品线/部门×月份）矩阵，含区域均值和颜色标注 |
+| 环比 | 环比增长率分布 | 同上 |
+| 计划值 | 计划完成率分布 | 偏差率按区间分布（≥+30% / +15%~+30% / 0%~+15% / -15%~0% / ≤-15%）|
+| 同比+计划值 | 同比+计划值对比分析 | 同时包含同比分布和偏差率分布，交叉发现双重异常行 |</p>
+<h3>第四章：异常项识别与原因猜想（≥ 3 项）</h3>
+<p><strong>v3.0 改进</strong>：Top 异常按严重程度排序，每项必含：触发方法、多维度定位、原因猜想（分"数据支持"和"需核实"两类）。</p>
+<p><strong>异常项格式</strong>：</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">#### 🔴 极严重 #{N}：{维度组合} · {核心指标} · {异常值}（{日期}）</span>
+
+| 项目 | 内容 |
+|------|------|
+| <span class="hljs-strong">**触发方法**</span> | {阈值法 / 标准差法 / 突变检测}（{具体条件}） |
+| <span class="hljs-strong">**严重程度**</span> | 🔴 极严重 / 🔴 严重 / 🟡 注意 |
+| <span class="hljs-strong">**数据表现**</span> | {实际值}；{计划值}（偏差{偏差率}%）；同比 {yoy}% |
+
+<span class="hljs-strong">**多维度交叉定位：**</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**区域维度**</span>：{区域} {指标}均值 {X}%（全局均值 {Y}%），{高于/低于} 全局 {Z} 个百分点
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**产品/类别维度**</span>：{产品} {指标}均值 {X}%
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**时间维度**</span>：{是否有连续性，若有则列出日期}
+
+<span class="hljs-strong">**原因猜想（数据驱动）：**</span>
+<span class="hljs-bullet">1.</span> <span class="hljs-strong">**{猜想标题}**</span>（{数据支持 / 需核实}）：{支撑数据或待核实事项}
+<span class="hljs-bullet">2.</span> <span class="hljs-strong">**需进一步核实**</span>：{需要业务人员确认的事项}
+</code></pre>
+<h3>第五章：结论与建议（≥ 3 条可落地建议）</h3>
+<p><strong>v3.0 改进</strong>：每条建议必含：对应异常编号、具体措施、预期效果、建议负责人、建议时限。</p>
+<p><strong>建议格式</strong>：</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">#### 建议{N}：【{优先级}】{建议标题}</span>
+
+| 项目 | 内容 |
+|------|------|
+| <span class="hljs-strong">**对应异常**</span> | #{异常编号}（{异常描述}） |
+| <span class="hljs-strong">**建议措施**</span> | ① <span class="hljs-strong">**{时间}**</span>：{具体行动}<span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">br</span>&gt;</span></span>② <span class="hljs-strong">**{时间}**</span>：{具体行动} |
+| <span class="hljs-strong">**预期效果**</span> | {量化预期} |
+| <span class="hljs-strong">**建议负责人**</span> | {角色或部门} |
+| <span class="hljs-strong">**建议时限**</span> | {时间要求} |
+</code></pre>
+<h3>第六章：口径说明与质量校验（v3.0 整合）</h3>
+<p><strong>口径说明内容</strong>（按 report_theme + custom_calibration 自适应生成）：</p>
+<p>| 口径项 | 定义 |
+|--------|------|
+| 同比增长率 | （本期值 - 去年同期值）/ 去年同期值，数值格式为小数（-0.30 = -30%）|
+| 环比增长率 | （本期值 - 上期值）/ 上期值 |
+| 偏差率 | （实际值 - 计划值）/ 计划值，正值=超计划，负值=低于计划 |
+| 异常阈值（默认） | 同比下降 ≥ 30%；|偏差率| ≥ 15%；标准差偏离 &gt; μ±2σ；环比变化 &gt; ±50% |
+| 标准差法说明 | 数据需近似正态分布；行数 &lt; 20 时自动降级为阈值法；偏态数据仅供参考 |
+| 缺失值处理 | 缺失值按该列均值填充（比率列按 0 填充），并在报告中注明 |</p>
+<p><strong>v3.0 质量自检结果（执行流程末尾自动生成）</strong>：</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## 六·二、质量自检清单（v3.0 自动校验 ✅）</span>
+
+| 质量维度 | 要求 | 实际 | 结果 |
+|---------|------|------|------|
+| 数据行数 | ≥ 30 行 | {N} 行 | ✅/❌ |
+| 字段数 | ≥ 5 列 | {N} 列 | ✅/❌ |
+| 报告章节数 | ≥ 5 章节 | {N} 章节 | ✅/❌ |
+| 关键指标卡 | ≥ 5 个 | {N} 个 | ✅/❌ |
+| 异常项识别 | ≥ 3 项 | {N} 项（Top {N}） | ✅/❌ |
+| 具体建议 | ≥ 3 条（均含负责人+时限） | {N} 条 | ✅/❌ |
+| 数值计算方式 | 工具计算 | Python工具计算 | ✅ |
+| 多维度分析 | 区域×产品线/部门×月份 | 已执行 | ✅ |
+| 异常检测方法 | ≥ 2 种 | {N} 种（阈值/标准差/突变） | ✅ |
+| 原因猜想数据驱动 | 每条均含数据支撑或"需核实" | 全部符合 | ✅ |
+| 列名映射记录 | 若使用 column<span class="hljs-emphasis">_mapping，记录原始→标准映射 | 已记录/未使用 | ✅/ℹ️ |
+
+<span class="hljs-strong">**总体评定**</span>：{通过 / 有警告 / 不通过}
+</span></code></pre>
+<hr>
+<h2>五、报表类型 → 异常维度映射表（v2.0 新增，v3.0 扩展）</h2>
+<blockquote>
+<p><strong>v3.0 改进</strong>：扩展异常维度覆盖，增加财务/行政场景的具体阈值说明。</p>
+</blockquote>
+<h3>5.1 运营主题（report_theme = 运营）</h3>
+<p>| 异常类型 | 核心指标 | 默认阈值 | 严重程度分级 |
+|---------|---------|---------|------------|
+| 同比严重下滑 | yoy_col | ≤ -0.30 | -0.30~-0.50 🟡；≤ -0.50 🔴 |
+| 偏差率负向 | deviation_col | ≤ -0.15 | -0.15~-0.30 🟡；≤ -0.30 🔴 |
+| 偏差率正向极端 | deviation_col | ≥ +0.30 | ≥ +0.30 ⚠️ 超常 |
+| 环比突变暴涨 | qoq_col | ≥ +0.50 | ≥ +0.50 🟡（需分析是否异常）|
+| 环比突变暴跌 | qoq_col | ≤ -0.50 | -0.50~-0.70 🟠；≤ -0.70 🔴 |
+| 标准差异常 | metric_col | &gt; μ±2σ | 低于下界 🔴；高于上界 ⚠️ |</p>
+<h3>5.2 财务主题（report_theme = 财务）</h3>
+<p>| 异常类型 | 核心指标 | 默认阈值 | 严重程度分级 |
+|---------|---------|---------|------------|
+| 超预算严重 | deviation_col | ≥ +0.20 | +0.20~+0.50 🟡；≥ +0.50 🔴 |
+| 严重节余 | deviation_col | ≤ -0.30 | ⚠️ 异常偏低（可能资金未使用） |
+| 单笔费用极高 | amount_col | &gt; μ+2σ | 🟡 超常 |
+| 报销频次异常 | count_col | 同比 &gt; +0.50 | 🟡 报销频次暴涨（需核实）|
+| 部门费用集中 | 某部门费用占比 | &gt; 40% | 🟡 费用过度集中某部门 |</p>
+<h3>5.3 行政主题（report_theme = 行政）</h3>
+<p>| 异常类型 | 核心指标 | 默认阈值 | 严重程度分级 |
+|---------|---------|---------|------------|
+| 出勤率严重偏低 | metric_col（出勤率） | &lt; 85% | 75%~85% 🟡；&lt; 75% 🔴 |
+| 偏差率不达标 | deviation_col | ≤ -0.10 | -0.10~-0.20 🟡；≤ -0.20 🔴 |
+| 迟到人次过多 | count_col（迟到） | &gt; 5人次/部门平均人数×10% | 🟡 注意（无固定阈值）|
+| 请假人次过多 | count_col（请假） | &gt; 部门平均请假×2倍 | 🟡 参考项（无固定阈值）|
+| 出车率极高 | metric_col（出车率） | &gt; 95% | ⚠️ 出车率极高，可能外勤管理松散 |
+| 出车率极低 | metric_col（出车率） | &lt; 50% | 🟡 车辆闲置率过高 |</p>
+<blockquote>
+<p><strong>注意</strong>：行政主题的计数型指标（迟到、请假、出车次数）无固定阈值，作为"软性参考项"呈现在报告中，不触发异常标记，但作为背景信息辅助判断。</p>
+</blockquote>
+<hr>
+<h2>六、约束事项与已知局限</h2>
+<p>| 约束项 | 说明 |
+|--------|------|
+| 数据规模 | 最少 30 行（不含表头），行数不足时报告质量不可靠 |
+| 列名识别 | 若列名包含生僻字或特殊缩写，自动识别可能失败，请使用 column_mapping 显式声明 |
+| 偏差率计算 | 若报表既无 deviation_col 也无 plan_col，报告将不包含偏差率分析章节 |
+| 同比数据 | 若报表无同比列，baseline_type 强制降级为"计划值"或"环比" |
+| 标准差法 | 行数 &lt; 20 或数据严重偏态时自动降级为阈值法 |
+| 报告语言 | 目前仅支持简体中文输出 |
+| 多语言报表 | 若列名为英文，需在 column_mapping 中传入英文字段名映射 |
+| 置信区间 | 目前仅使用 μ±2σ，未来可扩展为按偏态自适应（IQR 法替代）|</p>
+<hr>
+<h2>七、使用示例</h2>
+<h3>示例一：标准运营报表分析</h3>
+<pre><code>输入数据：[粘贴 CSV 内容]
+report_theme: 运营
+baseline_type: 同比+计划值
+column_mapping: {"metric_col": "销售额_元", "yoy_col": "同比增长率", "deviation_col": "偏差率"}
+quality_check_mode: auto
+</code></pre>
+<h3>示例二：财务费用报表分析（仅计划值基准）</h3>
+<pre><code>输入数据：[粘贴 Markdown 表格内容]
+report_theme: 财务
+baseline_type: 计划值
+column_mapping: {"amount_col": "实际报销_元", "budget_col": "预算额度_元", "deviation_col": "超支率"}
+anomaly_params: {"deviation_threshold": 0.20, "yoy_threshold": -0.20}
+quality_check_mode: strict
+</code></pre>
+<h3>示例三：行政考勤月报（仅计划值基准 + 自定义口径）</h3>
+<pre><code>输入数据：[粘贴 Markdown 表格内容]
+report_theme: 行政
+baseline_type: 计划值
+column_mapping: {"metric_col": "出勤率", "deviation_col": "偏差率"}
+custom_calibration: |
+  ① 数据口径：出勤率=（应勤天数-缺勤天数）/应勤天数；外勤人员按实际打卡天数折算；迟到≥9:05打卡计迟到1次。
+  ② 异常口径：部门平均出勤率低于85%为严重；低于95%为注意；豁免规则：外勤人员豁免打卡率考核。
+  ③ 数据质量：缺失值（未打卡）按0.5天计算；离职当月按实际上班天数统计。
+quality_check_mode: auto
+</code></pre>
+<hr>
+<h2>八、版本记录</h2>
+<p>| 版本 | 日期 | 变更说明 |
+|------|------|---------|
+| v1.0 | 2026-05-08 | 首次试跑，支持 CSV 销售报表，同比/环比双基准，阈值法异常检测 |
+| v1.1 | 2026-05-08 | 增加 Markdown 表格解析，质量校验清单（11项全部可验证），改善异常项输出格式 |
+| v1.2 | 2026-05-08 | 增加多维交叉分析（区域×产品线矩阵），增加描述性统计（n/μ/σ/μ±2σ），增加 Top 10 异常详情 |
+| v2.0 | 2026-05-08 | 三重复合异常检测（阈值法+标准差法+突变检测），4级严重程度量化，报表类型→异常维度映射表，运营/财务/行政三大主题适配，行政考勤计数型指标软性参考机制 |
+| <strong>v3.0</strong> | <strong>2026-05-08</strong> | <strong>① 列名硬编码改为参数化映射表（column_mapping + 自动识别双轨）② 质量自检机制嵌入执行流程（Step 0 前置校验，strict/auto/loose/none 四模式）③ 标准差法增加正态分布假设说明和自动降级策略 ④ custom_calibration 结构化引导（数据口径/异常口径/数据质量三段式）⑤ anomaly_params 参数支持阈值覆盖 ⑥ 新增财务/行政主题具体异常阈值 ⑦ 质量校验清单整合到报告第六章 ⑧ TestBench 断言脚本（scripts/test_report_skill.py）⑨ 平行测试数据集（references/财务_费用报表_测试数据.csv + references/行政_用车报表_测试数据.md）</strong> |</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>5</dd></div><div><dt>未压缩大小</dt><dd>60.2 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:50:18</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

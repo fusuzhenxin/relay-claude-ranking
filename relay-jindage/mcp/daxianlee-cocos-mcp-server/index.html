@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - cocos-mcp-server MCP 详情</title><meta name="description" content="Cocos Creator MCP Server Plugin 是一个为Cocos Creator 3.8+设计的全面MCP服务器插件，通过标准化协议实现AI助手与编辑器的交互，提供一键安装和151种工具支持，覆盖98%的编辑器控制功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - cocos-mcp-server MCP 详情"><meta property="og:description" content="Cocos Creator MCP Server Plugin 是一个为Cocos Creator 3.8+设计的全面MCP服务器插件，通过标准化协议实现AI助手与编辑器的交互，提供一键安装和151种工具支持，覆盖98%的编辑器控制功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - cocos-mcp-server MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/daxianlee-cocos-mcp-server/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/daxianlee-cocos-mcp-server/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>cocos-mcp-server</h1><p>Cocos Creator MCP Server Plugin 是一个为Cocos Creator 3.8+设计的全面MCP服务器插件，通过标准化协议实现AI助手与编辑器的交互，提供一键安装和151种工具支持，覆盖98%的编辑器控制功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 Cocos Creator MCP Server插件</h2>
+<p>Cocos Creator MCP Server插件是一款全面的MCP（模型上下文协议）服务器插件，适用于Cocos Creator 3.8+版本。它允许AI助手通过标准化协议与Cocos Creator编辑器进行交互，支持一键安装和使用，无需复杂的环境配置。该插件已在Claude客户端Claude CLI和Cursor上进行了测试，理论上也能完美支持其他编辑器。</p>
+<p><strong>🚀 目前提供13大类共151种工具，实现了98%的编辑器控制！（预制体实例化存在已知的子节点恢复问题）</strong></p>
+<h2>🚀 快速开始</h2>
+<h3>链接导航</h3>
+<ul>
+<li><strong><a href="../../mcp/FEATURE_GUIDE_EN.md/index.html">📖 完整功能指南（英文）</a></strong> - 所有151个工具的详细文档（待完成）</li>
+<li><strong><a href="../../mcp/FEATURE_GUIDE_CN.md/index.html">📖 完整功能指南（中文）</a></strong> - 所有151个工具的详细文档（待完成）</li>
+</ul>
+<h3>不同客户端配置示例</h3>
+<h4>Claude cli配置</h4>
+<pre><code>claude mcp add --transport http cocos-creator http://127.0.0.1:3000/mcp (使用您自己配置的端口号)
+</code></pre>
+<h4>Claude客户端配置</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"cocos-creator"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+            <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span><span class="hljs-punctuation">,</span>
+            <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://127.0.0.1:3000/mcp"</span>
+        <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>Cursor或VS类MCP配置</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"cocos-creator"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+            <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:3000/mcp"</span>
+        <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>✨ 主要特性</h2>
+<h3>🎯 场景操作</h3>
+<ul>
+<li>获取当前场景信息和完整的场景列表</li>
+<li>通过路径打开场景并保存当前场景</li>
+<li>创建具有自定义名称的新场景</li>
+<li>获取包含组件信息的完整场景层次结构</li>
+</ul>
+<h3>🎮 节点操作</h3>
+<ul>
+<li>创建不同类型的节点（Node、2DNode、3DNode）</li>
+<li>通过UUID获取节点信息并按名称模式查找节点</li>
+<li>设置节点属性（位置、旋转、缩放、激活状态）</li>
+<li>删除、移动和复制节点，支持完整的层次结构</li>
+</ul>
+<h3>🔧 组件操作</h3>
+<ul>
+<li>从节点添加/移除组件</li>
+<li>获取节点的所有组件及其属性</li>
+<li>动态设置组件属性</li>
+<li>从资源路径附加脚本组件</li>
+<li>按类别列出可用的组件类型</li>
+</ul>
+<h3>📦 预制体操作</h3>
+<ul>
+<li>列出项目中按文件夹组织的所有预制体</li>
+<li>加载、实例化和创建预制体</li>
+<li>更新现有预制体并还原预制体实例</li>
+<li>获取包括依赖项在内的详细预制体信息</li>
+<li><strong>⚠️ 已知问题</strong>：由于Cocos Creator API的限制，预制体实例化可能无法正确恢复子节点。</li>
+</ul>
+<h3>🚀 项目控制</h3>
+<ul>
+<li>在预览模式下运行项目（浏览器/模拟器）</li>
+<li>为不同平台（Web、移动、桌面）构建项目</li>
+<li>获取项目信息和设置</li>
+<li>刷新资源数据库并导入新资源</li>
+<li>获取详细的资源信息</li>
+</ul>
+<h3>🔍 调试工具</h3>
+<ul>
+<li>获取经过过滤的编辑器控制台日志</li>
+<li>清除控制台并在场景上下文中执行JavaScript</li>
+<li>获取用于调试的详细节点树</li>
+<li>性能统计和场景验证</li>
+<li>获取编辑器和环境信息</li>
+</ul>
+<h3>⚙️ 附加功能</h3>
+<ul>
+<li><strong>偏好设置管理</strong>：获取/设置编辑器偏好和全局设置</li>
+<li><strong>服务器控制</strong>：服务器信息、项目详细信息和编辑器控制</li>
+<li><strong>消息广播</strong>：监听和广播自定义消息</li>
+<li><strong>资源管理</strong>：创建、复制、移动、删除和查询资源</li>
+<li><strong>构建系统</strong>：项目构建和预览服务器控制</li>
+<li><strong>参考图像管理</strong>：在场景视图中添加、移除和管理参考图像</li>
+<li><strong>场景视图控制</strong>：控制小控件工具、坐标系和视图模式</li>
+<li><strong>高级场景操作</strong>：撤销/重做、快照和高级节点操作</li>
+</ul>
+<h2>📦 安装指南</h2>
+<h3>1. 复制插件文件</h3>
+<p>将整个 <code>cocos-mcp-server</code> 文件夹复制到您的Cocos Creator项目的 <code>extensions</code> 目录中：</p>
+<pre><code class="hljs language-plaintext">YourProject/
+├── assets/
+├── extensions/
+│   └── cocos-mcp-server/          &lt;- 将插件放置在此处
+│       ├── source/
+│       ├── dist/
+│       ├── package.json
+│       └── ...
+├── settings/
+└── ...
+</code></pre>
+<h3>2. 安装依赖项</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cd</span> extensions/cocos-mcp-server
+npm install
+</code></pre>
+<h3>3. 构建插件</h3>
+<pre><code class="hljs language-bash">npm run build
+</code></pre>
+<h3>4. 启用插件</h3>
+<ol>
+<li>重启Cocos Creator或刷新扩展。</li>
+<li>插件将出现在扩展菜单中。</li>
+<li>点击 <code>扩展 &gt; Cocos MCP Server</code> 打开控制面板。</li>
+</ol>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<h4>创建新的精灵节点</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tool"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node_create_node"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"arguments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"MySprite"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"nodeType"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2DNode"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"parentUuid"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"parent-node-uuid"</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>添加精灵组件</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tool"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"component_add_component"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"arguments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"nodeUuid"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"node-uuid"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"componentType"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"cc.Sprite"</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h4>实例化预制体</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tool"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"prefab_instantiate_prefab"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"arguments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"prefabPath"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"db://assets/prefabs/Enemy.prefab"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"position"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span> <span class="hljs-attr">"x"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">100</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"y"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">200</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"z"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span> <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<p>由于Cocos Creator API的限制，带有子节点的复杂预制体可能无法正确实例化，实例化的预制体中可能会缺少子节点。</p>
+</blockquote>
+<h4>在浏览器中运行项目</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tool"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"project_run_project"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"arguments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"platform"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"browser"</span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>工具配置</h3>
+<p>设置存储在 <code>YourProject/settings/mcp-server.json</code> 中：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"port"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">3000</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"autoStart"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">false</span></span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"enableDebugLog"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"allowedOrigins"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"*"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"maxConnections"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">10</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>图标设置</h3>
+<p>要为插件面板添加图标：</p>
+<ol>
+<li>创建一个PNG图标文件（推荐尺寸：32x32或64x64）。</li>
+<li>将其放置在 <code>static/</code> 目录中：<code>static/icon.png</code>。</li>
+<li>图标路径已在 <code>package.json</code> 中配置。</li>
+</ol>
+<h2>🔧 技术细节</h2>
+<h3>项目结构</h3>
+<pre><code class="hljs language-plaintext">cocos-mcp-server/
+├── source/                    # TypeScript源文件
+│   ├── main.ts               # 插件入口点
+│   ├── mcp-server.ts         # MCP服务器实现
+│   ├── settings.ts           # 设置管理
+│   ├── types/                # TypeScript类型定义
+│   ├── tools/                # 工具实现
+│   │   ├── scene-tools.ts
+│   │   ├── node-tools.ts
+│   │   ├── component-tools.ts
+│   │   ├── prefab-tools.ts
+│   │   ├── project-tools.ts
+│   │   ├── debug-tools.ts
+│   │   ├── preferences-tools.ts
+│   │   ├── server-tools.ts
+│   │   ├── broadcast-tools.ts
+│   │   ├── scene-advanced-tools.ts
+│   │   ├── scene-view-tools.ts
+│   │   ├── reference-image-tools.ts
+│   │   └── asset-advanced-tools.ts
+│   ├── panels/               # UI面板实现
+│   └── test/                 # 测试文件
+├── dist/                     # 编译后的JavaScript输出
+├── static/                   # 静态资产（图标等）
+├── i18n/                     # 国际化文件
+├── package.json              # 插件配置
+└── tsconfig.json             # TypeScript配置
+</code></pre>
+<h3>从源代码构建</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 安装依赖项</span>
+npm install
+
+<span class="hljs-comment"># 在开发模式下进行构建并开启监听</span>
+npm run watch
+
+<span class="hljs-comment"># 进行生产环境构建</span>
+npm run build
+</code></pre>
+<h3>添加新工具</h3>
+<ol>
+<li>在 <code>source/tools/</code> 中创建一个新的工具类。</li>
+<li>实现 <code>ToolExecutor</code> 接口。</li>
+<li>将工具添加到 <code>mcp-server.ts</code> 的初始化中。</li>
+<li>工具将通过MCP协议自动公开。</li>
+</ol>
+<h3>TypeScript支持</h3>
+<p>该插件完全用TypeScript编写，具有以下特点：</p>
+<ul>
+<li>启用严格的类型检查</li>
+<li>为所有API提供全面的类型定义</li>
+<li>开发时支持智能感知</li>
+<li>自动编译为JavaScript</li>
+</ul>
+<h3>运行测试</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 运行综合测试套件</span>
+node comprehensive-test.js
+
+<span class="hljs-comment"># 运行特定功能测试</span>
+./test-all-features.sh
+
+<span class="hljs-comment"># 运行Node.js测试脚本</span>
+node test-mcp-server.js
+</code></pre>
+<h3>故障排除</h3>
+<h4>常见问题</h4>
+<ol>
+<li><strong>服务器无法启动</strong>：检查端口可用性和防火墙设置。</li>
+<li><strong>工具无法正常工作</strong>：确保场景已加载且UUID有效。</li>
+<li><strong>构建错误</strong>：运行 <code>npm run build</code> 检查TypeScript错误。</li>
+<li><strong>连接问题</strong>：验证HTTP URL和服务器状态。</li>
+</ol>
+<h4>调试模式</h4>
+<p>在插件面板中启用调试日志以获取详细的操作日志。</p>
+<h4>使用调试工具</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tool"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"debug_get_console_logs"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"arguments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">"limit"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">50</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"filter"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"error"</span><span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"tool"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"debug_validate_scene"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"arguments"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">"checkMissingAssets"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>系统要求</h3>
+<ul>
+<li>Cocos Creator 3.8.6或更高版本</li>
+<li>Node.js（随Cocos Creator捆绑）</li>
+<li>TypeScript（作为开发依赖项安装）</li>
+</ul>
+<h3>架构说明</h3>
+<p>此插件使用简化的MCP协议实现，与Cocos Creator的CommonJS环境兼容。HTTP服务器为AI助手提供了一个JSON-RPC接口，用于与编辑器进行交互。</p>
+<h4>协议支持</h4>
+<ul>
+<li><strong>HTTP连接</strong>：<code>http://localhost:3000/mcp</code>（端口可配置）</li>
+<li><strong>JSON-RPC 2.0</strong>：标准请求/响应格式</li>
+<li><strong>工具发现</strong>：<code>tools/list</code> 方法返回可用工具</li>
+<li><strong>工具执行</strong>：<code>tools/call</code> 方法执行特定工具</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>本插件用于Cocos Creator项目，源代码未加密且打包在一起，可用于学习和交流。支持您进行二次开发和优化，但本项目的任何代码或其衍生代码不得用于任何商业目的或转售。如需商业使用，请与我联系。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>daxianlee</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/daxianlee/cocos-mcp-server" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 07:19:27</em></span><span><strong>ID</strong><em>daxianlee-cocos-mcp-server</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "typescript"
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>编辑器插件</span><span>AI交互</span><span>游戏开发</span><span>自动化工具</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

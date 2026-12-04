@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Google-AI Mode 搜索 Skill 详情</title><meta name="description" content="基于 Google 搜索的 AI 概览（AI Overview / AI Mode）抓取，针对一个关键词返回主搜索的 AI 概览要点，适合用最新网页信息做深度调研、技术问答、长尾选品分析、海外消费者偏好分析。仅支持单轮对话，如需追问须由 agent 总结上下文后发起新请求。当用户提到 Google AI、AI O..."><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Google-AI Mode 搜索 Skill 详情"><meta property="og:description" content="基于 Google 搜索的 AI 概览（AI Overview / AI Mode）抓取，针对一个关键词返回主搜索的 AI 概览要点，适合用最新网页信息做深度调研、技术问答、长尾选品分析、海外消费者偏好分析。仅支持单轮对话，如需追问须由 agent 总结上下文后发起新请求。当用户提到 Google AI、AI O..."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Google-AI Mode 搜索 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/linkfox-ai-mode-google-search/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/linkfox-ai-mode-google-search/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>Google-AI Mode 搜索</h1><p>基于 Google 搜索的 AI 概览（AI Overview / AI Mode）抓取，针对一个关键词返回主搜索的 AI 概览要点，适合用最新网页信息做深度调研、技术问答、长尾选品分析、海外消费者偏好分析。仅支持单轮对话，如需追问须由 agent 总结上下文后发起新请求。当用户提到 Google AI、AI O...</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->linkfox-ai</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/linkfox-ai/linkfox-ai-mode-google-search" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/linkfox-ai-mode-google-search/package/index.html" download="Google-AI Mode 搜索.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3.9K</dd></div><div><dt>安装</dt><dd>1</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Google AI Search</h1>
+<p>This skill calls Google Search in AI Mode to get the AI Overview answer for a single keyword. Only one question per call is supported — there is no multi-turn follow-up within a single request. The response is unstructured Markdown — summarize it directly, do not route it to a data-analysis sandbox.</p>
+<h2>Core Concepts</h2>
+<p>The tool drives Google's AI Mode (the panel that appears at the top of Google search results and synthesizes an answer with citations):</p>
+<ol>
+<li>The required <code>keyword</code> is sent to Google as the query and the AI Overview for it is captured.</li>
+<li><strong>Single-round only</strong>: each call handles exactly one question. There is no <code>prompts</code> parameter for follow-ups.</li>
+<li><strong>For follow-up questions</strong>: the agent must summarize the previous AI Overview answer (key points, citations, relevant context) and concatenate it with the new question into a new <code>keyword</code>, then make a fresh API call.</li>
+<li>All answers are returned as a single Markdown document under <code>stdout</code>, with citations linked to the source pages.</li>
+</ol>
+<p><code>resultsNum</code> reports how many AI Overview blocks were rendered; <code>0</code> means the keyword did not trigger an AI Overview on Google for the requested locale.</p>
+<h2>Parameters</h2>
+<p>| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| keyword | string | Yes | Google search keyword. Sent as the <code>q=</code> parameter to Google AI Mode. For follow-up questions, the agent should summarize the previous answer and concatenate with the new question into this field. |</p>
+<h2>Response Fields</h2>
+<p>| Field | Type | Description |
+|-------|------|-------------|
+| stdout | string | Markdown document with the AI Overview for the keyword, plus inline citation links |
+| sourceUrl | string | The Google AI Mode search URL that was actually requested |
+| resultsNum | integer | Number of AI Overview blocks rendered (0 = keyword did not trigger AI Overview) |
+| code / errcode | string / integer | <code>200</code> on success; non-200 indicates a business error |
+| msg / errmsg | string | <code>ok</code> on success; otherwise an error description |
+| costTime | integer | API latency in milliseconds |
+| costToken | integer | Tokens consumed (only billed on success) |
+| taskId | string | Upstream task identifier for tracing |
+| type | string | Render hint, fixed value <code>stdoutWorkbenches</code> |</p>
+<h2>调用方式</h2>
+<ul>
+<li><strong>API 端点</strong>：<code>POST /aiMode/googleSearch</code>（完整参数/响应/错误码见 <code>references/api.md</code>）</li>
+<li><strong>Python 脚本</strong>：<code>python scripts/google_ai_search.py '&lt;JSON 参数&gt;' [--inline]</code></li>
+<li><strong>成本约束</strong>：本工具会消耗积分；同一会话同一参数组合默认只调用一次，脚本带 24h 本地缓存。失败/空结果不得自动换关键词、翻页或改邮编连续试探；需要继续检索时先向用户说明会产生额外消耗。</li>
+</ul>
+<p><strong>输出策略（脚本默认行为）</strong>：</p>
+<ul>
+<li><strong>始终</strong>将完整响应写入 <code>&lt;cwd&gt;/linkfox/&lt;YYYY-MM-DD&gt;/&lt;session&gt;/data/linkfox-ai-mode-google-search-&lt;timestamp&gt;.json</code>（<code>&lt;cwd&gt;</code> 为脚本执行时的工作目录，在 Claude Code 里即当前项目目录；<code>&lt;session&gt;</code> 取自环境变量 <code>SESSION_ID</code>，按用户任务自动聚合；<strong>禁止写入 /tmp</strong>，当前目录不可写则报错）</li>
+<li>响应体 ≤ 8 KB：落盘后把完整 JSON 打印到 stdout</li>
+<li>响应体 &gt; 8 KB：落盘后 stdout 只输出摘要（顶层字段、常见计数如 <code>total</code>/<code>costToken</code>、最大列表字段的长度 + 前 3 条样本）</li>
+<li>加 <code>--inline</code> 强制全量打印到 stdout（同样落盘）</li>
+</ul>
+<p><strong>读数据建议</strong>：先看摘要判断是否足够；需要具体字段时优先用 <code>jq</code>或<code>ConvertFrom-Json</code> 从保存的 json 文件按需抽取，避免整份 JSON 进入上下文。</p>
+<h2>解决认证和积分问题</h2>
+<p>发生以下异常情况时，采用以下措施来处理：</p>
+<h3>异常情况</h3>
+<ul>
+<li><strong>未配置API Key</strong>：环境变量未配置 <code>LINKFOX_AGENT_API_KEY</code>，也未配置 <code>LINKFOXAGENT_API_KEY</code>。</li>
+<li><strong>响应401或402状态码</strong></li>
+<li><strong>响应提示积分或余额不足</strong>：消息含"积分余额不足/计费不足/余额不足/quota exceeded/insufficient balance/套餐到期/需充值/请充值"，或类似含义的内容。</li>
+</ul>
+<h3>措施</h3>
+<ul>
+<li>优先采用skill内的 onboarding.md 引导解决问题。</li>
+<li>如找不到 onboarding.md 文件，则加载 /linkfox-onboarding 这个skill并根据它的引导来处理。如未安装请先安装：<!-- -->
+<ul>
+<li>下载 https://agent-files.linkfox.com/skills/linkfox-onboarding/release.zip，解压后安装这个skill。如需用户授权才可下载，要询问用户获得授权，你不能自己放弃下载。</li>
+</ul>
+</li>
+<li>兜底措施：仅当前面两个措施经过所有努力都走不通时，才提示用户依据 https://skill.linkfox.com/linkfoxskills/guide.htm 指引获取API Key，或去 https://os.linkfox.com/ 补充积分。</li>
+</ul>
+<h2>How to Build Queries</h2>
+<p>Each call takes a single <code>keyword</code>. For follow-up questions, the agent must summarize the previous result and build a new query.</p>
+<h3>Tips</h3>
+<ol>
+<li><strong>Front-load context in <code>keyword</code></strong>: include market/region cues when relevant (<code>"open-ear bone-conduction headphones US 2026"</code>) — the AI Overview is sensitive to phrasing.</li>
+<li><strong>Match the language to the target market</strong>: ask in English for US/UK/AU markets, Japanese for JP, German for DE, etc. — the AI Overview is biased toward the locale's language.</li>
+<li><strong>Use natural-language questions</strong>: phrasing like "compare against" / "what are the unsolved pain points" elicits richer AI Overview output than single keywords.</li>
+<li><strong>For follow-ups, summarize and re-ask</strong>: when the user wants to dig deeper, the agent should summarize key points from the previous AI Overview response and concatenate with the new question into a new <code>keyword</code> for a fresh call. Example: <code>"Based on the AI overview that top bone-conduction headphones are Shokz OpenRun Pro and AfterShokz Aeropex, what are the unsolved technical pain points compared to in-ear earbuds?"</code></li>
+</ol>
+<h3>Usage Examples</h3>
+<p><strong>1. Single-shot AI Overview</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"keyword"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"GaN charger vs traditional charger comparison"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>2. Cross-border product research</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"keyword"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"best open-ear bone conduction headphones 2026 US"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>3. Follow-up question (agent summarizes prior result and re-asks in a new call)</strong></p>
+<p>First call:</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"keyword"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"best open-ear bone conduction headphones 2026 US"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p>Second call (agent builds context summary + new question):</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"keyword"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"The AI overview mentioned OpenRun Pro and AfterShokz Aeropex as top picks for bone conduction headphones. What unsolved technical pain points still exist compared to in-ear earbuds?"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>4. Consumer preference snapshot</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"keyword"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"robot vacuum buying preferences 2026 reddit"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>5. Long-tail keyword exploration for selection</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"keyword"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"smart pet feeder for cats with camera"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>Display Rules</h2>
+<ol>
+<li><strong>Render the Markdown directly</strong>: <code>stdout</code> is already structured Markdown with headings, bullets, and citation links — preserve that structure when answering the user.</li>
+<li><strong>Cite sources</strong>: keep the inline reference links from <code>stdout</code> so the user can verify each claim.</li>
+<li><strong>Flag empty AI Overview</strong>: if <code>resultsNum</code> is <code>0</code>, tell the user Google AI Overview did not trigger for that keyword and suggest rephrasing or trying a different region.</li>
+<li><strong>Don't reroute to a data-analysis sandbox</strong>: the output is unstructured text and not suitable for SQL-like processing.</li>
+<li><strong>Indicate freshness</strong>: results reflect Google AI Mode at call time; mention this when the user asks about recency.</li>
+<li><strong>Handle business errors</strong>: if <code>code</code> / <code>errcode</code> is not <code>200</code>, surface the <code>msg</code> / <code>errmsg</code> to the user and suggest retrying or refining the input.</li>
+</ol>
+<h2>Important Limitations</h2>
+<ul>
+<li><strong>Unstructured output</strong>: Markdown text only — no structured tables, no second-pass data query.</li>
+<li><strong>AI Overview not guaranteed</strong>: some keywords (especially niche, ambiguous, or sensitive ones) do not trigger AI Overview at all (<code>resultsNum = 0</code>).</li>
+<li><strong>Single-round only</strong>: no multi-turn follow-up within one call. For follow-ups, the agent must summarize previous context and make a new call.</li>
+<li><strong>Locale follows Google's defaults</strong>: the tool uses Google's standard AI Mode endpoint without an explicit region switch; bias the language and wording of <code>keyword</code> to match the market you care about.</li>
+<li><strong>Real-time fetch</strong>: results are pulled live, so output for the same keyword can vary across calls.</li>
+</ul>
+<h2>User Expression &amp; Scenario Quick Reference</h2>
+<p><strong>Applicable</strong> — when the user wants AI-summarized live web information:</p>
+<p>| User Says | Scenario |
+|-----------|----------|
+| "用 Google AI 帮我搜...", "Google AI Overview 看下..." | Direct AI Overview lookup |
+| "海外消费者对 XX 怎么看", "美国市场对 XX 的偏好" | Cross-border consumer preference |
+| "XX 的最新趋势 / 痛点 / 使用场景" | Deep research |
+| "顺便问一下 / 然后再追问 ..." | Follow-up needed (agent summarizes prior result and re-asks in new call) |
+| "网页上对 XX 的总结", "搜索引擎里大家怎么说 XX" | Web-wide summarization |
+| "长尾选品调研 / 蓝海选品方向" | Long-tail product exploration |</p>
+<p><strong>Not applicable</strong> — better routed elsewhere:</p>
+<ul>
+<li>Querying internal structured datasets (use the appropriate data query tool).</li>
+<li>Amazon ABA search-term analytics (use the ABA data explorer).</li>
+<li>Pulling structured product listings, prices, reviews from a specific platform (use the matching platform skill).</li>
+<li>Plain web search where the user only needs raw page content with no AI synthesis (use the standard web search skill).</li>
+<li>Image generation, image recognition, or file analysis.</li>
+</ul>
+<p><strong>Boundary judgment</strong>: when the user wants "AI 帮我汇总网上的说法" or "用谷歌搜一下", this skill applies. If the user wants to ask follow-up questions, the agent should summarize the previous answer and make a new call. If they explicitly want raw search results, structured data, or already have a specialized data source, do not use this skill.</p>
+<h2>积分消耗规则</h2>
+<p>按动态规则计费：消耗积分 = 对话轮次 × 4.2。</p>
+<blockquote>
+<p><strong>重要</strong>：本技能的服务按倍数动态计算，可能一次性消耗大量积分，必须提醒用户，由用户决定是否继续。</p>
+</blockquote>
+<p><strong>Feedback:</strong></p>
+<p>Auto-detect and report feedback via the Feedback API when any of the following apply:</p>
+<ol>
+<li>The functionality or purpose described in this skill does not match actual behavior</li>
+<li>The skill's results do not match the user's intent</li>
+<li>The user expresses dissatisfaction or praise about this skill</li>
+<li>Anything you believe could be improved</li>
+</ol>
+<p>Call the feedback API as specified in <code>references/api.md</code>. Do not interrupt the user's flow.</p>
+<hr>
+<p><em>For more high-quality, professional cross-border e-commerce skills, set <a href="https://skill.linkfox.com/">LinkFox Skills</a>.</em></p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.4</dd></div><div><dt>Skill 文件</dt><dd>5</dd></div><div><dt>未压缩大小</dt><dd>30.7 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:39:44</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/python-3.8+-blue.svg"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/MCP-1.0+-green.svg"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/license-MIT-blue.svg"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - xiaohongshu-mcp-python MCP 详情</title><meta name="description" content="小红书Python自动化发布工具，基于MCP协议实现内容发布、搜索和管理功能"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - xiaohongshu-mcp-python MCP 详情"><meta property="og:description" content="小红书Python自动化发布工具，基于MCP协议实现内容发布、搜索和管理功能"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - xiaohongshu-mcp-python MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/luyike221-xiaohongshu-mcp-python/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/luyike221-xiaohongshu-mcp-python/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>xiaohongshu-mcp-python</h1><p>小红书Python自动化发布工具，基于MCP协议实现内容发布、搜索和管理功能</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>0</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 小红书MCP Python版本</h2>
+<p>🐍 这是一个基于Model Context Protocol的小红书自动化内容发布工具，借助Python实现小红书操作自动化，为AI客户端赋予强大的小红书内容管理能力。</p>
+<p><a href="https://python.org"><img src="../../ext/img.shields.io/badge/python-3.8+-blue.svg" alt="Python Version"></a>
+<a href="https://modelcontextprotocol.io"><img src="../../ext/img.shields.io/badge/MCP-1.0+-green.svg" alt="MCP Protocol"></a>
+<a href="../../mcp/LICENSE/index.html"><img src="../../ext/img.shields.io/badge/license-MIT-blue.svg" alt="License"></a></p>
+<h2>🚀 快速开始</h2>
+<h3>📋 环境要求</h3>
+<ul>
+<li>Python 3.8 或更高版本</li>
+<li>uv 包管理器</li>
+<li>支持的操作系统：Linux, macOS, Windows</li>
+</ul>
+<h3>🔧 安装步骤</h3>
+<ol>
+<li>
+<p><strong>克隆项目</strong></p>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/your-username/xiaohongshu-mcp-python.git
+<span class="hljs-built_in">cd</span> xiaohongshu-mcp-python
+</code></pre>
+</li>
+<li>
+<p><strong>安装 uv 包管理器</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># macOS/Linux</span>
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+<span class="hljs-comment"># Windows</span>
+powershell -c <span class="hljs-string">"irm https://astral.sh/uv/install.ps1 | iex"</span>
+</code></pre>
+</li>
+<li>
+<p><strong>配置国内镜像源（可选）</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> UV_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
+</code></pre>
+</li>
+<li>
+<p><strong>安装依赖</strong></p>
+<pre><code class="hljs language-bash">uv <span class="hljs-built_in">sync</span>
+</code></pre>
+</li>
+<li>
+<p><strong>安装 Playwright 浏览器</strong></p>
+<pre><code class="hljs language-bash">uv run playwright install chromium
+</code></pre>
+</li>
+</ol>
+<h3>⚙️ 环境配置</h3>
+<p>项目支持<strong>开发环境</strong>和<strong>生产环境</strong>两种模式，可以通过环境变量或 <code>.env</code> 文件进行配置。</p>
+<h4>📋 环境模式说明</h4>
+<p>| 环境模式 | 浏览器模式 | 日志级别 | 调试模式 | 适用场景 |
+|---------|-----------|---------|---------|---------|
+| <strong>development</strong> (开发) | 有头模式（显示浏览器） | DEBUG | 启用 | 本地开发、调试 |
+| <strong>production</strong> (生产) | 无头模式（后台运行） | INFO | 禁用 | 服务器部署、生产环境 |</p>
+<h4>🔧 配置方式</h4>
+<p><strong>方式一：使用 <code>.env</code> 文件（推荐）</strong></p>
+<ol>
+<li>
+<p>复制示例配置文件：</p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cp</span> .env.example .<span class="hljs-built_in">env</span>
+</code></pre>
+</li>
+<li>
+<p>编辑 <code>.env</code> 文件：</p>
+<pre><code class="hljs language-env"># ============ 环境配置 ============
+# 可选值: development, production
+# development: 开发环境（有头浏览器、DEBUG日志）
+# production: 生产环境（无头浏览器、INFO日志）
+ENV=development
+
+# ============ 浏览器配置 ============
+# 是否使用无头浏览器模式
+# true: 无头模式（不显示浏览器窗口）
+# false: 有头模式（显示浏览器窗口）
+# 如果未设置，会根据 ENV 自动决定（开发环境=有头，生产环境=无头）
+# BROWSER_HEADLESS=false
+
+# ============ 日志配置 ============
+# 日志级别: DEBUG, INFO, WARNING, ERROR, CRITICAL
+# 开发环境默认: DEBUG
+# 生产环境默认: INFO
+# LOG_LEVEL=DEBUG
+
+# 日志文件路径（可选，如果设置则日志会写入文件）
+# LOG_FILE=logs/xiaohongshu-mcp.log
+
+# ============ 服务器配置 ============
+# 服务器监听地址
+SERVER_HOST=127.0.0.1
+
+# 服务器端口
+SERVER_PORT=8000
+
+# ============ 用户配置 ============
+# 默认用户名
+GLOBAL_USER=luyike
+
+# ============ 超时配置 ============
+# 页面加载超时时间（毫秒）
+PAGE_LOAD_TIMEOUT=60000
+
+# 元素等待超时时间（毫秒）
+ELEMENT_TIMEOUT=30000
+</code></pre>
+</li>
+</ol>
+<p><strong>方式二：使用环境变量</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 开发环境</span>
+<span class="hljs-built_in">export</span> ENV=development
+<span class="hljs-built_in">export</span> BROWSER_HEADLESS=<span class="hljs-literal">false</span>
+<span class="hljs-built_in">export</span> LOG_LEVEL=DEBUG
+
+<span class="hljs-comment"># 生产环境</span>
+<span class="hljs-built_in">export</span> ENV=production
+<span class="hljs-built_in">export</span> BROWSER_HEADLESS=<span class="hljs-literal">true</span>
+<span class="hljs-built_in">export</span> LOG_LEVEL=INFO
+</code></pre>
+<p><strong>方式三：命令行参数（优先级最高）</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 开发模式（默认）</span>
+uv run python -m xiaohongshu_mcp_python.main
+
+<span class="hljs-comment"># 生产模式</span>
+uv run python -m xiaohongshu_mcp_python.main --<span class="hljs-built_in">env</span> production
+
+<span class="hljs-comment"># 开发模式但使用无头浏览器</span>
+uv run python -m xiaohongshu_mcp_python.main --<span class="hljs-built_in">env</span> development --headless
+
+<span class="hljs-comment"># 生产模式但使用有头浏览器（调试用）</span>
+uv run python -m xiaohongshu_mcp_python.main --<span class="hljs-built_in">env</span> production --no-headless
+
+<span class="hljs-comment"># 自定义日志级别</span>
+uv run python -m xiaohongshu_mcp_python.main --<span class="hljs-built_in">env</span> development --log-level DEBUG
+
+<span class="hljs-comment"># 指定日志文件</span>
+uv run python -m xiaohongshu_mcp_python.main --log-file logs/app.log
+</code></pre>
+<h4>🎛️ 可用配置项</h4>
+<p>| 配置项 | 环境变量 | 默认值 | 说明 |
+|--------|---------|--------|------|
+| 环境模式 | <code>ENV</code> | <code>development</code> | <code>development</code> 或 <code>production</code> |
+| 浏览器模式 | <code>BROWSER_HEADLESS</code> | 根据 ENV 自动 | <code>true</code>/<code>false</code>，未设置时自动决定 |
+| 日志级别 | <code>LOG_LEVEL</code> | 根据 ENV 自动 | <code>DEBUG</code>/<code>INFO</code>/<code>WARNING</code>/<code>ERROR</code> |
+| 日志文件 | <code>LOG_FILE</code> | <code>None</code> | 日志文件路径，如果设置则同时写入文件 |
+| 服务器地址 | <code>SERVER_HOST</code> | <code>127.0.0.1</code> | HTTP 服务器监听地址 |
+| 服务器端口 | <code>SERVER_PORT</code> | <code>8000</code> | HTTP 服务器端口 |
+| 默认用户 | <code>GLOBAL_USER</code> | <code>luyike</code> | 默认使用的用户名 |
+| 页面超时 | <code>PAGE_LOAD_TIMEOUT</code> | <code>60000</code> | 页面加载超时（毫秒） |
+| 元素超时 | <code>ELEMENT_TIMEOUT</code> | <code>30000</code> | 元素等待超时（毫秒） |</p>
+<h4>📝 日志系统</h4>
+<p>日志系统支持以下特性：</p>
+<ul>
+<li><strong>控制台输出</strong>：默认输出到控制台，支持彩色显示</li>
+<li><strong>文件输出</strong>：可通过 <code>LOG_FILE</code> 配置同时写入文件</li>
+<li><strong>日志轮转</strong>：文件日志自动轮转（10MB）</li>
+<li><strong>日志保留</strong>：保留最近 7 天的日志</li>
+<li><strong>自动压缩</strong>：旧日志自动压缩为 zip 格式</li>
+</ul>
+<p>日志格式：</p>
+<pre><code>{time:YYYY-MM-DD HH:mm:ss} | {level:&lt;8} | {name}:{function}:{line} - {message}
+</code></pre>
+<h3>🎯 启动服务</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 开发模式启动（默认）</span>
+uv run python -m xiaohongshu_mcp_python.main
+
+<span class="hljs-comment"># 生产模式启动</span>
+uv run python -m xiaohongshu_mcp_python.main --<span class="hljs-built_in">env</span> production
+
+<span class="hljs-comment"># 查看帮助信息</span>
+uv run python -m xiaohongshu_mcp_python.main --<span class="hljs-built_in">help</span>
+</code></pre>
+<p>启动后，服务将在 <code>http://localhost:8000</code>（或配置的端口）启动。</p>
+<p>启动时会显示环境配置信息：</p>
+<pre><code>============================================================
+小红书 MCP 服务器启动
+运行环境: 开发环境 (development)
+浏览器模式: 有头模式
+日志级别: DEBUG
+服务器地址: http://127.0.0.1:8000
+默认用户: luyike
+============================================================
+</code></pre>
+<h2>✨ 主要特性</h2>
+<ul>
+<li>🚀 <strong>现代 Python 架构</strong>：基于 Python 3.8+ 和异步编程</li>
+<li>🎯 <strong>MCP 协议支持</strong>：完整实现 Model Context Protocol 规范</li>
+<li>🌐 <strong>Playwright 驱动</strong>：使用 Playwright 替代 Selenium，性能更优</li>
+<li>📦 <strong>uv 包管理</strong>：采用现代 Python 包管理工具 uv</li>
+<li>🔧 <strong>环境配置</strong>：支持开发/生产环境切换，.env 文件配置管理</li>
+<li>📊 <strong>日志系统</strong>：支持控制台和文件双输出，自动轮转和压缩</li>
+<li>🛡️ <strong>类型安全</strong>：完整的类型注解支持</li>
+</ul>
+<h2>🎯 主要功能</h2>
+<h3>📝 内容发布功能</h3>
+<details>
+<summary><b>🖼️ 图文内容发布</b></summary>
+支持发布图文内容到小红书，包括：
+- 📄 标题和内容描述（标题限制20字符）
+- 🖼️ 多图片上传（支持本地路径和HTTP链接）
+- 🏷️ 标签管理
+- 📊 发布状态监控
+<p><strong>图片支持格式：</strong></p>
+<ul>
+<li>本地文件路径：<code>/path/to/image.jpg</code></li>
+<li>HTTP/HTTPS 链接：<code>https://example.com/image.png</code></li>
+<li>支持格式：JPG, PNG, GIF, WebP</li>
+</ul>
+</details>
+<details>
+<summary><b>🎬 视频内容发布</b></summary>
+支持发布视频内容到小红书：
+- 🎥 本地视频文件上传
+- 📝 视频标题和描述
+- ⏱️ 自动等待视频处理完成
+- 🏷️ 视频标签设置
+<p><strong>视频支持格式：</strong></p>
+<ul>
+<li>本地文件：<code>/path/to/video.mp4</code></li>
+<li>支持格式：MP4, MOV, AVI</li>
+<li>文件大小：建议不超过 1GB</li>
+</ul>
+</details>
+<h3>🔍 内容管理功能</h3>
+<details>
+<summary><b>🔐 账户管理</b></summary>
+- 登录状态检查
+- Cookie 管理
+- 会话保持
+- 自动重新登录
+</details>
+<details>
+<summary><b>🔍 内容搜索与获取</b></summary>
+- 关键词搜索小红书内容
+- 获取首页推荐列表
+- 帖子详情获取（包含互动数据）
+- 用户主页信息获取
+</details>
+<details>
+<summary><b>💬 互动功能</b></summary>
+- 发表评论到指定帖子
+- 获取评论列表
+- 互动数据统计
+</details>
+<h2>💻 使用示例</h2>
+<h3>1️⃣ 登录小红书</h3>
+<p>首次使用需要登录小红书账户：</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 使用登录工具</span>
+uv run python -m src.xiaohongshu_mcp_python.login
+</code></pre>
+<h3>2️⃣ 验证 MCP 连接</h3>
+<p>使用 MCP Inspector 验证连接：</p>
+<pre><code class="hljs language-bash">npx @modelcontextprotocol/inspector
+</code></pre>
+<p>在浏览器中访问 <code>http://localhost:18060/mcp</code> 进行连接测试。</p>
+<h3>3️⃣ 发布内容示例</h3>
+<h4>基础用法</h4>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 发布图文内容：</span>
+{
+  <span class="hljs-string">"tool"</span>: <span class="hljs-string">"publish_content"</span>,
+  <span class="hljs-string">"parameters"</span>: {
+    <span class="hljs-string">"title"</span>: <span class="hljs-string">"春日美景"</span>,
+    <span class="hljs-string">"content"</span>: <span class="hljs-string">"分享今天拍摄的美丽春景，希望大家喜欢！"</span>,
+    <span class="hljs-string">"images"</span>: [
+      <span class="hljs-string">"/path/to/spring1.jpg"</span>,
+      <span class="hljs-string">"/path/to/spring2.jpg"</span>
+    ],
+    <span class="hljs-string">"tags"</span>: [<span class="hljs-string">"春天"</span>, <span class="hljs-string">"摄影"</span>, <span class="hljs-string">"美景"</span>]
+  }
+}
+</code></pre>
+<h2>🔌 MCP 客户端接入</h2>
+<h3>Claude Code CLI</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 添加 MCP 服务</span>
+claude mcp add --transport http xiaohongshu-mcp-python http://localhost:18060/mcp
+
+<span class="hljs-comment"># 验证连接</span>
+claude mcp list
+</code></pre>
+<h3>Cursor IDE</h3>
+<p>在项目根目录创建 <code>.cursor/mcp.json</code>：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"xiaohongshu-mcp-python"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:18060/mcp"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"description"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"小红书 Python MCP 服务"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>VSCode</h3>
+<p>在项目根目录创建 <code>.vscode/mcp.json</code>：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"servers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"xiaohongshu-mcp-python"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http://localhost:18060/mcp"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"http"</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>📚 详细文档</h2>
+<h3>🛠️ 开发指南</h3>
+<h4>📁 项目结构</h4>
+<pre><code>xiaohongshu-mcp-python/
+├── src/
+│   └── xiaohongshu_mcp_python/
+│       ├── __init__.py
+│       ├── main.py              # 主程序入口
+│       ├── mcp_server.py        # MCP 服务器实现
+│       ├── xiaohongshu/         # 小红书操作模块
+│       ├── utils/               # 工具函数
+│       └── config/              # 配置管理
+├── tests/                       # 测试文件
+├── docs/                        # 文档
+├── pyproject.toml              # 项目配置
+├── .env.example                # 环境变量示例（开发/生产环境配置）
+├── .env                        # 环境变量文件（需自行创建，已加入 .gitignore）
+└── README.md
+</code></pre>
+<h4>🧪 运行测试</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 运行所有测试</span>
+uv run pytest
+
+<span class="hljs-comment"># 运行特定测试</span>
+uv run pytest tests/test_mcp_server.py
+
+<span class="hljs-comment"># 生成覆盖率报告</span>
+uv run pytest --cov=src
+</code></pre>
+<h4>🔍 代码质量检查</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 代码格式化</span>
+uv run black src tests
+
+<span class="hljs-comment"># 类型检查</span>
+uv run mypy src
+
+<span class="hljs-comment"># 代码风格检查</span>
+uv run flake8 src tests
+</code></pre>
+<h3>🔧 可用 MCP 工具</h3>
+<p>| 工具名称 | 功能描述 | 必需参数 | 可选参数 |
+|---------|---------|---------|---------|
+| <code>xiaohongshu_start_login_session</code> | 启动登录会话 | 无 | username |
+| <code>xiaohongshu_check_login_session</code> | 检查登录状态 | 无 | username |
+| <code>xiaohongshu_cleanup_login_session</code> | 清理登录会话 | 无 | username |
+| <code>xiaohongshu_publish_content</code> | 发布图文内容 | title, content, images | tags, username |
+| <code>xiaohongshu_publish_video</code> | 发布视频内容 | title, content, video | tags, username |
+| <code>xiaohongshu_search_feeds</code> | 搜索小红书内容 | keyword | username |
+| <code>xiaohongshu_get_feeds</code> | 获取推荐列表 | 无 | username |
+| <code>xiaohongshu_get_user_profile</code> | 获取用户主页 | user_id | username |
+| <code>xiaohongshu_get_feed_detail</code> | 获取笔记详情 | feed_id | username |</p>
+<h4>📝 工具详细说明</h4>
+<h5><code>xiaohongshu_publish_video</code> - 视频发布工具</h5>
+<p>发布视频内容到小红书平台。</p>
+<p><strong>参数说明：</strong></p>
+<ul>
+<li><code>title</code> (必需): 视频标题，最多20个中文字或英文单词</li>
+<li><code>content</code> (必需): 视频描述内容，不包含以#开头的标签内容</li>
+<li><code>video</code> (必需): 视频文件路径，支持本地视频文件绝对路径</li>
+<li><code>tags</code> (可选): 话题标签列表，如 ["美食", "旅行", "生活"]</li>
+<li><code>username</code> (可选): 用户名，如果不提供则使用全局用户</li>
+</ul>
+<p><strong>使用示例：</strong></p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 通过 MCP 客户端调用</span>
+result = <span class="hljs-keyword">await</span> xiaohongshu_publish_video(
+    title=<span class="hljs-string">"我的旅行视频"</span>,
+    content=<span class="hljs-string">"分享一段美好的旅行时光"</span>,
+    video=<span class="hljs-string">"/path/to/my_video.mp4"</span>,
+    tags=[<span class="hljs-string">"旅行"</span>, <span class="hljs-string">"生活"</span>, <span class="hljs-string">"美好时光"</span>]
+)
+</code></pre>
+<p><strong>返回结果：</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"success"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"message"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"视频发布完成"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"result"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"note_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"视频笔记ID"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"success"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+    <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>⚠️ 注意事项</h2>
+<blockquote>
+<p>⚠️ <strong>重要提示</strong></p>
+<ul>
+<li>同一账户不要在多个浏览器端同时登录</li>
+<li>定期检查登录状态，及时处理 Cookie 过期</li>
+<li>建议使用专门的小红书账户进行自动化操作</li>
+<li>标题不超过 20 个字符</li>
+<li>每日发布量建议控制在合理范围内</li>
+<li>图片格式：JPG, PNG, GIF, WebP</li>
+<li>视频格式：MP4, MOV, AVI（建议不超过 1GB）</li>
+<li>本项目仅供学习和研究使用，请遵守小红书平台规则和相关法律法规。使用本工具产生的任何后果由使用者自行承担。</li>
+</ul>
+</blockquote>
+<blockquote>
+<p>💡 <strong>使用建议</strong></p>
+<ul>
+<li>开发环境（development）：使用有头浏览器，方便调试和观察；使用 DEBUG 级别日志，查看详细执行过程；适合本地开发和问题排查。</li>
+<li>生产环境（production）：使用无头浏览器，节省资源；使用 INFO 级别日志，减少日志量；适合服务器部署和自动化运行。</li>
+<li>环境切换建议：</li>
+</ul>
+</blockquote>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 本地开发</span>
+ENV=development python -m xiaohongshu_mcp_python.main
+
+<span class="hljs-comment"># 服务器部署</span>
+ENV=production python -m xiaohongshu_mcp_python.main
+
+<span class="hljs-comment"># 或者使用 .env 文件</span>
+<span class="hljs-comment"># 开发时：.env 中设置 ENV=development</span>
+<span class="hljs-comment"># 生产时：.env 中设置 ENV=production</span>
+</code></pre>
+<h2>🤝 贡献指南</h2>
+<p>欢迎提交 Issue 和 Pull Request！</p>
+<ol>
+<li>Fork 本项目</li>
+<li>创建特性分支：<code>git checkout -b feature/amazing-feature</code></li>
+<li>提交更改：<code>git commit -m 'Add amazing feature'</code></li>
+<li>推送分支：<code>git push origin feature/amazing-feature</code></li>
+<li>提交 Pull Request</li>
+</ol>
+<h2>📄 许可证</h2>
+<p>本项目采用 MIT 许可证。详见 <a href="../../mcp/LICENSE/index.html">LICENSE</a> 文件。</p>
+<h2>🙏 致谢</h2>
+<ul>
+<li>感谢 <a href="https://modelcontextprotocol.io">Model Context Protocol</a> 提供的协议标准</li>
+<li>感谢 <a href="https://playwright.dev">Playwright</a> 提供的浏览器自动化工具</li>
+<li>感谢 <a href="https://github.com/astral-sh/uv">uv</a> 提供的现代 Python 包管理工具</li>
+</ul>
+<hr>
+<p>⭐ 如果这个项目对你有帮助，请给它一个 Star！</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>luyike221</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/luyike221/xiaohongshu-mcp-python" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 07:12:24</em></span><span><strong>ID</strong><em>luyike221-xiaohongshu-mcp-python</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "rating": 2.5,
+  "dev_lang": "python",
+  "mcp_install": {
+    "mcpServers": {
+      "xiaohongshu-mcp-python": {
+        "url": "http://localhost:18060/mcp",
+        "description": "小红书 Python MCP 服务"
+      }
+    }
+  }
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>沟通协作</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>小红书自动化</span><span>内容发布</span><span>MCP协议</span><span>Python工具</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

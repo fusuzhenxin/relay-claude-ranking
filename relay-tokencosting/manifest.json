@@ -1,0 +1,23 @@
+{
+  "name": "tokencosting - AI 中转站导航",
+  "short_name": "tokencosting",
+  "description": "汇集 AI API 中转服务商，支持多维度筛选对比",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F8FC",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/static/brand/tokencosting-icon-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/brand/tokencosting-icon-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

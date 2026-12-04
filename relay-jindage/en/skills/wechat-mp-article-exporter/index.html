@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 公众号文章批量导出 Skill Details</title><meta name="description" content='批量导出微信公众号文章的标题、发布时间和链接。支持两种场景： (1) 导出自己公众号后台已发表的全部文章，在发表记录页面运行 JS 脚本； (2) 导出任意其他公众号的全部历史文章，通过自己公众号后台的"超链接" 搜索目标公众号，并用 Python 调用 appmsgpublish 接口拉取。 提供 JS 与 Python 两种零依赖方案，自动翻页抓取并导出 CSV/JSON。 触发场景：用户需要从公众号后台批量提取/导出/抓取/下载文章列表、文章标题、 文章链接、发表记录、发布历史，或提取某个指定公众号的全部文章时使用。 典型触发词：导出公众号文章、提取公众号文章列表、批量获取公众号文章、 公众号后台文章导出、公众号发表记录导出、抓取其他公众号文章、提取指定公众号链接。'><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 公众号文章批量导出 Skill Details"><meta property="og:description" content='批量导出微信公众号文章的标题、发布时间和链接。支持两种场景： (1) 导出自己公众号后台已发表的全部文章，在发表记录页面运行 JS 脚本； (2) 导出任意其他公众号的全部历史文章，通过自己公众号后台的"超链接" 搜索目标公众号，并用 Python 调用 appmsgpublish 接口拉取。 提供 JS 与 Python 两种零依赖方案，自动翻页抓取并导出 CSV/JSON。 触发场景：用户需要从公众号后台批量提取/导出/抓取/下载文章列表、文章标题、 文章链接、发表记录、发布历史，或提取某个指定公众号的全部文章时使用。 典型触发词：导出公众号文章、提取公众号文章列表、批量获取公众号文章、 公众号后台文章导出、公众号发表记录导出、抓取其他公众号文章、提取指定公众号链接。'><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 公众号文章批量导出 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/wechat-mp-article-exporter/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/wechat-mp-article-exporter/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>API key required</span></div><h1>公众号文章批量导出</h1><p>批量导出微信公众号文章的标题、发布时间和链接。支持两种场景： (1) 导出自己公众号后台已发表的全部文章，在发表记录页面运行 JS 脚本； (2) 导出任意其他公众号的全部历史文章，通过自己公众号后台的"超链接" 搜索目标公众号，并用 Python 调用 appmsgpublish 接口拉取。 提供 JS 与 Python 两种零依赖方案，自动翻页抓取并导出 CSV/JSON。 触发场景：用户需要从公众号后台批量提取/导出/抓取/下载文章列表、文章标题、 文章链接、发表记录、发布历史，或提取某个指定公众号的全部文章时使用。 典型触发词：导出公众号文章、提取公众号文章列表、批量获取公众号文章、 公众号后台文章导出、公众号发表记录导出、抓取其他公众号文章、提取指定公众号链接。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_3befe356</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/wechat-mp-article-exporter/package/index.html" download="公众号文章批量导出.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>1.7K</dd></div><div><dt>Installs</dt><dd>0</dd></div><div><dt>Stars</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>微信公众号文章批量导出（支持任意公众号）</h1>
+<p>本技能提供两条相互独立的工作流：</p>
+<ul>
+<li><strong>方案 A — 导出自己公众号</strong>：适合公众号管理员，在「发表记录」页面运行 JS 脚本。</li>
+<li><strong>方案 B — 导出其他公众号</strong>：适合"知道某个公众号名称，想拿走它全部文章链接"的场景，
+借助自己公众号后台的「超链接」搜索能力 + Python 调用接口实现。</li>
+</ul>
+<hr>
+<h2>方案 A：导出自己公众号（管理后台 JS 方案）</h2>
+<p>适用：你是公众号管理员，已登录 mp.weixin.qq.com 后台。</p>
+<ol>
+<li>读取 <code>scripts/extract_articles.js</code>，根据用户实际情况调整 CONFIG 参数：<!-- -->
+<ul>
+<li><code>maxPages</code>: 总页数（让用户在后台发表记录页面查看分页控件告知）</li>
+<li><code>pageSize</code>: 每页条数（默认10）</li>
+<li><code>iframeWait</code>: iframe 等待渲染时间（默认4000ms，网络慢可增大）</li>
+</ul>
+</li>
+<li>将调整后的脚本提供给用户，指导其在「发表记录」页面 F12 控制台运行</li>
+<li>脚本自动用隐藏 iframe 逐页加载，提取发布时间/标题/链接，导出 CSV</li>
+</ol>
+<p>主脚本: <code>scripts/extract_articles.js</code>
+运行方式: 复制脚本内容 -&gt; 公众号后台发表记录页面 -&gt; F12 -&gt; Console -&gt; 粘贴 -&gt; 回车</p>
+<p>脚本原理:</p>
+<ul>
+<li>公众号后台是 Vue 前端渲染，fetch 直接请求 URL 返回的 HTML 不含文章数据</li>
+<li>点击"下一页"会整页导航，导致脚本上下文丢失</li>
+<li>解决方案: 用隐藏 iframe 逐页加载不同 <code>begin</code> 参数的 URL，iframe 内 JS 渲染完成后从 DOM 提取数据，主页面不跳转</li>
+</ul>
+<p>关键选择器:</p>
+<ul>
+<li>文章链接: <code>a.weui-desktop-mass-appmsg__title</code></li>
+<li>标题: 链接内 <code>&lt;span&gt;</code> 文本（排除 <code>&lt;b&gt;原创&lt;/b&gt;</code> 标签）</li>
+<li>分页 URL: <code>appmsgpublish?sub=list&amp;begin={offset}&amp;count=10&amp;token={token}&amp;lang=zh_CN</code></li>
+</ul>
+<p>发布时间提取、常见问题处理、备用方案详见 <code>references/troubleshooting.md</code>。</p>
+<hr>
+<h2>方案 B：导出其他公众号（超链接接口 + Python 方案）</h2>
+<p>适用：已知某个公众号名称，想批量提取它发布过的全部文章的标题、链接、发布时间。</p>
+<h3>原理</h3>
+<p>微信公众号的文章数据不对外开放搜索，但有一个"后门"：<strong>你自己公众号后台的「超链接」功能可以搜索任意公众号，并查看其全部历史文章</strong>。脚本用你自己后台的登录态（cookie）去请求 <code>appmsgpublish</code> 接口，但查询的是目标公众号的 <code>fakeid</code>，从而实现"以己之名、取他号之文"。</p>
+<h3>前置条件</h3>
+<ol>
+<li>你有一个自己的微信公众号（个人订阅号即可，mp.weixin.qq.com 免费注册）</li>
+<li>已安装 Python 3.6+（<strong>无需安装任何第三方库</strong>，脚本仅用标准库）</li>
+<li>从浏览器复制三项参数（见下）</li>
+</ol>
+<h3>获取 cookie / token / fakeid</h3>
+<ol>
+<li>登录 mp.weixin.qq.com 后台</li>
+<li>点击「新的创作」-&gt;「图文信息」-&gt; 顶部工具栏点「超链接」</li>
+<li>在弹窗搜索框输入<strong>目标公众号名称</strong></li>
+<li>按 F12 打开开发者工具 -&gt; Network 标签 -&gt; 过滤 Fetch/XHR</li>
+<li>点击文章列表「下一页」翻页，找到 <code>appmsgpublish</code> 开头的请求</li>
+<li>从该请求复制三项：<!-- -->
+<ul>
+<li><strong>cookie</strong>：Request Headers 中的完整 <code>cookie</code> 值</li>
+<li><strong>token</strong>：Query Parameters 中的 <code>token</code> 值（纯数字）</li>
+<li><strong>fakeid</strong>：Query Parameters 中的 <code>fakeid</code> 值（一串 Base64 编码字符串，形如 <code>xxxx==</code>，即目标公众号 ID）</li>
+</ul>
+</li>
+</ol>
+<h3>运行</h3>
+<ol>
+<li>打开 <code>scripts/export_other_account.py</code>，把上面三项填入脚本顶部对应变量
+（若只想填公众号名称，可只填 <code>SEARCH_KEYWORD</code>，脚本会自动搜索 fakeid）</li>
+<li>运行：<!-- -->
+<pre><code class="hljs language-bash">python scripts/export_other_account.py
+</code></pre>
+</li>
+<li>输入一个文件名前缀，脚本自动翻页抓取，直到无更多数据</li>
+<li>输出 <code>xxx_articles.csv</code>（标题/链接/发布时间）和 <code>xxx_articles.json</code></li>
+</ol>
+<h3>核心脚本</h3>
+<p>主脚本: <code>scripts/export_other_account.py</code>
+运行方式: 填好 cookie/token/fakeid -&gt; <code>python scripts/export_other_account.py</code></p>
+<p>脚本要点:</p>
+<ul>
+<li>调用 <code>cgi-bin/appmsgpublish</code> 接口，参数为 <code>sub=list&amp;fakeid=&lt;目标&gt;&amp;begin=&lt;偏移&gt;&amp;count=5</code></li>
+<li>返回为<strong>嵌套 JSON</strong>：<code>publish_page</code>(字符串) -&gt; <code>publish_list</code> -&gt; <code>publish_info</code>(字符串) -&gt; <code>appmsgex</code> 数组（每篇含 <code>title</code>/<code>link</code>/<code>create_time</code>）。一次群发可能含多篇文章，脚本会全部展开。</li>
+<li><code>begin</code> 每轮 +5 翻页，连续两次返回空即判定到底；每次请求间隔 2~4 秒随机延时防风控。</li>
+</ul>
+<hr>
+<h2>常见问题（方案 B）</h2>
+<ul>
+<li><strong>cookie 过期</strong>：约 2~4 小时失效，脚本返回空或报错时重新 F12 复制一次 cookie/token 即可。</li>
+<li><strong><code>fingerprint</code> 报错</strong>：脚本里 <code>FINGERPRINT</code> 来自你复制的请求，跨会话可能失效；若报错可删除该行再试。</li>
+<li><strong>抓到 0 篇</strong>：检查 fakeid 是否正确、cookie/token 是否还有效。</li>
+<li><strong>网络限制</strong>：脚本需能访问 mp.weixin.qq.com；公司网络/代理异常时可能被拦截。</li>
+<li><strong>想抓多个公众号</strong>：每次复制对应公众号的 fakeid 替换后重跑，或改用 <code>SEARCH_KEYWORD</code> 名称搜索。</li>
+</ul>
+<hr>
+<h2>技能发布</h2>
+<p>发布本技能到 SkillHub 或分享给其他用户时，使用 <code>scripts/publish.py</code> 一键完成验证、安全审计、打包。</p>
+<h3>CLI 发布</h3>
+<pre><code class="hljs language-bash">python scripts/publish.py --skill . --out ../dist
+</code></pre>
+<p>四步流水线：验证 -&gt; 安全审计 -&gt; 打包 -&gt; 输出发布指引。</p>
+<p>打包生成的 <code>.zip</code> 文件用于上传 SkillHub（只接受 <code>.zip</code> 扩展名），<code>.skill</code> 文件用于本地分享。</p>
+<h3>Agent 对话式发布</h3>
+<p>用户说"发布 wechat-mp-article-exporter"时，Agent 自动：读取 SKILL.md 验证结构、扫描代码做安全审计、调用 <code>scripts/publish.py</code> 打包（SKILL.md 在压缩包根目录）、输出 SkillHub 发布步骤。</p>
+<h3>详细发布流程</h3>
+<p>详见 <code>references/publishing-guide.md</code>，包含 CLI 参数说明、安全审计规则、SkillHub 上传步骤、常见问题处理。</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API key requirement</h2><p>This skill may call third-party services or models. Prepare the required API key and configure it according to the skill introduction before running it.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>2.0.0</dd></div><div><dt>Skill files</dt><dd>7</dd></div><div><dt>Uncompressed size</dt><dd>50.6 KB</dd></div><div><dt>Updated</dt><dd>2026-11-05 15:56:29</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Ai Sdk Core Skill 详情</title><meta name="description" content="使用 Vercel AI SDK v6 稳定版构建后端 AI。涵盖 Output API（替代 generateObject/streamObject）、语音合成、转录、嵌入及含安全指南的 MCP 工具。包含 v4→v5 迁移及 15 种错误解决方案。适用于：实施 AI SDK v5/v6、版本迁移、排查 AI_APICallError、Workers 启动、Output API 错误、Gemini 缓存、Anthropic 工具错误、MCP 工具或流恢复失败。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Ai Sdk Core Skill 详情"><meta property="og:description" content="使用 Vercel AI SDK v6 稳定版构建后端 AI。涵盖 Output API（替代 generateObject/streamObject）、语音合成、转录、嵌入及含安全指南的 MCP 工具。包含 v4→v5 迁移及 15 种错误解决方案。适用于：实施 AI SDK v5/v6、版本迁移、排查 AI_APICallError、Workers 启动、Output API 错误、Gemini 缓存、Anthropic 工具错误、MCP 工具或流恢复失败。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Ai Sdk Core Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/ai-sdk-core/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/ai-sdk-core/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->安全与合规</span><span>无需 API Key</span></div><h1>Ai Sdk Core</h1><p>使用 Vercel AI SDK v6 稳定版构建后端 AI。涵盖 Output API（替代 generateObject/streamObject）、语音合成、转录、嵌入及含安全指南的 MCP 工具。包含 v4→v5 迁移及 15 种错误解决方案。适用于：实施 AI SDK v5/v6、版本迁移、排查 AI_APICallError、Workers 启动、Output API 错误、Gemini 缓存、Anthropic 工具错误、MCP 工具或流恢复失败。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/ai-sdk-core" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/ai-sdk-core/package/index.html" download="Ai Sdk Core.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.1K</dd></div><div><dt>安装</dt><dd>68</dd></div><div><dt>星标</dt><dd>2</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>AI SDK Core</h1>
+<p>Backend AI with Vercel AI SDK v5 and v6.</p>
+<p><strong>Installation:</strong></p>
+<pre><code class="hljs language-bash">npm install ai @ai-sdk/openai @ai-sdk/anthropic @ai-sdk/google zod
+</code></pre>
+<hr>
+<h2>AI SDK 6 (Stable - January 2026)</h2>
+<p><strong>Status:</strong> Stable
+<strong>Latest:</strong> ai@6.0.26 (Jan 2026)</p>
+<h3>BREAKING: Output API Replaces generateObject/streamObject</h3>
+<p>⚠️ <strong>CRITICAL</strong>: <code>generateObject()</code> and <code>streamObject()</code> are <strong>DEPRECATED</strong> and will be removed in a future version. Use the new Output API instead.</p>
+<p><strong>Before (v5 - DEPRECATED):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ DEPRECATED - will be removed</span>
+<span class="hljs-keyword">import</span> { generateObject } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateObject</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  <span class="hljs-attr">schema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">name</span>: z.<span class="hljs-title function_">string</span>(), <span class="hljs-attr">age</span>: z.<span class="hljs-title function_">number</span>() }),
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate a person'</span>,
+});
+</code></pre>
+<p><strong>After (v6 - USE THIS):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ✅ NEW OUTPUT API</span>
+<span class="hljs-keyword">import</span> { generateText, <span class="hljs-title class_">Output</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  <span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">schema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">name</span>: z.<span class="hljs-title function_">string</span>(), <span class="hljs-attr">age</span>: z.<span class="hljs-title function_">number</span>() }) }),
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate a person'</span>,
+});
+
+<span class="hljs-comment">// Access the typed object</span>
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(result.<span class="hljs-property">object</span>); <span class="hljs-comment">// { name: "Alice", age: 30 }</span>
+</code></pre>
+<h3>Output Types</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { generateText, <span class="hljs-title class_">Output</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-comment">// Object with Zod schema</span>
+<span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">schema</span>: myZodSchema })
+
+<span class="hljs-comment">// Array of typed objects</span>
+<span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">array</span>({ <span class="hljs-attr">schema</span>: personSchema })
+
+<span class="hljs-comment">// Enum/choice from options</span>
+<span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">choice</span>({ <span class="hljs-attr">choices</span>: [<span class="hljs-string">'positive'</span>, <span class="hljs-string">'negative'</span>, <span class="hljs-string">'neutral'</span>] })
+
+<span class="hljs-comment">// Plain text (explicit)</span>
+<span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">text</span>()
+
+<span class="hljs-comment">// Unstructured JSON (no schema validation)</span>
+<span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">json</span>()
+</code></pre>
+<h3>Streaming with Output API</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { streamText, <span class="hljs-title class_">Output</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-title function_">streamText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  <span class="hljs-attr">output</span>: <span class="hljs-title class_">Output</span>.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">schema</span>: personSchema }),
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate a person'</span>,
+});
+
+<span class="hljs-comment">// Stream partial objects</span>
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> partialObject <span class="hljs-keyword">of</span> result.<span class="hljs-property">objectStream</span>) {
+  <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(partialObject); <span class="hljs-comment">// { name: "Ali..." } -&gt; { name: "Alice", age: ... }</span>
+}
+
+<span class="hljs-comment">// Get final object</span>
+<span class="hljs-keyword">const</span> finalObject = <span class="hljs-keyword">await</span> result.<span class="hljs-property">object</span>;
+</code></pre>
+<h3>v6 New Features</h3>
+<p><strong>1. Agent Abstraction</strong>
+Unified interface for building agents with <code>ToolLoopAgent</code> class:</p>
+<ul>
+<li>Full control over execution flow, tool loops, and state management</li>
+<li>Replaces manual tool calling orchestration</li>
+</ul>
+<p><strong>2. Tool Execution Approval (Human-in-the-Loop)</strong></p>
+<p>Use selective approval for better UX. Not every tool call needs approval.</p>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">tools</span>: {
+  <span class="hljs-attr">payment</span>: <span class="hljs-title function_">tool</span>({
+    <span class="hljs-comment">// Dynamic approval based on input</span>
+    <span class="hljs-attr">needsApproval</span>: <span class="hljs-title function_">async</span> ({ amount }) =&gt; amount &gt; <span class="hljs-number">1000</span>,
+    <span class="hljs-attr">inputSchema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">amount</span>: z.<span class="hljs-title function_">number</span>() }),
+    <span class="hljs-attr">execute</span>: <span class="hljs-title function_">async</span> ({ amount }) =&gt; { <span class="hljs-comment">/* process payment */</span> },
+  }),
+
+  <span class="hljs-attr">readFile</span>: <span class="hljs-title function_">tool</span>({
+    <span class="hljs-attr">needsApproval</span>: <span class="hljs-literal">false</span>, <span class="hljs-comment">// Safe operations don't need approval</span>
+    <span class="hljs-attr">inputSchema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">path</span>: z.<span class="hljs-title function_">string</span>() }),
+    <span class="hljs-attr">execute</span>: <span class="hljs-title function_">async</span> ({ path }) =&gt; fs.<span class="hljs-title function_">readFile</span>(path),
+  }),
+
+  <span class="hljs-attr">deleteFile</span>: <span class="hljs-title function_">tool</span>({
+    <span class="hljs-attr">needsApproval</span>: <span class="hljs-literal">true</span>, <span class="hljs-comment">// Destructive operations always need approval</span>
+    <span class="hljs-attr">inputSchema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">path</span>: z.<span class="hljs-title function_">string</span>() }),
+    <span class="hljs-attr">execute</span>: <span class="hljs-title function_">async</span> ({ path }) =&gt; fs.<span class="hljs-title function_">unlink</span>(path),
+  }),
+}
+</code></pre>
+<p><strong>Best Practices</strong>:</p>
+<ul>
+<li>Use dynamic approval for operations where risk depends on parameters (e.g., payment amount)</li>
+<li>Always require approval for destructive operations (delete, modify, purchase)</li>
+<li>Don't require approval for safe read operations</li>
+<li>Add system instruction: "When a tool execution is not approved, do not retry it"</li>
+<li>Implement timeout for approval requests to prevent stuck states</li>
+<li>Store user preferences for repeat actions</li>
+</ul>
+<p><strong>Sources</strong>:</p>
+<ul>
+<li><a href="https://ai-sdk.dev/cookbook/next/human-in-the-loop">Next.js Human-in-the-Loop Guide</a></li>
+<li><a href="https://developers.cloudflare.com/agents/guides/human-in-the-loop/">Cloudflare Agents Human-in-the-Loop</a></li>
+<li><a href="https://www.permit.io/blog/human-in-the-loop-for-ai-agents-best-practices-frameworks-use-cases-and-demo">Permit.io Best Practices</a></li>
+</ul>
+<p><strong>3. Reranking for RAG</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { rerank } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">rerank</span>({
+  <span class="hljs-attr">model</span>: cohere.<span class="hljs-title function_">reranker</span>(<span class="hljs-string">'rerank-v3.5'</span>),
+  <span class="hljs-attr">query</span>: <span class="hljs-string">'user question'</span>,
+  <span class="hljs-attr">documents</span>: searchResults,
+  <span class="hljs-attr">topK</span>: <span class="hljs-number">5</span>,
+});
+</code></pre>
+<p><strong>4. MCP Tools (Model Context Protocol)</strong></p>
+<p>⚠️ <strong>SECURITY WARNING</strong>: MCP tools have significant production risks. See security section below.</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { experimental_createMCPClient } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> mcpClient = <span class="hljs-keyword">await</span> <span class="hljs-title function_">experimental_createMCPClient</span>({
+  <span class="hljs-attr">transport</span>: { <span class="hljs-attr">type</span>: <span class="hljs-string">'stdio'</span>, <span class="hljs-attr">command</span>: <span class="hljs-string">'npx'</span>, <span class="hljs-attr">args</span>: [<span class="hljs-string">'-y'</span>, <span class="hljs-string">'@modelcontextprotocol/server-filesystem'</span>] },
+});
+
+<span class="hljs-keyword">const</span> tools = <span class="hljs-keyword">await</span> mcpClient.<span class="hljs-title function_">tools</span>();
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  tools,
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'List files in the current directory'</span>,
+});
+</code></pre>
+<p><strong>Known Issue</strong>: MCP tools may not execute in streaming mode (<a href="https://community.vercel.com/t/question-how-to-properly-pass-mcp-tools-to-backend-using-ai-sdk-uis-usechat/29714">Vercel Community Discussion</a>). Use <code>generateText()</code> instead of <code>streamText()</code> for MCP tools.</p>
+<p><strong>MCP Security Considerations</strong></p>
+<p>⚠️ <strong>CRITICAL</strong>: Dynamic MCP tools in production have security risks:</p>
+<p><strong>Risks</strong>:</p>
+<ul>
+<li>Tool definitions become part of your agent's prompt</li>
+<li>Can change unexpectedly without warning</li>
+<li>Compromised MCP server can inject malicious prompts</li>
+<li>New tools can escalate user privileges (e.g., adding delete to read-only server)</li>
+</ul>
+<p><strong>Solution - Use Static Tool Generation</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ RISKY: Dynamic tools change without your control</span>
+<span class="hljs-keyword">const</span> mcpClient = <span class="hljs-keyword">await</span> <span class="hljs-title function_">experimental_createMCPClient</span>({ <span class="hljs-comment">/* ... */</span> });
+<span class="hljs-keyword">const</span> tools = <span class="hljs-keyword">await</span> mcpClient.<span class="hljs-title function_">tools</span>(); <span class="hljs-comment">// Can change anytime!</span>
+
+<span class="hljs-comment">// ✅ SAFE: Generate static, versioned tool definitions</span>
+<span class="hljs-comment">// Step 1: Install mcp-to-ai-sdk</span>
+npm install -g mcp-to-ai-sdk
+
+<span class="hljs-comment">// Step 2: Generate static tools (one-time, version controlled)</span>
+npx mcp-to-ai-sdk generate stdio <span class="hljs-string">'npx -y @modelcontextprotocol/server-filesystem'</span>
+
+<span class="hljs-comment">// Step 3: Import static tools</span>
+<span class="hljs-keyword">import</span> { tools } <span class="hljs-keyword">from</span> <span class="hljs-string">'./generated-mcp-tools'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  tools, <span class="hljs-comment">// Static, reviewed, versioned</span>
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Use tools'</span>,
+});
+</code></pre>
+<p><strong>Best Practice</strong>: Generate static tools, review them, commit to version control, and only update intentionally.</p>
+<p><strong>Source</strong>: <a href="https://vercel.com/blog/generate-static-ai-sdk-tools-from-mcp-servers-with-mcp-to-ai-sdk">Vercel Blog: MCP Security</a></p>
+<p><strong>5. Language Model Middleware</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { wrapLanguageModel, extractReasoningMiddleware } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> wrappedModel = <span class="hljs-title function_">wrapLanguageModel</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">anthropic</span>(<span class="hljs-string">'claude-sonnet-4-5-20250929'</span>),
+  <span class="hljs-attr">middleware</span>: <span class="hljs-title function_">extractReasoningMiddleware</span>({ <span class="hljs-attr">tagName</span>: <span class="hljs-string">'think'</span> }),
+});
+
+<span class="hljs-comment">// Reasoning extracted automatically from &lt;think&gt;...&lt;/think&gt; tags</span>
+</code></pre>
+<p><strong>6. Telemetry (OpenTelemetry)</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+  <span class="hljs-attr">experimental_telemetry</span>: {
+    <span class="hljs-attr">isEnabled</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">functionId</span>: <span class="hljs-string">'my-chat-function'</span>,
+    <span class="hljs-attr">metadata</span>: { <span class="hljs-attr">userId</span>: <span class="hljs-string">'123'</span> },
+    <span class="hljs-attr">recordInputs</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">recordOutputs</span>: <span class="hljs-literal">true</span>,
+  },
+});
+</code></pre>
+<p><strong>Official Docs:</strong> https://ai-sdk.dev/docs</p>
+<hr>
+<h2>Latest AI Models (2025-2026)</h2>
+<h3>OpenAI</h3>
+<p><strong>GPT-5.2</strong> (Dec 2025):</p>
+<ul>
+<li>400k context window, 128k output tokens</li>
+<li>Enhanced reasoning capabilities</li>
+<li>Available in API platform</li>
+</ul>
+<p><strong>GPT-5.1</strong> (Nov 2025):</p>
+<ul>
+<li>Improved speed and efficiency over GPT-5</li>
+<li>"Warmer" and more intelligent responses</li>
+</ul>
+<p><strong>GPT-5</strong> (Aug 2025):</p>
+<ul>
+<li>45% less hallucination than GPT-4o</li>
+<li>State-of-the-art in math, coding, visual perception</li>
+</ul>
+<p><strong>o3 Reasoning Models</strong> (Dec 2025):</p>
+<ul>
+<li>o3, o3-pro, o3-mini - Advanced reasoning</li>
+<li>o4-mini - Fast reasoning</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { openai } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/openai'</span>;
+<span class="hljs-keyword">const</span> gpt52 = <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5.2'</span>);
+<span class="hljs-keyword">const</span> gpt51 = <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5.1'</span>);
+<span class="hljs-keyword">const</span> gpt5 = <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>);
+<span class="hljs-keyword">const</span> o3 = <span class="hljs-title function_">openai</span>(<span class="hljs-string">'o3'</span>);
+<span class="hljs-keyword">const</span> o3mini = <span class="hljs-title function_">openai</span>(<span class="hljs-string">'o3-mini'</span>);
+</code></pre>
+<h3>Anthropic</h3>
+<p><strong>Claude 4 Family</strong> (May-Oct 2025):</p>
+<ul>
+<li><strong>Opus 4</strong> (May 22): Best for complex reasoning, $15/$75 per million tokens</li>
+<li><strong>Sonnet 4</strong> (May 22): Balanced performance, $3/$15 per million tokens</li>
+<li><strong>Opus 4.1</strong> (Aug 5): Enhanced agentic tasks, real-world coding</li>
+<li><strong>Sonnet 4.5</strong> (Sept 29): Most capable for coding, agents, computer use</li>
+<li><strong>Haiku 4.5</strong> (Oct 15): Small, fast, low-latency model</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { anthropic } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/anthropic'</span>;
+<span class="hljs-keyword">const</span> sonnet45 = <span class="hljs-title function_">anthropic</span>(<span class="hljs-string">'claude-sonnet-4-5-20250929'</span>);  <span class="hljs-comment">// Latest</span>
+<span class="hljs-keyword">const</span> opus41 = <span class="hljs-title function_">anthropic</span>(<span class="hljs-string">'claude-opus-4-1-20250805'</span>);
+<span class="hljs-keyword">const</span> haiku45 = <span class="hljs-title function_">anthropic</span>(<span class="hljs-string">'claude-haiku-4-5-20251015'</span>);
+</code></pre>
+<h3>Google</h3>
+<p><strong>Gemini 2.5 Family</strong> (Mar-Sept 2025):</p>
+<ul>
+<li><strong>Pro</strong> (March 2025): Most intelligent, #1 on LMArena at launch</li>
+<li><strong>Pro Deep Think</strong> (May 2025): Enhanced reasoning mode</li>
+<li><strong>Flash</strong> (May 2025): Fast, cost-effective</li>
+<li><strong>Flash-Lite</strong> (Sept 2025): Updated efficiency</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { google } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/google'</span>;
+<span class="hljs-keyword">const</span> pro = <span class="hljs-title function_">google</span>(<span class="hljs-string">'gemini-2.5-pro'</span>);
+<span class="hljs-keyword">const</span> flash = <span class="hljs-title function_">google</span>(<span class="hljs-string">'gemini-2.5-flash'</span>);
+<span class="hljs-keyword">const</span> lite = <span class="hljs-title function_">google</span>(<span class="hljs-string">'gemini-2.5-flash-lite'</span>);
+</code></pre>
+<hr>
+<h2>Core Functions</h2>
+<h3>Text Generation</h3>
+<p><strong>generateText()</strong> - Text completion with tools
+<strong>streamText()</strong> - Real-time streaming</p>
+<h3>Structured Output (v6 Output API)</h3>
+<p><strong>Output.object()</strong> - Typed objects with Zod schema (replaces generateObject)
+<strong>Output.array()</strong> - Typed arrays
+<strong>Output.choice()</strong> - Enum selection
+<strong>Output.json()</strong> - Unstructured JSON</p>
+<p>See "AI SDK 6" section above for usage examples.</p>
+<h3>Multi-Modal Capabilities</h3>
+<h4>Speech Synthesis (Text-to-Speech)</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { experimental_generateSpeech <span class="hljs-keyword">as</span> generateSpeech } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+<span class="hljs-keyword">import</span> { openai } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/openai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateSpeech</span>({
+  <span class="hljs-attr">model</span>: openai.<span class="hljs-title function_">speech</span>(<span class="hljs-string">'tts-1-hd'</span>),
+  <span class="hljs-attr">voice</span>: <span class="hljs-string">'alloy'</span>,
+  <span class="hljs-attr">text</span>: <span class="hljs-string">'Hello, how can I help you today?'</span>,
+});
+
+<span class="hljs-comment">// result.audio is an ArrayBuffer containing the audio</span>
+<span class="hljs-keyword">const</span> audioBuffer = result.<span class="hljs-property">audio</span>;
+</code></pre>
+<p><strong>Supported Providers:</strong></p>
+<ul>
+<li>OpenAI: tts-1, tts-1-hd, gpt-4o-mini-tts</li>
+<li>ElevenLabs: eleven_multilingual_v2, eleven_turbo_v2</li>
+<li>LMNT, Hume</li>
+</ul>
+<h4>Transcription (Speech-to-Text)</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { experimental_transcribe <span class="hljs-keyword">as</span> transcribe } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+<span class="hljs-keyword">import</span> { openai } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/openai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">transcribe</span>({
+  <span class="hljs-attr">model</span>: openai.<span class="hljs-title function_">transcription</span>(<span class="hljs-string">'whisper-1'</span>),
+  <span class="hljs-attr">audio</span>: audioFile, <span class="hljs-comment">// File, Blob, ArrayBuffer, or URL</span>
+});
+
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(result.<span class="hljs-property">text</span>); <span class="hljs-comment">// Transcribed text</span>
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(result.<span class="hljs-property">segments</span>); <span class="hljs-comment">// Timestamped segments</span>
+</code></pre>
+<p><strong>Supported Providers:</strong></p>
+<ul>
+<li>OpenAI: whisper-1</li>
+<li>ElevenLabs, Deepgram, AssemblyAI, Groq, Rev.ai</li>
+</ul>
+<h4>Image Generation</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { generateImage } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+<span class="hljs-keyword">import</span> { openai } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/openai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateImage</span>({
+  <span class="hljs-attr">model</span>: openai.<span class="hljs-title function_">image</span>(<span class="hljs-string">'dall-e-3'</span>),
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'A futuristic city at sunset'</span>,
+  <span class="hljs-attr">size</span>: <span class="hljs-string">'1024x1024'</span>,
+  <span class="hljs-attr">n</span>: <span class="hljs-number">1</span>,
+});
+
+<span class="hljs-comment">// result.images is an array of generated images</span>
+<span class="hljs-keyword">const</span> imageUrl = result.<span class="hljs-property">images</span>[<span class="hljs-number">0</span>].<span class="hljs-property">url</span>;
+<span class="hljs-keyword">const</span> imageBase64 = result.<span class="hljs-property">images</span>[<span class="hljs-number">0</span>].<span class="hljs-property">base64</span>;
+</code></pre>
+<p><strong>Supported Providers:</strong></p>
+<ul>
+<li>OpenAI: dall-e-2, dall-e-3</li>
+<li>Google: imagen-3.0</li>
+<li>Fal AI, Black Forest Labs (Flux), Luma AI, Replicate</li>
+</ul>
+<h4>Embeddings</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { embed, embedMany, cosineSimilarity } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+<span class="hljs-keyword">import</span> { openai } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/openai'</span>;
+
+<span class="hljs-comment">// Single embedding</span>
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">embed</span>({
+  <span class="hljs-attr">model</span>: openai.<span class="hljs-title function_">embedding</span>(<span class="hljs-string">'text-embedding-3-small'</span>),
+  <span class="hljs-attr">value</span>: <span class="hljs-string">'Hello world'</span>,
+});
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(result.<span class="hljs-property">embedding</span>); <span class="hljs-comment">// number[]</span>
+
+<span class="hljs-comment">// Multiple embeddings (parallel processing)</span>
+<span class="hljs-keyword">const</span> results = <span class="hljs-keyword">await</span> <span class="hljs-title function_">embedMany</span>({
+  <span class="hljs-attr">model</span>: openai.<span class="hljs-title function_">embedding</span>(<span class="hljs-string">'text-embedding-3-small'</span>),
+  <span class="hljs-attr">values</span>: [<span class="hljs-string">'Hello'</span>, <span class="hljs-string">'World'</span>, <span class="hljs-string">'AI'</span>],
+  <span class="hljs-attr">maxParallelCalls</span>: <span class="hljs-number">5</span>, <span class="hljs-comment">// Parallel processing</span>
+});
+
+<span class="hljs-comment">// Compare similarity</span>
+<span class="hljs-keyword">const</span> similarity = <span class="hljs-title function_">cosineSimilarity</span>(
+  results.<span class="hljs-property">embeddings</span>[<span class="hljs-number">0</span>],
+  results.<span class="hljs-property">embeddings</span>[<span class="hljs-number">1</span>]
+);
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">`Similarity: <span class="hljs-subst">${similarity}</span>`</span>); <span class="hljs-comment">// 0.0 to 1.0</span>
+</code></pre>
+<p><strong>Supported Providers:</strong></p>
+<ul>
+<li>OpenAI: text-embedding-3-small, text-embedding-3-large</li>
+<li>Google: text-embedding-004</li>
+<li>Cohere, Voyage AI, Mistral, Amazon Bedrock</li>
+</ul>
+<h4>Multi-Modal Prompts (Files, Images, PDFs)</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { generateText } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+<span class="hljs-keyword">import</span> { google } <span class="hljs-keyword">from</span> <span class="hljs-string">'@ai-sdk/google'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">google</span>(<span class="hljs-string">'gemini-2.5-pro'</span>),
+  <span class="hljs-attr">messages</span>: [{
+    <span class="hljs-attr">role</span>: <span class="hljs-string">'user'</span>,
+    <span class="hljs-attr">content</span>: [
+      { <span class="hljs-attr">type</span>: <span class="hljs-string">'text'</span>, <span class="hljs-attr">text</span>: <span class="hljs-string">'Summarize this document'</span> },
+      { <span class="hljs-attr">type</span>: <span class="hljs-string">'file'</span>, <span class="hljs-attr">data</span>: pdfBuffer, <span class="hljs-attr">mimeType</span>: <span class="hljs-string">'application/pdf'</span> },
+    ],
+  }],
+});
+
+<span class="hljs-comment">// Or with images</span>
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-5'</span>),
+  <span class="hljs-attr">messages</span>: [{
+    <span class="hljs-attr">role</span>: <span class="hljs-string">'user'</span>,
+    <span class="hljs-attr">content</span>: [
+      { <span class="hljs-attr">type</span>: <span class="hljs-string">'text'</span>, <span class="hljs-attr">text</span>: <span class="hljs-string">'What is in this image?'</span> },
+      { <span class="hljs-attr">type</span>: <span class="hljs-string">'image'</span>, <span class="hljs-attr">image</span>: imageBuffer },
+    ],
+  }],
+});
+</code></pre>
+<p>See official docs for full API: https://ai-sdk.dev/docs/ai-sdk-core</p>
+<hr>
+<h2>v5 Stream Response Methods</h2>
+<p>When returning streaming responses from an API, use the correct method:</p>
+<p>| Method | Output Format | Use Case |
+|--------|---------------|----------|
+| <code>toTextStreamResponse()</code> | Plain text chunks | Simple text streaming |
+| <code>toUIMessageStreamResponse()</code> | SSE with JSON events | <strong>Chat UIs</strong> (text-start, text-delta, text-end, finish) |</p>
+<p><strong>For chat widgets and UIs, always use <code>toUIMessageStreamResponse()</code>:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> result = <span class="hljs-title function_">streamText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">workersai</span>(<span class="hljs-string">'@cf/qwen/qwen3-30b-a3b-fp8'</span>),
+  messages,
+  <span class="hljs-attr">system</span>: <span class="hljs-string">'You are helpful.'</span>,
+});
+
+<span class="hljs-comment">// ✅ For chat UIs - returns SSE with JSON events</span>
+<span class="hljs-keyword">return</span> result.<span class="hljs-title function_">toUIMessageStreamResponse</span>({
+  <span class="hljs-attr">headers</span>: { <span class="hljs-string">'Access-Control-Allow-Origin'</span>: <span class="hljs-string">'*'</span> },
+});
+
+<span class="hljs-comment">// ❌ For simple text - returns plain text chunks only</span>
+<span class="hljs-keyword">return</span> result.<span class="hljs-title function_">toTextStreamResponse</span>();
+</code></pre>
+<p><strong>Note:</strong> <code>toDataStreamResponse()</code> does NOT exist in AI SDK v5 (common misconception).</p>
+<hr>
+<h2>workers-ai-provider Version Compatibility</h2>
+<p><strong>IMPORTANT:</strong> <code>workers-ai-provider@2.x</code> requires AI SDK v5, NOT v4.</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># ✅ Correct - AI SDK v5 with workers-ai-provider v2</span>
+npm install ai@^5.0.0 workers-ai-provider@^2.0.0 zod@^3.25.0
+
+<span class="hljs-comment"># ❌ Wrong - AI SDK v4 causes error</span>
+npm install ai@^4.0.0 workers-ai-provider@^2.0.0
+<span class="hljs-comment"># Error: "AI SDK 4 only supports models that implement specification version v1"</span>
+</code></pre>
+<p><strong>Zod Version:</strong> AI SDK v5 requires <code>zod@^3.25.0</code> or later for <code>zod/v3</code> and <code>zod/v4</code> exports. Older versions (3.22.x) cause build errors: "Could not resolve zod/v4".</p>
+<hr>
+<h2>Cloudflare Workers Startup Fix</h2>
+<p><strong>Problem:</strong> AI SDK v5 + Zod causes &gt;270ms startup time (exceeds Workers 400ms limit).</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ BAD: Top-level imports cause startup overhead</span>
+<span class="hljs-keyword">import</span> { createWorkersAI } <span class="hljs-keyword">from</span> <span class="hljs-string">'workers-ai-provider'</span>;
+<span class="hljs-keyword">const</span> workersai = <span class="hljs-title function_">createWorkersAI</span>({ <span class="hljs-attr">binding</span>: env.<span class="hljs-property">AI</span> });
+
+<span class="hljs-comment">// ✅ GOOD: Lazy initialization inside handler</span>
+app.<span class="hljs-title function_">post</span>(<span class="hljs-string">'/chat'</span>, <span class="hljs-title function_">async</span> (c) =&gt; {
+  <span class="hljs-keyword">const</span> { createWorkersAI } = <span class="hljs-keyword">await</span> <span class="hljs-keyword">import</span>(<span class="hljs-string">'workers-ai-provider'</span>);
+  <span class="hljs-keyword">const</span> workersai = <span class="hljs-title function_">createWorkersAI</span>({ <span class="hljs-attr">binding</span>: c.<span class="hljs-property">env</span>.<span class="hljs-property">AI</span> });
+  <span class="hljs-comment">// ...</span>
+});
+</code></pre>
+<p><strong>Additional:</strong></p>
+<ul>
+<li>Minimize top-level Zod schemas</li>
+<li>Move complex schemas into route handlers</li>
+<li>Monitor startup time with Wrangler</li>
+</ul>
+<hr>
+<h2>v5 Tool Calling Changes</h2>
+<p><strong>Breaking Changes:</strong></p>
+<ul>
+<li><code>parameters</code> → <code>inputSchema</code> (Zod schema)</li>
+<li>Tool properties: <code>args</code> → <code>input</code>, <code>result</code> → <code>output</code></li>
+<li><code>ToolExecutionError</code> removed (now <code>tool-error</code> content parts)</li>
+<li><code>maxSteps</code> parameter removed → Use <code>stopWhen(stepCountIs(n))</code></li>
+</ul>
+<p><strong>New in v5:</strong></p>
+<ul>
+<li>Dynamic tools (add tools at runtime based on context)</li>
+<li>Agent class (multi-step execution with tools)</li>
+</ul>
+<hr>
+<h2>Critical v4→v5 Migration</h2>
+<p>AI SDK v5 introduced extensive breaking changes. If migrating from v4, follow this guide.</p>
+<h3>Breaking Changes Overview</h3>
+<ol>
+<li>
+<p><strong>Parameter Renames</strong></p>
+<ul>
+<li><code>maxTokens</code> → <code>maxOutputTokens</code></li>
+<li><code>providerMetadata</code> → <code>providerOptions</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Tool Definitions</strong></p>
+<ul>
+<li><code>parameters</code> → <code>inputSchema</code></li>
+<li>Tool properties: <code>args</code> → <code>input</code>, <code>result</code> → <code>output</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Message Types</strong></p>
+<ul>
+<li><code>CoreMessage</code> → <code>ModelMessage</code></li>
+<li><code>Message</code> → <code>UIMessage</code></li>
+<li><code>convertToCoreMessages</code> → <code>convertToModelMessages</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Tool Error Handling</strong></p>
+<ul>
+<li><code>ToolExecutionError</code> class removed</li>
+<li>Now <code>tool-error</code> content parts</li>
+<li>Enables automated retry</li>
+</ul>
+</li>
+<li>
+<p><strong>Multi-Step Execution</strong></p>
+<ul>
+<li><code>maxSteps</code> → <code>stopWhen</code></li>
+<li>Use <code>stepCountIs()</code> or <code>hasToolCall()</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Message Structure</strong></p>
+<ul>
+<li>Simple <code>content</code> string → <code>parts</code> array</li>
+<li>Parts: text, file, reasoning, tool-call, tool-result</li>
+</ul>
+</li>
+<li>
+<p><strong>Streaming Architecture</strong></p>
+<ul>
+<li>Single chunk → start/delta/end lifecycle</li>
+<li>Unique IDs for concurrent streams</li>
+</ul>
+</li>
+<li>
+<p><strong>Tool Streaming</strong></p>
+<ul>
+<li>Enabled by default</li>
+<li><code>toolCallStreaming</code> option removed</li>
+</ul>
+</li>
+<li>
+<p><strong>Package Reorganization</strong></p>
+<ul>
+<li><code>ai/rsc</code> → <code>@ai-sdk/rsc</code></li>
+<li><code>ai/react</code> → <code>@ai-sdk/react</code></li>
+<li><code>LangChainAdapter</code> → <code>@ai-sdk/langchain</code></li>
+</ul>
+</li>
+</ol>
+<h3>Migration Examples</h3>
+<p><strong>Before (v4):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { generateText } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: openai.<span class="hljs-title function_">chat</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+  <span class="hljs-attr">maxTokens</span>: <span class="hljs-number">500</span>,
+  <span class="hljs-attr">providerMetadata</span>: { <span class="hljs-attr">openai</span>: { <span class="hljs-attr">user</span>: <span class="hljs-string">'user-123'</span> } },
+  <span class="hljs-attr">tools</span>: {
+    <span class="hljs-attr">weather</span>: {
+      <span class="hljs-attr">description</span>: <span class="hljs-string">'Get weather'</span>,
+      <span class="hljs-attr">parameters</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">location</span>: z.<span class="hljs-title function_">string</span>() }),
+      <span class="hljs-attr">execute</span>: <span class="hljs-title function_">async</span> (args) =&gt; { <span class="hljs-comment">/* args.location */</span> },
+    },
+  },
+  <span class="hljs-attr">maxSteps</span>: <span class="hljs-number">5</span>,
+});
+</code></pre>
+<p><strong>After (v5):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { generateText, tool, stopWhen, stepCountIs } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+  <span class="hljs-attr">maxOutputTokens</span>: <span class="hljs-number">500</span>,
+  <span class="hljs-attr">providerOptions</span>: { <span class="hljs-attr">openai</span>: { <span class="hljs-attr">user</span>: <span class="hljs-string">'user-123'</span> } },
+  <span class="hljs-attr">tools</span>: {
+    <span class="hljs-attr">weather</span>: <span class="hljs-title function_">tool</span>({
+      <span class="hljs-attr">description</span>: <span class="hljs-string">'Get weather'</span>,
+      <span class="hljs-attr">inputSchema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-attr">location</span>: z.<span class="hljs-title function_">string</span>() }),
+      <span class="hljs-attr">execute</span>: <span class="hljs-title function_">async</span> ({ location }) =&gt; { <span class="hljs-comment">/* input.location */</span> },
+    }),
+  },
+  <span class="hljs-attr">stopWhen</span>: <span class="hljs-title function_">stepCountIs</span>(<span class="hljs-number">5</span>),
+});
+</code></pre>
+<h3>Migration Checklist</h3>
+<ul>
+<li>[ ] Update all <code>maxTokens</code> to <code>maxOutputTokens</code></li>
+<li>[ ] Update <code>providerMetadata</code> to <code>providerOptions</code></li>
+<li>[ ] Convert tool <code>parameters</code> to <code>inputSchema</code></li>
+<li>[ ] Update tool execute functions: <code>args</code> → <code>input</code></li>
+<li>[ ] Replace <code>maxSteps</code> with <code>stopWhen(stepCountIs(n))</code></li>
+<li>[ ] Update message types: <code>CoreMessage</code> → <code>ModelMessage</code></li>
+<li>[ ] Remove <code>ToolExecutionError</code> handling</li>
+<li>[ ] Update package imports (<code>ai/rsc</code> → <code>@ai-sdk/rsc</code>)</li>
+<li>[ ] Test streaming behavior (architecture changed)</li>
+<li>[ ] Update TypeScript types</li>
+</ul>
+<h3>Automated Migration</h3>
+<p>AI SDK provides a migration tool:</p>
+<pre><code class="hljs language-bash">npx ai migrate
+</code></pre>
+<p>This will update most breaking changes automatically. Review changes carefully.</p>
+<p><strong>Official Migration Guide:</strong>
+https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0</p>
+<hr>
+<h2>Top 15 Errors &amp; Solutions</h2>
+<h3>1. AI_APICallError</h3>
+<p><strong>Cause:</strong> API request failed (network, auth, rate limit).</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_APICallError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_APICallError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'API call failed:'</span>, error.<span class="hljs-property">message</span>);
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Status code:'</span>, error.<span class="hljs-property">statusCode</span>);
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Response:'</span>, error.<span class="hljs-property">responseBody</span>);
+
+    <span class="hljs-comment">// Check common causes</span>
+    <span class="hljs-keyword">if</span> (error.<span class="hljs-property">statusCode</span> === <span class="hljs-number">401</span>) {
+      <span class="hljs-comment">// Invalid API key</span>
+    } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (error.<span class="hljs-property">statusCode</span> === <span class="hljs-number">429</span>) {
+      <span class="hljs-comment">// Rate limit - implement backoff</span>
+    } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (error.<span class="hljs-property">statusCode</span> &gt;= <span class="hljs-number">500</span>) {
+      <span class="hljs-comment">// Provider issue - retry</span>
+    }
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Validate API keys at startup</li>
+<li>Implement retry logic with exponential backoff</li>
+<li>Monitor rate limits</li>
+<li>Handle network errors gracefully</li>
+</ul>
+<hr>
+<h3>2. AI_NoObjectGeneratedError</h3>
+<p><strong>Cause:</strong> Model didn't generate valid object matching schema.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_NoObjectGeneratedError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateObject</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">schema</span>: z.<span class="hljs-title function_">object</span>({ <span class="hljs-comment">/* complex schema */</span> }),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate data'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_NoObjectGeneratedError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'No valid object generated'</span>);
+
+    <span class="hljs-comment">// Solutions:</span>
+    <span class="hljs-comment">// 1. Simplify schema</span>
+    <span class="hljs-comment">// 2. Add more context to prompt</span>
+    <span class="hljs-comment">// 3. Provide examples in prompt</span>
+    <span class="hljs-comment">// 4. Try different model (gpt-5 or claude-sonnet-4-5 for complex objects)</span>
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Start with simple schemas, add complexity incrementally</li>
+<li>Include examples in prompt: "Generate a person like: { name: 'Alice', age: 30 }"</li>
+<li>Use GPT-4 for complex structured output</li>
+<li>Test schemas with sample data first</li>
+</ul>
+<hr>
+<h3>3. Worker Startup Limit (270ms+)</h3>
+<p><strong>Cause:</strong> AI SDK v5 + Zod initialization overhead in Cloudflare Workers exceeds startup limits.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// BAD: Top-level imports cause startup overhead</span>
+<span class="hljs-keyword">import</span> { createWorkersAI } <span class="hljs-keyword">from</span> <span class="hljs-string">'workers-ai-provider'</span>;
+<span class="hljs-keyword">import</span> { complexSchema } <span class="hljs-keyword">from</span> <span class="hljs-string">'./schemas'</span>;
+
+<span class="hljs-keyword">const</span> workersai = <span class="hljs-title function_">createWorkersAI</span>({ <span class="hljs-attr">binding</span>: env.<span class="hljs-property">AI</span> });
+
+<span class="hljs-comment">// GOOD: Lazy initialization inside handler</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> {
+  <span class="hljs-keyword">async</span> <span class="hljs-title function_">fetch</span>(<span class="hljs-params">request, env</span>) {
+    <span class="hljs-keyword">const</span> { createWorkersAI } = <span class="hljs-keyword">await</span> <span class="hljs-keyword">import</span>(<span class="hljs-string">'workers-ai-provider'</span>);
+    <span class="hljs-keyword">const</span> workersai = <span class="hljs-title function_">createWorkersAI</span>({ <span class="hljs-attr">binding</span>: env.<span class="hljs-property">AI</span> });
+
+    <span class="hljs-comment">// Use workersai here</span>
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Move AI SDK imports inside route handlers</li>
+<li>Minimize top-level Zod schemas</li>
+<li>Monitor Worker startup time (must be &lt;400ms)</li>
+<li>Use Wrangler's startup time reporting</li>
+</ul>
+<p><strong>GitHub Issue:</strong> Search for "Workers startup limit" in Vercel AI SDK issues</p>
+<hr>
+<h3>4. streamText Fails Silently</h3>
+<p><strong>Cause:</strong> Stream errors can be swallowed by <code>createDataStreamResponse</code>.</p>
+<p><strong>Status:</strong> ✅ <strong>RESOLVED</strong> - Fixed in ai@4.1.22 (February 2025)</p>
+<p><strong>Solution (Recommended):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Use the onError callback (added in v4.1.22)</span>
+<span class="hljs-keyword">const</span> stream = <span class="hljs-title function_">streamText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+  <span class="hljs-title function_">onError</span>(<span class="hljs-params">{ error }</span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Stream error:'</span>, error);
+    <span class="hljs-comment">// Custom error logging and handling</span>
+  },
+});
+
+<span class="hljs-comment">// Stream safely</span>
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> chunk <span class="hljs-keyword">of</span> stream.<span class="hljs-property">textStream</span>) {
+  process.<span class="hljs-property">stdout</span>.<span class="hljs-title function_">write</span>(chunk);
+}
+</code></pre>
+<p><strong>Alternative (Manual try-catch):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Fallback if not using onError callback</span>
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> stream = <span class="hljs-title function_">streamText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+  });
+
+  <span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> chunk <span class="hljs-keyword">of</span> stream.<span class="hljs-property">textStream</span>) {
+    process.<span class="hljs-property">stdout</span>.<span class="hljs-title function_">write</span>(chunk);
+  }
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Stream error:'</span>, error);
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li><strong>Use <code>onError</code> callback</strong> for proper error capture (recommended)</li>
+<li>Implement server-side error monitoring</li>
+<li>Test stream error handling explicitly</li>
+<li>Always log on server side in production</li>
+</ul>
+<p><strong>GitHub Issue:</strong> #4726 (RESOLVED)</p>
+<hr>
+<h3>5. AI_LoadAPIKeyError</h3>
+<p><strong>Cause:</strong> Missing or invalid API key.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_LoadAPIKeyError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_LoadAPIKeyError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'API key error:'</span>, error.<span class="hljs-property">message</span>);
+
+    <span class="hljs-comment">// Check:</span>
+    <span class="hljs-comment">// 1. .env file exists and loaded</span>
+    <span class="hljs-comment">// 2. Correct env variable name (OPENAI_API_KEY)</span>
+    <span class="hljs-comment">// 3. Key format is valid (starts with sk-)</span>
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Validate API keys at application startup</li>
+<li>Use environment variable validation (e.g., zod)</li>
+<li>Provide clear error messages in development</li>
+<li>Document required environment variables</li>
+</ul>
+<hr>
+<h3>6. AI_InvalidArgumentError</h3>
+<p><strong>Cause:</strong> Invalid parameters passed to function.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_InvalidArgumentError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">maxOutputTokens</span>: -<span class="hljs-number">1</span>,  <span class="hljs-comment">// Invalid!</span>
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_InvalidArgumentError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Invalid argument:'</span>, error.<span class="hljs-property">message</span>);
+    <span class="hljs-comment">// Check parameter types and values</span>
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Use TypeScript for type checking</li>
+<li>Validate inputs before calling AI SDK functions</li>
+<li>Read function signatures carefully</li>
+<li>Check official docs for parameter constraints</li>
+</ul>
+<hr>
+<h3>7. AI_NoContentGeneratedError</h3>
+<p><strong>Cause:</strong> Model generated no content (safety filters, etc.).</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_NoContentGeneratedError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Some prompt'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_NoContentGeneratedError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'No content generated'</span>);
+
+    <span class="hljs-comment">// Possible causes:</span>
+    <span class="hljs-comment">// 1. Safety filters blocked output</span>
+    <span class="hljs-comment">// 2. Prompt triggered content policy</span>
+    <span class="hljs-comment">// 3. Model configuration issue</span>
+
+    <span class="hljs-comment">// Handle gracefully:</span>
+    <span class="hljs-keyword">return</span> { <span class="hljs-attr">text</span>: <span class="hljs-string">'Unable to generate response. Please try different input.'</span> };
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Sanitize user inputs</li>
+<li>Avoid prompts that may trigger safety filters</li>
+<li>Have fallback messaging</li>
+<li>Log occurrences for analysis</li>
+</ul>
+<hr>
+<h3>8. AI_TypeValidationError</h3>
+<p><strong>Cause:</strong> Zod schema validation failed on generated output.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_TypeValidationError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateObject</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">schema</span>: z.<span class="hljs-title function_">object</span>({
+      <span class="hljs-attr">age</span>: z.<span class="hljs-title function_">number</span>().<span class="hljs-title function_">min</span>(<span class="hljs-number">0</span>).<span class="hljs-title function_">max</span>(<span class="hljs-number">120</span>),  <span class="hljs-comment">// Strict validation</span>
+    }),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate person'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_TypeValidationError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Validation failed:'</span>, error.<span class="hljs-property">message</span>);
+
+    <span class="hljs-comment">// Solutions:</span>
+    <span class="hljs-comment">// 1. Relax schema constraints</span>
+    <span class="hljs-comment">// 2. Add more guidance in prompt</span>
+    <span class="hljs-comment">// 3. Use .optional() for unreliable fields</span>
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Start with lenient schemas, tighten gradually</li>
+<li>Use <code>.optional()</code> for fields that may not always be present</li>
+<li>Add validation hints in field descriptions</li>
+<li>Test with various prompts</li>
+</ul>
+<hr>
+<h3>9. AI_RetryError</h3>
+<p><strong>Cause:</strong> All retry attempts failed.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { AI_RetryError } <span class="hljs-keyword">from</span> <span class="hljs-string">'ai'</span>;
+
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Hello'</span>,
+    <span class="hljs-attr">maxRetries</span>: <span class="hljs-number">3</span>,  <span class="hljs-comment">// Default is 2</span>
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_RetryError) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'All retries failed'</span>);
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Last error:'</span>, error.<span class="hljs-property">lastError</span>);
+
+    <span class="hljs-comment">// Check root cause:</span>
+    <span class="hljs-comment">// - Persistent network issue</span>
+    <span class="hljs-comment">// - Provider outage</span>
+    <span class="hljs-comment">// - Invalid configuration</span>
+  }
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Investigate root cause of failures</li>
+<li>Adjust retry configuration if needed</li>
+<li>Implement circuit breaker pattern for provider outages</li>
+<li>Have fallback providers</li>
+</ul>
+<hr>
+<h3>10. Rate Limiting Errors</h3>
+<p><strong>Cause:</strong> Exceeded provider rate limits (RPM/TPM).</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Implement exponential backoff</span>
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">generateWithBackoff</span>(<span class="hljs-params"><span class="hljs-attr">prompt</span>: <span class="hljs-built_in">string</span>, retries = <span class="hljs-number">3</span></span>) {
+  <span class="hljs-keyword">for</span> (<span class="hljs-keyword">let</span> i = <span class="hljs-number">0</span>; i &lt; retries; i++) {
+    <span class="hljs-keyword">try</span> {
+      <span class="hljs-keyword">return</span> <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+        <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+        prompt,
+      });
+    } <span class="hljs-keyword">catch</span> (error) {
+      <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> AI_APICallError &amp;&amp; error.<span class="hljs-property">statusCode</span> === <span class="hljs-number">429</span>) {
+        <span class="hljs-keyword">const</span> delay = <span class="hljs-title class_">Math</span>.<span class="hljs-title function_">pow</span>(<span class="hljs-number">2</span>, i) * <span class="hljs-number">1000</span>;  <span class="hljs-comment">// Exponential backoff</span>
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">`Rate limited, waiting <span class="hljs-subst">${delay}</span>ms`</span>);
+        <span class="hljs-keyword">await</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Promise</span>(<span class="hljs-function"><span class="hljs-params">resolve</span> =&gt;</span> <span class="hljs-built_in">setTimeout</span>(resolve, delay));
+      } <span class="hljs-keyword">else</span> {
+        <span class="hljs-keyword">throw</span> error;
+      }
+    }
+  }
+  <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">'Rate limit retries exhausted'</span>);
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Monitor rate limit headers</li>
+<li>Queue requests to stay under limits</li>
+<li>Upgrade provider tier if needed</li>
+<li>Implement request throttling</li>
+</ul>
+<hr>
+<h3>11. TypeScript Performance with Zod</h3>
+<p><strong>Cause:</strong> Complex Zod schemas slow down TypeScript type checking.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Instead of deeply nested schemas at top level:</span>
+<span class="hljs-comment">// const complexSchema = z.object({ /* 100+ fields */ });</span>
+
+<span class="hljs-comment">// Define inside functions or use type assertions:</span>
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">generateData</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">const</span> schema = z.<span class="hljs-title function_">object</span>({ <span class="hljs-comment">/* complex schema */</span> });
+  <span class="hljs-keyword">return</span> <span class="hljs-title function_">generateObject</span>({ <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>), schema, <span class="hljs-attr">prompt</span>: <span class="hljs-string">'...'</span> });
+}
+
+<span class="hljs-comment">// Or use z.lazy() for recursive schemas:</span>
+<span class="hljs-keyword">type</span> <span class="hljs-title class_">Category</span> = { <span class="hljs-attr">name</span>: <span class="hljs-built_in">string</span>; <span class="hljs-attr">subcategories</span>?: <span class="hljs-title class_">Category</span>[] };
+<span class="hljs-keyword">const</span> <span class="hljs-title class_">CategorySchema</span>: z.<span class="hljs-property">ZodType</span>&lt;<span class="hljs-title class_">Category</span>&gt; = z.<span class="hljs-title function_">lazy</span>(<span class="hljs-function">() =&gt;</span>
+  z.<span class="hljs-title function_">object</span>({
+    <span class="hljs-attr">name</span>: z.<span class="hljs-title function_">string</span>(),
+    <span class="hljs-attr">subcategories</span>: z.<span class="hljs-title function_">array</span>(<span class="hljs-title class_">CategorySchema</span>).<span class="hljs-title function_">optional</span>(),
+  })
+);
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Avoid top-level complex schemas</li>
+<li>Use <code>z.lazy()</code> for recursive types</li>
+<li>Split large schemas into smaller ones</li>
+<li>Use type assertions where appropriate</li>
+</ul>
+<p><strong>Official Docs:</strong>
+https://ai-sdk.dev/docs/troubleshooting/common-issues/slow-type-checking</p>
+<hr>
+<h3>12. Invalid JSON Response (Provider-Specific)</h3>
+<p><strong>Cause:</strong> Some models occasionally return invalid JSON.</p>
+<p><strong>Solution:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Use built-in retry and mode selection</span>
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateObject</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+  <span class="hljs-attr">schema</span>: mySchema,
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate data'</span>,
+  <span class="hljs-attr">mode</span>: <span class="hljs-string">'json'</span>,  <span class="hljs-comment">// Force JSON mode (supported by GPT-4)</span>
+  <span class="hljs-attr">maxRetries</span>: <span class="hljs-number">3</span>,  <span class="hljs-comment">// Retry on invalid JSON</span>
+});
+
+<span class="hljs-comment">// Or catch and retry manually:</span>
+<span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateObject</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">schema</span>: mySchema,
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate data'</span>,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-comment">// Retry with different model</span>
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateObject</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">openai</span>(<span class="hljs-string">'gpt-4-turbo'</span>),
+    <span class="hljs-attr">schema</span>: mySchema,
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Generate data'</span>,
+  });
+}
+</code></pre>
+<p><strong>Prevention:</strong></p>
+<ul>
+<li>Use <code>mode: 'json'</code> when available</li>
+<li>Prefer GPT-4 for structured output</li>
+<li>Implement retry logic</li>
+<li>Validate responses</li>
+</ul>
+<p><strong>GitHub Issue:</strong> #4302 (Imagen 3.0 Invalid JSON)</p>
+<hr>
+<h3>13. Gemini Implicit Caching Fails with Tools</h3>
+<p><strong>Error</strong>: No error, but higher API costs due to disabled caching
+<strong>Cause</strong>: Google Gemini 3 Flash's cost-saving implicit caching doesn't work when any tools are defined, even if never used.
+<strong>Source</strong>: <a href="https://github.com/vercel/ai/issues/11513">GitHub Issue #11513</a></p>
+<p><strong>Why It Happens</strong>: Gemini API disables caching when tools are present in the request, regardless of whether they're invoked.</p>
+<p><strong>Prevention</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Conditionally add tools only when needed</span>
+<span class="hljs-keyword">const</span> needsTools = <span class="hljs-keyword">await</span> <span class="hljs-title function_">analyzePrompt</span>(userInput);
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">google</span>(<span class="hljs-string">'gemini-3-flash'</span>),
+  <span class="hljs-attr">tools</span>: needsTools ? { <span class="hljs-attr">weather</span>: weatherTool } : <span class="hljs-literal">undefined</span>,
+  <span class="hljs-attr">prompt</span>: userInput,
+});
+</code></pre>
+<p><strong>Impact</strong>: High - Can significantly increase API costs for repeated context</p>
+<hr>
+<h3>14. Anthropic Tool Error Results Cause JSON Parse Crash</h3>
+<p><strong>Error</strong>: <code>SyntaxError: "[object Object]" is not valid JSON</code>
+<strong>Cause</strong>: Anthropic provider built-in tools (web_fetch, etc.) return error objects that SDK tries to JSON.parse
+<strong>Source</strong>: <a href="https://github.com/vercel/ai/issues/11856">GitHub Issue #11856</a></p>
+<p><strong>Why It Happens</strong>: When Anthropic built-in tools fail (e.g., url_not_allowed), they return error objects. AI SDK incorrectly tries to parse these as JSON strings.</p>
+<p><strong>Prevention</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+    <span class="hljs-attr">model</span>: <span class="hljs-title function_">anthropic</span>(<span class="hljs-string">'claude-sonnet-4-5-20250929'</span>),
+    <span class="hljs-attr">tools</span>: { <span class="hljs-attr">web_fetch</span>: { <span class="hljs-attr">type</span>: <span class="hljs-string">'anthropic_defined'</span>, <span class="hljs-attr">name</span>: <span class="hljs-string">'web_fetch'</span> } },
+    <span class="hljs-attr">prompt</span>: userPrompt,
+  });
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error.<span class="hljs-property">message</span>.<span class="hljs-title function_">includes</span>(<span class="hljs-string">'is not valid JSON'</span>)) {
+    <span class="hljs-comment">// Tool returned error result, handle gracefully</span>
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Tool execution failed - likely blocked URL or permission issue'</span>);
+    <span class="hljs-comment">// Retry without tool or use custom tool</span>
+  }
+  <span class="hljs-keyword">throw</span> error;
+}
+</code></pre>
+<p><strong>Impact</strong>: High - Production crashes when using Anthropic built-in tools</p>
+<hr>
+<h3>15. Tool-Result in Assistant Message (Anthropic)</h3>
+<p><strong>Error</strong>: Anthropic API error - <code>tool-result</code> in assistant message not allowed
+<strong>Cause</strong>: Server-executed tools incorrectly place <code>tool-result</code> parts in assistant messages
+<strong>Source</strong>: <a href="https://github.com/vercel/ai/issues/11855">GitHub Issue #11855</a></p>
+<p><strong>Why It Happens</strong>: When using server-executed tools (tools where <code>execute</code> runs on server, not sent to model), the AI SDK incorrectly includes <code>tool-result</code> parts in the assistant message. Anthropic expects tool-result only in user messages.</p>
+<p><strong>Prevention</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Workaround: Filter messages before sending</span>
+<span class="hljs-keyword">const</span> filteredMessages = messages.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">msg</span> =&gt;</span> {
+  <span class="hljs-keyword">if</span> (msg.<span class="hljs-property">role</span> === <span class="hljs-string">'assistant'</span>) {
+    <span class="hljs-keyword">return</span> {
+      ...msg,
+      <span class="hljs-attr">content</span>: msg.<span class="hljs-property">content</span>.<span class="hljs-title function_">filter</span>(<span class="hljs-function"><span class="hljs-params">part</span> =&gt;</span> part.<span class="hljs-property">type</span> !== <span class="hljs-string">'tool-result'</span>),
+    };
+  }
+  <span class="hljs-keyword">return</span> msg;
+});
+
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> <span class="hljs-title function_">generateText</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-title function_">anthropic</span>(<span class="hljs-string">'claude-sonnet-4-5-20250929'</span>),
+  <span class="hljs-attr">tools</span>: { <span class="hljs-attr">database</span>: databaseTool },
+  <span class="hljs-attr">messages</span>: filteredMessages,
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">'Get user data'</span>,
+});
+</code></pre>
+<p><strong>Impact</strong>: High - Breaks server-executed tool pattern with Anthropic provider</p>
+<p><strong>Status</strong>: Known issue, PR #11854 submitted</p>
+<hr>
+<p><strong>More Errors:</strong> https://ai-sdk.dev/docs/reference/ai-sdk-errors (31 total)</p>
+<hr>
+<h2>Known Issues &amp; Limitations</h2>
+<h3>useChat Stale Closures with Memoized Options</h3>
+<p><strong>Issue</strong>: When using <code>useChat</code> with memoized options (common for performance), the <code>onData</code> and <code>onFinish</code> callbacks have stale closures and don't see updated state variables.</p>
+<p><strong>Source</strong>: <a href="https://github.com/vercel/ai/issues/11686">GitHub Issue #11686</a></p>
+<p><strong>Reproduction</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> [count, setCount] = <span class="hljs-title function_">useState</span>(<span class="hljs-number">0</span>);
+
+<span class="hljs-keyword">const</span> chatOptions = <span class="hljs-title function_">useMemo</span>(<span class="hljs-function">() =&gt;</span> ({
+  <span class="hljs-attr">onFinish</span>: <span class="hljs-function">(<span class="hljs-params">message</span>) =&gt;</span> {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">'Count:'</span>, count); <span class="hljs-comment">// ALWAYS 0, never updates!</span>
+  },
+}), []); <span class="hljs-comment">// Empty deps = stale closure</span>
+
+<span class="hljs-keyword">const</span> { messages, append } = <span class="hljs-title function_">useChat</span>(chatOptions);
+</code></pre>
+<p><strong>Workaround 1 - Don't Memoize Callbacks</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> { messages, append } = <span class="hljs-title function_">useChat</span>({
+  <span class="hljs-attr">onFinish</span>: <span class="hljs-function">(<span class="hljs-params">message</span>) =&gt;</span> {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">'Count:'</span>, count); <span class="hljs-comment">// Now sees current count</span>
+  },
+});
+</code></pre>
+<p><strong>Workaround 2 - Use useRef</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> countRef = <span class="hljs-title function_">useRef</span>(count);
+<span class="hljs-title function_">useEffect</span>(<span class="hljs-function">() =&gt;</span> { countRef.<span class="hljs-property">current</span> = count; }, [count]);
+
+<span class="hljs-keyword">const</span> chatOptions = <span class="hljs-title function_">useMemo</span>(<span class="hljs-function">() =&gt;</span> ({
+  <span class="hljs-attr">onFinish</span>: <span class="hljs-function">(<span class="hljs-params">message</span>) =&gt;</span> {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">'Count:'</span>, countRef.<span class="hljs-property">current</span>); <span class="hljs-comment">// Always current</span>
+  },
+}), []);
+</code></pre>
+<p><strong>Full Repro</strong>: https://github.com/alechoey/ai-sdk-stale-ondata-repro</p>
+<hr>
+<h3>Stream Resumption Fails on Tab Switch</h3>
+<p><strong>Issue</strong>: When users switch browser tabs or background the app during an AI stream, the stream does not resume when they return. The connection is lost and does not automatically reconnect.</p>
+<p><strong>Source</strong>: <a href="https://github.com/vercel/ai/issues/11865">GitHub Issue #11865</a></p>
+<p><strong>Impact</strong>: High - Major UX issue for long-running streams</p>
+<p><strong>Workaround 1 - Implement onError Handler</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> { messages, append, reload } = <span class="hljs-title function_">useChat</span>({
+  <span class="hljs-attr">api</span>: <span class="hljs-string">'/api/chat'</span>,
+  <span class="hljs-attr">onError</span>: <span class="hljs-function">(<span class="hljs-params">error</span>) =&gt;</span> {
+    <span class="hljs-keyword">if</span> (error.<span class="hljs-property">message</span>.<span class="hljs-title function_">includes</span>(<span class="hljs-string">'stream'</span>) || error.<span class="hljs-property">message</span>.<span class="hljs-title function_">includes</span>(<span class="hljs-string">'aborted'</span>)) {
+      <span class="hljs-comment">// Attempt to reload last message</span>
+      <span class="hljs-title function_">reload</span>();
+    }
+  },
+});
+</code></pre>
+<p><strong>Workaround 2 - Detect Visibility Change</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">useEffect</span>(<span class="hljs-function">() =&gt;</span> {
+  <span class="hljs-keyword">const</span> <span class="hljs-title function_">handleVisibilityChange</span> = (<span class="hljs-params"></span>) =&gt; {
+    <span class="hljs-keyword">if</span> (<span class="hljs-variable language_">document</span>.<span class="hljs-property">visibilityState</span> === <span class="hljs-string">'visible'</span>) {
+      <span class="hljs-comment">// Check if stream was interrupted</span>
+      <span class="hljs-keyword">const</span> lastMessage = messages[messages.<span class="hljs-property">length</span> - <span class="hljs-number">1</span>];
+      <span class="hljs-keyword">if</span> (lastMessage?.<span class="hljs-property">role</span> === <span class="hljs-string">'assistant'</span> &amp;&amp; !lastMessage.<span class="hljs-property">content</span>) {
+        <span class="hljs-title function_">reload</span>();
+      }
+    }
+  };
+
+  <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'visibilitychange'</span>, handleVisibilityChange);
+  <span class="hljs-keyword">return</span> <span class="hljs-function">() =&gt;</span> <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">removeEventListener</span>(<span class="hljs-string">'visibilitychange'</span>, handleVisibilityChange);
+}, [messages, reload]);
+</code></pre>
+<p><strong>Status</strong>: Known limitation, no auto-reconnection built-in</p>
+<hr>
+<h2>When to Use This Skill</h2>
+<h3>Use ai-sdk-core when:</h3>
+<ul>
+<li>Building backend AI features (server-side text generation)</li>
+<li>Implementing server-side text generation (Node.js, Workers, Next.js)</li>
+<li>Creating structured AI outputs (JSON, forms, data extraction)</li>
+<li>Building AI agents with tools (multi-step workflows)</li>
+<li>Integrating multiple AI providers (OpenAI, Anthropic, Google, Cloudflare)</li>
+<li>Migrating from AI SDK v4 to v5</li>
+<li>Encountering AI SDK errors (AI_APICallError, AI_NoObjectGeneratedError, etc.)</li>
+<li>Using AI in Cloudflare Workers (with workers-ai-provider)</li>
+<li>Using AI in Next.js Server Components/Actions</li>
+<li>Need consistent API across different LLM providers</li>
+</ul>
+<h3>Don't use this skill when:</h3>
+<ul>
+<li>Building React chat UIs (use <strong>ai-sdk-ui</strong> skill instead)</li>
+<li>Need frontend hooks like useChat (use <strong>ai-sdk-ui</strong> skill instead)</li>
+<li>Need advanced topics like embeddings or image generation (check official docs)</li>
+<li>Building native Cloudflare Workers AI apps without multi-provider (use <strong>cloudflare-workers-ai</strong> skill instead)</li>
+<li>Need Generative UI / RSC (see https://ai-sdk.dev/docs/ai-sdk-rsc)</li>
+</ul>
+<hr>
+<h2>Versions</h2>
+<p><strong>AI SDK:</strong></p>
+<ul>
+<li>Stable: ai@6.0.26 (Jan 2026)</li>
+<li>⚠️ <strong>Skip v6.0.40</strong> - Breaking streaming change (reverted in v6.0.41)</li>
+<li>Legacy v5: ai@5.0.117 (ai-v5 tag)</li>
+<li>Zod 3.x/4.x both supported</li>
+</ul>
+<p><strong>Latest Models (2026):</strong></p>
+<ul>
+<li>OpenAI: GPT-5.2, GPT-5.1, GPT-5, o3, o3-mini, o4-mini</li>
+<li>Anthropic: Claude Sonnet 4.5, Opus 4.1, Haiku 4.5</li>
+<li>Google: Gemini 2.5 Pro/Flash/Lite</li>
+</ul>
+<p><strong>Check Latest:</strong></p>
+<pre><code class="hljs language-bash">npm view ai version
+npm view ai dist-tags
+</code></pre>
+<hr>
+<h2>Official Docs</h2>
+<p><strong>Core:</strong></p>
+<ul>
+<li>AI SDK v6: https://ai-sdk.dev/docs</li>
+<li>AI SDK Core: https://ai-sdk.dev/docs/ai-sdk-core/overview</li>
+<li>Output API: https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data</li>
+<li>v4→v5 Migration: https://ai-sdk.dev/docs/migration-guides/migration-guide-5-0</li>
+<li>All Errors (31): https://ai-sdk.dev/docs/reference/ai-sdk-errors</li>
+<li>Providers (69+): https://ai-sdk.dev/providers/overview</li>
+</ul>
+<p><strong>Multi-Modal:</strong></p>
+<ul>
+<li>Speech: https://ai-sdk.dev/docs/ai-sdk-core/speech</li>
+<li>Transcription: https://ai-sdk.dev/docs/ai-sdk-core/transcription</li>
+<li>Image Generation: https://ai-sdk.dev/docs/ai-sdk-core/image-generation</li>
+<li>Embeddings: https://ai-sdk.dev/docs/ai-sdk-core/embeddings</li>
+</ul>
+<p><strong>GitHub:</strong></p>
+<ul>
+<li>Repository: https://github.com/vercel/ai</li>
+<li>Issues: https://github.com/vercel/ai/issues</li>
+</ul>
+<hr>
+<p><strong>Last Updated:</strong> 2026-01-20
+<strong>Skill Version:</strong> 2.1.0
+<strong>Changes:</strong> Added 3 new errors (Gemini caching, Anthropic tool errors, tool-result placement), MCP security guidance, tool approval best practices, React hooks edge cases, stream resumption workarounds
+<strong>AI SDK:</strong> 6.0.26 stable (avoid v6.0.40)</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>25</dd></div><div><dt>未压缩大小</dt><dd>147 KB</dd></div><div><dt>更新于</dt><dd>2026-05-18 12:52:09</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/t-trading/index.html"><span>wscats</span><strong>T Trading</strong><small>基于维加斯通道EMA多层通道与斐波那契回撤，提供A股和加密货币短线交易的多维度结构化技术分析和明确操作建议。</small></a><a href="../../skills/verified-agent-identity/index.html"><span>obrezhniev</span><strong>Verified Agent Identity</strong><small>用于代理的去中心化身份系统。利用Billions ERC-8004和证明注册库将代理与人类身份关联。验证并生成真实可信的凭证。</small></a><a href="../../skills/pdf-smart-tool-cn/index.html"><span>huyong2023</span><strong>Pdf Smart Tool Cn</strong><small>PDF智能处理工具 v2.1 | PDF Smart Tool. 支持PDF转换、OCR识别、合并拆分、数字签名、批量处理、水印添加、加密解密。触发词：PDF、转换、识别。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

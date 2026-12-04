@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 闲鱼竞品分析 Skill 详情</title><meta name="description" content="Analyze Xianyu (Goofish) marketplace listings to generate product descriptions and competitive insights. Use when the user wants to (1) search for competitor products on Xianyu/闲鱼, (2) analyze Xianyu marketplace listings for pricing, titles, and descriptions, (3) generate product listings based on Xianyu market research, or (4) research second-hand/resale market trends on Xianyu. Triggers on keywords like 闲鱼, 咸鱼, xianyu, goofish, 竞品分析, 同行分析, 产品介绍, 闲鱼搜索, 闲鱼商品分析."><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 闲鱼竞品分析 Skill 详情"><meta property="og:description" content="Analyze Xianyu (Goofish) marketplace listings to generate product descriptions and competitive insights. Use when the user wants to (1) search for competitor products on Xianyu/闲鱼, (2) analyze Xianyu marketplace listings for pricing, titles, and descriptions, (3) generate product listings based on Xianyu market research, or (4) research second-hand/resale market trends on Xianyu. Triggers on keywords like 闲鱼, 咸鱼, xianyu, goofish, 竞品分析, 同行分析, 产品介绍, 闲鱼搜索, 闲鱼商品分析."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 闲鱼竞品分析 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/xianyu-competitor-analyzer/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/xianyu-competitor-analyzer/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>闲鱼竞品分析</h1><p>Analyze Xianyu (Goofish) marketplace listings to generate product descriptions and competitive insights. Use when the user wants to (1) search for competitor products on Xianyu/闲鱼, (2) analyze Xianyu marketplace listings for pricing, titles, and descriptions, (3) generate product listings based on Xianyu market research, or (4) research second-hand/resale market trends on Xianyu. Triggers on keywords like 闲鱼, 咸鱼, xianyu, goofish, 竞品分析, 同行分析, 产品介绍, 闲鱼搜索, 闲鱼商品分析.</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_0720cd1c</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/xianyu-competitor-analyzer/package/index.html" download="闲鱼竞品分析.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>9.3K</dd></div><div><dt>安装</dt><dd>4</dd></div><div><dt>星标</dt><dd>12</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Xianyu Competitor Analyzer</h1>
+<p>Analyze Xianyu (闲鱼/Goofish) marketplace listings to extract competitive intelligence and generate optimized product listings.</p>
+<h2>Workflow</h2>
+<h3>Step 1: Access Xianyu Homepage</h3>
+<p>Visit <code>https://www.goofish.com</code>. The page loads with recommended products in the "猜你喜欢" (Guess You Like) section even without login.</p>
+<p><strong>Handle login popup</strong>: If a login modal appears (短信登录/密码登录/扫码登录), close it by clicking the X button or clicking outside the modal (element index varies; look for <code>&lt;div /&gt;</code> or close button near the modal).</p>
+<h3>Step 2: Search for Industry Keyword</h3>
+<p><strong>Method A - Direct URL (preferred)</strong>:
+Navigate directly to <code>https://www.goofish.com/search?q={URL_ENCODED_KEYWORD}</code></p>
+<p><strong>Method B - Search box</strong>:
+If on homepage, locate the search input field (typically near the top), input the keyword, and click the search button.</p>
+<p><strong>Login limitation handling</strong>:
+Xianyu web version requires login for search results. If the search page shows "小闲鱼没有找到你想要的宝贝~" or login modal appears:</p>
+<ol>
+<li>Close the login modal</li>
+<li>Fall back to collecting products from the homepage "猜你喜欢" section</li>
+<li>Use category links related to the industry keyword (e.g., click relevant category from left sidebar like 手机/数码/电脑)</li>
+<li>Collect all visible product cards from the page</li>
+</ol>
+<h3>Step 3: Collect Product Data</h3>
+<p>Scroll down the page (<code>browser_scroll_down</code> with 500-800px) multiple times to load more products. Collect data from each product card:</p>
+<p><strong>Extract per product</strong>:</p>
+<ul>
+<li><strong>Title</strong>: Product title text (e.g., "金士顿 DDR4 16G 3200台式机内存 成色基本完美包邮")</li>
+<li><strong>Price</strong>: Price after ¥ symbol (e.g., "¥485", "¥28")</li>
+<li><strong>Original price</strong>: Strikethrough price if present (e.g., "¥3999")</li>
+<li><strong>Want count</strong>: Number of people who clicked "想要" (e.g., "38人想要")</li>
+<li><strong>Seller name</strong>: Masked seller nickname (e.g., "兔***子")</li>
+<li><strong>Seller rating</strong>: Credit level (e.g., "卖家信用优秀", "卖家信用极好")</li>
+<li><strong>Brand tags</strong>: Brand names shown as tags (e.g., "KOHLER/科勒", "XTJQZ")</li>
+<li><strong>Condition</strong>: Item condition tags (e.g., "全新", "轻微使用痕迹", "99新")</li>
+<li><strong>Shipping tags</strong>: "包邮" (free shipping), etc.</li>
+<li><strong>Product description snippet</strong>: Any visible description text in the card</li>
+</ul>
+<p><strong>Target collection</strong>: Gather at least 15-20 products for meaningful analysis. Keep scrolling until enough products are collected or page end is reached.</p>
+<h3>Step 4: Analyze Collected Data</h3>
+<p>Analyze all collected products to extract patterns:</p>
+<p><strong>Pricing analysis</strong>:</p>
+<ul>
+<li>Price range (min, max, average)</li>
+<li>Most common price points</li>
+<li>Original vs. selling price comparison (discount patterns)</li>
+</ul>
+<p><strong>Title analysis</strong>:</p>
+<ul>
+<li>Most frequent keywords used in titles</li>
+<li>Common prefixes/suffixes (e.g., 【包邮】, 【全新正品】, 清仓！)</li>
+<li>Brand mention patterns</li>
+<li>Emoji/special character usage patterns</li>
+</ul>
+<p><strong>Description patterns</strong>:</p>
+<ul>
+<li>Common selling points (e.g., "包邮", "全新未拆封", "清仓处理")</li>
+<li>Urgency phrases (e.g., "数量有限", "亏本包邮赚人气", "买到就是赚到")</li>
+<li>Trust signals (e.g., "描述不符包邮退", "保证正品", "实体发货")</li>
+<li>Call-to-action phrases (e.g., "感兴趣的话点'我想要'和我私聊吧～")</li>
+</ul>
+<p><strong>Seller behavior patterns</strong>:</p>
+<ul>
+<li>Common seller ratings and their correlation with sales</li>
+<li>Professional seller indicators (e.g., "鱼小铺" level)</li>
+<li>Shipping strategies (包邮 vs. 不包邮)</li>
+</ul>
+<p><strong>Product condition distribution</strong>:</p>
+<ul>
+<li>Ratio of "全新" vs. used items</li>
+<li>Condition descriptions for used items</li>
+</ul>
+<h3>Step 5: Generate Product Introduction</h3>
+<p>Based on the analysis, generate a comprehensive product listing template that would be competitive on Xianyu.</p>
+<p><strong>Output structure</strong>:</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># 【商品名称】{industry keyword} - 闲鱼竞品分析报告</span>
+
+<span class="hljs-section">## 一、市场概况</span>
+<span class="hljs-bullet">-</span> 采集样本数：{N}个同类商品
+<span class="hljs-bullet">-</span> 价格区间：¥{min} - ¥{max}
+<span class="hljs-bullet">-</span> 主流价位：¥{common<span class="hljs-emphasis">_range}
+- 平均想要数：{avg_</span>wants}人
+
+<span class="hljs-section">## 二、竞品标题关键词分析</span>
+高频关键词：{keyword1}, {keyword2}, {keyword3}...
+标题结构模式：{patterns}
+
+<span class="hljs-section">## 三、卖点与描述策略分析</span>
+<span class="hljs-bullet">-</span> 核心卖点：{top selling points}
+<span class="hljs-bullet">-</span> 信任背书方式：{trust signals}
+<span class="hljs-bullet">-</span> 促单话术：{urgency phrases}
+<span class="hljs-bullet">-</span> 物流策略：{shipping strategy}
+
+<span class="hljs-section">## 四、生成的商品发布模板</span>
+
+<span class="hljs-section">### 推荐标题</span>
+{optimized title based on keyword analysis}
+
+<span class="hljs-section">### 商品描述</span>
+{full product description incorporating best practices}
+
+<span class="hljs-section">### 定价建议</span>
+{pricing recommendation with rationale}
+
+<span class="hljs-section">### 标签建议</span>
+{suggested tags for the listing}
+</code></pre>
+<p><strong>Generation rules</strong>:</p>
+<ol>
+<li>Title should incorporate top 3-5 most frequent keywords from competitor analysis</li>
+<li>Title should include trust signals (包邮, 正品, 全新 if applicable)</li>
+<li>Description should mimic successful sellers' tone and structure</li>
+<li>Price should be positioned competitively (typically average or slightly below average of collected samples)</li>
+<li>Include urgency/trust elements that performed well in the analysis</li>
+<li>Match the language style of the specific industry (casual for personal items, professional for electronics, etc.)</li>
+</ol>
+<h2>Important Notes</h2>
+<ul>
+<li><strong>Login requirement</strong>: Xianyu web search requires user login. This skill works with publicly visible homepage products and falls back gracefully when search is blocked. The generated analysis is based on available sample data.</li>
+<li><strong>Data freshness</strong>: Product listings change constantly. The analysis reflects a snapshot in time.</li>
+<li><strong>Legal compliance</strong>: Generated listings should follow Xianyu community guidelines. Do not copy exact competitor text - synthesize patterns into original content.</li>
+<li><strong>Scroll strategy</strong>: Scroll down 2-3 times (500-800px each) to collect sufficient sample data before analysis.</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>1</dd></div><div><dt>未压缩大小</dt><dd>6.2 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:56:39</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

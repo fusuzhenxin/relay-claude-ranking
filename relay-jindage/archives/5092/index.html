@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>AI视频制作完全指南Runway与Pika实战工作流详解 - 金大哥</title><meta name="description" content="掌握Runway和Pika的AI视频制作全流程，从文生视频到精细剪辑。本文详解创意生成、镜头控制与风格统一的实用技巧，帮你快速制作专业级视频。"><meta name="keywords" content="AI视频制作, Runway, Pika, 视频生成, AI创作, 工作流"><meta property="og:title" content="AI视频制作完全指南Runway与Pika实战工作流详解 - 金大哥"><meta property="og:description" content="掌握Runway和Pika的AI视频制作全流程，从文生视频到精细剪辑。本文详解创意生成、镜头控制与风格统一的实用技巧，帮你快速制作专业级视频。"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-10-21T23:33:35.000Z"><meta property="article:modified_time" content="2025-10-21T23:33:35.000Z"><meta property="article:section" content="AI 核心知识库"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI视频制作完全指南Runway与Pika实战工作流详解 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/5092/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/5092/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-tools/index.html">AI 核心知识库</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">AI视频制作实战：从Runway到Pika的完整创作流程</span></nav><header class="wordpress-article-header"><h1>AI视频制作实战：从Runway到Pika的完整创作流程</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-10-22 07:33:35"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年10月22日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>1961<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">上周四下午三点，市场团队突然需要一条产品宣传视频——不是下周，不是明天，而是两小时后就要。在以往，这是个不可能完成的任务。但当我用Runway（https://runwayml.com）和Pika（https://pik...</p></header><div class="wordpress-content"><!-- wp:image {"id":5094,"sizeSlug":"full","linkDestination":"none"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>上周四下午三点，市场团队突然需要一条产品宣传视频——不是下周，不是明天，而是两小时后就要。在以往，这是个不可能完成的任务。但当我用Runway（<a href="https://runwayml.com/" target="_blank" rel="noreferrer noopener">https://runwayml.com</a>）和Pika（<a href="https://pika.art/" target="_blank" rel="noreferrer noopener">https://pika.art</a>）在90分钟内交出一条惊艳的15秒视频时，整个办公室都沸腾了。这就是AI视频制作正在颠覆的现实。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Runway：你的全能制片工厂</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>想象一下，你有个不知疲倦的制片团队，能理解"阳光透过树叶的斑驳光影"这样的诗意描述，并将其转化为真实的画面。这就是Runway带给我的震撼体验。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>它的"文生视频"功能强大得令人难以置信。输入"一个穿着白色连衣裙的女孩在向日葵花田中奔跑，阳光明媚，微风轻拂她的长发"，等待几十秒，你就会得到一段充满电影感的4秒短片。但真正的魔法在于，它能理解复杂的情感氛围和视觉细节。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>我最近制作咖啡品牌视频时，输入"清晨的第一缕阳光照在咖啡豆上，热气缓缓升起，营造温暖舒适的氛围"。生成的结果不仅准确呈现了描述，还自动添加了恰到好处的景深变化和光线运动，仿佛有个隐形的摄影师在掌控镜头。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Pika：创意闪电战的最佳搭档</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>如果说Runway是精密的工作室，那Pika就是随时待命的创意闪电。它的响应速度快得惊人，特别适合快速测试创意和制作短视频内容。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Pika最让我惊喜的是它的"图生视频"能力。上传一张产品照片，输入"缓慢的360度旋转展示"，它就能让静态图片活起来。上周我为一个智能音箱制作展示视频，从静态照片到动态旋转展示，整个过程只用了不到三分钟。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>但Pika真正的杀手锏是它的创意自由度。你可以要求任何天马行空的转换效果："让这只蝴蝶从手机屏幕中飞出来"，或者"把这张建筑照片变成水彩画风格并让颜料流动起来"。每次使用都像在施展魔法，而且施法过程简单到只需要输入一行文字。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>完美的工作流：当Runway遇见Pika</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>单独使用这些工具已经很强大，但当它们协同工作时，真正的奇迹就发生了。我的标准工作流是这样的：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>在Pika中快速生成创意片段。输入几个不同角度的描述，比如"无人机从产品上方缓缓飞过"、"镜头从细节拉远到全景"，快速获得一批素材选项。这个过程就像创意头脑风暴，不需要考虑技术实现，只需要专注在创意本身。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>然后将精选的片段导入Runway进行精细加工。使用Runway的精准控制功能调整时长、添加运动效果、统一视觉风格。如果需要更复杂的剪辑，Runway的时间线编辑器能让整个过程像拼积木一样直观。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>最实用的功能是风格一致性。通过在Runway中设置参考图像，可以确保所有生成的视频片段保持统一的视觉风格。这意味着你可以在不同时间生成不同镜头，最终成品却像是一次性拍摄的完整影片。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>实战：制作15秒产品宣传片</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>让我们还原那个紧张的两小时创作过程。产品是一款智能台灯，需要突出设计美感和使用场景。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>首先在Pika中生成产品展示镜头："智能台灯在书桌上缓缓旋转，展示流线型设计"。选择效果最好的一个版本，仅用时8分钟。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>接着用Runway制作使用场景："深夜的书房，台灯发出温暖的灯光，用户在灯下阅读"。调整时长到5秒，确保光线效果符合要求。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>然后制作功能展示："手部轻触台灯底座，灯光色温从冷白变为暖黄"。这个镜头在Runway中生成，利用其精准的动作控制能力。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>最后用Runway的剪辑功能组合所有片段，添加转场效果，统一色彩风格，并生成带背景音乐的完整视频。整个过程就像指挥一个专业的视频团队，每个"成员"都完美执行指令。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>进阶技巧：让视频更具专业性</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>经过数十个项目的实践，我总结出几个提升成品质量的关键技巧：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>首先，给AI明确的视觉参考。与其说"电影感"，不如说"参考《布达佩斯大饭店》的对称构图和柔和色调"。AI理解具体案例的能力远超抽象概念。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>其次，善用分镜描述。不要一次性描述整个视频，而是拆解成多个镜头："镜头1：全景展示...镜头2：特写细节...镜头3：使用场景..."这样能获得更精准的画面控制。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>最重要的是，学会迭代优化。首轮生成可能只有70分，但通过针对性的调整指令："保持构图但让镜头运动更缓慢"，往往能在两三轮内达到90分的效果。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>现在就开始你的AI视频之旅</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当你下次需要制作视频内容时，还会因为"不会剪辑、没有设备、缺乏团队"而放弃吗？当AI已经能够理解视觉语言，甚至将文字描述转化为流畅的动态画面时，我们或许该重新思考视频创作的本质。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>最好的开始方式就是立即尝试。从最简单的30秒短视频开始，体验用文字"拍摄"第一个镜头的奇妙感受。记住，在这个新纪元里，最重要的不是掌握复杂的技术，而是培养用视觉语言思考的能力。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>毕竟，当工具变得足够智能，真正的创造力就完全取决于你如何用语言描绘内心的画面了。而这一切，只需要你从输入第一个描述句开始。</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5753/index.html"><strong>用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</strong><span>你书架上有多少本书？问自己一个问题：上一本读完的书，你现在还记得多少内容？大部分人能记住一两个观点，更多就说不出来了。 不是记忆力差，是方法不对。读书时划线、折角、批注，都是在“...</span></a><a class="wordpress-related-card" href="../../archives/5750/index.html"><strong>用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</strong><span>每年写年终总结，你是不是这样的：打开去年的文档，改改数字、换换项目名字、调调日期。领导看完说“跟去年差不多”，你也不知道哪里出了问题。 年终总结最怕的不是“写不出来”，是“写了跟没写...</span></a><a class="wordpress-related-card" href="../../archives/5747/index.html"><strong>用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</strong><span>你在网上买了个东西，有问题，找客服。客服说“亲，这个不影响使用哦”。你说影响，她说“补偿您5元优惠券”。你说不要，她说“那您申请退货吧，运费自理”。你气炸了，但不知道下一步怎么办。 这...</span></a><a class="wordpress-related-card" href="../../archives/5744/index.html"><strong>用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</strong><span>活动办完第二天，团队开复盘会。大家围成一圈，有人说“这次报名人数比上次多了”，有人说“现场签到有点乱”，有人说“下次可以再早点发通知”。两个小时过去，会议纪要写了好几页。一个月后办下...</span></a><a class="wordpress-related-card" href="../../archives/5741/index.html"><strong>用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</strong><span>装修过的人都知道一句话：预算就是用来超的。我身边的朋友装修，没有一个不超预算的。少的超两三万，多的翻一倍。不是因为买贵了，是因为“没想到要买”。 你算好了瓷砖的钱，没算美缝的钱。你...</span></a><a class="wordpress-related-card" href="../../archives/5738/index.html"><strong>用AI做法律文书阅读：从判决书到合同，一套普通人也能看懂法律文件的方案</strong><span>你有没有收到过一份法院寄来的判决书，打开一看几十页，从头翻到尾，只认识“原告”“被告”“本院认为”这几个词。你知道官司赢了还是输了，但不知道为什么赢、要不要赔钱、能不能上诉——你根本看...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/5089/index.html"><span>上一篇</span><strong>3D建模：用LUMA AI和Meshy零基础创建三维模型</strong></a><a class="wordpress-adjacent-post" href="../../archives/5095/index.html"><span>下一篇</span><strong>AI辅助商业决策：如何用ChatGPT和Claude分析市场趋势</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,383 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,020 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,943 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,777 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,800 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

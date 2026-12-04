@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Economic Calendar Fetcher Skill 详情</title><meta name="description" content="从FMP API获取指定日期的经济事件和数据发布，按影响程度、国家和类型进行过滤，并输出按时间顺序排列的结果。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Economic Calendar Fetcher Skill 详情"><meta property="og:description" content="从FMP API获取指定日期的经济事件和数据发布，按影响程度、国家和类型进行过滤，并输出按时间顺序排列的结果。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Economic Calendar Fetcher Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/economic-calendar-fetcher/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/economic-calendar-fetcher/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->开发与工程</span><span>需要 API Key</span></div><h1>Economic Calendar Fetcher</h1><p>从FMP API获取指定日期的经济事件和数据发布，按影响程度、国家和类型进行过滤，并输出按时间顺序排列的结果。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/economic-calendar-fetcher" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/economic-calendar-fetcher/package/index.html" download="Economic Calendar Fetcher.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>5.6K</dd></div><div><dt>安装</dt><dd>419</dd></div><div><dt>星标</dt><dd>5</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Economic Calendar Fetcher</h1>
+<h2>Overview</h2>
+<p>Retrieve upcoming economic events and data releases from the Financial Modeling Prep (FMP) Economic Calendar API. This skill fetches scheduled economic indicators including central bank monetary policy decisions, employment reports, inflation data (CPI/PPI), GDP releases, retail sales, manufacturing data, and other market-moving events that impact financial markets.</p>
+<p>The skill uses a Python script to query the FMP API and generates chronological markdown reports with impact assessment for each scheduled event.</p>
+<p><strong>Key Capabilities:</strong></p>
+<ul>
+<li>Fetch economic events for specified date ranges (max 90 days)</li>
+<li>Support flexible API key provision (environment variable or user input)</li>
+<li>Filter by impact level, country, or event type</li>
+<li>Generate structured markdown reports with impact analysis</li>
+<li>Default to next 7 days for quick market outlook</li>
+</ul>
+<p><strong>Data Source:</strong></p>
+<ul>
+<li>FMP Economic Calendar API: <code>https://financialmodelingprep.com/api/v3/economic_calendar</code></li>
+<li>Covers major economies: US, EU, UK, Japan, China, Canada, Australia</li>
+<li>Event types: Central bank decisions, employment, inflation, GDP, trade, housing, surveys</li>
+</ul>
+<h2>When to Use This Skill</h2>
+<p>Use this skill when the user requests:</p>
+<ol>
+<li>
+<p><strong>Economic Calendar Queries:</strong></p>
+<ul>
+<li>"What economic events are coming up this week?"</li>
+<li>"Show me the economic calendar for the next two weeks"</li>
+<li>"When is the next FOMC meeting?"</li>
+<li>"What major economic data is being released next month?"</li>
+</ul>
+</li>
+<li>
+<p><strong>Market Event Planning:</strong></p>
+<ul>
+<li>"What should I watch for in the markets this week?"</li>
+<li>"Are there any high-impact economic releases coming?"</li>
+<li>"When is the next jobs report / CPI release / GDP report?"</li>
+</ul>
+</li>
+<li>
+<p><strong>Specific Date Range Requests:</strong></p>
+<ul>
+<li>"Get economic events from January 1 to January 31"</li>
+<li>"What's on the economic calendar for Q1 2025?"</li>
+</ul>
+</li>
+<li>
+<p><strong>Country-Specific Queries:</strong></p>
+<ul>
+<li>"Show me US economic data releases next week"</li>
+<li>"What ECB events are scheduled?"</li>
+<li>"When is Japan releasing their inflation data?"</li>
+</ul>
+</li>
+</ol>
+<p><strong>DO NOT use this skill for:</strong></p>
+<ul>
+<li>Past economic events (use market-news-analyst for historical analysis)</li>
+<li>Corporate earnings calendars (this skill excludes earnings)</li>
+<li>Real-time market data or live quotes</li>
+<li>Technical analysis or chart interpretation</li>
+</ul>
+<h2>Workflow</h2>
+<p>Follow these steps to fetch and analyze the economic calendar:</p>
+<h3>Step 1: Obtain FMP API Key</h3>
+<p><strong>Check for API key availability:</strong></p>
+<ol>
+<li>First check if FMP_API_KEY environment variable is set</li>
+<li>If not available, ask user to provide API key via chat</li>
+<li>If user doesn't have API key, provide instructions:<!-- -->
+<ul>
+<li>Visit https://financialmodelingprep.com</li>
+<li>Sign up for free account (250 requests/day limit)</li>
+<li>Navigate to API dashboard to obtain key</li>
+</ul>
+</li>
+</ol>
+<p><strong>Example user interaction:</strong></p>
+<pre><code>User: "Show me economic events for next week"
+Assistant: "I'll fetch the economic calendar. Do you have an FMP API key? I can use the FMP_API_KEY environment variable, or you can provide your API key now."
+</code></pre>
+<h3>Step 2: Determine Date Range</h3>
+<p><strong>Set appropriate date range based on user request:</strong></p>
+<p><strong>Default (no specific dates):</strong> Today + 7 days
+<strong>User specifies period:</strong> Use exact dates (validate format: YYYY-MM-DD)
+<strong>Maximum range:</strong> 90 days (FMP API limitation)</p>
+<p><strong>Examples:</strong></p>
+<ul>
+<li>"Next week" → Today to +7 days</li>
+<li>"Next two weeks" → Today to +14 days</li>
+<li>"January 2025" → 2025-01-01 to 2025-01-31</li>
+<li>"Q1 2025" → 2025-01-01 to 2025-03-31</li>
+</ul>
+<p><strong>Validate date range:</strong></p>
+<ul>
+<li>Ensure start date ≤ end date</li>
+<li>Ensure range ≤ 90 days</li>
+<li>Warn if querying past dates</li>
+</ul>
+<h3>Step 3: Execute API Fetch Script</h3>
+<p><strong>Run the get_economic_calendar.py script with appropriate parameters:</strong></p>
+<p><strong>Basic usage (default 7 days):</strong></p>
+<pre><code class="hljs language-bash">python3 /path/to/economic-calendar-fetcher/scripts/get_economic_calendar.py --api-key YOUR_KEY
+</code></pre>
+<p><strong>With specific date range:</strong></p>
+<pre><code class="hljs language-bash">python3 /path/to/economic-calendar-fetcher/scripts/get_economic_calendar.py \
+  --from 2025-01-01 \
+  --to 2025-01-31 \
+  --api-key YOUR_KEY \
+  --format json
+</code></pre>
+<p><strong>Using environment variable (no --api-key needed):</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">export</span> FMP_API_KEY=your_key_here
+python3 /path/to/economic-calendar-fetcher/scripts/get_economic_calendar.py \
+  --from 2025-01-01 \
+  --to 2025-01-07
+</code></pre>
+<p><strong>Script parameters:</strong></p>
+<ul>
+<li><code>--from</code>: Start date (YYYY-MM-DD) - default: today</li>
+<li><code>--to</code>: End date (YYYY-MM-DD) - default: today + 7 days</li>
+<li><code>--api-key</code>: FMP API key (optional if FMP_API_KEY env var set)</li>
+<li><code>--format</code>: Output format (json or text) - default: json</li>
+<li><code>--output</code>: Output file path (optional, default: stdout)</li>
+</ul>
+<p><strong>Handle errors:</strong></p>
+<ul>
+<li>Invalid API key → Ask user to verify key</li>
+<li>Rate limit exceeded (429) → Suggest waiting or upgrading FMP tier</li>
+<li>Network errors → Retry with exponential backoff</li>
+<li>Invalid date format → Provide correct format example</li>
+</ul>
+<h3>Step 4: Parse and Filter Events</h3>
+<p><strong>Process the JSON response from the script:</strong></p>
+<ol>
+<li><strong>Parse event data:</strong> Extract all events from API response</li>
+<li><strong>Apply user filters if specified:</strong>
+<ul>
+<li>Impact level: "High", "Medium", "Low"</li>
+<li>Country: "US", "EU", "JP", "CN", etc.</li>
+<li>Event type: FOMC, CPI, Employment, GDP, etc.</li>
+<li>Currency: USD, EUR, JPY, etc.</li>
+</ul>
+</li>
+</ol>
+<p><strong>Filter examples:</strong></p>
+<ul>
+<li>"Show only high-impact events" → Filter impact == "High"</li>
+<li>"US events only" → Filter country == "US"</li>
+<li>"Central bank decisions" → Search event name for "Rate", "Policy", "FOMC", "ECB", "BOJ"</li>
+</ul>
+<p><strong>Event data structure:</strong></p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"date"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2025-01-15 14:30:00"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"country"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"US"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"event"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Consumer Price Index (CPI) YoY"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"currency"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"USD"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"previous"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2.6</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"estimate"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2.7</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"actual"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"change"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"impact"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"High"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"changePercentage"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>Step 5: Assess Market Impact</h3>
+<p><strong>Evaluate the market significance of each event:</strong></p>
+<p><strong>Impact Level Classification (from FMP):</strong></p>
+<ul>
+<li>
+<p><strong>High Impact:</strong> Major market-moving events</p>
+<ul>
+<li>FOMC rate decisions, ECB/BOJ policy meetings</li>
+<li>Non-Farm Payrolls (NFP), CPI, GDP</li>
+<li>Market typically shows 0.5-2%+ intraday volatility</li>
+</ul>
+</li>
+<li>
+<p><strong>Medium Impact:</strong> Significant but less volatile</p>
+<ul>
+<li>Retail Sales, Industrial Production</li>
+<li>PMI surveys, Consumer Confidence</li>
+<li>Housing data, Durable Goods Orders</li>
+</ul>
+</li>
+<li>
+<p><strong>Low Impact:</strong> Minor indicators</p>
+<ul>
+<li>Weekly jobless claims (unless extreme)</li>
+<li>Regional manufacturing surveys</li>
+<li>Minor auction results</li>
+</ul>
+</li>
+</ul>
+<p><strong>Additional Context Factors:</strong></p>
+<ol>
+<li>
+<p><strong>Current Market Sensitivity:</strong></p>
+<ul>
+<li>High inflation environment → CPI/PPI elevated importance</li>
+<li>Recession fears → Employment data more critical</li>
+<li>Rate cut speculation → Central bank meetings crucial</li>
+</ul>
+</li>
+<li>
+<p><strong>Surprise Potential:</strong></p>
+<ul>
+<li>Compare estimate vs. previous reading</li>
+<li>Large expected changes = higher attention</li>
+<li>Consensus uncertainty = higher impact potential</li>
+</ul>
+</li>
+<li>
+<p><strong>Event Clustering:</strong></p>
+<ul>
+<li>Multiple related events same day = amplified impact</li>
+<li>Example: CPI + Retail Sales + Fed speech = Very High impact day</li>
+</ul>
+</li>
+<li>
+<p><strong>Forward Significance:</strong></p>
+<ul>
+<li>Does this event influence upcoming central bank decisions?</li>
+<li>Is this a preliminary or final reading?</li>
+<li>Will this data be revised?</li>
+</ul>
+</li>
+</ol>
+<h3>Step 6: Generate Output Report</h3>
+<p><strong>Create structured markdown report with the following sections:</strong></p>
+<p><strong>Report Header:</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># Economic Calendar</span>
+<span class="hljs-strong">**Period:**</span> [Start Date] to [End Date]
+<span class="hljs-strong">**Report Generated:**</span> [Timestamp]
+<span class="hljs-strong">**Total Events:**</span> [Count]
+<span class="hljs-strong">**High Impact Events:**</span> [Count]
+</code></pre>
+<p><strong>Event Listing (Chronological):</strong></p>
+<p>For each event, provide:</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## [Date] - [Day of Week]</span>
+
+<span class="hljs-section">### [Event Name] ([Impact Level])</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Country:**</span> [Country Code] ([Currency])
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Time:**</span> [HH:MM UTC]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Previous:**</span> [Value]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Estimate:**</span> [Consensus Forecast]
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Impact Assessment:**</span> [Your analysis]
+
+<span class="hljs-strong">**Market Implications:**</span>
+[2-3 sentences on why this matters, what markets watch for, typical reaction patterns]
+
+---
+</code></pre>
+<p><strong>Example Event Entry:</strong></p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## 2025-01-15 - Wednesday</span>
+
+<span class="hljs-section">### Consumer Price Index (CPI) YoY (High Impact)</span>
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Country:**</span> US (USD)
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Time:**</span> 14:30 UTC (8:30 AM ET)
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Previous:**</span> 2.6%
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Estimate:**</span> 2.7%
+<span class="hljs-bullet">-</span> <span class="hljs-strong">**Impact Assessment:**</span> Very High - Core inflation metric for Fed policy decisions
+
+<span class="hljs-strong">**Market Implications:**</span>
+CPI reading above estimate (&gt;2.7%) likely strengthens hawkish Fed expectations, potentially pressuring equities and supporting USD. Reading at or below 2.7% could reinforce disinflation narrative and support risk assets. Options market pricing 1.2% S&amp;P 500 move on release day.
+
+---
+</code></pre>
+<p><strong>Summary Section:</strong></p>
+<p>Add analytical summary at the end:</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section">## Key Takeaways</span>
+
+<span class="hljs-strong">**Highest Impact Days:**</span>
+<span class="hljs-bullet">-</span> [Date]: [Events] - [Combined impact rationale]
+<span class="hljs-bullet">-</span> [Date]: [Events] - [Combined impact rationale]
+
+<span class="hljs-strong">**Central Bank Activity:**</span>
+<span class="hljs-bullet">-</span> [Summary of any scheduled Fed/ECB/BOJ meetings or speeches]
+
+<span class="hljs-strong">**Major Data Releases:**</span>
+<span class="hljs-bullet">-</span> Employment: [NFP, Unemployment Rate dates]
+<span class="hljs-bullet">-</span> Inflation: [CPI, PPI dates]
+<span class="hljs-bullet">-</span> Growth: [GDP, Retail Sales dates]
+
+<span class="hljs-strong">**Market Positioning Considerations:**</span>
+[2-3 bullets on how traders might position around these events]
+
+<span class="hljs-strong">**Risk Events:**</span>
+[Highlight any particularly high-uncertainty or surprise-potential events]
+</code></pre>
+<p><strong>Filtering Notes:</strong></p>
+<p>If user requested specific filters, note at top:</p>
+<pre><code class="hljs language-markdown"><span class="hljs-strong">**Filters Applied:**</span>
+<span class="hljs-bullet">-</span> Impact Level: High only
+<span class="hljs-bullet">-</span> Country: US
+<span class="hljs-bullet">-</span> Events shown: [X] of [Y] total events in date range
+</code></pre>
+<p><strong>Output Format:</strong></p>
+<ul>
+<li>Primary: Markdown file saved to disk</li>
+<li>Filename format: <code>economic_calendar_[START]_to_[END].md</code></li>
+<li>Also display summary to user in chat</li>
+</ul>
+<h2>Output Format Specifications</h2>
+<p><strong>File naming convention:</strong></p>
+<pre><code>economic_calendar_2025-01-01_to_2025-01-31.md
+economic_calendar_2025-01-15_to_2025-01-21.md  (weekly)
+economic_calendar_high_impact_2025-01.md  (with filters)
+</code></pre>
+<p><strong>Markdown structure requirements:</strong></p>
+<ol>
+<li><strong>Chronological ordering:</strong> Events sorted by date and time (earliest first)</li>
+<li><strong>Impact level indicators:</strong> Use (High Impact), (Medium Impact), (Low Impact) labels</li>
+<li><strong>Time zone clarity:</strong> Always specify UTC and provide ET/PT conversions for US events</li>
+<li><strong>Data completeness:</strong> Include all available fields (previous, estimate, actual if past)</li>
+<li><strong>Null handling:</strong> Display "N/A" or "No estimate" for null values</li>
+<li><strong>Impact assessment:</strong> Every high/medium impact event must have market implications analysis</li>
+</ol>
+<p><strong>Table format option (for dense listings):</strong></p>
+<pre><code class="hljs language-markdown">| Date/Time (UTC) | Event | Country | Impact | Previous | Estimate | Assessment |
+|-----------------|-------|---------|--------|----------|----------|------------|
+| 01-15 14:30 | CPI YoY | US | High | 2.6% | 2.7% | Core inflation metric |
+</code></pre>
+<p><strong>Language:</strong> All reports in English</p>
+<h2>Resources</h2>
+<p><strong>Python Script:</strong></p>
+<ul>
+<li><code>scripts/get_economic_calendar.py</code>: Main API fetch script with CLI interface</li>
+</ul>
+<p><strong>Reference Documentation:</strong></p>
+<ul>
+<li><code>references/fmp_api_documentation.md</code>: Complete FMP Economic Calendar API reference<!-- -->
+<ul>
+<li>Authentication and API key management</li>
+<li>Request parameters and date formats</li>
+<li>Response field definitions</li>
+<li>Rate limits and error handling</li>
+<li>Best practices for caching and efficiency</li>
+</ul>
+</li>
+</ul>
+<p><strong>API Details:</strong></p>
+<ul>
+<li>Endpoint: <code>https://financialmodelingprep.com/api/v3/economic_calendar</code></li>
+<li>Authentication: API key required (free tier: 250 requests/day)</li>
+<li>Max date range: 90 days per request</li>
+<li>Response format: JSON array of event objects</li>
+<li>Rate limits: 5 requests/second (free tier)</li>
+</ul>
+<p><strong>Event Coverage:</strong></p>
+<ul>
+<li>Major economies: US, EU, UK, Japan, China, Canada, Australia, Switzerland</li>
+<li>Event categories: Monetary policy, Employment, Inflation, GDP, Trade, Housing, Surveys</li>
+<li>Update frequency: Real-time (events added/updated as scheduled)</li>
+<li>Historical data: Available for past events with actual values</li>
+</ul>
+<p><strong>Usage Tips:</strong></p>
+<ol>
+<li>Cache results to minimize API calls (events rarely change once scheduled)</li>
+<li>Query 7-30 day ranges for optimal request efficiency</li>
+<li>Don't query &gt;6 months in future (sparse data, speculative dates)</li>
+<li>Refresh cache daily for upcoming week to catch time changes</li>
+<li>Use smaller ranges (1-7 days) for real-time event monitoring</li>
+</ol>
+<p><strong>Error Handling:</strong></p>
+<ul>
+<li>API key errors: Clear user guidance for obtaining free key</li>
+<li>Rate limits: Exponential backoff retry logic</li>
+<li>Network failures: Graceful degradation with cached data if available</li>
+<li>Invalid dates: Validation with helpful error messages</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>30.5 KB</dd></div><div><dt>更新于</dt><dd>2026-06-12 14:54:52</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/dev-expert/index.html"><span>ebandao</span><strong>dev-expert</strong><small>编程专家综合技能套件，含17个子技能：软件项目总控、网站项目总控、API设计、Bug诊断、代码生成、代码审查、重构建议、测试用例生成、技术选型、文档生成、任务拆解与执行、Spec驱动开发、Karpathy编码规范、项目记忆管理、CMS二次开发、前端设计、MySQL数据库。按用户输入关键词路由到对应子技能模板执行。
+关键词路由：软件项目总控(软件项目/API服务/后端服务/后台模块/CLI工具/数据…</small></a><a href="../../skills/opentwitter-mcp/index.html"><span>infra403</span><strong>opentwitter</strong><small>通过6551 API获取Twitter/X数据。支持用户资料、推文搜索、用户推文、关注者事件、已删除推文及KOL关注者。</small></a><a href="../../skills/opennews-mcp/index.html"><span>infra403</span><strong>opennews</strong><small>通过OpenNews 6551 API提供加密货币新闻搜索、AI评分、交易信号和实时更新。支持关键词搜索、币种筛选、来源筛选...</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

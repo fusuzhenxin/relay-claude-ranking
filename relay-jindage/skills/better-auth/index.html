@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Better Auth Skill 详情</title><meta name="description" content="适用于 TypeScript/Cloudflare Workers 的自托管认证，支持社交登录、2FA、通行密钥、组织、RBAC 及 15+ 插件。需搭配 Drizzle ORM 或 Kysely 使用 D1（无直接适配器）。Clerk/Auth.js 的自托管替代方案。
+
+适用场景：在 D1 上自托管认证、构建 OAuth 提供商、多租户 SaaS，或排查 D1 适配器错误、会话缓存、速率限制、Expo 崩溃、additionalFields 错误。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Better Auth Skill 详情"><meta property="og:description" content="适用于 TypeScript/Cloudflare Workers 的自托管认证，支持社交登录、2FA、通行密钥、组织、RBAC 及 15+ 插件。需搭配 Drizzle ORM 或 Kysely 使用 D1（无直接适配器）。Clerk/Auth.js 的自托管替代方案。
+
+适用场景：在 D1 上自托管认证、构建 OAuth 提供商、多租户 SaaS，或排查 D1 适配器错误、会话缓存、速率限制、Expo 崩溃、additionalFields 错误。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Better Auth Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/better-auth/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/better-auth/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->安全与合规</span><span>无需 API Key</span></div><h1>Better Auth</h1><p>适用于 TypeScript/Cloudflare Workers 的自托管认证，支持社交登录、2FA、通行密钥、组织、RBAC 及 15+ 插件。需搭配 Drizzle ORM 或 Kysely 使用 D1（无直接适配器）。Clerk/Auth.js 的自托管替代方案。
+
+适用场景：在 D1 上自托管认证、构建 OAuth 提供商、多租户 SaaS，或排查 D1 适配器错误、会话缓存、速率限制、Expo 崩溃、additionalFields 错误。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/better-auth" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/better-auth/package/index.html" download="Better Auth.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.6K</dd></div><div><dt>安装</dt><dd>51</dd></div><div><dt>星标</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>better-auth - D1 Adapter &amp; Error Prevention Guide</h1>
+<p><strong>Package</strong>: better-auth@1.4.16 (Jan 21, 2026)
+<strong>Breaking Changes</strong>: ESM-only (v1.4.0), Admin impersonation prevention default (v1.4.6), Multi-team table changes (v1.3), D1 requires Drizzle/Kysely (no direct adapter)</p>
+<hr>
+<h2>⚠️ CRITICAL: D1 Adapter Requirement</h2>
+<p>better-auth <strong>DOES NOT</strong> have <code>d1Adapter()</code>. You <strong>MUST</strong> use:</p>
+<ul>
+<li><strong>Drizzle ORM</strong> (recommended): <code>drizzleAdapter(db, { provider: "sqlite" })</code></li>
+<li><strong>Kysely</strong>: <code>new Kysely({ dialect: new D1Dialect({ database: env.DB }) })</code></li>
+</ul>
+<p>See Issue #1 below for details.</p>
+<hr>
+<h2>What's New in v1.4.10 (Dec 31, 2025)</h2>
+<p><strong>Major Features:</strong></p>
+<ul>
+<li><strong>OAuth 2.1 Provider plugin</strong> - Build your own OAuth provider (replaces MCP plugin)</li>
+<li><strong>Patreon OAuth provider</strong> - Social sign-in with Patreon</li>
+<li><strong>Kick OAuth provider</strong> - With refresh token support</li>
+<li><strong>Vercel OAuth provider</strong> - Sign in with Vercel</li>
+<li><strong>Global <code>backgroundTasks</code> config</strong> - Deferred actions for better performance</li>
+<li><strong>Form data support</strong> - Email authentication with fetch metadata fallback</li>
+<li><strong>Stripe enhancements</strong> - Flexible subscription lifecycle, <code>disableRedirect</code> option</li>
+</ul>
+<p><strong>Admin Plugin Updates:</strong></p>
+<ul>
+<li>⚠️ <strong>Breaking</strong>: Impersonation of admins disabled by default (v1.4.6)</li>
+<li>Support role with permission-based user updates</li>
+<li>Role type inference improvements</li>
+</ul>
+<p><strong>Security Fixes:</strong></p>
+<ul>
+<li>SAML XML parser hardening with configurable size constraints</li>
+<li>SAML assertion timestamp validation with per-provider clock skew</li>
+<li>SSO domain-verified provider trust</li>
+<li>Deprecated algorithm rejection</li>
+<li>Line nonce enforcement</li>
+</ul>
+<p>📚 <strong>Docs</strong>: https://www.better-auth.com/changelogs</p>
+<hr>
+<h2>What's New in v1.4.0 (Nov 22, 2025)</h2>
+<p><strong>Major Features:</strong></p>
+<ul>
+<li><strong>Stateless session management</strong> - Sessions without database storage</li>
+<li><strong>ESM-only package</strong> ⚠️ Breaking: CommonJS no longer supported</li>
+<li><strong>JWT key rotation</strong> - Automatic key rotation for enhanced security</li>
+<li><strong>SCIM provisioning</strong> - Enterprise user provisioning protocol</li>
+<li><strong>@standard-schema/spec</strong> - Replaces ZodType for validation</li>
+<li><strong>CaptchaFox integration</strong> - Built-in CAPTCHA support</li>
+<li>Automatic server-side IP detection</li>
+<li>Cookie-based account data storage</li>
+<li>Multiple passkey origins support</li>
+<li>RP-Initiated Logout endpoint (OIDC)</li>
+</ul>
+<p>📚 <strong>Docs</strong>: https://www.better-auth.com/changelogs</p>
+<hr>
+<h2>What's New in v1.3 (July 2025)</h2>
+<p><strong>Major Features:</strong></p>
+<ul>
+<li><strong>SSO with SAML 2.0</strong> - Enterprise single sign-on (moved to separate <code>@better-auth/sso</code> package)</li>
+<li><strong>Multi-team support</strong> ⚠️ Breaking: <code>teamId</code> removed from member table, new <code>teamMembers</code> table required</li>
+<li><strong>Additional fields</strong> - Custom fields for organization/member/invitation models</li>
+<li>Performance improvements and bug fixes</li>
+</ul>
+<p>📚 <strong>Docs</strong>: https://www.better-auth.com/blog/1-3</p>
+<hr>
+<h2>Alternative: Kysely Adapter Pattern</h2>
+<p>If you prefer Kysely over Drizzle:</p>
+<p><strong>File</strong>: <code>src/auth.ts</code></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { betterAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth"</span>;
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">Kysely</span>, <span class="hljs-title class_">CamelCasePlugin</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"kysely"</span>;
+<span class="hljs-keyword">import</span> { D1Dialect } <span class="hljs-keyword">from</span> <span class="hljs-string">"kysely-d1"</span>;
+
+<span class="hljs-keyword">type</span> <span class="hljs-title class_">Env</span> = {
+  <span class="hljs-attr">DB</span>: D1Database;
+  <span class="hljs-attr">BETTER_AUTH_SECRET</span>: <span class="hljs-built_in">string</span>;
+  <span class="hljs-comment">// ... other env vars</span>
+};
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">createAuth</span>(<span class="hljs-params"><span class="hljs-attr">env</span>: <span class="hljs-title class_">Env</span></span>) {
+  <span class="hljs-keyword">return</span> <span class="hljs-title function_">betterAuth</span>({
+    <span class="hljs-attr">secret</span>: env.<span class="hljs-property">BETTER_AUTH_SECRET</span>,
+
+    <span class="hljs-comment">// Kysely with D1Dialect</span>
+    <span class="hljs-attr">database</span>: {
+      <span class="hljs-attr">db</span>: <span class="hljs-keyword">new</span> <span class="hljs-title class_">Kysely</span>({
+        <span class="hljs-attr">dialect</span>: <span class="hljs-keyword">new</span> <span class="hljs-title function_">D1Dialect</span>({
+          <span class="hljs-attr">database</span>: env.<span class="hljs-property">DB</span>,
+        }),
+        <span class="hljs-attr">plugins</span>: [
+          <span class="hljs-comment">// CRITICAL: Required if using Drizzle schema with snake_case</span>
+          <span class="hljs-keyword">new</span> <span class="hljs-title class_">CamelCasePlugin</span>(),
+        ],
+      }),
+      <span class="hljs-attr">type</span>: <span class="hljs-string">"sqlite"</span>,
+    },
+
+    <span class="hljs-attr">emailAndPassword</span>: {
+      <span class="hljs-attr">enabled</span>: <span class="hljs-literal">true</span>,
+    },
+
+    <span class="hljs-comment">// ... other config</span>
+  });
+}
+</code></pre>
+<p><strong>Why CamelCasePlugin?</strong></p>
+<p>If your Drizzle schema uses <code>snake_case</code> column names (e.g., <code>email_verified</code>), but better-auth expects <code>camelCase</code> (e.g., <code>emailVerified</code>), the <code>CamelCasePlugin</code> automatically converts between the two.</p>
+<p><strong>⚠️ Cloudflare Workers Note</strong>: D1 database bindings are only available inside the request handler (the <code>fetch()</code> function). You cannot initialize better-auth outside the request context. Use a factory function pattern:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ WRONG - DB binding not available outside request</span>
+<span class="hljs-keyword">const</span> db = <span class="hljs-title function_">drizzle</span>(env.<span class="hljs-property">DB</span>, { schema }) <span class="hljs-comment">// env.DB doesn't exist here</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({ <span class="hljs-attr">database</span>: <span class="hljs-title function_">drizzleAdapter</span>(db, { <span class="hljs-attr">provider</span>: <span class="hljs-string">"sqlite"</span> }) })
+
+<span class="hljs-comment">// ✅ CORRECT - Create auth instance per-request</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> {
+  <span class="hljs-title function_">fetch</span>(<span class="hljs-params">request, env, ctx</span>) {
+    <span class="hljs-keyword">const</span> db = <span class="hljs-title function_">drizzle</span>(env.<span class="hljs-property">DB</span>, { schema })
+    <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({ <span class="hljs-attr">database</span>: <span class="hljs-title function_">drizzleAdapter</span>(db, { <span class="hljs-attr">provider</span>: <span class="hljs-string">"sqlite"</span> }) })
+    <span class="hljs-keyword">return</span> auth.<span class="hljs-title function_">handler</span>(request)
+  }
+}
+</code></pre>
+<p><strong>Community Validation</strong>: Multiple production implementations confirm this pattern (Medium, AnswerOverflow, official Hono examples).</p>
+<hr>
+<h2>Framework Integrations</h2>
+<h3>TanStack Start</h3>
+<p><strong>⚠️ CRITICAL</strong>: TanStack Start requires the <code>reactStartCookies</code> plugin to handle cookie setting properly.</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { betterAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth"</span>;
+<span class="hljs-keyword">import</span> { drizzleAdapter } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/adapters/drizzle"</span>;
+<span class="hljs-keyword">import</span> { reactStartCookies } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/react-start"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">database</span>: <span class="hljs-title function_">drizzleAdapter</span>(db, { <span class="hljs-attr">provider</span>: <span class="hljs-string">"sqlite"</span> }),
+  <span class="hljs-attr">plugins</span>: [
+    <span class="hljs-title function_">twoFactor</span>(),
+    <span class="hljs-title function_">organization</span>(),
+    <span class="hljs-title function_">reactStartCookies</span>(), <span class="hljs-comment">// ⚠️ MUST be LAST plugin</span>
+  ],
+});
+</code></pre>
+<p><strong>Why it's needed</strong>: TanStack Start uses a special cookie handling system. Without this plugin, auth functions like <code>signInEmail()</code> and <code>signUpEmail()</code> won't set cookies properly, causing authentication to fail.</p>
+<p><strong>Important</strong>: The <code>reactStartCookies</code> plugin <strong>must be the last plugin in the array</strong>.</p>
+<p><strong>Session Nullability Pattern</strong>: When using <code>useSession()</code> in TanStack Start, the session object always exists, but <code>session.user</code> and <code>session.session</code> are <code>null</code> when not logged in:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> { <span class="hljs-attr">data</span>: session } = authClient.<span class="hljs-title function_">useSession</span>()
+
+<span class="hljs-comment">// When NOT logged in:</span>
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(session) <span class="hljs-comment">// { user: null, session: null }</span>
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(!!session) <span class="hljs-comment">// true (unexpected!)</span>
+
+<span class="hljs-comment">// Correct check:</span>
+<span class="hljs-keyword">if</span> (session?.<span class="hljs-property">user</span>) {
+  <span class="hljs-comment">// User is logged in</span>
+}
+</code></pre>
+<p><strong>Always check <code>session?.user</code> or <code>session?.session</code>, not just <code>session</code></strong>. This is expected behavior (session object container always exists).</p>
+<p><strong>API Route Setup</strong> (<code>/src/routes/api/auth/$.ts</code>):</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { auth } <span class="hljs-keyword">from</span> <span class="hljs-string">'@/lib/auth'</span>
+<span class="hljs-keyword">import</span> { createFileRoute } <span class="hljs-keyword">from</span> <span class="hljs-string">'@tanstack/react-router'</span>
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> <span class="hljs-title class_">Route</span> = <span class="hljs-title function_">createFileRoute</span>(<span class="hljs-string">'/api/auth/$'</span>)({
+  <span class="hljs-attr">server</span>: {
+    <span class="hljs-attr">handlers</span>: {
+      <span class="hljs-attr">GET</span>: <span class="hljs-function">(<span class="hljs-params">{ request }</span>) =&gt;</span> auth.<span class="hljs-title function_">handler</span>(request),
+      <span class="hljs-attr">POST</span>: <span class="hljs-function">(<span class="hljs-params">{ request }</span>) =&gt;</span> auth.<span class="hljs-title function_">handler</span>(request),
+    },
+  },
+})
+</code></pre>
+<p>📚 <strong>Official Docs</strong>: https://www.better-auth.com/docs/integrations/tanstack</p>
+<hr>
+<h2>Available Plugins (v1.4+)</h2>
+<p>Better Auth provides plugins for advanced authentication features:</p>
+<p>| Plugin | Import | Description | Docs |
+|--------|--------|-------------|------|
+| <strong>OAuth 2.1 Provider</strong> | <code>better-auth/plugins</code> | Build OAuth 2.1 provider with PKCE, JWT tokens, consent flows (replaces MCP &amp; OIDC plugins) | <a href="https://www.better-auth.com/docs/plugins/oauth-provider">📚</a> |
+| <strong>SSO</strong> | <code>better-auth/plugins</code> | Enterprise Single Sign-On with OIDC, OAuth2, and SAML 2.0 support | <a href="https://www.better-auth.com/docs/plugins/sso">📚</a> |
+| <strong>Stripe</strong> | <code>better-auth/plugins</code> | Payment and subscription management with flexible lifecycle handling | <a href="https://www.better-auth.com/docs/plugins/stripe">📚</a> |
+| <strong>MCP</strong> | <code>better-auth/plugins</code> | ⚠️ <strong>Deprecated</strong> - Use OAuth 2.1 Provider instead | <a href="https://www.better-auth.com/docs/plugins/mcp">📚</a> |
+| <strong>Expo</strong> | <code>better-auth/expo</code> | React Native/Expo with <code>webBrowserOptions</code> and last-login-method tracking | <a href="https://www.better-auth.com/docs/integrations/expo">📚</a> |</p>
+<h3>OAuth 2.1 Provider Plugin (New in v1.4.9)</h3>
+<p>Build your own OAuth provider for MCP servers, third-party apps, or API access:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { betterAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth"</span>;
+<span class="hljs-keyword">import</span> { oauthProvider } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+<span class="hljs-keyword">import</span> { jwt } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">plugins</span>: [
+    <span class="hljs-title function_">jwt</span>(), <span class="hljs-comment">// Required for token signing</span>
+    <span class="hljs-title function_">oauthProvider</span>({
+      <span class="hljs-comment">// Token expiration (seconds)</span>
+      <span class="hljs-attr">accessTokenExpiresIn</span>: <span class="hljs-number">3600</span>,      <span class="hljs-comment">// 1 hour</span>
+      <span class="hljs-attr">refreshTokenExpiresIn</span>: <span class="hljs-number">2592000</span>,  <span class="hljs-comment">// 30 days</span>
+      <span class="hljs-attr">authorizationCodeExpiresIn</span>: <span class="hljs-number">600</span>, <span class="hljs-comment">// 10 minutes</span>
+    }),
+  ],
+});
+</code></pre>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li><strong>OAuth 2.1 compliant</strong> - PKCE mandatory, S256 only, no implicit flow</li>
+<li><strong>Three grant types</strong>: <code>authorization_code</code>, <code>refresh_token</code>, <code>client_credentials</code></li>
+<li><strong>JWT or opaque tokens</strong> - Configurable token format</li>
+<li><strong>Dynamic client registration</strong> - RFC 7591 compliant</li>
+<li><strong>Consent management</strong> - Skip consent for trusted clients</li>
+<li><strong>OIDC UserInfo endpoint</strong> - <code>/oauth2/userinfo</code> with scope-based claims</li>
+</ul>
+<p><strong>Required Well-Known Endpoints:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// app/api/.well-known/oauth-authorization-server/route.ts</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">GET</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">return</span> <span class="hljs-title class_">Response</span>.<span class="hljs-title function_">json</span>({
+    <span class="hljs-attr">issuer</span>: process.<span class="hljs-property">env</span>.<span class="hljs-property">BETTER_AUTH_URL</span>,
+    <span class="hljs-attr">authorization_endpoint</span>: <span class="hljs-string">`<span class="hljs-subst">${process.env.BETTER_AUTH_URL}</span>/api/auth/oauth2/authorize`</span>,
+    <span class="hljs-attr">token_endpoint</span>: <span class="hljs-string">`<span class="hljs-subst">${process.env.BETTER_AUTH_URL}</span>/api/auth/oauth2/token`</span>,
+    <span class="hljs-comment">// ... other metadata</span>
+  });
+}
+</code></pre>
+<p><strong>Create OAuth Client:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> client = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">createOAuthClient</span>({
+  <span class="hljs-attr">body</span>: {
+    <span class="hljs-attr">name</span>: <span class="hljs-string">"My MCP Server"</span>,
+    <span class="hljs-attr">redirectURLs</span>: [<span class="hljs-string">"https://claude.ai/callback"</span>],
+    <span class="hljs-attr">type</span>: <span class="hljs-string">"public"</span>, <span class="hljs-comment">// or "confidential"</span>
+  },
+});
+<span class="hljs-comment">// Returns: { clientId, clientSecret (if confidential) }</span>
+</code></pre>
+<p>📚 <strong>Full Docs</strong>: https://www.better-auth.com/docs/plugins/oauth-provider</p>
+<p>⚠️ <strong>Note</strong>: This plugin is in active development and may not be suitable for production use yet.</p>
+<hr>
+<h3>Additional Plugins Reference</h3>
+<p>| Plugin | Description | Docs |
+|--------|-------------|------|
+| <strong>Bearer</strong> | API token auth (alternative to cookies for APIs) | <a href="https://www.better-auth.com/docs/plugins/bearer">📚</a> |
+| <strong>One Tap</strong> | Google One Tap frictionless sign-in | <a href="https://www.better-auth.com/docs/plugins/one-tap">📚</a> |
+| <strong>SCIM</strong> | Enterprise user provisioning (SCIM 2.0) | <a href="https://www.better-auth.com/docs/plugins/scim">📚</a> |
+| <strong>Anonymous</strong> | Guest user access without PII | <a href="https://www.better-auth.com/docs/plugins/anonymous">📚</a> |
+| <strong>Username</strong> | Username-based sign-in (alternative to email) | <a href="https://www.better-auth.com/docs/plugins/username">📚</a> |
+| <strong>Generic OAuth</strong> | Custom OAuth providers with PKCE | <a href="https://www.better-auth.com/docs/plugins/generic-oauth">📚</a> |
+| <strong>Multi-Session</strong> | Multiple accounts in same browser | <a href="https://www.better-auth.com/docs/plugins/multi-session">📚</a> |
+| <strong>API Key</strong> | Token-based auth with rate limits | <a href="https://www.better-auth.com/docs/plugins/api-key">📚</a> |</p>
+<h4>Bearer Token Plugin</h4>
+<p>For API-only authentication (mobile apps, CLI tools, third-party integrations):</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { bearer } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+<span class="hljs-keyword">import</span> { bearerClient } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/client/plugins"</span>;
+
+<span class="hljs-comment">// Server</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">plugins</span>: [<span class="hljs-title function_">bearer</span>()],
+});
+
+<span class="hljs-comment">// Client - Store token after sign-in</span>
+<span class="hljs-keyword">const</span> { token } = <span class="hljs-keyword">await</span> authClient.<span class="hljs-property">signIn</span>.<span class="hljs-title function_">email</span>({ email, password });
+<span class="hljs-variable language_">localStorage</span>.<span class="hljs-title function_">setItem</span>(<span class="hljs-string">"auth_token"</span>, token);
+
+<span class="hljs-comment">// Client - Configure fetch to include token</span>
+<span class="hljs-keyword">const</span> authClient = <span class="hljs-title function_">createAuthClient</span>({
+  <span class="hljs-attr">plugins</span>: [<span class="hljs-title function_">bearerClient</span>()],
+  <span class="hljs-attr">fetchOptions</span>: {
+    <span class="hljs-attr">auth</span>: { <span class="hljs-attr">type</span>: <span class="hljs-string">"Bearer"</span>, <span class="hljs-attr">token</span>: <span class="hljs-function">() =&gt;</span> <span class="hljs-variable language_">localStorage</span>.<span class="hljs-title function_">getItem</span>(<span class="hljs-string">"auth_token"</span>) },
+  },
+});
+</code></pre>
+<h4>Google One Tap Plugin</h4>
+<p>Frictionless single-tap sign-in for users already signed into Google:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { oneTap } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+<span class="hljs-keyword">import</span> { oneTapClient } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/client/plugins"</span>;
+
+<span class="hljs-comment">// Server</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">plugins</span>: [<span class="hljs-title function_">oneTap</span>()],
+});
+
+<span class="hljs-comment">// Client</span>
+authClient.<span class="hljs-title function_">oneTap</span>({
+  <span class="hljs-attr">onSuccess</span>: <span class="hljs-function">(<span class="hljs-params">session</span>) =&gt;</span> {
+    <span class="hljs-variable language_">window</span>.<span class="hljs-property">location</span>.<span class="hljs-property">href</span> = <span class="hljs-string">"/dashboard"</span>;
+  },
+});
+</code></pre>
+<p><strong>Requirement</strong>: Configure authorized JavaScript origins in Google Cloud Console.</p>
+<h4>Anonymous Plugin</h4>
+<p>Guest access without requiring email/password:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { anonymous } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+
+<span class="hljs-comment">// Server</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">plugins</span>: [
+    <span class="hljs-title function_">anonymous</span>({
+      <span class="hljs-attr">emailDomainName</span>: <span class="hljs-string">"anon.example.com"</span>, <span class="hljs-comment">// temp@{id}.anon.example.com</span>
+      <span class="hljs-attr">onLinkAccount</span>: <span class="hljs-title function_">async</span> ({ anonymousUser, newUser }) =&gt; {
+        <span class="hljs-comment">// Migrate anonymous user data to linked account</span>
+        <span class="hljs-keyword">await</span> <span class="hljs-title function_">migrateUserData</span>(anonymousUser.<span class="hljs-property">id</span>, newUser.<span class="hljs-property">id</span>);
+      },
+    }),
+  ],
+});
+
+<span class="hljs-comment">// Client</span>
+<span class="hljs-keyword">await</span> authClient.<span class="hljs-property">signIn</span>.<span class="hljs-title function_">anonymous</span>();
+<span class="hljs-comment">// Later: user can link to real account via signIn.social/email</span>
+</code></pre>
+<h4>Generic OAuth Plugin</h4>
+<p>Add custom OAuth providers not in the built-in list:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { genericOAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">plugins</span>: [
+    <span class="hljs-title function_">genericOAuth</span>({
+      <span class="hljs-attr">config</span>: [
+        {
+          <span class="hljs-attr">providerId</span>: <span class="hljs-string">"linear"</span>,
+          <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">LINEAR_CLIENT_ID</span>,
+          <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">LINEAR_CLIENT_SECRET</span>,
+          <span class="hljs-attr">discoveryUrl</span>: <span class="hljs-string">"https://linear.app/.well-known/openid-configuration"</span>,
+          <span class="hljs-attr">scopes</span>: [<span class="hljs-string">"openid"</span>, <span class="hljs-string">"email"</span>, <span class="hljs-string">"profile"</span>],
+          <span class="hljs-attr">pkce</span>: <span class="hljs-literal">true</span>, <span class="hljs-comment">// Recommended</span>
+        },
+      ],
+    }),
+  ],
+});
+</code></pre>
+<p><strong>Callback URL pattern</strong>: <code>{baseURL}/api/auth/oauth2/callback/{providerId}</code></p>
+<hr>
+<h2>Rate Limiting</h2>
+<p>Built-in rate limiting with customizable rules:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">rateLimit</span>: {
+    <span class="hljs-attr">window</span>: <span class="hljs-number">60</span>,  <span class="hljs-comment">// seconds (default: 60)</span>
+    <span class="hljs-attr">max</span>: <span class="hljs-number">100</span>,    <span class="hljs-comment">// requests per window (default: 100)</span>
+
+    <span class="hljs-comment">// Custom rules for sensitive endpoints</span>
+    <span class="hljs-attr">customRules</span>: {
+      <span class="hljs-string">"/sign-in/email"</span>: { <span class="hljs-attr">window</span>: <span class="hljs-number">10</span>, <span class="hljs-attr">max</span>: <span class="hljs-number">3</span> },
+      <span class="hljs-string">"/two-factor/*"</span>: { <span class="hljs-attr">window</span>: <span class="hljs-number">10</span>, <span class="hljs-attr">max</span>: <span class="hljs-number">3</span> },
+      <span class="hljs-string">"/forget-password"</span>: { <span class="hljs-attr">window</span>: <span class="hljs-number">60</span>, <span class="hljs-attr">max</span>: <span class="hljs-number">5</span> },
+    },
+
+    <span class="hljs-comment">// Use Redis/KV for distributed systems</span>
+    <span class="hljs-attr">storage</span>: <span class="hljs-string">"secondary-storage"</span>, <span class="hljs-comment">// or "database"</span>
+  },
+
+  <span class="hljs-comment">// Secondary storage for rate limiting</span>
+  <span class="hljs-attr">secondaryStorage</span>: {
+    <span class="hljs-attr">get</span>: <span class="hljs-title function_">async</span> (key) =&gt; env.<span class="hljs-property">KV</span>.<span class="hljs-title function_">get</span>(key),
+    <span class="hljs-attr">set</span>: <span class="hljs-title function_">async</span> (key, value, ttl) =&gt; env.<span class="hljs-property">KV</span>.<span class="hljs-title function_">put</span>(key, value, { <span class="hljs-attr">expirationTtl</span>: ttl }),
+    <span class="hljs-attr">delete</span>: <span class="hljs-title function_">async</span> (key) =&gt; env.<span class="hljs-property">KV</span>.<span class="hljs-title function_">delete</span>(key),
+  },
+});
+</code></pre>
+<p><strong>Note</strong>: Server-side calls via <code>auth.api.*</code> bypass rate limiting.</p>
+<hr>
+<h2>Stateless Sessions (v1.4.0+)</h2>
+<p>Store sessions entirely in signed cookies without database storage:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">session</span>: {
+    <span class="hljs-comment">// Stateless: No database storage, session lives in cookie only</span>
+    <span class="hljs-attr">storage</span>: <span class="hljs-literal">undefined</span>, <span class="hljs-comment">// or omit entirely</span>
+
+    <span class="hljs-comment">// Cookie configuration</span>
+    <span class="hljs-attr">cookieCache</span>: {
+      <span class="hljs-attr">enabled</span>: <span class="hljs-literal">true</span>,
+      <span class="hljs-attr">maxAge</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span> * <span class="hljs-number">7</span>, <span class="hljs-comment">// 7 days</span>
+      <span class="hljs-attr">encoding</span>: <span class="hljs-string">"jwt"</span>, <span class="hljs-comment">// Use JWT for stateless (not "compact")</span>
+    },
+
+    <span class="hljs-comment">// Session expiration</span>
+    <span class="hljs-attr">expiresIn</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span> * <span class="hljs-number">7</span>, <span class="hljs-comment">// 7 days</span>
+  },
+});
+</code></pre>
+<p><strong>When to Use:</strong></p>
+<p>| Storage Type | Use Case | Tradeoffs |
+|--------------|----------|-----------|
+| <strong>Stateless (cookie-only)</strong> | Read-heavy apps, edge/serverless, no revocation needed | Can't revoke sessions, limited payload size |
+| <strong>D1 Database</strong> | Full session management, audit trails, revocation | Eventual consistency issues |
+| <strong>KV Storage</strong> | Strong consistency, high read performance | Extra binding setup |</p>
+<p><strong>Key Points:</strong></p>
+<ul>
+<li>Stateless sessions can't be revoked (user must wait for expiry)</li>
+<li>Cookie size limit ~4KB (limits session data)</li>
+<li>Use <code>encoding: "jwt"</code> for interoperability, <code>"jwe"</code> for encrypted</li>
+<li>Server must have consistent <code>BETTER_AUTH_SECRET</code> across all instances</li>
+</ul>
+<hr>
+<h2>JWT Key Rotation (v1.4.0+)</h2>
+<p>Automatically rotate JWT signing keys for enhanced security:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { jwt } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">plugins</span>: [
+    <span class="hljs-title function_">jwt</span>({
+      <span class="hljs-comment">// Key rotation (optional, enterprise security)</span>
+      <span class="hljs-attr">keyRotation</span>: {
+        <span class="hljs-attr">enabled</span>: <span class="hljs-literal">true</span>,
+        <span class="hljs-attr">rotationInterval</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span> * <span class="hljs-number">30</span>, <span class="hljs-comment">// Rotate every 30 days</span>
+        <span class="hljs-attr">keepPreviousKeys</span>: <span class="hljs-number">3</span>, <span class="hljs-comment">// Keep 3 old keys for validation</span>
+      },
+
+      <span class="hljs-comment">// Custom signing algorithm (default: HS256)</span>
+      <span class="hljs-attr">algorithm</span>: <span class="hljs-string">"RS256"</span>, <span class="hljs-comment">// Requires asymmetric keys</span>
+
+      <span class="hljs-comment">// JWKS endpoint (auto-generated at /api/auth/jwks)</span>
+      <span class="hljs-attr">exposeJWKS</span>: <span class="hljs-literal">true</span>,
+    }),
+  ],
+});
+</code></pre>
+<p><strong>Key Points:</strong></p>
+<ul>
+<li>Key rotation prevents compromised key from having indefinite validity</li>
+<li>Old keys are kept temporarily to validate existing tokens</li>
+<li>JWKS endpoint at <code>/api/auth/jwks</code> for external services</li>
+<li>Use RS256 for public key verification (microservices)</li>
+<li>HS256 (default) for single-service apps</li>
+</ul>
+<hr>
+<h2>Provider Scopes Reference</h2>
+<p>Common OAuth providers and the scopes needed for user data:</p>
+<p>| Provider | Scope | Returns |
+|----------|-------|---------|
+| <strong>Google</strong> | <code>openid</code> | User ID only |
+| | <code>email</code> | Email address, email_verified |
+| | <code>profile</code> | Name, avatar (picture), locale |
+| <strong>GitHub</strong> | <code>user:email</code> | Email address (may be private) |
+| | <code>read:user</code> | Name, avatar, profile URL, bio |
+| <strong>Microsoft</strong> | <code>openid</code> | User ID only |
+| | <code>email</code> | Email address |
+| | <code>profile</code> | Name, locale |
+| | <code>User.Read</code> | Full profile from Graph API |
+| <strong>Discord</strong> | <code>identify</code> | Username, avatar, discriminator |
+| | <code>email</code> | Email address |
+| <strong>Apple</strong> | <code>name</code> | First/last name (first auth only) |
+| | <code>email</code> | Email or relay address |
+| <strong>Patreon</strong> | <code>identity</code> | User ID, name |
+| | <code>identity[email]</code> | Email address |
+| <strong>Vercel</strong> | (auto) | Email, name, avatar |</p>
+<p><strong>Configuration Example:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">socialProviders</span>: {
+  <span class="hljs-attr">google</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">GOOGLE_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">GOOGLE_CLIENT_SECRET</span>,
+    <span class="hljs-attr">scope</span>: [<span class="hljs-string">"openid"</span>, <span class="hljs-string">"email"</span>, <span class="hljs-string">"profile"</span>], <span class="hljs-comment">// All user data</span>
+  },
+  <span class="hljs-attr">github</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">GITHUB_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">GITHUB_CLIENT_SECRET</span>,
+    <span class="hljs-attr">scope</span>: [<span class="hljs-string">"user:email"</span>, <span class="hljs-string">"read:user"</span>], <span class="hljs-comment">// Email + full profile</span>
+  },
+  <span class="hljs-attr">microsoft</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">MS_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">MS_CLIENT_SECRET</span>,
+    <span class="hljs-attr">scope</span>: [<span class="hljs-string">"openid"</span>, <span class="hljs-string">"email"</span>, <span class="hljs-string">"profile"</span>, <span class="hljs-string">"User.Read"</span>],
+  },
+}
+</code></pre>
+<hr>
+<h2>Session Cookie Caching</h2>
+<p>Three encoding strategies for session cookies:</p>
+<p>| Strategy | Format | Use Case |
+|----------|--------|----------|
+| <strong>Compact</strong> (default) | Base64url + HMAC-SHA256 | Smallest, fastest |
+| <strong>JWT</strong> | Standard JWT | Interoperable |
+| <strong>JWE</strong> | A256CBC-HS512 encrypted | Most secure |</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">session</span>: {
+    <span class="hljs-attr">cookieCache</span>: {
+      <span class="hljs-attr">enabled</span>: <span class="hljs-literal">true</span>,
+      <span class="hljs-attr">maxAge</span>: <span class="hljs-number">300</span>, <span class="hljs-comment">// 5 minutes</span>
+      <span class="hljs-attr">encoding</span>: <span class="hljs-string">"compact"</span>, <span class="hljs-comment">// or "jwt" or "jwe"</span>
+    },
+    <span class="hljs-attr">freshAge</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span>, <span class="hljs-comment">// 1 day - operations requiring fresh session</span>
+  },
+});
+</code></pre>
+<p><strong>Fresh sessions</strong>: Some sensitive operations require recently created sessions. Configure <code>freshAge</code> to control this window.</p>
+<hr>
+<h2>New Social Providers (v1.4.9+)</h2>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">socialProviders</span>: {
+  <span class="hljs-comment">// Patreon - Creator economy</span>
+  <span class="hljs-attr">patreon</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">PATREON_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">PATREON_CLIENT_SECRET</span>,
+    <span class="hljs-attr">scope</span>: [<span class="hljs-string">"identity"</span>, <span class="hljs-string">"identity[email]"</span>],
+  },
+
+  <span class="hljs-comment">// Kick - Streaming platform (with refresh tokens)</span>
+  <span class="hljs-attr">kick</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">KICK_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">KICK_CLIENT_SECRET</span>,
+  },
+
+  <span class="hljs-comment">// Vercel - Developer platform</span>
+  <span class="hljs-attr">vercel</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">VERCEL_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">VERCEL_CLIENT_SECRET</span>,
+  },
+}
+</code></pre>
+<hr>
+<h2>Cloudflare Workers Requirements</h2>
+<p><strong>⚠️ CRITICAL</strong>: Cloudflare Workers require AsyncLocalStorage support:</p>
+<pre><code class="hljs language-toml"><span class="hljs-comment"># wrangler.toml</span>
+<span class="hljs-attr">compatibility_flags</span> = [<span class="hljs-string">"nodejs_compat"</span>]
+<span class="hljs-comment"># or for older Workers:</span>
+<span class="hljs-comment"># compatibility_flags = ["nodejs_als"]</span>
+</code></pre>
+<p>Without this flag, better-auth will fail with context-related errors.</p>
+<hr>
+<h2>Database Hooks</h2>
+<p>Execute custom logic during database operations:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">databaseHooks</span>: {
+    <span class="hljs-attr">user</span>: {
+      <span class="hljs-attr">create</span>: {
+        <span class="hljs-attr">before</span>: <span class="hljs-title function_">async</span> (user, ctx) =&gt; {
+          <span class="hljs-comment">// Validate or modify before creation</span>
+          <span class="hljs-keyword">if</span> (user.<span class="hljs-property">email</span>?.<span class="hljs-title function_">endsWith</span>(<span class="hljs-string">"@blocked.com"</span>)) {
+            <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">APIError</span>(<span class="hljs-string">"BAD_REQUEST"</span>, { <span class="hljs-attr">message</span>: <span class="hljs-string">"Email domain not allowed"</span> });
+          }
+          <span class="hljs-keyword">return</span> { <span class="hljs-attr">data</span>: { ...user, <span class="hljs-attr">role</span>: <span class="hljs-string">"member"</span> } };
+        },
+        <span class="hljs-attr">after</span>: <span class="hljs-title function_">async</span> (user, ctx) =&gt; {
+          <span class="hljs-comment">// Send welcome email, create related records, etc.</span>
+          <span class="hljs-keyword">await</span> <span class="hljs-title function_">sendWelcomeEmail</span>(user.<span class="hljs-property">email</span>);
+          <span class="hljs-keyword">await</span> <span class="hljs-title function_">createDefaultWorkspace</span>(user.<span class="hljs-property">id</span>);
+        },
+      },
+    },
+    <span class="hljs-attr">session</span>: {
+      <span class="hljs-attr">create</span>: {
+        <span class="hljs-attr">after</span>: <span class="hljs-title function_">async</span> (session, ctx) =&gt; {
+          <span class="hljs-comment">// Audit logging</span>
+          <span class="hljs-keyword">await</span> auditLog.<span class="hljs-title function_">create</span>({ <span class="hljs-attr">action</span>: <span class="hljs-string">"session_created"</span>, <span class="hljs-attr">userId</span>: session.<span class="hljs-property">userId</span> });
+        },
+      },
+    },
+  },
+});
+</code></pre>
+<p><strong>Available hooks</strong>: <code>create</code>, <code>update</code> for <code>user</code>, <code>session</code>, <code>account</code>, <code>verification</code> tables.</p>
+<hr>
+<h2>Expo/React Native Integration</h2>
+<p>Complete mobile integration pattern:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Client setup with secure storage</span>
+<span class="hljs-keyword">import</span> { expoClient } <span class="hljs-keyword">from</span> <span class="hljs-string">"@better-auth/expo"</span>;
+<span class="hljs-keyword">import</span> * <span class="hljs-keyword">as</span> <span class="hljs-title class_">SecureStore</span> <span class="hljs-keyword">from</span> <span class="hljs-string">"expo-secure-store"</span>;
+
+<span class="hljs-keyword">const</span> authClient = <span class="hljs-title function_">createAuthClient</span>({
+  <span class="hljs-attr">baseURL</span>: <span class="hljs-string">"https://api.example.com"</span>,
+  <span class="hljs-attr">plugins</span>: [<span class="hljs-title function_">expoClient</span>({ <span class="hljs-attr">storage</span>: <span class="hljs-title class_">SecureStore</span> })],
+});
+
+<span class="hljs-comment">// OAuth with deep linking</span>
+<span class="hljs-keyword">await</span> authClient.<span class="hljs-property">signIn</span>.<span class="hljs-title function_">social</span>({
+  <span class="hljs-attr">provider</span>: <span class="hljs-string">"google"</span>,
+  <span class="hljs-attr">callbackURL</span>: <span class="hljs-string">"myapp://auth/callback"</span>, <span class="hljs-comment">// Deep link</span>
+});
+
+<span class="hljs-comment">// Or use ID token verification (no redirect)</span>
+<span class="hljs-keyword">await</span> authClient.<span class="hljs-property">signIn</span>.<span class="hljs-title function_">social</span>({
+  <span class="hljs-attr">provider</span>: <span class="hljs-string">"google"</span>,
+  <span class="hljs-attr">idToken</span>: {
+    <span class="hljs-attr">token</span>: googleIdToken,
+    <span class="hljs-attr">nonce</span>: generatedNonce,
+  },
+});
+
+<span class="hljs-comment">// Authenticated requests</span>
+<span class="hljs-keyword">const</span> cookie = <span class="hljs-keyword">await</span> authClient.<span class="hljs-title function_">getCookie</span>();
+<span class="hljs-keyword">await</span> <span class="hljs-title function_">fetch</span>(<span class="hljs-string">"https://api.example.com/data"</span>, {
+  <span class="hljs-attr">headers</span>: { <span class="hljs-title class_">Cookie</span>: cookie },
+  <span class="hljs-attr">credentials</span>: <span class="hljs-string">"omit"</span>,
+});
+</code></pre>
+<p><strong>app.json deep link setup</strong>:</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"expo"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"scheme"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"myapp"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>Server trustedOrigins</strong> (development):</p>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">trustedOrigins</span>: [<span class="hljs-string">"exp://**"</span>, <span class="hljs-string">"myapp://"</span>]
+</code></pre>
+<hr>
+<h2>API Reference</h2>
+<h3>Overview: What You Get For Free</h3>
+<p>When you call <code>auth.handler()</code>, better-auth automatically exposes <strong>80+ production-ready REST endpoints</strong> at <code>/api/auth/*</code>. Every endpoint is also available as a <strong>server-side method</strong> via <code>auth.api.*</code> for programmatic use.</p>
+<p>This dual-layer API system means:</p>
+<ul>
+<li><strong>Clients</strong> (React, Vue, mobile apps) call HTTP endpoints directly</li>
+<li><strong>Server-side code</strong> (middleware, background jobs) uses <code>auth.api.*</code> methods</li>
+<li><strong>Zero boilerplate</strong> - no need to write auth endpoints manually</li>
+</ul>
+<p><strong>Time savings</strong>: Building this from scratch = ~220 hours. With better-auth = ~4-8 hours. <strong>97% reduction.</strong></p>
+<hr>
+<h3>Auto-Generated HTTP Endpoints</h3>
+<p>All endpoints are automatically exposed at <code>/api/auth/*</code> when using <code>auth.handler()</code>.</p>
+<h4>Core Authentication Endpoints</h4>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/sign-up/email</code> | POST | Register with email/password |
+| <code>/sign-in/email</code> | POST | Authenticate with email/password |
+| <code>/sign-out</code> | POST | Logout user |
+| <code>/change-password</code> | POST | Update password (requires current password) |
+| <code>/forget-password</code> | POST | Initiate password reset flow |
+| <code>/reset-password</code> | POST | Complete password reset with token |
+| <code>/send-verification-email</code> | POST | Send email verification link |
+| <code>/verify-email</code> | GET | Verify email with token (<code>?token=&lt;token&gt;</code>) |
+| <code>/get-session</code> | GET | Retrieve current session |
+| <code>/list-sessions</code> | GET | Get all active user sessions |
+| <code>/revoke-session</code> | POST | End specific session |
+| <code>/revoke-other-sessions</code> | POST | End all sessions except current |
+| <code>/revoke-sessions</code> | POST | End all user sessions |
+| <code>/update-user</code> | POST | Modify user profile (name, image) |
+| <code>/change-email</code> | POST | Update email address |
+| <code>/set-password</code> | POST | Add password to OAuth-only account |
+| <code>/delete-user</code> | POST | Remove user account |
+| <code>/list-accounts</code> | GET | Get linked authentication providers |
+| <code>/link-social</code> | POST | Connect OAuth provider to account |
+| <code>/unlink-account</code> | POST | Disconnect provider |</p>
+<h4>Social OAuth Endpoints</h4>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/sign-in/social</code> | POST | Initiate OAuth flow (provider specified in body) |
+| <code>/callback/:provider</code> | GET | OAuth callback handler (e.g., <code>/callback/google</code>) |
+| <code>/get-access-token</code> | GET | Retrieve provider access token |</p>
+<p><strong>Example OAuth flow</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Client initiates</span>
+<span class="hljs-keyword">await</span> authClient.<span class="hljs-property">signIn</span>.<span class="hljs-title function_">social</span>({
+  <span class="hljs-attr">provider</span>: <span class="hljs-string">"google"</span>,
+  <span class="hljs-attr">callbackURL</span>: <span class="hljs-string">"/dashboard"</span>,
+});
+
+<span class="hljs-comment">// better-auth handles redirect to Google</span>
+<span class="hljs-comment">// Google redirects back to /api/auth/callback/google</span>
+<span class="hljs-comment">// better-auth creates session automatically</span>
+</code></pre>
+<hr>
+<h4>Plugin Endpoints</h4>
+<h5>Two-Factor Authentication (2FA Plugin)</h5>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { twoFactor } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+</code></pre>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/two-factor/enable</code> | POST | Activate 2FA for user |
+| <code>/two-factor/disable</code> | POST | Deactivate 2FA |
+| <code>/two-factor/get-totp-uri</code> | GET | Get QR code URI for authenticator app |
+| <code>/two-factor/verify-totp</code> | POST | Validate TOTP code from authenticator |
+| <code>/two-factor/send-otp</code> | POST | Send OTP via email |
+| <code>/two-factor/verify-otp</code> | POST | Validate email OTP |
+| <code>/two-factor/generate-backup-codes</code> | POST | Create recovery codes |
+| <code>/two-factor/verify-backup-code</code> | POST | Use backup code for login |
+| <code>/two-factor/view-backup-codes</code> | GET | View current backup codes |</p>
+<p>📚 <strong>Docs</strong>: https://www.better-auth.com/docs/plugins/2fa</p>
+<h5>Organization Plugin (Multi-Tenant SaaS)</h5>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { organization } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+</code></pre>
+<p><strong>Organizations</strong> (10 endpoints):</p>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/organization/create</code> | POST | Create organization |
+| <code>/organization/list</code> | GET | List user's organizations |
+| <code>/organization/get-full</code> | GET | Get complete org details |
+| <code>/organization/update</code> | PUT | Modify organization |
+| <code>/organization/delete</code> | DELETE | Remove organization |
+| <code>/organization/check-slug</code> | GET | Verify slug availability |
+| <code>/organization/set-active</code> | POST | Set active organization context |</p>
+<p><strong>Members</strong> (8 endpoints):</p>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/organization/list-members</code> | GET | Get organization members |
+| <code>/organization/add-member</code> | POST | Add member directly |
+| <code>/organization/remove-member</code> | DELETE | Remove member |
+| <code>/organization/update-member-role</code> | PUT | Change member role |
+| <code>/organization/get-active-member</code> | GET | Get current member info |
+| <code>/organization/leave</code> | POST | Leave organization |</p>
+<p><strong>Invitations</strong> (7 endpoints):</p>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/organization/invite-member</code> | POST | Send invitation email |
+| <code>/organization/accept-invitation</code> | POST | Accept invite |
+| <code>/organization/reject-invitation</code> | POST | Reject invite |
+| <code>/organization/cancel-invitation</code> | POST | Cancel pending invite |
+| <code>/organization/get-invitation</code> | GET | Get invitation details |
+| <code>/organization/list-invitations</code> | GET | List org invitations |
+| <code>/organization/list-user-invitations</code> | GET | List user's pending invites |</p>
+<p><strong>Teams</strong> (8 endpoints):</p>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/organization/create-team</code> | POST | Create team within org |
+| <code>/organization/list-teams</code> | GET | List organization teams |
+| <code>/organization/update-team</code> | PUT | Modify team |
+| <code>/organization/remove-team</code> | DELETE | Remove team |
+| <code>/organization/set-active-team</code> | POST | Set active team context |
+| <code>/organization/list-team-members</code> | GET | List team members |
+| <code>/organization/add-team-member</code> | POST | Add member to team |
+| <code>/organization/remove-team-member</code> | DELETE | Remove team member |</p>
+<p><strong>Permissions &amp; Roles</strong> (6 endpoints):</p>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/organization/has-permission</code> | POST | Check if user has permission |
+| <code>/organization/create-role</code> | POST | Create custom role |
+| <code>/organization/delete-role</code> | DELETE | Delete custom role |
+| <code>/organization/list-roles</code> | GET | List all roles |
+| <code>/organization/get-role</code> | GET | Get role details |
+| <code>/organization/update-role</code> | PUT | Modify role permissions |</p>
+<p>📚 <strong>Docs</strong>: https://www.better-auth.com/docs/plugins/organization</p>
+<h5>Admin Plugin</h5>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { admin } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+
+<span class="hljs-comment">// v1.4.10 configuration options</span>
+<span class="hljs-title function_">admin</span>({
+  <span class="hljs-attr">defaultRole</span>: <span class="hljs-string">"user"</span>,
+  <span class="hljs-attr">adminRoles</span>: [<span class="hljs-string">"admin"</span>],
+  <span class="hljs-attr">adminUserIds</span>: [<span class="hljs-string">"user_abc123"</span>], <span class="hljs-comment">// Always grant admin to specific users</span>
+  <span class="hljs-attr">impersonationSessionDuration</span>: <span class="hljs-number">3600</span>, <span class="hljs-comment">// 1 hour (seconds)</span>
+  <span class="hljs-attr">allowImpersonatingAdmins</span>: <span class="hljs-literal">false</span>, <span class="hljs-comment">// ⚠️ Default changed in v1.4.6</span>
+  <span class="hljs-attr">defaultBanReason</span>: <span class="hljs-string">"Violation of Terms of Service"</span>,
+  <span class="hljs-attr">bannedUserMessage</span>: <span class="hljs-string">"Your account has been suspended"</span>,
+})
+</code></pre>
+<p>| Endpoint | Method | Description |
+|----------|--------|-------------|
+| <code>/admin/create-user</code> | POST | Create user as admin |
+| <code>/admin/list-users</code> | GET | List all users (with filters/pagination) |
+| <code>/admin/set-role</code> | POST | Assign user role |
+| <code>/admin/set-user-password</code> | POST | Change user password |
+| <code>/admin/update-user</code> | PUT | Modify user details |
+| <code>/admin/remove-user</code> | DELETE | Delete user account |
+| <code>/admin/ban-user</code> | POST | Ban user account (with optional expiry) |
+| <code>/admin/unban-user</code> | POST | Unban user |
+| <code>/admin/list-user-sessions</code> | GET | Get user's active sessions |
+| <code>/admin/revoke-user-session</code> | DELETE | End specific user session |
+| <code>/admin/revoke-user-sessions</code> | DELETE | End all user sessions |
+| <code>/admin/impersonate-user</code> | POST | Start impersonating user |
+| <code>/admin/stop-impersonating</code> | POST | End impersonation session |</p>
+<p><strong>⚠️ Breaking Change (v1.4.6)</strong>: <code>allowImpersonatingAdmins</code> now defaults to <code>false</code>. Set to <code>true</code> explicitly if you need admin-on-admin impersonation.</p>
+<p><strong>Custom Roles with Permissions (v1.4.10):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { createAccessControl } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins/access"</span>;
+
+<span class="hljs-comment">// Define resources and permissions</span>
+<span class="hljs-keyword">const</span> ac = <span class="hljs-title function_">createAccessControl</span>({
+  <span class="hljs-attr">user</span>: [<span class="hljs-string">"create"</span>, <span class="hljs-string">"read"</span>, <span class="hljs-string">"update"</span>, <span class="hljs-string">"delete"</span>, <span class="hljs-string">"ban"</span>, <span class="hljs-string">"impersonate"</span>],
+  <span class="hljs-attr">project</span>: [<span class="hljs-string">"create"</span>, <span class="hljs-string">"read"</span>, <span class="hljs-string">"update"</span>, <span class="hljs-string">"delete"</span>, <span class="hljs-string">"share"</span>],
+} <span class="hljs-keyword">as</span> <span class="hljs-keyword">const</span>);
+
+<span class="hljs-comment">// Create custom roles</span>
+<span class="hljs-keyword">const</span> supportRole = ac.<span class="hljs-title function_">newRole</span>({
+  <span class="hljs-attr">user</span>: [<span class="hljs-string">"read"</span>, <span class="hljs-string">"ban"</span>],      <span class="hljs-comment">// Can view and ban users</span>
+  <span class="hljs-attr">project</span>: [<span class="hljs-string">"read"</span>],          <span class="hljs-comment">// Can view projects</span>
+});
+
+<span class="hljs-keyword">const</span> managerRole = ac.<span class="hljs-title function_">newRole</span>({
+  <span class="hljs-attr">user</span>: [<span class="hljs-string">"read"</span>, <span class="hljs-string">"update"</span>],
+  <span class="hljs-attr">project</span>: [<span class="hljs-string">"create"</span>, <span class="hljs-string">"read"</span>, <span class="hljs-string">"update"</span>, <span class="hljs-string">"delete"</span>],
+});
+
+<span class="hljs-comment">// Use in plugin</span>
+<span class="hljs-title function_">admin</span>({
+  ac,
+  <span class="hljs-attr">roles</span>: {
+    <span class="hljs-attr">support</span>: supportRole,
+    <span class="hljs-attr">manager</span>: managerRole,
+  },
+})
+</code></pre>
+<p>📚 <strong>Docs</strong>: https://www.better-auth.com/docs/plugins/admin</p>
+<h5>Other Plugin Endpoints</h5>
+<p><strong>Passkey Plugin</strong> (5 endpoints) - <a href="https://www.better-auth.com/docs/plugins/passkey">Docs</a>:</p>
+<ul>
+<li><code>/passkey/add</code>, <code>/sign-in/passkey</code>, <code>/passkey/list</code>, <code>/passkey/delete</code>, <code>/passkey/update</code></li>
+</ul>
+<p><strong>Magic Link Plugin</strong> (2 endpoints) - <a href="https://www.better-auth.com/docs/plugins/magic-link">Docs</a>:</p>
+<ul>
+<li><code>/sign-in/magic-link</code>, <code>/magic-link/verify</code></li>
+</ul>
+<p><strong>Username Plugin</strong> (2 endpoints) - <a href="https://www.better-auth.com/docs/plugins/username">Docs</a>:</p>
+<ul>
+<li><code>/sign-in/username</code>, <code>/username/is-available</code></li>
+</ul>
+<p><strong>Phone Number Plugin</strong> (5 endpoints) - <a href="https://www.better-auth.com/docs/plugins/phone-number">Docs</a>:</p>
+<ul>
+<li><code>/sign-in/phone-number</code>, <code>/phone-number/send-otp</code>, <code>/phone-number/verify</code>, <code>/phone-number/request-password-reset</code>, <code>/phone-number/reset-password</code></li>
+</ul>
+<p><strong>Email OTP Plugin</strong> (6 endpoints) - <a href="https://www.better-auth.com/docs/plugins/email-otp">Docs</a>:</p>
+<ul>
+<li><code>/email-otp/send-verification-otp</code>, <code>/email-otp/check-verification-otp</code>, <code>/sign-in/email-otp</code>, <code>/email-otp/verify-email</code>, <code>/forget-password/email-otp</code>, <code>/email-otp/reset-password</code></li>
+</ul>
+<p><strong>Anonymous Plugin</strong> (1 endpoint) - <a href="https://www.better-auth.com/docs/plugins/anonymous">Docs</a>:</p>
+<ul>
+<li><code>/sign-in/anonymous</code></li>
+</ul>
+<p><strong>JWT Plugin</strong> (2 endpoints) - <a href="https://www.better-auth.com/docs/plugins/jwt">Docs</a>:</p>
+<ul>
+<li><code>/token</code> (get JWT), <code>/jwks</code> (public key for verification)</li>
+</ul>
+<p><strong>OpenAPI Plugin</strong> (2 endpoints) - <a href="https://www.better-auth.com/docs/plugins/open-api">Docs</a>:</p>
+<ul>
+<li><code>/reference</code> (interactive API docs with Scalar UI)</li>
+<li><code>/generate-openapi-schema</code> (get OpenAPI spec as JSON)</li>
+</ul>
+<hr>
+<h3>Server-Side API Methods (<code>auth.api.*</code>)</h3>
+<p>Every HTTP endpoint has a corresponding server-side method. Use these for:</p>
+<ul>
+<li><strong>Server-side middleware</strong> (protecting routes)</li>
+<li><strong>Background jobs</strong> (user cleanup, notifications)</li>
+<li><strong>Admin operations</strong> (bulk user management)</li>
+<li><strong>Custom auth flows</strong> (programmatic session creation)</li>
+</ul>
+<h4>Core API Methods</h4>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Authentication</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">signUpEmail</span>({
+  <span class="hljs-attr">body</span>: { email, password, name },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">signInEmail</span>({
+  <span class="hljs-attr">body</span>: { email, password, <span class="hljs-attr">rememberMe</span>: <span class="hljs-literal">true</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">signOut</span>({ <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span> });
+
+<span class="hljs-comment">// Session Management</span>
+<span class="hljs-keyword">const</span> session = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">getSession</span>({ <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span> });
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">listSessions</span>({ <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span> });
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">revokeSession</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">token</span>: <span class="hljs-string">"session_token_here"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// User Management</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">updateUser</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">name</span>: <span class="hljs-string">"New Name"</span>, <span class="hljs-attr">image</span>: <span class="hljs-string">"https://..."</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">changeEmail</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">newEmail</span>: <span class="hljs-string">"newemail@example.com"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">deleteUser</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">password</span>: <span class="hljs-string">"current_password"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Account Linking</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">linkSocialAccount</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">provider</span>: <span class="hljs-string">"google"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">unlinkAccount</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">providerId</span>: <span class="hljs-string">"google"</span>, <span class="hljs-attr">accountId</span>: <span class="hljs-string">"google_123"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+</code></pre>
+<h4>Plugin API Methods</h4>
+<p><strong>2FA Plugin</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Enable 2FA</span>
+<span class="hljs-keyword">const</span> { totpUri, backupCodes } = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">enableTwoFactor</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">issuer</span>: <span class="hljs-string">"MyApp"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Verify TOTP code</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">verifyTOTP</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">code</span>: <span class="hljs-string">"123456"</span>, <span class="hljs-attr">trustDevice</span>: <span class="hljs-literal">true</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Generate backup codes</span>
+<span class="hljs-keyword">const</span> { backupCodes } = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">generateBackupCodes</span>({
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+</code></pre>
+<p><strong>Organization Plugin</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Create organization</span>
+<span class="hljs-keyword">const</span> org = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">createOrganization</span>({
+  <span class="hljs-attr">body</span>: { <span class="hljs-attr">name</span>: <span class="hljs-string">"Acme Corp"</span>, <span class="hljs-attr">slug</span>: <span class="hljs-string">"acme"</span> },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Add member</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">addMember</span>({
+  <span class="hljs-attr">body</span>: {
+    <span class="hljs-attr">userId</span>: <span class="hljs-string">"user_123"</span>,
+    <span class="hljs-attr">role</span>: <span class="hljs-string">"admin"</span>,
+    <span class="hljs-attr">organizationId</span>: org.<span class="hljs-property">id</span>,
+  },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Check permissions</span>
+<span class="hljs-keyword">const</span> hasPermission = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">hasPermission</span>({
+  <span class="hljs-attr">body</span>: {
+    <span class="hljs-attr">organizationId</span>: org.<span class="hljs-property">id</span>,
+    <span class="hljs-attr">permission</span>: <span class="hljs-string">"users:delete"</span>,
+  },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+</code></pre>
+<p><strong>Admin Plugin</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// List users with pagination</span>
+<span class="hljs-keyword">const</span> users = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">listUsers</span>({
+  <span class="hljs-attr">query</span>: {
+    <span class="hljs-attr">search</span>: <span class="hljs-string">"john"</span>,
+    <span class="hljs-attr">limit</span>: <span class="hljs-number">10</span>,
+    <span class="hljs-attr">offset</span>: <span class="hljs-number">0</span>,
+    <span class="hljs-attr">sortBy</span>: <span class="hljs-string">"createdAt"</span>,
+    <span class="hljs-attr">sortOrder</span>: <span class="hljs-string">"desc"</span>,
+  },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Ban user</span>
+<span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">banUser</span>({
+  <span class="hljs-attr">body</span>: {
+    <span class="hljs-attr">userId</span>: <span class="hljs-string">"user_123"</span>,
+    <span class="hljs-attr">reason</span>: <span class="hljs-string">"Violation of ToS"</span>,
+    <span class="hljs-attr">expiresAt</span>: <span class="hljs-keyword">new</span> <span class="hljs-title class_">Date</span>(<span class="hljs-string">"2025-12-31"</span>),
+  },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+
+<span class="hljs-comment">// Impersonate user (for admin support)</span>
+<span class="hljs-keyword">const</span> impersonationSession = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">impersonateUser</span>({
+  <span class="hljs-attr">body</span>: {
+    <span class="hljs-attr">userId</span>: <span class="hljs-string">"user_123"</span>,
+    <span class="hljs-attr">expiresIn</span>: <span class="hljs-number">3600</span>, <span class="hljs-comment">// 1 hour</span>
+  },
+  <span class="hljs-attr">headers</span>: request.<span class="hljs-property">headers</span>,
+});
+</code></pre>
+<hr>
+<h3>When to Use Which</h3>
+<p>| Use Case | Use HTTP Endpoints | Use <code>auth.api.*</code> Methods |
+|----------|-------------------|--------------------------|
+| <strong>Client-side auth</strong> | ✅ Yes | ❌ No |
+| <strong>Server middleware</strong> | ❌ No | ✅ Yes |
+| <strong>Background jobs</strong> | ❌ No | ✅ Yes |
+| <strong>Admin dashboards</strong> | ✅ Yes (from client) | ✅ Yes (from server) |
+| <strong>Custom auth flows</strong> | ❌ No | ✅ Yes |
+| <strong>Mobile apps</strong> | ✅ Yes | ❌ No |
+| <strong>API routes</strong> | ✅ Yes (proxy to handler) | ✅ Yes (direct calls) |</p>
+<p><strong>Example: Protected Route Middleware</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Hono</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"hono"</span>;
+<span class="hljs-keyword">import</span> { createAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"./auth"</span>;
+<span class="hljs-keyword">import</span> { createDatabase } <span class="hljs-keyword">from</span> <span class="hljs-string">"./db"</span>;
+
+<span class="hljs-keyword">const</span> app = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Hono</span>&lt;{ <span class="hljs-title class_">Bindings</span>: <span class="hljs-title class_">Env</span> }&gt;();
+
+<span class="hljs-comment">// Middleware using server-side API</span>
+app.<span class="hljs-title function_">use</span>(<span class="hljs-string">"/api/protected/*"</span>, <span class="hljs-title function_">async</span> (c, next) =&gt; {
+  <span class="hljs-keyword">const</span> db = <span class="hljs-title function_">createDatabase</span>(c.<span class="hljs-property">env</span>.<span class="hljs-property">DB</span>);
+  <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">createAuth</span>(db, c.<span class="hljs-property">env</span>);
+
+  <span class="hljs-comment">// Use server-side method</span>
+  <span class="hljs-keyword">const</span> session = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">getSession</span>({
+    <span class="hljs-attr">headers</span>: c.<span class="hljs-property">req</span>.<span class="hljs-property">raw</span>.<span class="hljs-property">headers</span>,
+  });
+
+  <span class="hljs-keyword">if</span> (!session) {
+    <span class="hljs-keyword">return</span> c.<span class="hljs-title function_">json</span>({ <span class="hljs-attr">error</span>: <span class="hljs-string">"Unauthorized"</span> }, <span class="hljs-number">401</span>);
+  }
+
+  <span class="hljs-comment">// Attach to context</span>
+  c.<span class="hljs-title function_">set</span>(<span class="hljs-string">"user"</span>, session.<span class="hljs-property">user</span>);
+  c.<span class="hljs-title function_">set</span>(<span class="hljs-string">"session"</span>, session.<span class="hljs-property">session</span>);
+
+  <span class="hljs-keyword">await</span> <span class="hljs-title function_">next</span>();
+});
+
+<span class="hljs-comment">// Protected route</span>
+app.<span class="hljs-title function_">get</span>(<span class="hljs-string">"/api/protected/profile"</span>, <span class="hljs-title function_">async</span> (c) =&gt; {
+  <span class="hljs-keyword">const</span> user = c.<span class="hljs-title function_">get</span>(<span class="hljs-string">"user"</span>);
+  <span class="hljs-keyword">return</span> c.<span class="hljs-title function_">json</span>({ user });
+});
+</code></pre>
+<hr>
+<h3>Discovering Available Endpoints</h3>
+<p>Use the <strong>OpenAPI plugin</strong> to see all endpoints in your configuration:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { betterAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth"</span>;
+<span class="hljs-keyword">import</span> { openAPI } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth/plugins"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">database</span>: <span class="hljs-comment">/* ... */</span>,
+  <span class="hljs-attr">plugins</span>: [
+    <span class="hljs-title function_">openAPI</span>(), <span class="hljs-comment">// Adds /api/auth/reference endpoint</span>
+  ],
+});
+</code></pre>
+<p><strong>Interactive documentation</strong>: Visit <code>http://localhost:8787/api/auth/reference</code></p>
+<p>This shows a <strong>Scalar UI</strong> with:</p>
+<ul>
+<li>✅ All available endpoints grouped by feature</li>
+<li>✅ Request/response schemas with types</li>
+<li>✅ Try-it-out functionality (test endpoints in browser)</li>
+<li>✅ Authentication requirements</li>
+<li>✅ Code examples in multiple languages</li>
+</ul>
+<p><strong>Programmatic access</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> schema = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">generateOpenAPISchema</span>();
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>(schema, <span class="hljs-literal">null</span>, <span class="hljs-number">2</span>));
+<span class="hljs-comment">// Returns full OpenAPI 3.0 spec</span>
+</code></pre>
+<hr>
+<h3>Quantified Time Savings</h3>
+<p><strong>Building from scratch</strong> (manual implementation):</p>
+<ul>
+<li>Core auth endpoints (sign-up, sign-in, OAuth, sessions): <strong>40 hours</strong></li>
+<li>Email verification &amp; password reset: <strong>10 hours</strong></li>
+<li>2FA system (TOTP, backup codes, email OTP): <strong>20 hours</strong></li>
+<li>Organizations (teams, invitations, RBAC): <strong>60 hours</strong></li>
+<li>Admin panel (user management, impersonation): <strong>30 hours</strong></li>
+<li>Testing &amp; debugging: <strong>50 hours</strong></li>
+<li>Security hardening: <strong>20 hours</strong></li>
+</ul>
+<p><strong>Total manual effort</strong>: <strong>~220 hours</strong> (5.5 weeks full-time)</p>
+<p><strong>With better-auth</strong>:</p>
+<ul>
+<li>Initial setup: <strong>2-4 hours</strong></li>
+<li>Customization &amp; styling: <strong>2-4 hours</strong></li>
+</ul>
+<p><strong>Total with better-auth</strong>: <strong>4-8 hours</strong></p>
+<p><strong>Savings</strong>: <strong>~97% development time</strong></p>
+<hr>
+<h3>Key Takeaway</h3>
+<p>better-auth provides <strong>80+ production-ready endpoints</strong> covering:</p>
+<ul>
+<li>✅ Core authentication (20 endpoints)</li>
+<li>✅ 2FA &amp; passwordless (15 endpoints)</li>
+<li>✅ Organizations &amp; teams (35 endpoints)</li>
+<li>✅ Admin &amp; user management (15 endpoints)</li>
+<li>✅ Social OAuth (auto-configured callbacks)</li>
+<li>✅ OpenAPI documentation (interactive UI)</li>
+</ul>
+<p><strong>You write zero endpoint code.</strong> Just configure features and call <code>auth.handler()</code>.</p>
+<hr>
+<h2>Known Issues &amp; Solutions</h2>
+<h3>Issue 1: "d1Adapter is not exported" Error</h3>
+<p><strong>Problem</strong>: Code shows <code>import { d1Adapter } from 'better-auth/adapters/d1'</code> but this doesn't exist.</p>
+<p><strong>Symptoms</strong>: TypeScript error or runtime error about missing export.</p>
+<p><strong>Solution</strong>: Use Drizzle or Kysely instead:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ WRONG - This doesn't exist</span>
+<span class="hljs-keyword">import</span> { d1Adapter } <span class="hljs-keyword">from</span> <span class="hljs-string">'better-auth/adapters/d1'</span>
+<span class="hljs-attr">database</span>: <span class="hljs-title function_">d1Adapter</span>(env.<span class="hljs-property">DB</span>)
+
+<span class="hljs-comment">// ✅ CORRECT - Use Drizzle</span>
+<span class="hljs-keyword">import</span> { drizzleAdapter } <span class="hljs-keyword">from</span> <span class="hljs-string">'better-auth/adapters/drizzle'</span>
+<span class="hljs-keyword">import</span> { drizzle } <span class="hljs-keyword">from</span> <span class="hljs-string">'drizzle-orm/d1'</span>
+<span class="hljs-keyword">const</span> db = <span class="hljs-title function_">drizzle</span>(env.<span class="hljs-property">DB</span>, { schema })
+<span class="hljs-attr">database</span>: <span class="hljs-title function_">drizzleAdapter</span>(db, { <span class="hljs-attr">provider</span>: <span class="hljs-string">"sqlite"</span> })
+
+<span class="hljs-comment">// ✅ CORRECT - Use Kysely</span>
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">Kysely</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'kysely'</span>
+<span class="hljs-keyword">import</span> { D1Dialect } <span class="hljs-keyword">from</span> <span class="hljs-string">'kysely-d1'</span>
+<span class="hljs-attr">database</span>: {
+  <span class="hljs-attr">db</span>: <span class="hljs-keyword">new</span> <span class="hljs-title class_">Kysely</span>({ <span class="hljs-attr">dialect</span>: <span class="hljs-keyword">new</span> <span class="hljs-title function_">D1Dialect</span>({ <span class="hljs-attr">database</span>: env.<span class="hljs-property">DB</span> }) }),
+  <span class="hljs-attr">type</span>: <span class="hljs-string">"sqlite"</span>
+}
+</code></pre>
+<p><strong>Source</strong>: Verified from 4 production repositories using better-auth + D1</p>
+<hr>
+<h3>Issue 2: Schema Generation Fails</h3>
+<p><strong>Problem</strong>: <code>npx better-auth migrate</code> doesn't create D1-compatible schema.</p>
+<p><strong>Symptoms</strong>: Migration SQL has wrong syntax or doesn't work with D1.</p>
+<p><strong>Solution</strong>: Use Drizzle Kit to generate migrations:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Generate migration from Drizzle schema</span>
+npx drizzle-kit generate
+
+<span class="hljs-comment"># Apply to D1</span>
+wrangler d1 migrations apply my-app-db --remote
+</code></pre>
+<p><strong>Why</strong>: Drizzle Kit generates SQLite-compatible SQL that works with D1.</p>
+<hr>
+<h3>Issue 3: "CamelCase" vs "snake_case" Column Mismatch</h3>
+<p><strong>Problem</strong>: Database has <code>email_verified</code> but better-auth expects <code>emailVerified</code>.</p>
+<p><strong>Symptoms</strong>: Session reads fail, user data missing fields.</p>
+<p><strong>⚠️ CRITICAL (v1.4.10+)</strong>: Using Kysely's <code>CamelCasePlugin</code> <strong>breaks join parsing</strong> in better-auth adapter. The plugin converts join keys like <code>_joined_user_user_id</code> to <code>_joinedUserUserId</code>, causing user data to be null in session queries.</p>
+<p><strong>Solution for Drizzle</strong>: Define schema with camelCase from the start (as shown in examples).</p>
+<p><strong>Solution for Kysely with CamelCasePlugin</strong>: Use <strong>separate Kysely instance</strong> without CamelCasePlugin for better-auth:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// DB for better-auth (no CamelCasePlugin)</span>
+<span class="hljs-keyword">const</span> authDb = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Kysely</span>({
+  <span class="hljs-attr">dialect</span>: <span class="hljs-keyword">new</span> <span class="hljs-title function_">D1Dialect</span>({ <span class="hljs-attr">database</span>: env.<span class="hljs-property">DB</span> }),
+})
+
+<span class="hljs-comment">// DB for app queries (with CamelCasePlugin)</span>
+<span class="hljs-keyword">const</span> appDb = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Kysely</span>({
+  <span class="hljs-attr">dialect</span>: <span class="hljs-keyword">new</span> <span class="hljs-title function_">D1Dialect</span>({ <span class="hljs-attr">database</span>: env.<span class="hljs-property">DB</span> }),
+  <span class="hljs-attr">plugins</span>: [<span class="hljs-keyword">new</span> <span class="hljs-title class_">CamelCasePlugin</span>()],
+})
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">database</span>: { <span class="hljs-attr">db</span>: authDb, <span class="hljs-attr">type</span>: <span class="hljs-string">"sqlite"</span> },
+})
+</code></pre>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7136">GitHub Issue #7136</a></p>
+<hr>
+<h3>Issue 4: D1 Eventual Consistency</h3>
+<p><strong>Problem</strong>: Session reads immediately after write return stale data.</p>
+<p><strong>Symptoms</strong>: User logs in but <code>getSession()</code> returns null on next request.</p>
+<p><strong>Solution</strong>: Use Cloudflare KV for session storage (strong consistency):</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { betterAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">createAuth</span>(<span class="hljs-params"><span class="hljs-attr">db</span>: <span class="hljs-title class_">Database</span>, <span class="hljs-attr">env</span>: <span class="hljs-title class_">Env</span></span>) {
+  <span class="hljs-keyword">return</span> <span class="hljs-title function_">betterAuth</span>({
+    <span class="hljs-attr">database</span>: <span class="hljs-title function_">drizzleAdapter</span>(db, { <span class="hljs-attr">provider</span>: <span class="hljs-string">"sqlite"</span> }),
+    <span class="hljs-attr">session</span>: {
+      <span class="hljs-attr">storage</span>: {
+        <span class="hljs-attr">get</span>: <span class="hljs-title function_">async</span> (sessionId) =&gt; {
+          <span class="hljs-keyword">const</span> session = <span class="hljs-keyword">await</span> env.<span class="hljs-property">SESSIONS_KV</span>.<span class="hljs-title function_">get</span>(sessionId);
+          <span class="hljs-keyword">return</span> session ? <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">parse</span>(session) : <span class="hljs-literal">null</span>;
+        },
+        <span class="hljs-attr">set</span>: <span class="hljs-title function_">async</span> (sessionId, session, ttl) =&gt; {
+          <span class="hljs-keyword">await</span> env.<span class="hljs-property">SESSIONS_KV</span>.<span class="hljs-title function_">put</span>(sessionId, <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>(session), {
+            <span class="hljs-attr">expirationTtl</span>: ttl,
+          });
+        },
+        <span class="hljs-attr">delete</span>: <span class="hljs-title function_">async</span> (sessionId) =&gt; {
+          <span class="hljs-keyword">await</span> env.<span class="hljs-property">SESSIONS_KV</span>.<span class="hljs-title function_">delete</span>(sessionId);
+        },
+      },
+    },
+  });
+}
+</code></pre>
+<p><strong>Add to <code>wrangler.toml</code></strong>:</p>
+<pre><code class="hljs language-toml"><span class="hljs-section">[[kv_namespaces]]</span>
+<span class="hljs-attr">binding</span> = <span class="hljs-string">"SESSIONS_KV"</span>
+<span class="hljs-attr">id</span> = <span class="hljs-string">"your-kv-namespace-id"</span>
+</code></pre>
+<hr>
+<h3>Issue 5: CORS Errors for SPA Applications</h3>
+<p><strong>Problem</strong>: CORS errors when auth API is on different origin than frontend.</p>
+<p><strong>Symptoms</strong>: <code>Access-Control-Allow-Origin</code> errors in browser console.</p>
+<p><strong>Solution</strong>: Configure CORS headers in Worker and ensure <code>trustedOrigins</code> match:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { cors } <span class="hljs-keyword">from</span> <span class="hljs-string">"hono/cors"</span>;
+
+<span class="hljs-comment">// CRITICAL: Both must match frontend origin exactly</span>
+app.<span class="hljs-title function_">use</span>(
+  <span class="hljs-string">"/api/auth/*"</span>,
+  <span class="hljs-title function_">cors</span>({
+    <span class="hljs-attr">origin</span>: <span class="hljs-string">"http://localhost:5173"</span>, <span class="hljs-comment">// Frontend URL (no trailing slash)</span>
+    <span class="hljs-attr">credentials</span>: <span class="hljs-literal">true</span>, <span class="hljs-comment">// Allow cookies</span>
+    <span class="hljs-attr">allowMethods</span>: [<span class="hljs-string">"GET"</span>, <span class="hljs-string">"POST"</span>, <span class="hljs-string">"PUT"</span>, <span class="hljs-string">"DELETE"</span>, <span class="hljs-string">"OPTIONS"</span>],
+  })
+);
+
+<span class="hljs-comment">// And in better-auth config</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">trustedOrigins</span>: [<span class="hljs-string">"http://localhost:5173"</span>], <span class="hljs-comment">// Same as CORS origin</span>
+  <span class="hljs-comment">// ...</span>
+});
+</code></pre>
+<p><strong>Common Mistakes</strong>:</p>
+<ul>
+<li>Typo in origin URL (trailing slash, http vs https, wrong port)</li>
+<li>Mismatched origins between CORS config and <code>trustedOrigins</code></li>
+<li>CORS middleware registered AFTER auth routes (must be before)</li>
+</ul>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7434">GitHub Issue #7434</a></p>
+<hr>
+<h3>Issue 6: OAuth Redirect URI Mismatch</h3>
+<p><strong>Problem</strong>: Social sign-in fails with "redirect_uri_mismatch" error.</p>
+<p><strong>Symptoms</strong>: Google/GitHub OAuth returns error after user consent.</p>
+<p><strong>Solution</strong>: Ensure exact match in OAuth provider settings:</p>
+<pre><code>Provider setting: https://yourdomain.com/api/auth/callback/google
+better-auth URL:  https://yourdomain.com/api/auth/callback/google
+
+❌ Wrong: http vs https, trailing slash, subdomain mismatch
+✅ Right: Exact character-for-character match
+</code></pre>
+<p><strong>Check better-auth callback URL</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// It's always: {baseURL}/api/auth/callback/{provider}</span>
+<span class="hljs-keyword">const</span> callbackURL = <span class="hljs-string">`<span class="hljs-subst">${env.BETTER_AUTH_URL}</span>/api/auth/callback/google`</span>;
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">"Configure this URL in Google Console:"</span>, callbackURL);
+</code></pre>
+<hr>
+<h3>Issue 7: Missing Dependencies</h3>
+<p><strong>Problem</strong>: TypeScript errors or runtime errors about missing packages.</p>
+<p><strong>Symptoms</strong>: <code>Cannot find module 'drizzle-orm'</code> or similar.</p>
+<p><strong>Solution</strong>: Install all required packages:</p>
+<p><strong>For Drizzle approach</strong>:</p>
+<pre><code class="hljs language-bash">npm install better-auth drizzle-orm drizzle-kit @cloudflare/workers-types
+</code></pre>
+<p><strong>For Kysely approach</strong>:</p>
+<pre><code class="hljs language-bash">npm install better-auth kysely kysely-d1 @cloudflare/workers-types
+</code></pre>
+<hr>
+<h3>Issue 8: Email Verification Not Sending</h3>
+<p><strong>Problem</strong>: Email verification links never arrive.</p>
+<p><strong>Symptoms</strong>: User signs up, but no email received.</p>
+<p><strong>Solution</strong>: Implement <code>sendVerificationEmail</code> handler:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">database</span>: <span class="hljs-comment">/* ... */</span>,
+  <span class="hljs-attr">emailAndPassword</span>: {
+    <span class="hljs-attr">enabled</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">requireEmailVerification</span>: <span class="hljs-literal">true</span>,
+  },
+  <span class="hljs-attr">emailVerification</span>: {
+    <span class="hljs-attr">sendVerificationEmail</span>: <span class="hljs-title function_">async</span> ({ user, url }) =&gt; {
+      <span class="hljs-comment">// Use your email service (SendGrid, Resend, etc.)</span>
+      <span class="hljs-keyword">await</span> <span class="hljs-title function_">sendEmail</span>({
+        <span class="hljs-attr">to</span>: user.<span class="hljs-property">email</span>,
+        <span class="hljs-attr">subject</span>: <span class="hljs-string">"Verify your email"</span>,
+        <span class="hljs-attr">html</span>: <span class="hljs-string">`
+          &lt;p&gt;Click the link below to verify your email:&lt;/p&gt;
+          &lt;a href="<span class="hljs-subst">${url}</span>"&gt;Verify Email&lt;/a&gt;
+        `</span>,
+      });
+    },
+    <span class="hljs-attr">sendOnSignUp</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">autoSignInAfterVerification</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">expiresIn</span>: <span class="hljs-number">3600</span>, <span class="hljs-comment">// 1 hour</span>
+  },
+});
+</code></pre>
+<p><strong>For Cloudflare</strong>: Use Cloudflare Email Routing or external service (Resend, SendGrid).</p>
+<hr>
+<h3>Issue 9: Session Expires Too Quickly</h3>
+<p><strong>Problem</strong>: Session expires unexpectedly or never expires.</p>
+<p><strong>Symptoms</strong>: User logged out unexpectedly or session persists after logout.</p>
+<p><strong>Solution</strong>: Configure session expiration:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">database</span>: <span class="hljs-comment">/* ... */</span>,
+  <span class="hljs-attr">session</span>: {
+    <span class="hljs-attr">expiresIn</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span> * <span class="hljs-number">7</span>, <span class="hljs-comment">// 7 days (in seconds)</span>
+    <span class="hljs-attr">updateAge</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span>, <span class="hljs-comment">// Update session every 24 hours</span>
+  },
+});
+</code></pre>
+<hr>
+<h3>Issue 10: Social Provider Missing User Data</h3>
+<p><strong>Problem</strong>: Social sign-in succeeds but missing user data (name, avatar).</p>
+<p><strong>Symptoms</strong>: <code>session.user.name</code> is null after Google/GitHub sign-in.</p>
+<p><strong>Solution</strong>: Request additional scopes:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">socialProviders</span>: {
+  <span class="hljs-attr">google</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">GOOGLE_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">GOOGLE_CLIENT_SECRET</span>,
+    <span class="hljs-attr">scope</span>: [<span class="hljs-string">"openid"</span>, <span class="hljs-string">"email"</span>, <span class="hljs-string">"profile"</span>], <span class="hljs-comment">// Include 'profile' for name/image</span>
+  },
+  <span class="hljs-attr">github</span>: {
+    <span class="hljs-attr">clientId</span>: env.<span class="hljs-property">GITHUB_CLIENT_ID</span>,
+    <span class="hljs-attr">clientSecret</span>: env.<span class="hljs-property">GITHUB_CLIENT_SECRET</span>,
+    <span class="hljs-attr">scope</span>: [<span class="hljs-string">"user:email"</span>, <span class="hljs-string">"read:user"</span>], <span class="hljs-comment">// 'read:user' for full profile</span>
+  },
+}
+</code></pre>
+<hr>
+<h3>Issue 11: TypeScript Errors with Drizzle Schema</h3>
+<p><strong>Problem</strong>: TypeScript complains about schema types.</p>
+<p><strong>Symptoms</strong>: <code>Type 'DrizzleD1Database' is not assignable to...</code></p>
+<p><strong>Solution</strong>: Export proper types from database:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// src/db/index.ts</span>
+<span class="hljs-keyword">import</span> { drizzle, <span class="hljs-keyword">type</span> <span class="hljs-title class_">DrizzleD1Database</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"drizzle-orm/d1"</span>;
+<span class="hljs-keyword">import</span> * <span class="hljs-keyword">as</span> schema <span class="hljs-keyword">from</span> <span class="hljs-string">"./schema"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">type</span> <span class="hljs-title class_">Database</span> = <span class="hljs-title class_">DrizzleD1Database</span>&lt;<span class="hljs-keyword">typeof</span> schema&gt;;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">createDatabase</span>(<span class="hljs-params"><span class="hljs-attr">d1</span>: D1Database</span>): <span class="hljs-title class_">Database</span> {
+  <span class="hljs-keyword">return</span> <span class="hljs-title function_">drizzle</span>(d1, { schema });
+}
+</code></pre>
+<hr>
+<h3>Issue 12: Wrangler Dev Mode Not Working</h3>
+<p><strong>Problem</strong>: <code>wrangler dev</code> fails with database errors.</p>
+<p><strong>Symptoms</strong>: "Database not found" or migration errors in local dev.</p>
+<p><strong>Solution</strong>: Apply migrations locally first:</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Apply migrations to local D1</span>
+wrangler d1 migrations apply my-app-db --<span class="hljs-built_in">local</span>
+
+<span class="hljs-comment"># Then run dev server</span>
+wrangler dev
+</code></pre>
+<hr>
+<h3>Issue 13: User Data Updates Not Reflecting in UI (with TanStack Query)</h3>
+<p><strong>Problem</strong>: After updating user data (e.g., avatar, name), changes don't appear in <code>useSession()</code> despite calling <code>queryClient.invalidateQueries()</code>.</p>
+<p><strong>Symptoms</strong>: Avatar image or user profile data appears stale after successful update. TanStack Query cache shows updated data, but better-auth session still shows old values.</p>
+<p><strong>Root Cause</strong>: better-auth uses <strong>nanostores</strong> for session state management, not TanStack Query. Calling <code>queryClient.invalidateQueries()</code> only invalidates React Query cache, not the better-auth nanostore.</p>
+<p><strong>Solution</strong>: Manually notify the nanostore after updating user data:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Update user data</span>
+<span class="hljs-keyword">const</span> { data, error } = <span class="hljs-keyword">await</span> authClient.<span class="hljs-title function_">updateUser</span>({
+  <span class="hljs-attr">image</span>: newAvatarUrl,
+  <span class="hljs-attr">name</span>: newName
+})
+
+<span class="hljs-keyword">if</span> (!error) {
+  <span class="hljs-comment">// Manually invalidate better-auth session state</span>
+  authClient.<span class="hljs-property">$store</span>.<span class="hljs-title function_">notify</span>(<span class="hljs-string">'$sessionSignal'</span>)
+
+  <span class="hljs-comment">// Optional: Also invalidate React Query if using it for other data</span>
+  queryClient.<span class="hljs-title function_">invalidateQueries</span>({ <span class="hljs-attr">queryKey</span>: [<span class="hljs-string">'user-profile'</span>] })
+}
+</code></pre>
+<p><strong>When to use</strong>:</p>
+<ul>
+<li>Using better-auth + TanStack Query together</li>
+<li>Updating user profile fields (name, image, email)</li>
+<li>Any operation that modifies session user data client-side</li>
+</ul>
+<p><strong>Alternative</strong>: Call <code>refetch()</code> from <code>useSession()</code>, but <code>$store.notify()</code> is more direct:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> { <span class="hljs-attr">data</span>: session, refetch } = authClient.<span class="hljs-title function_">useSession</span>()
+<span class="hljs-comment">// After update</span>
+<span class="hljs-keyword">await</span> <span class="hljs-title function_">refetch</span>()
+</code></pre>
+<p><strong>Note</strong>: <code>$store</code> is an undocumented internal API. This pattern is production-validated but may change in future better-auth versions.</p>
+<p><strong>Source</strong>: Community-discovered pattern, production use verified</p>
+<hr>
+<h3>Issue 14: apiKey Table Schema Mismatch with D1</h3>
+<p><strong>Problem</strong>: better-auth CLI (<code>npx @better-auth/cli generate</code>) fails with "Failed to initialize database adapter" when using D1.</p>
+<p><strong>Symptoms</strong>: CLI cannot connect to D1 to introspect schema. Running migrations through CLI doesn't work.</p>
+<p><strong>Root Cause</strong>: The CLI expects a direct SQLite connection, but D1 requires Cloudflare's binding API.</p>
+<p><strong>Solution</strong>: Skip the CLI and create migrations manually using the documented apiKey schema:</p>
+<pre><code class="hljs language-sql"><span class="hljs-keyword">CREATE TABLE</span> api_key (
+  id TEXT <span class="hljs-keyword">PRIMARY KEY</span> <span class="hljs-keyword">NOT NULL</span>,
+  user_id TEXT <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">REFERENCES</span> <span class="hljs-keyword">user</span>(id) <span class="hljs-keyword">ON</span> <span class="hljs-keyword">DELETE</span> CASCADE,
+  name TEXT,
+  <span class="hljs-keyword">start</span> TEXT,
+  prefix TEXT,
+  key TEXT <span class="hljs-keyword">NOT NULL</span>,
+  enabled <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">DEFAULT</span> <span class="hljs-number">1</span>,
+  rate_limit_enabled <span class="hljs-type">INTEGER</span>,
+  rate_limit_time_window <span class="hljs-type">INTEGER</span>,
+  rate_limit_max <span class="hljs-type">INTEGER</span>,
+  request_count <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">DEFAULT</span> <span class="hljs-number">0</span>,
+  last_request <span class="hljs-type">INTEGER</span>,
+  remaining <span class="hljs-type">INTEGER</span>,
+  refill_interval <span class="hljs-type">INTEGER</span>,
+  refill_amount <span class="hljs-type">INTEGER</span>,
+  last_refill_at <span class="hljs-type">INTEGER</span>,
+  expires_at <span class="hljs-type">INTEGER</span>,
+  permissions TEXT,
+  metadata TEXT,
+  created_at <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">NOT NULL</span>,
+  updated_at <span class="hljs-type">INTEGER</span> <span class="hljs-keyword">NOT NULL</span>
+);
+</code></pre>
+<p><strong>Key Points</strong>:</p>
+<ul>
+<li>The table has exactly <strong>21 columns</strong> (as of better-auth v1.4+)</li>
+<li>Column names use <code>snake_case</code> (e.g., <code>rate_limit_time_window</code>, not <code>rateLimitTimeWindow</code>)</li>
+<li>D1 doesn't support <code>ALTER TABLE DROP COLUMN</code> - if schema drifts, use fresh migration pattern (drop and recreate tables)</li>
+<li>In Drizzle adapter config, use <code>apikey</code> (lowercase) as the table name mapping</li>
+</ul>
+<p><strong>Fresh Migration Pattern for D1</strong>:</p>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- Drop in reverse dependency order</span>
+<span class="hljs-keyword">DROP</span> <span class="hljs-keyword">TABLE</span> IF <span class="hljs-keyword">EXISTS</span> api_key;
+<span class="hljs-keyword">DROP</span> <span class="hljs-keyword">TABLE</span> IF <span class="hljs-keyword">EXISTS</span> session;
+<span class="hljs-comment">-- ... other tables</span>
+
+<span class="hljs-comment">-- Recreate with clean schema</span>
+<span class="hljs-keyword">CREATE TABLE</span> api_key (...);
+</code></pre>
+<p><strong>Source</strong>: Production debugging with D1 + better-auth apiKey plugin</p>
+<hr>
+<h3>Issue 15: Admin Plugin Requires DB Role (Dual-Auth)</h3>
+<p><strong>Problem</strong>: Admin plugin methods like <code>listUsers</code> fail with "You are not allowed to list users" even though your middleware passes.</p>
+<p><strong>Symptoms</strong>: Custom <code>requireAdmin</code> middleware (checking ADMIN_EMAILS env var) passes, but <code>auth.api.listUsers()</code> returns 403.</p>
+<p><strong>Root Cause</strong>: better-auth admin plugin has <strong>two</strong> authorization layers:</p>
+<ol>
+<li><strong>Your middleware</strong> - Custom check (e.g., ADMIN_EMAILS)</li>
+<li><strong>better-auth internal</strong> - Checks <code>user.role === 'admin'</code> in database</li>
+</ol>
+<p>Both must pass for admin plugin methods to work.</p>
+<p><strong>Solution</strong>: Set user role to 'admin' in the database:</p>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- Fix for existing users</span>
+<span class="hljs-keyword">UPDATE</span> <span class="hljs-keyword">user</span> <span class="hljs-keyword">SET</span> role <span class="hljs-operator">=</span> <span class="hljs-string">'admin'</span> <span class="hljs-keyword">WHERE</span> email <span class="hljs-operator">=</span> <span class="hljs-string">'admin@example.com'</span>;
+</code></pre>
+<p>Or use the admin UI/API to set roles after initial setup.</p>
+<p><strong>Why</strong>: The admin plugin's <code>listUsers</code>, <code>banUser</code>, <code>impersonateUser</code>, etc. all check <code>user.role</code> in the database, not your custom middleware logic.</p>
+<p><strong>Source</strong>: Production debugging - misleading error message led to root cause discovery via <code>wrangler tail</code></p>
+<hr>
+<h3>Issue 16: Organization/Team updated_at Must Be Nullable</h3>
+<p><strong>Problem</strong>: Organization creation fails with SQL constraint error even though API returns "slug already exists".</p>
+<p><strong>Symptoms</strong>:</p>
+<ul>
+<li>Error message says "An organization with this slug already exists"</li>
+<li>Database table is actually empty</li>
+<li><code>wrangler tail</code> shows: <code>Failed query: insert into "organization" ... values (?, ?, ?, null, null, ?, null)</code></li>
+</ul>
+<p><strong>Root Cause</strong>: better-auth inserts <code>null</code> for <code>updated_at</code> on creation (only sets it on updates). If your schema has <code>NOT NULL</code> constraint, insert fails.</p>
+<p><strong>Solution</strong>: Make <code>updated_at</code> nullable in both schema and migrations:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Drizzle schema - CORRECT</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> organization = <span class="hljs-title function_">sqliteTable</span>(<span class="hljs-string">'organization'</span>, {
+  <span class="hljs-comment">// ...</span>
+  <span class="hljs-attr">updatedAt</span>: <span class="hljs-title function_">integer</span>(<span class="hljs-string">'updated_at'</span>, { <span class="hljs-attr">mode</span>: <span class="hljs-string">'timestamp'</span> }), <span class="hljs-comment">// No .notNull()</span>
+});
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> team = <span class="hljs-title function_">sqliteTable</span>(<span class="hljs-string">'team'</span>, {
+  <span class="hljs-comment">// ...</span>
+  <span class="hljs-attr">updatedAt</span>: <span class="hljs-title function_">integer</span>(<span class="hljs-string">'updated_at'</span>, { <span class="hljs-attr">mode</span>: <span class="hljs-string">'timestamp'</span> }), <span class="hljs-comment">// No .notNull()</span>
+});
+</code></pre>
+<pre><code class="hljs language-sql"><span class="hljs-comment">-- Migration - CORRECT</span>
+<span class="hljs-keyword">CREATE TABLE</span> organization (
+  <span class="hljs-comment">-- ...</span>
+  updated_at <span class="hljs-type">INTEGER</span>  <span class="hljs-comment">-- No NOT NULL</span>
+);
+</code></pre>
+<p><strong>Applies to</strong>: <code>organization</code> and <code>team</code> tables (possibly other plugin tables)</p>
+<p><strong>Source</strong>: Production debugging - <code>wrangler tail</code> revealed actual SQL error behind misleading "slug exists" message</p>
+<hr>
+<h3>Issue 17: API Response Double-Nesting (listMembers, etc.)</h3>
+<p><strong>Problem</strong>: Custom API endpoints return double-nested data like <code>{ members: { members: [...], total: N } }</code>.</p>
+<p><strong>Symptoms</strong>: UI shows "undefined" for counts, empty lists despite data existing.</p>
+<p><strong>Root Cause</strong>: better-auth methods like <code>listMembers</code> return <code>{ members: [...], total: N }</code>. Wrapping with <code>c.json({ members: result })</code> creates double nesting.</p>
+<p><strong>Solution</strong>: Extract the array from better-auth response:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ WRONG - Double nesting</span>
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">listMembers</span>({ ... });
+<span class="hljs-keyword">return</span> c.<span class="hljs-title function_">json</span>({ <span class="hljs-attr">members</span>: result });
+<span class="hljs-comment">// Returns: { members: { members: [...], total: N } }</span>
+
+<span class="hljs-comment">// ✅ CORRECT - Extract array</span>
+<span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> auth.<span class="hljs-property">api</span>.<span class="hljs-title function_">listMembers</span>({ ... });
+<span class="hljs-keyword">const</span> members = result?.<span class="hljs-property">members</span> || [];
+<span class="hljs-keyword">return</span> c.<span class="hljs-title function_">json</span>({ members });
+<span class="hljs-comment">// Returns: { members: [...] }</span>
+</code></pre>
+<p><strong>Affected methods</strong> (return objects, not arrays):</p>
+<ul>
+<li><code>listMembers</code> → <code>{ members: [...], total: N }</code></li>
+<li><code>listUsers</code> → <code>{ users: [...], total: N, limit: N }</code></li>
+<li><code>listOrganizations</code> → <code>{ organizations: [...] }</code> (check structure)</li>
+<li><code>listInvitations</code> → <code>{ invitations: [...] }</code></li>
+</ul>
+<p><strong>Pattern</strong>: Always check better-auth method return types before wrapping in your API response.</p>
+<p><strong>Source</strong>: Production debugging - UI showed "undefined" count, API inspection revealed nesting issue</p>
+<hr>
+<h3>Issue 18: Expo Client fromJSONSchema Crash (v1.4.16)</h3>
+<p><strong>Problem</strong>: Importing <code>expoClient</code> from <code>@better-auth/expo/client</code> crashes with <code>TypeError: Cannot read property 'fromJSONSchema' of undefined</code> on v1.4.16.</p>
+<p><strong>Symptoms</strong>: Runtime crash immediately when importing expoClient in React Native/Expo apps.</p>
+<p><strong>Root Cause</strong>: Regression introduced after PR #6933 (cookie-based OAuth state fix for Expo). One of 3 commits after f4a9f15 broke the build.</p>
+<p><strong>Solution</strong>:</p>
+<ul>
+<li><strong>Temporary</strong>: Use continuous build at commit <code>f4a9f15</code> (pre-regression)</li>
+<li><strong>Permanent</strong>: Wait for fix (issue #7491 open as of 2026-01-20)</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Crashes on v1.4.16</span>
+<span class="hljs-keyword">import</span> { expoClient } <span class="hljs-keyword">from</span> <span class="hljs-string">'@better-auth/expo/client'</span>
+
+<span class="hljs-comment">// Workaround: Use continuous build at f4a9f15</span>
+<span class="hljs-comment">// Or wait for fix in next release</span>
+</code></pre>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7491">GitHub Issue #7491</a></p>
+<hr>
+<h3>Issue 19: additionalFields string[] Returns Stringified JSON</h3>
+<p><strong>Problem</strong>: After v1.4.12, <code>additionalFields</code> with <code>type: 'string[]'</code> return stringified arrays (<code>'["a","b"]'</code>) instead of native arrays when querying via Drizzle directly.</p>
+<p><strong>Symptoms</strong>: <code>user.notificationTokens</code> is a string, not an array. Code expecting arrays breaks.</p>
+<p><strong>Root Cause</strong>: In Drizzle adapter, <code>string[]</code> fields are stored with <code>mode: 'json'</code>, which expects arrays. But better-auth v1.4.4+ passes strings to Drizzle, causing double-stringification. When querying <strong>directly via Drizzle</strong>, the value is a string, but when using <strong>better-auth <code>internalAdapter</code></strong>, a transformer correctly returns an array.</p>
+<p><strong>Solution</strong>:</p>
+<ol>
+<li><strong>Use better-auth <code>internalAdapter</code></strong> instead of querying Drizzle directly (has transformer)</li>
+<li><strong>Change Drizzle schema</strong> to <code>.jsonb()</code> for string[] fields</li>
+<li><strong>Manually parse</strong> JSON strings until fixed</li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Config</span>
+<span class="hljs-attr">additionalFields</span>: {
+  <span class="hljs-attr">notificationTokens</span>: {
+    <span class="hljs-attr">type</span>: <span class="hljs-string">'string[]'</span>,
+    <span class="hljs-attr">required</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">input</span>: <span class="hljs-literal">true</span>,
+  },
+}
+
+<span class="hljs-comment">// Create user</span>
+<span class="hljs-attr">notificationTokens</span>: [<span class="hljs-string">'token1'</span>, <span class="hljs-string">'token2'</span>]
+
+<span class="hljs-comment">// Result in DB (when querying via Drizzle directly)</span>
+<span class="hljs-comment">// '["token1","token2"]' (string, not array)</span>
+</code></pre>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7440">GitHub Issue #7440</a></p>
+<hr>
+<h3>Issue 20: additionalFields "returned" Property Blocks Input</h3>
+<p><strong>Problem</strong>: Setting <code>returned: false</code> on <code>additionalFields</code> prevents field from being saved via API, even with <code>input: true</code>.</p>
+<p><strong>Symptoms</strong>: Field never saved to database when creating/updating via API endpoints.</p>
+<p><strong>Root Cause</strong>: The <code>returned: false</code> property blocks both read AND write operations, not just reads as intended. The <code>input: true</code> property should control write access independently.</p>
+<p><strong>Solution</strong>:</p>
+<ul>
+<li>Don't use <code>returned: false</code> if you need API write access</li>
+<li>Write via server-side methods (<code>auth.api.*</code>) instead</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Organization plugin config</span>
+<span class="hljs-attr">additionalFields</span>: {
+  <span class="hljs-attr">secretField</span>: {
+    <span class="hljs-attr">type</span>: <span class="hljs-string">'string'</span>,
+    <span class="hljs-attr">required</span>: <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">input</span>: <span class="hljs-literal">true</span>,      <span class="hljs-comment">// Should allow API writes</span>
+    <span class="hljs-attr">returned</span>: <span class="hljs-literal">false</span>,  <span class="hljs-comment">// Should only block reads, but blocks writes too</span>
+  },
+}
+
+<span class="hljs-comment">// API request to create organization</span>
+<span class="hljs-comment">// secretField is never saved to database</span>
+</code></pre>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7489">GitHub Issue #7489</a></p>
+<hr>
+<h3>Issue 21: freshAge Based on Creation Time, Not Activity</h3>
+<p><strong>Problem</strong>: <code>session.freshAge</code> checks time-since-creation, NOT recent activity. Active sessions become "not fresh" after <code>freshAge</code> elapses, even if used constantly.</p>
+<p><strong>Symptoms</strong>: "Fresh session required" endpoints reject valid active sessions.</p>
+<p><strong>Why It Happens</strong>: The <code>freshSessionMiddleware</code> checks <code>Date.now() - (session.updatedAt || session.createdAt)</code>, but <code>updatedAt</code> only changes when the session is refreshed based on <code>updateAge</code>. If <code>updateAge &gt; freshAge</code>, the session becomes "not fresh" before <code>updatedAt</code> is bumped.</p>
+<p><strong>Solution</strong>:</p>
+<ol>
+<li><strong>Set <code>updateAge &lt;= freshAge</code></strong> to ensure freshness is updated before expiry</li>
+<li><strong>Avoid "fresh session required"</strong> gating for long-lived sessions</li>
+<li><strong>Accept as design</strong>: freshAge is strictly time-since-creation (maintainer confirmed)</li>
+</ol>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Config</span>
+<span class="hljs-attr">session</span>: {
+  <span class="hljs-attr">expiresIn</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span> * <span class="hljs-number">7</span>,    <span class="hljs-comment">// 7 days</span>
+  <span class="hljs-attr">freshAge</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span>,          <span class="hljs-comment">// 24 hours</span>
+  <span class="hljs-attr">updateAge</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">24</span> * <span class="hljs-number">3</span>,     <span class="hljs-comment">// 3 days (&gt; freshAge!) ⚠️ PROBLEM</span>
+
+  <span class="hljs-comment">// CORRECT - updateAge &lt;= freshAge</span>
+  <span class="hljs-attr">updateAge</span>: <span class="hljs-number">60</span> * <span class="hljs-number">60</span> * <span class="hljs-number">12</span>,         <span class="hljs-comment">// 12 hours (&lt; freshAge)</span>
+}
+
+<span class="hljs-comment">// Timeline with bad config:</span>
+<span class="hljs-comment">// T+0h: User signs in (createdAt = now)</span>
+<span class="hljs-comment">// T+12h: User makes requests (session active, still fresh)</span>
+<span class="hljs-comment">// T+25h: User makes request (session active, BUT NOT FRESH - freshAge elapsed)</span>
+<span class="hljs-comment">// Result: "Fresh session required" endpoints reject active session</span>
+</code></pre>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7472">GitHub Issue #7472</a></p>
+<hr>
+<h3>Issue 22: OAuth Token Endpoints Return Wrapped JSON</h3>
+<p><strong>Problem</strong>: OAuth 2.1 and OIDC token endpoints return <code>{ "response": { ...tokens... } }</code> instead of spec-compliant top-level JSON. OAuth clients expect <code>{ "access_token": "...", "token_type": "bearer" }</code> at root.</p>
+<p><strong>Symptoms</strong>: OAuth clients fail with <code>Bearer undefined</code> or <code>invalid_token</code>.</p>
+<p><strong>Root Cause</strong>: The endpoint pipeline returns <code>{ response, headers, status }</code> for internal use, which gets serialized directly for HTTP requests. This breaks OAuth/OIDC spec requirements.</p>
+<p><strong>Solution</strong>:</p>
+<ul>
+<li><strong>Temporary</strong>: Manually unwrap <code>.response</code> field on client</li>
+<li><strong>Permanent</strong>: Wait for fix (issue #7355 open, accepting contributions)</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Expected (spec-compliant)</span>
+{ <span class="hljs-string">"access_token"</span>: <span class="hljs-string">"..."</span>, <span class="hljs-string">"token_type"</span>: <span class="hljs-string">"bearer"</span>, <span class="hljs-string">"expires_in"</span>: <span class="hljs-number">3600</span> }
+
+<span class="hljs-comment">// Actual (wrapped)</span>
+{ <span class="hljs-string">"response"</span>: { <span class="hljs-string">"access_token"</span>: <span class="hljs-string">"..."</span>, <span class="hljs-string">"token_type"</span>: <span class="hljs-string">"bearer"</span>, <span class="hljs-string">"expires_in"</span>: <span class="hljs-number">3600</span> } }
+
+<span class="hljs-comment">// Result: OAuth clients fail to parse, send `Bearer undefined`</span>
+</code></pre>
+<p><strong>Source</strong>: <a href="https://github.com/better-auth/better-auth/issues/7355">GitHub Issue #7355</a></p>
+<hr>
+<h2>Migration Guides</h2>
+<h3>From Clerk</h3>
+<p><strong>Key differences</strong>:</p>
+<ul>
+<li>Clerk: Third-party service → better-auth: Self-hosted</li>
+<li>Clerk: Proprietary → better-auth: Open source</li>
+<li>Clerk: Monthly cost → better-auth: Free</li>
+</ul>
+<p><strong>Migration steps</strong>:</p>
+<ol>
+<li><strong>Export user data</strong> from Clerk (CSV or API)</li>
+<li><strong>Import into better-auth database</strong>:<!-- -->
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// migration script</span>
+<span class="hljs-keyword">const</span> clerkUsers = <span class="hljs-keyword">await</span> <span class="hljs-title function_">fetchClerkUsers</span>();
+
+<span class="hljs-keyword">for</span> (<span class="hljs-keyword">const</span> clerkUser <span class="hljs-keyword">of</span> clerkUsers) {
+  <span class="hljs-keyword">await</span> db.<span class="hljs-title function_">insert</span>(user).<span class="hljs-title function_">values</span>({
+    <span class="hljs-attr">id</span>: clerkUser.<span class="hljs-property">id</span>,
+    <span class="hljs-attr">email</span>: clerkUser.<span class="hljs-property">email</span>,
+    <span class="hljs-attr">emailVerified</span>: clerkUser.<span class="hljs-property">email_verified</span>,
+    <span class="hljs-attr">name</span>: clerkUser.<span class="hljs-property">first_name</span> + <span class="hljs-string">" "</span> + clerkUser.<span class="hljs-property">last_name</span>,
+    <span class="hljs-attr">image</span>: clerkUser.<span class="hljs-property">profile_image_url</span>,
+  });
+}
+</code></pre>
+</li>
+<li><strong>Replace Clerk SDK</strong> with better-auth client:<!-- -->
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Before (Clerk)</span>
+<span class="hljs-keyword">import</span> { useUser } <span class="hljs-keyword">from</span> <span class="hljs-string">"@clerk/nextjs"</span>;
+<span class="hljs-keyword">const</span> { user } = <span class="hljs-title function_">useUser</span>();
+
+<span class="hljs-comment">// After (better-auth)</span>
+<span class="hljs-keyword">import</span> { authClient } <span class="hljs-keyword">from</span> <span class="hljs-string">"@/lib/auth-client"</span>;
+<span class="hljs-keyword">const</span> { <span class="hljs-attr">data</span>: session } = authClient.<span class="hljs-title function_">useSession</span>();
+<span class="hljs-keyword">const</span> user = session?.<span class="hljs-property">user</span>;
+</code></pre>
+</li>
+<li><strong>Update middleware</strong> for session verification</li>
+<li><strong>Configure social providers</strong> (same OAuth apps, different config)</li>
+</ol>
+<hr>
+<h3>From Auth.js (NextAuth)</h3>
+<p><strong>Key differences</strong>:</p>
+<ul>
+<li>Auth.js: Limited features → better-auth: Comprehensive (2FA, orgs, etc.)</li>
+<li>Auth.js: Callbacks-heavy → better-auth: Plugin-based</li>
+<li>Auth.js: Session handling varies → better-auth: Consistent</li>
+</ul>
+<p><strong>Migration steps</strong>:</p>
+<ol>
+<li><strong>Database schema</strong>: Auth.js and better-auth use similar schemas, but column names differ</li>
+<li><strong>Replace configuration</strong>:<!-- -->
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Before (Auth.js)</span>
+<span class="hljs-keyword">import</span> <span class="hljs-title class_">NextAuth</span> <span class="hljs-keyword">from</span> <span class="hljs-string">"next-auth"</span>;
+<span class="hljs-keyword">import</span> <span class="hljs-title class_">GoogleProvider</span> <span class="hljs-keyword">from</span> <span class="hljs-string">"next-auth/providers/google"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-title class_">NextAuth</span>({
+  <span class="hljs-attr">providers</span>: [<span class="hljs-title class_">GoogleProvider</span>({ <span class="hljs-comment">/* ... */</span> })],
+});
+
+<span class="hljs-comment">// After (better-auth)</span>
+<span class="hljs-keyword">import</span> { betterAuth } <span class="hljs-keyword">from</span> <span class="hljs-string">"better-auth"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> auth = <span class="hljs-title function_">betterAuth</span>({
+  <span class="hljs-attr">socialProviders</span>: {
+    <span class="hljs-attr">google</span>: { <span class="hljs-comment">/* ... */</span> },
+  },
+});
+</code></pre>
+</li>
+<li><strong>Update client hooks</strong>:<!-- -->
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Before</span>
+<span class="hljs-keyword">import</span> { useSession } <span class="hljs-keyword">from</span> <span class="hljs-string">"next-auth/react"</span>;
+
+<span class="hljs-comment">// After</span>
+<span class="hljs-keyword">import</span> { authClient } <span class="hljs-keyword">from</span> <span class="hljs-string">"@/lib/auth-client"</span>;
+<span class="hljs-keyword">const</span> { <span class="hljs-attr">data</span>: session } = authClient.<span class="hljs-title function_">useSession</span>();
+</code></pre>
+</li>
+</ol>
+<hr>
+<h2>Additional Resources</h2>
+<h3>Official Documentation</h3>
+<ul>
+<li><strong>Homepage</strong>: https://better-auth.com</li>
+<li><strong>Introduction</strong>: https://www.better-auth.com/docs/introduction</li>
+<li><strong>Installation</strong>: https://www.better-auth.com/docs/installation</li>
+<li><strong>Basic Usage</strong>: https://www.better-auth.com/docs/basic-usage</li>
+</ul>
+<h3>Core Concepts</h3>
+<ul>
+<li><strong>Session Management</strong>: https://www.better-auth.com/docs/concepts/session-management</li>
+<li><strong>Users &amp; Accounts</strong>: https://www.better-auth.com/docs/concepts/users-accounts</li>
+<li><strong>Client SDK</strong>: https://www.better-auth.com/docs/concepts/client</li>
+<li><strong>Plugins System</strong>: https://www.better-auth.com/docs/concepts/plugins</li>
+</ul>
+<h3>Authentication Methods</h3>
+<ul>
+<li><strong>Email &amp; Password</strong>: https://www.better-auth.com/docs/authentication/email-password</li>
+<li><strong>OAuth Providers</strong>: https://www.better-auth.com/docs/concepts/oauth</li>
+</ul>
+<h3>Plugin Documentation</h3>
+<p><strong>Core Plugins</strong>:</p>
+<ul>
+<li><strong>2FA (Two-Factor)</strong>: https://www.better-auth.com/docs/plugins/2fa</li>
+<li><strong>Organization</strong>: https://www.better-auth.com/docs/plugins/organization</li>
+<li><strong>Admin</strong>: https://www.better-auth.com/docs/plugins/admin</li>
+<li><strong>Multi-Session</strong>: https://www.better-auth.com/docs/plugins/multi-session</li>
+<li><strong>API Key</strong>: https://www.better-auth.com/docs/plugins/api-key</li>
+<li><strong>Generic OAuth</strong>: https://www.better-auth.com/docs/plugins/generic-oauth</li>
+</ul>
+<p><strong>Passwordless Plugins</strong>:</p>
+<ul>
+<li><strong>Passkey</strong>: https://www.better-auth.com/docs/plugins/passkey</li>
+<li><strong>Magic Link</strong>: https://www.better-auth.com/docs/plugins/magic-link</li>
+<li><strong>Email OTP</strong>: https://www.better-auth.com/docs/plugins/email-otp</li>
+<li><strong>Phone Number</strong>: https://www.better-auth.com/docs/plugins/phone-number</li>
+<li><strong>Anonymous</strong>: https://www.better-auth.com/docs/plugins/anonymous</li>
+</ul>
+<p><strong>Advanced Plugins</strong>:</p>
+<ul>
+<li><strong>Username</strong>: https://www.better-auth.com/docs/plugins/username</li>
+<li><strong>JWT</strong>: https://www.better-auth.com/docs/plugins/jwt</li>
+<li><strong>OpenAPI</strong>: https://www.better-auth.com/docs/plugins/open-api</li>
+<li><strong>OIDC Provider</strong>: https://www.better-auth.com/docs/plugins/oidc-provider</li>
+<li><strong>SSO</strong>: https://www.better-auth.com/docs/plugins/sso</li>
+<li><strong>Stripe</strong>: https://www.better-auth.com/docs/plugins/stripe</li>
+<li><strong>MCP</strong>: https://www.better-auth.com/docs/plugins/mcp</li>
+</ul>
+<h3>Framework Integrations</h3>
+<ul>
+<li><strong>TanStack Start</strong>: https://www.better-auth.com/docs/integrations/tanstack</li>
+<li><strong>Expo (React Native)</strong>: https://www.better-auth.com/docs/integrations/expo</li>
+</ul>
+<h3>Community &amp; Support</h3>
+<ul>
+<li><strong>GitHub</strong>: https://github.com/better-auth/better-auth (22.4k ⭐)</li>
+<li><strong>Examples</strong>: https://github.com/better-auth/better-auth/tree/main/examples</li>
+<li><strong>Discord</strong>: https://discord.gg/better-auth</li>
+<li><strong>Changelog</strong>: https://github.com/better-auth/better-auth/releases</li>
+</ul>
+<h3>Related Documentation</h3>
+<ul>
+<li><strong>Drizzle ORM</strong>: https://orm.drizzle.team/docs/get-started-sqlite</li>
+<li><strong>Kysely</strong>: https://kysely.dev/</li>
+</ul>
+<hr>
+<h2>Production Examples</h2>
+<p><strong>Verified working D1 repositories</strong> (all use Drizzle or Kysely):</p>
+<ol>
+<li><strong>zpg6/better-auth-cloudflare</strong> - Drizzle + D1 (includes CLI)</li>
+<li><strong>zwily/example-react-router-cloudflare-d1-drizzle-better-auth</strong> - Drizzle + D1</li>
+<li><strong>foxlau/react-router-v7-better-auth</strong> - Drizzle + D1</li>
+<li><strong>matthewlynch/better-auth-react-router-cloudflare-d1</strong> - Kysely + D1</li>
+</ol>
+<p><strong>None</strong> use a direct <code>d1Adapter</code> - all require Drizzle/Kysely.</p>
+<hr>
+<h2>Version Compatibility</h2>
+<p><strong>Tested with</strong>:</p>
+<ul>
+<li><code>better-auth@1.4.10</code></li>
+<li><code>drizzle-orm@0.45.1</code></li>
+<li><code>drizzle-kit@0.31.8</code></li>
+<li><code>kysely@0.28.9</code></li>
+<li><code>kysely-d1@0.4.0</code></li>
+<li><code>@cloudflare/workers-types@latest</code></li>
+<li><code>hono@4.11.3</code></li>
+<li>Node.js 18+, Bun 1.0+</li>
+</ul>
+<p><strong>Breaking changes</strong>:</p>
+<ul>
+<li>v1.4.6: <code>allowImpersonatingAdmins</code> defaults to <code>false</code></li>
+<li>v1.4.0: ESM-only (no CommonJS)</li>
+<li>v1.3.0: Multi-team table structure change</li>
+</ul>
+<p>Check changelog: https://github.com/better-auth/better-auth/releases</p>
+<hr>
+<h2>Community Resources</h2>
+<p><strong>Cloudflare-specific guides:</strong></p>
+<ul>
+<li><a href="https://github.com/zpg6/better-auth-cloudflare">zpg6/better-auth-cloudflare</a> - Drizzle + D1 reference</li>
+<li><a href="https://hono.dev/examples/better-auth-on-cloudflare">Hono + better-auth on Cloudflare</a> - Official Hono example</li>
+<li><a href="https://dev.to/atman33/setup-better-auth-with-react-router-cloudflare-d1-2ad4">React Router + Cloudflare D1</a> - React Router v7 guide</li>
+<li><a href="https://medium.com/@dasfacc/sveltekit-better-auth-using-cloudflare-d1-and-drizzle-91d9d9a6d0b4">SvelteKit + Cloudflare D1</a> - SvelteKit guide</li>
+</ul>
+<hr>
+<p><strong>Token Efficiency</strong>:</p>
+<ul>
+<li><strong>Without skill</strong>: ~35,000 tokens (D1 adapter errors, 15+ plugins, rate limiting, session caching, database hooks, mobile integration)</li>
+<li><strong>With skill</strong>: ~8,000 tokens (focused on errors + patterns + all plugins + API reference)</li>
+<li><strong>Savings</strong>: ~77% (~27,000 tokens)</li>
+</ul>
+<p><strong>Errors prevented</strong>: 22 documented issues with exact solutions
+<strong>Key value</strong>: D1 adapter requirement, nodejs_compat flag, OAuth 2.1 Provider, Bearer/OneTap/SCIM/Anonymous plugins, rate limiting, session caching, database hooks, Expo integration, 80+ endpoint reference, additionalFields bugs, freshAge behavior, OAuth token wrapping</p>
+<hr>
+<p><strong>Last verified</strong>: 2026-01-21 | <strong>Skill version</strong>: 5.1.0 | <strong>Changes</strong>: Added 5 new issues from post-training-cutoff research (Expo fromJSONSchema crash, additionalFields string[] bug, additionalFields returned property bug, freshAge not activity-based, OAuth token wrapping). Expanded Issue #3 with Kysely CamelCasePlugin join parsing failure. Expanded Issue #5 with Hono CORS pattern. Added Cloudflare Workers DB binding constraints note. Added TanStack Start session nullability pattern. Updated to v1.4.16.</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>15</dd></div><div><dt>未压缩大小</dt><dd>176 KB</dd></div><div><dt>更新于</dt><dd>2026-06-10 13:09:42</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/t-trading/index.html"><span>wscats</span><strong>T Trading</strong><small>基于维加斯通道EMA多层通道与斐波那契回撤，提供A股和加密货币短线交易的多维度结构化技术分析和明确操作建议。</small></a><a href="../../skills/verified-agent-identity/index.html"><span>obrezhniev</span><strong>Verified Agent Identity</strong><small>用于代理的去中心化身份系统。利用Billions ERC-8004和证明注册库将代理与人类身份关联。验证并生成真实可信的凭证。</small></a><a href="../../skills/pdf-smart-tool-cn/index.html"><span>huyong2023</span><strong>Pdf Smart Tool Cn</strong><small>PDF智能处理工具 v2.1 | PDF Smart Tool. 支持PDF转换、OCR识别、合并拆分、数字签名、批量处理、水印添加、加密解密。触发词：PDF、转换、识别。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

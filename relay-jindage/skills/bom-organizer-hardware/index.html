@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 硬件BOM整理助手 Skill 详情</title><meta name="description" content="硬件BOM整理·物料清单标准化·开模件识别·IC脱敏·物料分类（电子/五金/塑胶/CNC/辅料/包装物）·命名规则编码。
+将PCB导出的草BOM整理为符合公司料号规则的标准BOM，自动判断开模件，一键生成脱敏BOM用于对外分享。输出可直接对接注塑模具比价Skill。
+触发场景：BOM整理 / 物料清单标准化 / 开模件识别 / IC脱敏 / PCB导出BOM转标准格式 / 命名规则编码。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 硬件BOM整理助手 Skill 详情"><meta property="og:description" content="硬件BOM整理·物料清单标准化·开模件识别·IC脱敏·物料分类（电子/五金/塑胶/CNC/辅料/包装物）·命名规则编码。
+将PCB导出的草BOM整理为符合公司料号规则的标准BOM，自动判断开模件，一键生成脱敏BOM用于对外分享。输出可直接对接注塑模具比价Skill。
+触发场景：BOM整理 / 物料清单标准化 / 开模件识别 / IC脱敏 / PCB导出BOM转标准格式 / 命名规则编码。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 硬件BOM整理助手 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/bom-organizer-hardware/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/bom-organizer-hardware/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>硬件BOM整理助手</h1><p>硬件BOM整理·物料清单标准化·开模件识别·IC脱敏·物料分类（电子/五金/塑胶/CNC/辅料/包装物）·命名规则编码。
+将PCB导出的草BOM整理为符合公司料号规则的标准BOM，自动判断开模件，一键生成脱敏BOM用于对外分享。输出可直接对接注塑模具比价Skill。
+触发场景：BOM整理 / 物料清单标准化 / 开模件识别 / IC脱敏 / PCB导出BOM转标准格式 / 命名规则编码。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_07354da8</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/bom-organizer-hardware/package/index.html" download="硬件BOM整理助手.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.7K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>BOM 整理 Skill（硬件产品）</h1>
+<h2>⚠️ 执行流程清单（必须按顺序执行，不可跳过）</h2>
+<p><strong>AI在每次整理BOM前，必须按以下顺序逐步执行，每步完成才能进入下一步。</strong>
+<strong>脚本层有硬校验，跳过任何一步都会导致生成失败。</strong></p>
+<p>| 步骤 | 必须动作 | 禁止动作 | 脚本校验 |
+|------|---------|---------|---------|
+| <strong>Step 1</strong> | 识别BOM来源格式（AD/立创EDA/自定义表头），完成字段映射 | 在来源不明时直接整理 | validate_input校验字段 |
+| <strong>Step 2</strong> | 向用户确认命名规则："你们有没有公司内部的物料编码规则？" | 跳过命名规则确认直接整理 | <code>--naming-confirmed</code>必填，不传则拒绝生成 |
+| <strong>Step 3</strong> | 按确认的命名规则编码物料，按6类分类（电子/五金/塑胶/CNC/辅料/包装物） | 自己编命名规则不问用户；分类不确定时不标"待确认" | validate_input校验物料类别 |
+| <strong>Step 4</strong> | 向用户确认输出格式和脱敏方案（5选项+自定义脱敏询问） | 在用户未选择输出格式前调用脚本 | <code>--format-confirmed</code>必填，不传则拒绝生成 |
+| <strong>Step 5</strong> | 调用脚本生成文件，传齐 <code>--naming-confirmed</code> 和 <code>--format-confirmed</code> | 省略任一必填参数 | 脚本正常执行 |
+| <strong>Step 6</strong> | 输出后询问"开模件需要对接模具比价Skill吗？" | 输出后直接结束对话 | 脚本输出末尾强制打印Step 6提醒 |</p>
+<h3>强制触发规则</h3>
+<pre><code>触发条件：用户上传/提供BOM数据
+必须动作：识别BOM来源格式，完成字段映射，然后向用户确认命名规则
+禁止动作：在用户未确认命名规则前调用generate_bom_excel.py
+脚本校验：--naming-confirmed 参数必填，不传则报错退出
+
+触发条件：用户已确认命名规则
+必须动作：向用户展示以下5种输出格式选项，询问"选哪种格式？"
+  - full：完整版（真实数据，3 Sheet：标准化BOM+开模件扩展+脱敏BOM）
+  - desensitized：脱敏版（仅脱敏Sheet，供应商代号化+IC型号系列化）
+  - both：完整+脱敏+对照表（4 Sheet，对照表含供应商和IC型号的真实↔脱敏映射，仅供内部使用）
+  - feishu：飞书多维表格（团队协作）
+  - default：默认完整版
+然后追问："除了标准脱敏规则，你有没有其他脱敏要求？"（如用户有自定义要求，传 --custom-desens 参数）
+禁止动作：在用户未选择输出格式前调用generate_bom_excel.py
+脚本校验：--format-confirmed 参数必填，不传则报错退出
+
+触发条件：AI调用generate_bom_excel.py
+必须动作：传齐 --naming-confirmed 和 --format-confirmed 两个参数
+禁止动作：省略任一参数
+
+触发条件：Excel生成成功
+必须动作：向用户输出文件后，询问"开模件需要对接模具比价Skill吗？"
+禁止动作：输出后直接结束对话
+脚本校验：脚本输出末尾强制打印Step 6提醒
+</code></pre>
+<h3>防偷懒机制说明</h3>
+<p>本skill在脚本层（generate_bom_excel.py）设置了三道硬校验，AI无法绕过：</p>
+<ol>
+<li><strong><code>--naming-confirmed</code></strong>：强制AI先向用户确认命名规则（有规则按规则编码/没规则给建议确认后执行）</li>
+<li><strong><code>--format-confirmed</code></strong>：强制AI先询问用户选Excel完整版/脱敏版/飞书多维表格</li>
+<li><strong>Excel参数确认清单</strong>：输出文件中打印AI使用的命名规则和分类标准，用户打开即可核对</li>
+</ol>
+<p>即使AI读SKILL.md不仔细跳过了文字流程，脚本也会拒绝运行并报错引导。</p>
+<h3>用户说"默认"时的处理</h3>
+<p>如果用户说"默认"/"都行"/"你看着办"：</p>
+<ul>
+<li>命名规则：使用建议规则模板（见references/bom_field_mapping.md第五节），但仍需传 --naming-confirmed=default</li>
+<li>输出格式：按Excel完整版生成，但仍需传 --format-confirmed=default</li>
+<li>在输出后告知"已按默认规则生成，如需调整命名规则或输出格式可随时告诉我"</li>
+</ul>
+<hr>
+<h2>用途</h2>
+<p>将硬件产品的原始 BOM 输入（Excel 为主，兼容半结构化文本）整理为标准化、可协作、可分享的结构化 BOM 表。</p>
+<p>核心价值：</p>
+<ul>
+<li><strong>命名规范化</strong>：将PCB导出的草BOM转为符合公司内部料号命名规则的标准BOM</li>
+<li><strong>物料分类</strong>：按电子/五金/塑胶/CNC/辅料/包装物6大类自动归类，方便采购核价</li>
+<li><strong>开模件识别</strong>：自动判断哪些物料需要开模，为模具比价Skill准备数据</li>
+<li><strong>脱敏输出</strong>：一键生成可对外分享的脱敏BOM</li>
+</ul>
+<h2>不做什么（边界声明）</h2>
+<ol>
+<li><strong>不做成本估算</strong>：BOM整理只归一化物料数据，不做成本核算。成本估算请用下游Skill</li>
+<li><strong>不做供应商推荐</strong>：不推荐具体供应商，只保留用户提供的供应商信息</li>
+<li><strong>不做原理图/PCB网表解析</strong>：不解析EDA文件本身，只处理导出的BOM表</li>
+<li><strong>不接收图纸文件</strong>：不处理PDF/SCH/PCB等工程文件</li>
+<li><strong>不接收纯非结构化文本</strong>：如"我需要做一个水杯，里面有主板和电池"——需先用PRD拆解Skill处理</li>
+</ol>
+<h2>何时使用</h2>
+<ul>
+<li>拿到PCB工程师导出的草BOM，需要整理成公司标准格式</li>
+<li>需要将BOM按物料类别分类，方便采购部门核价</li>
+<li>需要判断哪些物料需要开模</li>
+<li>需要生成脱敏BOM用于对外分享</li>
+<li>需要为注塑模具比价Skill准备输入数据</li>
+</ul>
+<h2>工作流程</h2>
+<h3>Step 1：识别输入格式</h3>
+<p>支持三种输入形态：</p>
+<p>| 输入形态 | 来源 | 处理策略 |
+|---|---|---|
+| 结构化Excel/CSV | 自定义表头 | 按字段别名映射表自动匹配，未匹配字段标"待确认" |
+| 立创EDA/AD导出BOM | EDA工具导出 | 按来源工具映射规则自动转换（见references/bom_field_mapping.md第二节） |
+| 半结构化文本 | 用户粘贴 | 解析后逐行确认，不支持纯描述性文本 |</p>
+<h3>Step 2：确认命名规则（强制）</h3>
+<p><strong>AI必须向用户询问命名规则，不可跳过。</strong></p>
+<p>询问话术示例：</p>
+<blockquote>
+<p>"整理BOM前需要确认：你们有没有公司内部的物料编码规则？</p>
+<ul>
+<li>如果有，请告诉我规则格式（如 EAD-RES-001 = 电子-电阻-流水号）</li>
+<li>如果没有，我可以给一套建议规则，你确认后再执行"</li>
+</ul>
+</blockquote>
+<h4>用户有命名规则</h4>
+<p>按用户描述的规则编码。常见规则格式：</p>
+<ul>
+<li><code>[类别码]-[类型码]-[流水码]</code>（如 EAD-RES-001）</li>
+<li>用友/金蝶ERP编码（按用户公司实际规则）</li>
+<li>自定义编号体系</li>
+</ul>
+<h4>用户无命名规则</h4>
+<p>AI提供建议规则模板（见references/bom_field_mapping.md第五节）：</p>
+<pre><code>[类别码]-[类型码]-[流水码]
+
+类别码：EAD(电子)/EBR(组件)/MET(五金)/PLM(塑胶)/CNC(CNC)/AUX(辅料)/PKG(包装物)
+类型码：RES(电阻)/CAP(电容)/COV(壳体)/SCR(螺丝)...（详见映射文件）
+流水码：3位数字，从001开始
+</code></pre>
+<p>用户确认后方可执行。<strong>禁止不问用户直接用建议规则编码。</strong></p>
+<h3>Step 3：物料分类（6大类）</h3>
+<p>按以下6类自动归类：</p>
+<p>| 物料类别 | 包含内容 | 典型物料 |
+|---|---|---|
+| <strong>电子</strong> | PCB上的电子元器件和模组 | 芯片/电阻/电容/电感/连接器/IC/模组/电池 |
+| <strong>五金</strong> | 标准五金件和定制五金件 | 螺丝/螺母/垫片/弹簧/金属支架/散热片 |
+| <strong>塑胶</strong> | 注塑成型/硅胶成型件 | 上壳/下壳/面板/按键/硅胶圈/保护套 |
+| <strong>CNC</strong> | CNC加工的金属件 | 铝外壳/铝合金件/精密金属件/机加工件 |
+| <strong>辅料</strong> | 组装过程中的消耗性辅材 | 标签/胶带/焊锡/胶水/线材/热缩管 |
+| <strong>包装物</strong> | 产品包装和运输防护材料 | 纸箱/纸盒/彩盒/说明书/珍珠棉/塑料袋 |</p>
+<p>分类规则详见 references/bom_field_mapping.md 第四节。无法确定时标"待确认"并提示人工判断。</p>
+<h3>Step 4：确认输出格式</h3>
+<p>向用户展示以下选项：</p>
+<p>| 选项 | 说明 | 适用场景 |
+|---|---|---|
+| Excel完整版 | 3个Sheet（标准化BOM+开模件扩展表+脱敏BOM） | 内部使用、完整数据 |
+| Excel脱敏版 | 仅1个Sheet（脱敏BOM） | 对外分享、展会、比赛 |
+| 飞书多维表格 | 团队协作编辑 | 多人协作场景 |</p>
+<h3>Step 5：生成文件</h3>
+<p>调用 generate_bom_excel.py 生成xlsx文件，必须传齐 <code>--naming-confirmed</code> 和 <code>--format-confirmed</code> 参数。</p>
+<h3>Step 6：输出后询问</h3>
+<p>生成后询问："开模件需要对接模具比价Skill吗？"</p>
+<hr>
+<h2>输出规范</h2>
+<h3>Sheet 1：标准化 BOM 主表</h3>
+<p>| 列名 | 说明 | 必填 |
+|---|---|---|
+| 物料编号 | 按确认的命名规则编码 | ✅ |
+| 物料名称 | 标准化名称 | ✅ |
+| 物料类别 | 电子/五金/塑胶/CNC/辅料/包装物 | ✅ |
+| 规格型号 | 规格参数 | ✅ |
+| 材质 | 物料材质 | ○ |
+| 单机用量 | 数字 | ✅ |
+| 单位 | PCS/SET/M/G | ✅ |
+| 参考单价 | 元（可选） | ○ |
+| 供应商建议 | 供应商名称（可选） | ○ |
+| 是否需要开模 | Y/N/待确认 | ✅ |
+| 备注 | 位号/封装等补充信息 | ○ |</p>
+<h3>Sheet 2：开模件专用扩展表（仅完整模式）</h3>
+<p>13个字段，逐字对齐下游 injection-mold-pricing Skill输入参数：
+物料名称/材质/颜色/单机用量/模具穴数(待填)/表面处理/外观面要求/精度等级/预计年产量(待填)/是否高光(待填)/透明件(待填)/嵌入件(待填)/备注</p>
+<h3>Sheet 3：脱敏 BOM 表</h3>
+<p>供应商映射为A/B/C，单价转为区间，规格型号只保留系列。</p>
+<hr>
+<h2>关键铁律</h2>
+<ol>
+<li><strong>命名规则必须先确认</strong>：不问用户命名规则直接编码是严重错误</li>
+<li><strong>缺失数据填"待补充"</strong>：禁止编造任何数据，缺失字段一律标"待补充"并标黄</li>
+<li><strong>开模判断必须人工复核</strong>：AI判断为Y的物料，建议结构工程师复核</li>
+<li><strong>Sheet 2字段名不可改</strong>：13个字段逐字对齐下游Skill，改了就断链</li>
+<li><strong>物料类别必须准确</strong>：分类决定了采购核价路径，无法确定时标"待确认"</li>
+</ol>
+<hr>
+<h2>参考资料</h2>
+<ul>
+<li><code>references/bom_field_mapping.md</code>：字段别名映射、来源工具映射、单位归一化、物料分类关键词、命名规则模板</li>
+<li><code>references/mold_judgment_rules.md</code>：开模判断规则</li>
+<li><code>references/desensitization_rules.md</code>：脱敏规则</li>
+<li><code>assets/example_raw_bom_desensitized.xlsx</code>：脱敏草BOM示例（AMESP32C3开发板）</li>
+<li><code>assets/example_output.xlsx</code>：标准输出示例</li>
+<li><code>scripts/generate_bom_excel.py</code>：Excel生成脚本</li>
+</ul>
+<hr>
+<h2>常见问题</h2>
+<h3>Q1：支持哪些输入格式？</h3>
+<p>①自定义表头Excel/CSV（按字段别名映射）②立创EDA/Altium Designer导出的BOM（自动字段映射）③半结构化文本。纯非结构化文本描述（如"我需要做一个水杯，里面有主板和电池"）不支持，需先用PRD拆解Skill处理。</p>
+<h3>Q2：为什么必须确认命名规则？</h3>
+<p>BOM的物料编号是整个供应链的基石。如果编号不符合公司内部规则，会导致：①采购系统无法匹配料号 ②仓库无法入库 ③ERP系统报错 ④试产时物料混淆。命名规则确认是BOM整理的第一步，不可跳过。</p>
+<h3>Q3：用户没有命名规则怎么办？</h3>
+<p>AI提供一套建议规则模板（[类别码]-[类型码]-[流水码]格式），用户确认后再执行。建议规则参考references/bom_field_mapping.md第五节。注意：不建议规则不能直接使用，必须用户确认后才执行。</p>
+<h3>Q4：物料分类6大类是怎么分的？</h3>
+<ul>
+<li>电子：PCB上的电子元器件和模组</li>
+<li>五金：标准五金件和定制五金件（螺丝/螺母/冲压件等）</li>
+<li>塑胶：注塑成型/硅胶成型件（上壳/下壳/按键等）</li>
+<li>CNC：CNC加工的金属件（铝外壳/精密金属件等）</li>
+<li>辅料：组装消耗性辅材（线材/标签/胶水等）</li>
+<li>包装物：产品包装和运输防护材料（纸箱/彩盒等）
+分类不确定时标"待确认"，由人工判断。</li>
+</ul>
+<h3>Q5：脱敏BOM和完整BOM有什么区别？</h3>
+<p>完整模式输出3个Sheet（标准化BOM主表+开模件扩展表+脱敏BOM表），包含真实供应商名称、参考单价和规格型号。脱敏模式仅输出Sheet 3，供应商映射为A/B/C、单价转为区间、规格型号只保留系列。用于对外分享、展会、比赛报名等场景。</p>
+<h3>Q6：为什么开模件扩展表不包含模具寿命、年度产能、MOQ？</h3>
+<p>这三项是采购侧商业输入（取决于你的产品规划和采购策略），不属于BOM的物料属性。它们需要在使用注塑模具比价Skill时另行提供。本Skill的职责是整理物料数据，不是做商业决策。</p>
+<h3>Q7：自动判断"是否需要开模"准确吗？</h3>
+<p>判定规则基于材质+物料类别+关键词匹配，对于明确的结构件（如上壳/下壳/按键/面板）判断准确率高。对于模糊情况（如"支架"可能是标准件也可能需要开模），会标"待确认"并提示人工判断。建议结构工程师复核所有Y判断。</p>
+<h3>Q8：Sheet 2的13个字段名为什么不能改？</h3>
+<p>因为这13个字段逐字对齐下游<code>injection-mold-pricing</code> Skill的输入参数。改了字段名，下游Skill就无法自动读取，需要手动映射，破坏了"零手动数据接力"的设计目标。如果你觉得字段名不合理，需要两个Skill同步修改。</p>
+<h3>Q9：能处理多少条物料的BOM？</h3>
+<p>脚本层面无限制，但建议单次处理不超过500条。超过500条时，Excel渲染变慢，且开模件扩展表可能过长不利于人工审核。建议按子系统拆分多次处理。</p>
+<h3>Q10：没有参考单价怎么办？</h3>
+<p>参考单价是可选字段，缺失时填"待补充"并标黄，不阻塞流程。开模件扩展表不含价格字段（价格在下游模具比价Skill中处理）。如果你有历史采购数据，可以手动补充到Sheet 1的"参考单价"列。</p>
+<h3>Q11：输入参数报错怎么办？</h3>
+<p>validate_input会检查数据完整性，报错信息包含：</p>
+<ul>
+<li>缺失字段名</li>
+<li>字段类型错误</li>
+<li>修正建议（含示例格式）
+常见报错：①物料列表为空 ②物料缺少物料名称或物料类别 ③单机用量不是有效数字。按报错提示补充对应字段即可。</li>
+</ul>
+<h3>Q12：草BOM里的Designator（位号）怎么处理？</h3>
+<p>保留在Sheet 1的"备注"列。立创EDA/AD导出的BOM中Designator是PCB位号（如C1/R5/U2），整理时原样保留在备注中，不参与物料编号编码。同一位号可能对应多个物料（如C5,C7,C12是同规格电容），数量会自动合并。</p>
+<h3>Q13：同一规格的物料能合并吗？</h3>
+<p>可以。如果多条记录的物料名称+规格型号+材质完全相同，应合并为一条，单机用量累加。例如3条"10K电阻 5% SMT0603"合并为1条，用量=3。合并后在备注列保留所有位号。</p>
+<h3>Q14：Excel和飞书多维表格怎么选？</h3>
+<p>| 场景 | 推荐格式 |
+|------|---------|
+| 内部使用、完整数据 | Excel完整版（3 Sheet） |
+| 对外分享、展会、比赛 | Excel脱敏版（1 Sheet） |
+| 团队多人协作 | 飞书多维表格 |
+| 需要按类别筛选统计 | 飞书多维表格（视图筛选更方便） |
+| 离线使用 | Excel |</p>
+<h3>Q15：命名规则可以自定义吗？</h3>
+<p>可以。AI支持任意命名规则格式，只要用户能清晰描述规则即可。常见格式包括：</p>
+<ul>
+<li><code>[类别码]-[类型码]-[流水码]</code>（如 EAD-RES-001）</li>
+<li>用友ERP编码（按公司实际规则）</li>
+<li>金蝶ERP编码（按公司实际规则）</li>
+<li>自定义编号体系
+如果用户描述的规则不清晰，AI会追问确认后再执行。</li>
+</ul>
+<h2>下一步推荐</h2>
+<p>整理好的标准BOM可以直接交给「智能硬件采购业务助手」做询价比价：型号/物料编码、物料名称、规格型号、单位 这几列对得上就能直接导入价格池，不需要再改格式。价格有变化的物料会让它标记出来，适合每次改版后重新核价。</p>
+<hr>
+<p>感谢"小熊肖恩"对本技能包的技术贡献</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.1.4</dd></div><div><dt>Skill 文件</dt><dd>9</dd></div><div><dt>未压缩大小</dt><dd>79.5 KB</dd></div><div><dt>更新于</dt><dd>2026-11-07 15:57:51</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

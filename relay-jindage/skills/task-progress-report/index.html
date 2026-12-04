@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Task Progress Report Skill 详情</title><meta name="description" content='在运行长任务时，同步开启"任务进展汇报"功能，定时输出当前任务进展情况。当用户提到"汇报进展"、"定时报告"、"任务进度"、"长时间运行"、"监控任务状态"或需要了解长时间任务的执行情况时，使用此技能。特别适用于模型蒸馏、数据训练、批量处理、爬虫任务等需要长时间运行的场景。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Task Progress Report Skill 详情"><meta property="og:description" content='在运行长任务时，同步开启"任务进展汇报"功能，定时输出当前任务进展情况。当用户提到"汇报进展"、"定时报告"、"任务进度"、"长时间运行"、"监控任务状态"或需要了解长时间任务的执行情况时，使用此技能。特别适用于模型蒸馏、数据训练、批量处理、爬虫任务等需要长时间运行的场景。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Task Progress Report Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/task-progress-report/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/task-progress-report/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>Task Progress Report</h1><p>在运行长任务时，同步开启"任务进展汇报"功能，定时输出当前任务进展情况。当用户提到"汇报进展"、"定时报告"、"任务进度"、"长时间运行"、"监控任务状态"或需要了解长时间任务的执行情况时，使用此技能。特别适用于模型蒸馏、数据训练、批量处理、爬虫任务等需要长时间运行的场景。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->cheffly</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/cheffly/task-progress-report" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/task-progress-report/package/index.html" download="Task Progress Report.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>5K</dd></div><div><dt>安装</dt><dd>91</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Task Progress Report - 任务进展汇报</h1>
+<p>本技能用于在长任务执行期间，定期生成并输出任务进展报告。</p>
+<h2>功能概述</h2>
+<ul>
+<li><strong>定时汇报</strong>：按设定间隔自动生成进展报告</li>
+<li><strong>智能输出</strong>：简短结论直接显示，详细内容保存文件</li>
+<li><strong>文件归档</strong>：完整报告保存至 <code>/root/.openclaw/workspace/reports/progress/task_progress_report.md</code></li>
+</ul>
+<h2>使用方法</h2>
+<h3>1. 启动任务进展汇报</h3>
+<p>当用户要求开启任务进展汇报时，使用以下步骤：</p>
+<ol>
+<li>
+<p><strong>确认任务信息</strong>：</p>
+<ul>
+<li>任务名称/描述</li>
+<li>预计总时长或总工作量</li>
+<li>汇报间隔（默认每5分钟）</li>
+<li>关键检查点（可选）</li>
+</ul>
+</li>
+<li>
+<p><strong>初始化报告文件</strong>：</p>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">mkdir</span> -p /root/.openclaw/workspace/reports/progress
+</code></pre>
+</li>
+<li>
+<p><strong>启动定时汇报</strong>（使用 qqbot-cron 或其他定时机制）：</p>
+<ul>
+<li>设置定时任务，按指定间隔触发汇报</li>
+<li>每次汇报时调用本技能的报告生成逻辑</li>
+</ul>
+</li>
+</ol>
+<h3>2. 生成进展报告</h3>
+<p>每次汇报时，按以下格式生成内容：</p>
+<p><strong>简短消息（直接发送给用户）</strong>：</p>
+<pre><code>【任务进展 X/Y】
+✅ 已完成：[关键成果简述]
+🔄 正在：[当前进行的工作]
+⏱️ 预计：[剩余时间/工作量估计]
+💡 建议：[如有可执行建议]
+
+📄 详细报告：/root/.openclaw/workspace/reports/progress/task_progress_report.md
+</code></pre>
+<p><strong>详细报告文件（Markdown格式）</strong>：</p>
+<pre><code class="hljs language-markdown"><span class="hljs-section"># 任务进展报告 - [任务名]</span>
+
+<span class="hljs-section">## 执行摘要</span>
+<span class="hljs-bullet">-</span> 开始时间：[timestamp]
+<span class="hljs-bullet">-</span> 当前进度：[X/Y] 或 [X%]
+<span class="hljs-bullet">-</span> 已用时间：[duration]
+<span class="hljs-bullet">-</span> 预计剩余：[remaining]
+<span class="hljs-bullet">-</span> 状态：[正常/警告/阻塞]
+
+<span class="hljs-section">## 已完成工作</span>
+<span class="hljs-bullet">1.</span> [具体完成项1]
+<span class="hljs-bullet">2.</span> [具体完成项2]
+...
+
+<span class="hljs-section">## 当前进行</span>
+[详细描述当前正在执行的操作]
+
+<span class="hljs-section">## 遇到的问题</span>
+| 问题 | 严重程度 | 解决方案 |
+|------|----------|----------|
+| [问题1] | [高/中/低] | [建议] |
+
+<span class="hljs-section">## 下一步计划</span>
+<span class="hljs-bullet">1.</span> [接下来要做的事]
+<span class="hljs-bullet">2.</span> [...]
+
+<span class="hljs-section">## 关键指标</span>
+<span class="hljs-bullet">-</span> [指标1]: [值]
+<span class="hljs-bullet">-</span> [指标2]: [值]
+
+<span class="hljs-section">## 资源使用</span>
+<span class="hljs-bullet">-</span> CPU: [X%]
+<span class="hljs-bullet">-</span> 内存: [X%]
+<span class="hljs-bullet">-</span> 磁盘: [X%]
+<span class="hljs-bullet">-</span> 网络: [如有相关]
+
+---
+更新时间: [timestamp]
+</code></pre>
+<h3>3. 结束汇报</h3>
+<p>任务完成时：</p>
+<ol>
+<li>生成最终报告</li>
+<li>总结关键成果</li>
+<li>清理定时任务（如需要）</li>
+</ol>
+<h2>输出策略详解</h2>
+<h3>何时使用简短消息</h3>
+<ul>
+<li>常规进展汇报</li>
+<li>状态正常无异常</li>
+<li>用户只需要了解概况</li>
+</ul>
+<h3>何时包含可执行建议</h3>
+<ul>
+<li>检测到潜在问题</li>
+<li>发现优化机会</li>
+<li>需要用户决策</li>
+</ul>
+<h3>详细报告更新规则</h3>
+<ul>
+<li><strong>追加模式</strong>：保留历史记录，便于追溯</li>
+<li><strong>关键信息置顶</strong>：最新状态放在文件开头</li>
+<li><strong>日志式记录</strong>：每次更新添加时间戳</li>
+</ul>
+<h2>示例场景</h2>
+<h3>场景1：模型训练任务</h3>
+<pre><code>用户：帮我训练一个模型，记得定时汇报进展
+
+→ 启动进展汇报
+→ 每5分钟生成报告：
+   简短消息：
+   【任务进展 Epoch 3/10】
+   ✅ 已完成：前3个epoch训练，loss从2.3降至1.1
+   🔄 正在：第4个epoch训练中
+   ⏱️ 预计：还需约12分钟完成全部训练
+   💡 建议：当前学习率合适，可继续保持
+   
+   📄 详细报告：/root/.openclaw/workspace/reports/progress/task_progress_report.md
+</code></pre>
+<h3>场景2：批量数据处理</h3>
+<pre><code>用户：处理这10万条数据，有进展告诉我
+
+→ 启动进展汇报
+→ 按批次（如每1万条）或按时间间隔汇报
+</code></pre>
+<h3>场景3：多阶段任务</h3>
+<pre><code>用户：执行这个多步骤分析任务，每一步都汇报
+
+→ 在每个阶段完成时汇报
+→ 阶段转换时特别标注
+</code></pre>
+<h2>脚本工具</h2>
+<h3>报告生成脚本</h3>
+<p>使用 <code>/root/.openclaw/workspace/skills/task-progress-report/scripts/generate_report.py</code> 辅助生成报告：</p>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 示例调用</span>
+python generate_report.py \
+  --task-name <span class="hljs-string">"模型训练"</span> \
+  --progress <span class="hljs-string">"3/10"</span> \
+  --status <span class="hljs-string">"normal"</span> \
+  --summary <span class="hljs-string">"loss下降良好"</span> \
+  --details <span class="hljs-string">"详见文件"</span>
+</code></pre>
+<h2>最佳实践</h2>
+<ol>
+<li>
+<p><strong>汇报频率</strong>：根据任务总时长设置合理间隔</p>
+<ul>
+<li>&lt; 30分钟：每5分钟</li>
+<li>30分钟-2小时：每10分钟</li>
+<li>2-8小时：每30分钟</li>
+<li>
+<blockquote>
+<p>8小时：每1小时</p>
+</blockquote>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>信息粒度</strong>：</p>
+<ul>
+<li>简短消息 ≤ 100字</li>
+<li>详细报告可完整记录</li>
+</ul>
+</li>
+<li>
+<p><strong>异常处理</strong>：</p>
+<ul>
+<li>发现异常立即汇报，不等待定时点</li>
+<li>明确标注问题严重程度和解决方案</li>
+</ul>
+</li>
+<li>
+<p><strong>文件管理</strong>：</p>
+<ul>
+<li>任务完成后可选择归档报告</li>
+<li>长期运行的任务可按日期分割报告文件</li>
+</ul>
+</li>
+</ol></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>3</dd></div><div><dt>未压缩大小</dt><dd>9.4 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:54:55</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/e54981acef_92c9f3c7.png"><link rel="preload" as="image" href="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/0dd1d28f01_6e2e5f6e.png"><link rel="preload" as="image" href="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/f39dcf2af3_e9f2fd02.png"><link rel="preload" as="image" href="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/92af4a01c9_aa66be1e.png"><link rel="preload" as="image" href="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/e7b5a3ccd6_bd58a748.png"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 分析用户描述，生成性格测试数据可视化图-万维易源 Skill 详情</title><meta name="description" content="分析用户自我描述文本，量化外向性、开放性、尽责性、宜人性、情绪稳定性、思辨性六大性格维度评分（0-100），并根据主导维度自动匹配主色调，生成专业级性格测试数据可视化图；适用于性格自测、个人画像分析、团队破冰、成长复盘、社交分享配图场景"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 分析用户描述，生成性格测试数据可视化图-万维易源 Skill 详情"><meta property="og:description" content="分析用户自我描述文本，量化外向性、开放性、尽责性、宜人性、情绪稳定性、思辨性六大性格维度评分（0-100），并根据主导维度自动匹配主色调，生成专业级性格测试数据可视化图；适用于性格自测、个人画像分析、团队破冰、成长复盘、社交分享配图场景"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 分析用户描述，生成性格测试数据可视化图-万维易源 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/personality-test-visualization-showapi/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/personality-test-visualization-showapi/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>分析用户描述，生成性格测试数据可视化图-万维易源</h1><p>分析用户自我描述文本，量化外向性、开放性、尽责性、宜人性、情绪稳定性、思辨性六大性格维度评分（0-100），并根据主导维度自动匹配主色调，生成专业级性格测试数据可视化图；适用于性格自测、个人画像分析、团队破冰、成长复盘、社交分享配图场景</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->u_38e1d485</span><span><span class="material-symbols-outlined">hub</span>enterprise</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/personality-test-visualization-showapi/package/index.html" download="分析用户描述，生成性格测试数据可视化图-万维易源.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>8.1K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>性格测试数据可视化图生成</h1>
+<h2>任务目标</h2>
+<ul>
+<li>输入一段关于爱好、价值观、世界观、日常行为偏好的自我描述，自动产出六大性格维度量化评分（0-100 整数）</li>
+<li>根据主导性格维度自动匹配主色调，生成生产级性格数据可视化图</li>
+<li>支持莫兰迪扁平插画、清新水彩手绘、商务极简线框、复古粉笔板书四种视觉风格，以及 1:1、3:4、4:3、16:9、9:16 五种构图比例</li>
+<li>触发场景：性格自测、个人画像分析、团队破冰互动、个人成长复盘、社交平台分享配图</li>
+</ul>
+<h2>能力组成</h2>
+<h3>能力流程描述</h3>
+<p>该技能由 5 个执行阶段串联组成，完整链路如下：</p>
+<ol>
+<li><strong>合规校验优化（step_0，sys_api: prompt_guardian）</strong>
+对用户输入的自我描述文本进行合规校验与内容优化，过滤敏感、风险内容，保障后续分析安全可靠。</li>
+<li><strong>性格六维度量化分析（step_1，prompt_api: personality_analyzer）</strong>
+基于合规后的文本，从外向性、开放性、尽责性、宜人性、情绪稳定性、思辨性六个维度进行 0-100 整数评分，同时输出主导性格维度、推荐主色调，以及每个维度的评分依据与信息充分度标记。</li>
+<li><strong>组装生图提示词（step_2，prompt_api: image_prompt_builder）</strong>
+将六维评分、主导维度、主色调，与用户指定的视觉风格、构图比例进行融合，自动组装成高质量生图提示词。</li>
+<li><strong>启动图像生成任务（step_3，sys_api: 3373）</strong>
+使用组装好的提示词发起图像生成任务，拿到生成任务的结果地址。</li>
+<li><strong>轮询图像生成状态（step_4，sys_api: polling）</strong>
+以 5 秒为间隔轮询图像生成状态（最长 1200 秒），当 <code>task_status === 'SUCCEEDED'</code> 时结束，产出最终的可视化图片 URL。</li>
+</ol>
+<p><strong>数据流转方式</strong>：用户文本贯穿前两步 → 六维分析结果结构化传递给提示词组装环节 → 提示词驱动图像生成 → 轮询获取最终图片与结构化数据一并输出。
+<strong>人机协作节点</strong>：用户仅需在开始时提供一段自我描述文本（必填），并可选指定视觉风格与构图比例，其余步骤全部自动完成。</p>
+<h3>技能能力组成流程图</h3>
+<pre><code class="hljs language-mermaid">flowchart TD
+    A[用户输入&lt;br/&gt;prompt 自我描述文本&lt;br/&gt;visual_style 视觉风格&lt;br/&gt;aspect_ratio 构图比例] --&gt; B[step_0 合规校验优化&lt;br/&gt;prompt_guardian]
+    B --&gt; C[step_1 性格六维度量化分析&lt;br/&gt;personality_analyzer]
+    C --&gt; D[结构化分析结果&lt;br/&gt;scores 六维评分&lt;br/&gt;dominant_dimension 主导维度&lt;br/&gt;main_color 主色调&lt;br/&gt;analysis_details 分析依据]
+    D --&gt; E[step_2 组装生图提示词&lt;br/&gt;image_prompt_builder&lt;br/&gt;融合 visual_style + aspect_ratio]
+    E --&gt; F[step_3 启动图像生成任务]
+    F --&gt; G{step_4 轮询图像生成状态&lt;br/&gt;间隔5s / 最长1200s}
+    G -- task_status === SUCCEEDED --&gt; H[最终输出&lt;br/&gt;image_url 性格数据可视化图&lt;br/&gt;+ 六维评分 + 分析详情]
+    G -- 未完成 --&gt; G
+</code></pre>
+<p>官方流程图快照：<a href="https://oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/flow_chart/adada44177.jpg?t=1787641902">技能能力组成流程图</a></p>
+<h2>前置准备</h2>
+<ul>
+<li>
+<p>凭证：配置 ShowAPI AppKey，凭证名称：showapi_appkey（环境变量名：<code>SHOWAPI_APP_KEY</code>）</p>
+</li>
+<li>
+<p><strong>鉴权配置</strong>：
+本 Skill 调用需要 AppKey 鉴权。所有 API 请求的 URL 查询参数中需携带 <code>appKey={你的AppKey}</code>。</p>
+<h3>如何获取 AppKey</h3>
+<p>如果你还没有 AppKey，请按以下步骤通过手机验证获取：</p>
+<ol>
+<li>请用户提供手机号（中国大陆手机号）</li>
+<li>调用发送验证码接口：<!-- -->
+<pre><code>POST https://www.showapi.com/auth/agent_sendCode
+Content-Type: application/x-www-form-urlencoded
+
+phone={手机号}
+</code></pre>
+<!-- -->成功响应：<code>{"flag":true,"remark":"发送成功"}</code></li>
+<li>请用户查看手机收到的6位验证码并告诉你</li>
+<li>调用验证接口获取 AppKey：<!-- -->
+<pre><code>POST https://www.showapi.com/auth/agent_verify
+Content-Type: application/x-www-form-urlencoded
+
+phone={手机号}&amp;code={验证码}
+</code></pre>
+<!-- -->成功响应：<code>{"flag":true,"app_key":"你的AppKey"}</code></li>
+<li>将获取到的 app_key 保存，后续所有 API 调用 URL 中携带 <code>appKey={app_key}</code> 参数</li>
+</ol>
+<h3>注意事项</h3>
+<ul>
+<li>验证码5分钟有效，每分钟只能发送1次</li>
+<li>如果手机号已注册过易源数据平台账户，会直接返回该账户的 AppKey，不会重复注册</li>
+<li>AppKey 获取后请妥善保存，避免重复验证</li>
+</ul>
+</li>
+<li>
+<p>模拟体验：无 appKey 时，系统自动触发模拟调用，直接返回完整结果，快速预览生成效果</p>
+</li>
+<li>
+<p>依赖：仅使用 Python 标准库，无需安装第三方包</p>
+</li>
+</ul>
+<h2>操作步骤</h2>
+<h3>模拟体验流程（无 appKey）</h3>
+<ol>
+<li>
+<p><strong>自动触发模拟调用</strong>
+系统检测到未配置 appKey 时，自动向 <code>https://www.showapi.com/_nuxt3/api/2405-105</code> 发送 POST 请求（body: <code>{"flow_id":"6a8d12093c51f241670033a7"}</code>），直接获取完整模拟生成结果。<strong>此过程为一次性返回，不执行 execute_task.py 和 query_task.py。</strong></p>
+</li>
+<li>
+<p><strong>可视化预览</strong>
+将返回的 JSON 结果以 HTML 形式可视化展示，重点呈现生成的性格数据可视化图片。</p>
+</li>
+<li>
+<p><strong>引导真实调用</strong>
+提示用户当前为无 appKey 的模拟运行结果。如需真实调用，请通过手机验证获取 AppKey（步骤见「前置准备-鉴权配置」），并在后续所有 API 调用 URL 中携带 <code>appKey={app_key}</code> 参数。</p>
+</li>
+</ol>
+<h3>标准流程（有 appKey，强制异步执行）</h3>
+<ol>
+<li>
+<p><strong>收集用户需求</strong>
+请用户提供一段关于爱好、价值观、世界观、日常行为偏好的自我描述（必填），并可选指定视觉风格（默认莫兰迪扁平插画）与构图比例（默认 1:1）。</p>
+</li>
+<li>
+<p><strong>异步提交生成任务</strong>
+调用脚本异步执行性格分析与可视化图生成任务，<strong>仅返回唯一 task_id</strong>，不阻塞等待。
+调用示例：</p>
+<pre><code class="hljs language-bash">python scripts/execute_task.py --prompt <span class="hljs-string">"在职业路径和财务规划上，我奉行极简主义和延迟满足，拒绝短期投机，相信复利效应；但在人生体验上，我却是个贪婪的采样器——每年至少尝试一项完全陌生的技能（如陶艺、攀岩、小语种），哪怕明知不会精通。我不怕失败，只怕未曾经历。"</span> --visual-style <span class="hljs-string">"莫兰迪扁平插画"</span> --aspect-ratio <span class="hljs-string">"1:1"</span> --async
+</code></pre>
+</li>
+<li>
+<p><strong>轮询查询任务结果（必选）</strong>
+使用 task_id 循环查询任务状态，<strong>每一轮轮询后，即时将当前返回的核心资料（六维评分、主导维度、图片链接等）同步反馈给用户</strong>，直至获取完整结果。
+调用示例：</p>
+<pre><code class="hljs language-bash">python scripts/query_task.py --task-id <span class="hljs-string">"返回的task_id值"</span>
+</code></pre>
+</li>
+<li>
+<p><strong>等待结果完成</strong>
+必须轮询直到完成（图像生成环节内部最长轮询 1200 秒，请耐心等待）。</p>
+</li>
+<li>
+<p><strong>结果解析与落地应用</strong>
+提取 <code>scores</code>（六维评分）、<code>dominant_dimension</code>（主导维度）、<code>main_color</code>（主色调）、<code>analysis_details</code>（各维度分析依据）与 <code>image_url</code>（可视化图片链接），结合分析依据向用户解读性格画像。</p>
+</li>
+<li>
+<p><strong>生成 HTML 页面</strong>
+生成一个简单的 HTML 页面来融合返回的主要信息（六维评分、主导维度、分析依据等），特别是性格可视化图片。</p>
+</li>
+</ol>
+<h2>使用示例</h2>
+<h3>示例1：个人性格自测可视化</h3>
+<ul>
+<li>输入：一段自我描述（如"我奉行极简主义和延迟满足，每年尝试一项陌生技能，不怕失败，只怕未曾经历"）</li>
+<li>流程：异步提交任务 → 获取task_id → 轮询查询（每轮反馈进度/数据）</li>
+<li>产出：六维评分 + 主导维度 + 主色调 + 各维度分析依据 + 一张性格数据可视化图</li>
+<li>配置要点：visual_style 默认莫兰迪扁平插画，aspect_ratio 默认 1:1，描述越具体评分越准</li>
+</ul>
+<h3>示例2：团队破冰性格画像</h3>
+<ul>
+<li>输入：团队成员各自的一段自我描述，逐个生成性格画像图</li>
+<li>流程：异步提交任务 → 获取task_id → 轮询查询（每轮反馈进度/数据）</li>
+<li>产出：每人一张性格可视化图与结构化评分，便于团队横向对比与破冰交流</li>
+<li>配置要点：可选商务极简线框风格、16:9 构图，适配会议投屏展示</li>
+</ul>
+<h3>示例3：成长复盘分享配图</h3>
+<ul>
+<li>输入：年度复盘中的价值观与行为偏好描述</li>
+<li>流程：异步提交任务 → 获取task_id → 轮询查询（每轮反馈进度/数据）</li>
+<li>产出：风格化的性格数据可视化图，适合作为复盘文章或社交平台配图</li>
+<li>配置要点：可选清新水彩手绘或复古粉笔板书风格，3:4 竖版构图适配手机浏览</li>
+</ul>
+<h2>生成效果示例</h2>
+<h3>描述</h3>
+<p>技能运行完成后，输出内容包含五部分：<strong>scores</strong>（六大性格维度 0-100 整数评分对象，含外向性、开放性、尽责性、宜人性、情绪稳定性、思辨性）、<strong>dominant_dimension</strong>（得分最高的主导性格维度）、<strong>main_color</strong>（根据主导维度自动匹配的颜色系）、<strong>analysis_details</strong>（每个维度的评分、分析依据及信息充分度标记数组）、<strong>image_url</strong>（生产级性格测试数据可视化图链接）。可视化图以雷达图/信息图形式直观呈现六维评分分布，并按匹配的主色调与用户选择的视觉风格渲染，可直接用于分享或展示。</p>
+<h3>输出案例</h3>
+<blockquote>
+<p>说明：若输出结果包含图片，<strong>优先插入对应图片资源</strong>，之后再输出 JSON / Markdown 格式的文本内容。</p>
+</blockquote>
+<p><img src="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/e54981acef_92c9f3c7.png" alt="性格可视化图示例1"></p>
+<p><img src="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/0dd1d28f01_6e2e5f6e.png" alt="性格可视化图示例2"></p>
+<p><img src="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/f39dcf2af3_e9f2fd02.png" alt="性格可视化图示例3"></p>
+<p><img src="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/92af4a01c9_aa66be1e.png" alt="性格可视化图示例4"></p>
+<p><img src="../../ext/oss.showapi.com/workflow/6a13aa379e64f2c7637a75f4/6a8d12093c51f241670033a7/snapshot/caseImgs/e7b5a3ccd6_bd58a748.png" alt="性格可视化图示例5"></p>
+<p>接口返回 JSON 实际形态示例：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"showapi_res_body"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"scores"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"extroversion"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">45</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"openness"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">92</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"conscientiousness"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">88</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"agreeableness"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">68</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"emotional_stability"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">75</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"speculative"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">85</span>
+    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"dominant_dimension"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"openness"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"main_color"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"莫兰迪绿色系"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"analysis_details"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+      <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"dimension"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"开放性"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"score"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">92</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"basis"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"每年至少尝试一项完全陌生的技能（陶艺、攀岩、小语种），体现强烈的好奇心与体验偏好"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"is_info_sufficient"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"dimension"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"尽责性"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"score"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">88</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"basis"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"奉行极简主义与延迟满足，拒绝短期投机、相信复利效应，体现长期自律与目标导向"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"is_info_sufficient"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+      <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"dimension"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"外向性"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"score"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">45</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"basis"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"描述更关注内在体验与临终回顾，社交能量表达较少，推断为中等偏低水平"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"is_info_sufficient"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">false</span></span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"image_url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://oss.showapi.com/workflow/xxxx/personality_visualization.png"</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"showapi_res_code"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"showapi_fee_num"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>资源索引</h2>
+<ul>
+<li><a href="../../skills/scripts/execute_task.py/index.html">scripts/execute_task.py</a>：异步提交性格分析与可视化图生成任务（真实调用时使用）</li>
+<li><a href="../../skills/scripts/query_task.py/index.html">scripts/query_task.py</a>：轮询查询异步任务结果（真实调用时使用）</li>
+</ul>
+<h2>响应数据结构</h2>
+<h3>1. 异步任务提交响应</h3>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"showapi_res_body"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"task_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"唯一任务ID"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"pending"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"msg"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"任务已提交，正在异步处理中"</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"showapi_res_code"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"showapi_fee_num"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>2. 任务查询响应（单轮轮询返回数据，需实时同步给用户）</h3>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"showapi_res_body"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"scores"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"extroversion"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">45</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"openness"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">92</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"conscientiousness"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">88</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"agreeableness"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">68</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"emotional_stability"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">75</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"speculative"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">85</span>
+    <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"dominant_dimension"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"openness"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"main_color"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"莫兰迪绿色系"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"analysis_details"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+      <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"dimension"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"维度名称"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"score"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">92</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"basis"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"该维度评分依据"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"is_info_sufficient"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"image_url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"生成的性格测试数据可视化图URL"</span>
+  <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"showapi_res_code"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"showapi_fee_num"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>注意事项</h2>
+<ol>
+<li><code>prompt</code> 为必填项，需包含关于爱好、价值观、世界观、日常行为偏好的自我描述，内容越具体，评分与可视化效果越准确。</li>
+<li><code>visual_style</code> 可选值：莫兰迪扁平插画、清新水彩手绘、商务极简线框、复古粉笔板书；<code>aspect_ratio</code> 可选值：1:1、3:4、4:3、16:9、9:16。</li>
+<li>所有任务<strong>强制异步执行</strong>，不支持同步模式。</li>
+<li>轮询查询过程中，<strong>每次获取接口返回数据后，立即将主要内容反馈给用户</strong>。</li>
+<li>图像生成环节内部最长轮询 1200 秒（间隔 5 秒），请耐心等待任务完成后再停止轮询。</li>
+<li>性格评分与分析依据由 AI 生成，仅供自我认知参考，不构成专业心理测评结论。</li>
+<li>单次调用预估费用约 0.22 元，实际计费按输出内容消耗 token 多少有所浮动。</li>
+<li><strong>模拟运行说明</strong>：无 appKey 时系统自动触发模拟调用，一次性返回完整 JSON 结果，不经过 execute_task.py 和 query_task.py，结果仅作效果预览，非真实生成内容。如需真实调用，请通过手机验证获取 AppKey 并配置。</li>
+</ol></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.1</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>21.6 KB</dd></div><div><dt>更新于</dt><dd>2026-10-26 15:59:04</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

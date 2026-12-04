@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>Tensor.Art - AI绘画提示词与生成技巧指南 - 金大哥</title><meta name="description" content="Tensor.Art是AI绘画爱好者的宝库，提供详尽的AI绘画提示词和生成技巧。从人物外貌描述到场景构建，从艺术风格选择到画面质量优化，全方位提升AI绘画效果。"><meta name="keywords" content="Tensor.Art, AI绘画提示词, AI艺术生成, 绘画创作技巧, AI绘图参数, 艺术风格prompt, 绘画质量提升, 创意绘图指南, AI绘画教程, 数字艺术创作"><meta property="og:title" content="Tensor.Art - AI绘画提示词与生成技巧指南 - 金大哥"><meta property="og:description" content="Tensor.Art是AI绘画爱好者的宝库，提供详尽的AI绘画提示词和生成技巧。从人物外貌描述到场景构建，从艺术风格选择到画面质量优化，全方位提升AI绘画效果。"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-06-16T22:44:37.000Z"><meta property="article:modified_time" content="2025-06-16T22:44:37.000Z"><meta property="article:section" content="AI 图像设计教程"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tensor.Art - AI绘画提示词与生成技巧指南 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4327/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4327/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-image-design-tutorials/index.html">AI 图像设计教程</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">Tensor.Art：解锁AI绘画的无限可能</span></nav><header class="wordpress-article-header"><h1>Tensor.Art：解锁AI绘画的无限可能</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-06-17 06:44:37"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年6月17日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>3742<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">网址：https://tusiart.com/ 在艺术创作的广阔天地里，AI绘画正以其独特的魅力吸引着越来越多的创作者与爱好者。而 Tensor.Art（https://tusiart.com/），作为这一领域的珍贵资源库，宛如一...</p></header><div class="wordpress-content"><!-- wp:image {"id":4328,"sizeSlug":"large","linkDestination":"none"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|vivid-red"}}}},"textColor":"vivid-red"} -->
+<p><strong>网址：<a href="https://tusiart.com/" target="_blank" rel="nofollow">https://tusiart.com/</a></strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>在艺术创作的广阔天地里，AI绘画正以其独特的魅力吸引着越来越多的创作者与爱好者。而 Tensor.Art（<a target="_blank" href="https://tusiart.com/" rel="noreferrer noopener">https://tusiart.com/</a>），作为这一领域的珍贵资源库，宛如一位智慧的向导，为那些渴望用AI创作出令人惊叹的艺术作品的人们提供了详尽的提示词和实用技巧。在这里，无论是绘画新手还是经验丰富的艺术家，都能找到灵感的源泉和技术的支撑，开启一段段充满惊喜的创作之旅。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":""} -->
+<h2>一、Tensor.Art：AI绘画的智慧宝库</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Tensor.Art 是一个专注于 AI 绘画提示词及生成技巧的专业平台，它深知在 AI 绘画过程中，精准而富有创意的提示词（prompt）对于生成作品质量的决定性影响。因此，平台致力于为用户提供更全面、细致且高质量的 prompt 词资源，涵盖人物、场景、风格、画面质量等多个维度，堪称 AI 绘画爱好者的智慧宝库。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（一）丰富详实的人物描写提示词</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>在人物相关的 AI 绘画提示词方面，Tensor.Art 细致入微地覆盖了从外貌特征到动作姿态的各个细节。它教导用户如何精准地描述人物的发肤五官，例如 “a girl with long curly blonde hair, big blue eyes, and a small nose”（一个有着长长的金色卷发、蓝色大眼睛和小鼻子的女孩），并且巧妙地融入风格元素，像 “a girl with anime - style big eyes and long purple hair”（一个有着动漫风格大眼睛和长长的紫色头发的女孩），让生成的人物形象既符合预期又独具魅力。同时，对于人物的身份背景、穿着打扮以及配饰动作等元素，Tensor.Art 也提供了详尽的描述指南，从警察制服上的徽章到舞者跳跃时双臂的伸展姿态，每一个细节都不放过，使得人物形象栩栩如生、跃然纸上。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（二）身临其境的场景构建提示词</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>对于绘画场景的营造，Tensor.Art 同样展现出了深厚的专业素养。在自然场景方面，它不仅涵盖了森林、海滩、山脉等常见元素的描述，还细致到苔藓覆盖的地面、飞过的海鸥以及雾气缭绕的氛围营造，如 “a forest with tall trees, green moss on the ground, and a small stream running through it”（一片有着高大树木、地上长满绿色苔藓并且有一条小溪穿过的森林）和 “a misty mountain covered with pine trees”（一座被松树覆盖的雾蒙蒙的山），让用户能够轻松绘制出充满生机与诗意的自然画卷。而在建筑场景领域，无论是宏伟壮观的哥特式大教堂，还是温馨舒适的家居内部，Tensor.Art 都能提供精准且富有感染力的描述词汇，完美呈现出建筑的风格特色与空间氛围，仿佛能让观者身临其境般感受画面中的每一个角落。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（三）风格多元的画面表现提示词</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>风格是艺术创作的灵魂，Tensor.Art 深谙此道，为用户精心整理了涵盖传统艺术与现代数字艺术的多种风格提示词。从模仿梵高那大胆笔触与鲜艳色彩的油画风格，到充满霓虹灯与高科技感的赛博朋克数字艺术风格，用户均可通过平台提供的精确描述，引导 AI 生成具有特定艺术风格的作品。此外，对于不同绘画类型风格，如水彩画的清新透明、油画的厚重浓郁等，Tensor.Art 也有着相应的专业指导，让创作者能够自由穿梭于各类艺术风格之间，尽情展现自己的创意与审美。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（四）追求极致的画面质量提示词</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>高质量的画面呈现是每一名绘画创作者的追求，Tensor.Art 当然不会忽视这一点。平台明确地向用户展示了如何运用诸如 “high quality, detailed, and realistic”（高质量、细节丰富且逼真）以及 “masterpiece, best quality”（杰作、最佳质量）等词汇来向 AI 传达对画面质量的要求，从而促使生成的作品在清晰度、细节丰富度以及整体艺术效果上都能达到令人满意的水准，真正实现从创意构思到完美呈现的跨越。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":""} -->
+<h2>二、优质实例：点亮创作灵感的明灯</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>除了系统的分类指导，Tensor.Art 还贴心地为用户呈现了大量优质的 prompt 词实例，它们宛如一盏盏明灯，照亮了创作的道路，激发着用户内心的灵感火花。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（一）梦幻唯美的水彩公主</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>例如，“A beautiful princess in a long white dress, with a golden crown on her head, standing in a magical garden full of colorful flowers and a small fountain. The painting is in the style of watercolor, high quality and detailed.”（一位穿着白色长裙的美丽公主，头上戴着金色王冠，站在一个满是五颜六色花朵和小喷泉的魔法花园里。这幅画是水彩画风格，高质量且细节丰富。）这个 prompt 词通过精准的人物形象、奇幻的场景设定以及明确的绘画风格与质量要求，成功引导 AI 绘制出一幅充满童话色彩与梦幻美感的水彩画作，让人仿佛置身于童话故事之中，深切感受到了 AI 绘画在实现奇幻创意方面的巨大潜力。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（二）硬朗写实的沙漠摩托少年</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>再如，“A young man in a leather jacket, riding a motorcycle on a desert road at sunset. The scene is in a realistic style, with detailed textures of the motorcycle and the desert sand.”（一个穿着皮夹克的年轻人在日落时骑着摩托车行驶在沙漠公路上。场景是写实风格，摩托车和沙漠沙子有详细的纹理。）此示例则凭借对人物装扮、动作姿态以及特定场景氛围的生动描述，结合写实风格与细节纹理的强调，塑造出了一个极具张力与故事性的画面，彰显了 AI 绘画在刻画真实世界场景与人物形象方面的强大能力，为创作者展示了如何运用 AI 技术创作出具有电影质感与叙事深度的作品。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":""} -->
+<h2>三、不同风格绘画的 prompt 词与参数：满足多样创作需求</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Tensor.Art 深刻理解每位创作者独特的艺术追求，因此精心整理了适用于不同绘画风格的 prompt 词与参数设置指南，全方位满足多样化的创作需求。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（一）精细入微的写实风格</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>对于追求真实感的创作者，Tensor.Art 提供了详尽的写实风格 prompt 词示例，如 “An old man sitting on a wooden chair in a dimly lit room. His face is wrinkled, and he is wearing a worn out sweater. There is a small table beside him with a half -empty glass of water. The scene is highly detailed and photo realistic.”（一个老人坐在光线昏暗的房间里的木椅上。他的脸上有皱纹，穿着一件破旧的毛衣。他旁边有一张小桌子，上面有半杯水。这个场景细节非常丰富且像照片一样逼真。）同时，平台还给出了相应的参数调整建议，包括尺寸与比例的选择应如何根据作品的实际用途（如壁纸、海报等）进行优化，确保最终生成的作品在视觉效果上达到高度逼真且令人震撼的水准，满足专业创作与日常欣赏的双重需求。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（二）灵动可爱的动漫风格</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>针对动漫爱好者，Tensor.Art 呈现了诸如 “A cute anime girl with long pink hair, big purple eyes, and a school uniform. She is standing in a cherry blossom garden, with petals falling around her. The style is anime like, with bright colors and simple lines.”（一个可爱的动漫女孩，有着长长的粉色头发、大大的紫色眼睛，穿着校服。她站在樱花花园里，花瓣在她周围飘落。风格是动漫式的，有着明亮的色彩和简单的线条。）这类充满青春活力与浪漫气息的 prompt 词。并且，平台详细解析了在动漫风格创作中如何巧妙运用色彩搭配、线条运用以及场景元素等技巧，结合适配的参数设置，助力创作者轻松打造出具有鲜明动漫特色且深受大众喜爱的作品，为动漫文化领域的创作者提供了有力的技术支持与创意启发。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（三）自由奔放的抽象风格</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>而对于钟情于抽象艺术的创作者，Tensor.Art 也准备了极具创意的 prompt 词，像 “A composition of geometric shapes in bright colors. There are triangles, circles, and rectangles overlapping each other, creating a sense of movement and energy. The painting is in an abstract style, with a sense of depth and texture.”（由明亮颜色的几何形状组成的构图。有三角形、圆形和矩形相互重叠，创造出一种运动和活力的感觉。这幅画是抽象风格，有深度和质感。）同时，深入浅出地讲解了在抽象风格绘画中如何把握形状、色彩与质感等关键要素的组合运用，并针对抽象艺术的独特表现形式给出了个性化的参数调整建议，鼓励创作者勇敢突破传统绘画的限制，释放内心的创意激情，通过 AI 技术创作出具有独特艺术价值与情感表达的抽象作品，在艺术的海洋中探索属于自己的新大陆。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":""} -->
+<h2>四、提高绘画效果的技巧：让创作更上一层楼</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>为了让用户能够创作出更优质的 AI 绘画作品，Tensor.Art 还无私分享了一系列实用的技巧与方法，助力创作者不断提升绘画效果，攀登艺术创作的新高峰。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（一）主体明确与细节补充</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>平台首先强调了在 prompt 词中明确主体的重要性，指出主体的清晰界定是引导 AI 准确创作的基础。例如，若想绘制一只猫，不应仅仅简单地输入 “a cat”，而应详细描述为 “a black cat with green eyes, a white patch on its chest, and a long tail”（一只有着绿色眼睛、胸前有一块白色斑块并且长尾巴的黑猫），以便 AI 能够精准把握画面核心元素。同时，Tensor.Art 提倡创作者在描述主体基本特征的基础上，进一步补充更多细节信息，如人物的情绪状态、动作姿态以及所处环境等，像 “A sad little girl sitting on the floor, hugging her teddy bear, in a dark and empty room”（一个悲伤的小女孩坐在地板上，抱着她的泰迪熊，在一个黑暗空旷的房间里），这些丰富的细节能够为画面增添更多的情感与故事性，使作品更具感染力与艺术表现力，从而吸引观众的目光与心灵共鸣。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（二）风格控制与混合创新</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>在风格把控方面，Tensor.Art 指导创作者如何直接在 prompt 词中明确指定所需的艺术风格，无论是 “impressionism”（印象派风格）这类传统艺术风格，还是 “cyberpunk style”（赛博朋克风格）这样的现代数字艺术风格，都能通过精准的词汇引导 AI 生成符合预期的作品。更值得一提的是，平台还鼓励创作者尝试混合两种风格以创造出新颖独特的艺术效果，例如提出 “a painting that combines the style of traditional Chinese painting and surrealism”（一幅结合了中国传统绘画风格和超现实主义风格的画）这类富有创意的构思，并详细阐述了在混合风格创作中如何平衡不同风格特点的描述，避免画面偏向某一种风格而失去整体的和谐美感，为创作者开辟了广阔的创新空间，推动艺术创作在风格融合与创新的道路上不断前行。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"className":""} -->
+<h3>（三）参数调整的精准适配</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>最后，Tensor.Art 深知参数设置对于绘画效果的深远影响，因此对尺寸与比例等关键参数的调整进行了深入剖析。针对不同终端的应用场景，如手机壁纸、电脑桌面壁纸以及社交媒体图片等，平台细致地讲解了如何选择合适的尺寸和比例参数，以确保作品在各种展示平台上的视觉完整性与美观度。例如，对于手机壁纸推荐选用 9:16 的比例搭配相应分辨率尺寸，而对于电脑桌面则建议采用 16:9 或 16:10 等常见比例进行创作。这种精准的参数适配指导，犹如为创作者量身定制了一套套完美的创作方案，使得生成的作品能够在不同场景下都绽放出最耀眼的光芒，极大地提升了创作者的效率与作品的最终质量，让每一个创作想法都能得到最充分、最完美的呈现。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"className":""} -->
+<h2>五、结语：Tensor.Art，开启 AI 绘画创作新征程</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Tensor.Art 以其丰富全面的 AI 绘画提示词资源、优质详实的实例示范以及实用高效的技巧方法，为 AI 绘画创作者们打造了一个充满智慧与创意的学习殿堂。在这里，每一位怀揣艺术梦想的创作者都能找到开启创作之门的钥匙，无论是想要描绘人物肖像的细腻情感，构建宏大奇幻的场景世界，还是探索多元艺术风格的融合创新，Tensor.Art 都能提供全方位的技术支持与灵感启发，助力创作者们突破传统绘画的局限，充分发挥 AI 技术的优势，将脑海中的创意幻化为一幅幅令人惊叹的艺术佳作。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>如今，AI 绘画技术正在飞速发展，不断拓展着艺术创作的边界与可能性。Tensor.Art 将继续秉持对艺术与技术的热爱，持续更新与完善平台内容，以更加专业、优质的服务陪伴每一位创作者在 AI 绘画的道路上不断前行，共同探索艺术创作的无限可能，迎接一个又一个充满惊喜与成就的创作新征程。让我们携手 Tensor.Art，在 AI 绘画的奇妙世界里，用创意点亮未来，用艺术描绘梦想，书写属于我们的艺术传奇！</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../models/wiki/index.html">模型百科参数</a><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5703/index.html"><strong>用AI做活动策划：从方案生成到执行清单，一套活动组织者的省心方案</strong><span>下午三点，林薇被拉进一个临时群：“公司团建你来策划，预算5000，20人，下周六。”她脑子一片空白。去哪？玩什么？吃什么？预算怎么分？她连第一步都不知道怎么走。 她打开AI：“我要策划一次...</span></a><a class="wordpress-related-card" href="../../archives/5688/index.html"><strong>用AI做旅行摄影：从构图建议到后期修图，一套手机党的出片方案</strong><span>下午三点，林薇站在洱海边，举起手机拍了十几张。回家翻看，没有一张能发朋友圈。天空灰白、构图歪斜、人太小、背景太乱。她看着别人发的“旅拍大片”，不知道差距在哪。 她拍了张照片发给AI：...</span></a><a class="wordpress-related-card" href="../../archives/5676/index.html"><strong>用AI做电商运营：从选品分析到客服话术，一套中小卖家的提效方案</strong><span>晚上十点，林薇盯着后台的订单数据，今天只有3单。她上了新款，改了主图，降了价格，没用。她不知道问题出在哪——是选品不对？标题没写好？还是详情页没打动用户？ 她打开AI，把竞品的链接和...</span></a><a class="wordpress-related-card" href="../../archives/5501/index.html"><strong>《让设计小白3分钟出图：实测这些AI工具，如何把文字描述变成宣传海报？》</strong><span>深夜十一点，创业团队的产品经理小李在微信群发出紧急需求：“明天早会需要一张产品发布会海报，科技感、蓝色调、要有未来感！”过去，这意味着设计师的熬夜加班或高昂的外包费用。而现在，小...</span></a><a class="wordpress-related-card" href="../../archives/5251/index.html"><strong>AI创意伙伴：当人工智能成为艺术创作的新画笔</strong><span>朋友，当你听说AI在艺术领域创作出令人惊叹的作品时，是否曾暗自思忖：这究竟是艺术的民主化，还是对创作本身的亵渎？ 让我告诉你一个正在发生的真相：AI不是来取代艺术家的，而是为每个心怀...</span></a><a class="wordpress-related-card" href="../../archives/5212/index.html"><strong>《AI与3D创作碰撞：这4款工具正在重新定义三维设计》</strong><span>朋友，还记得第一次打开专业3D软件时的感受吗？满屏的复杂菜单、令人望而生畏的拓扑结构、还有那动辄数小时的渲染等待——这一切都让三维创作成了少数技术精英的专利。 但今天，我想告诉你一个...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/4323/index.html"><span>上一篇</span><strong>豆绘AI：让创意与回忆绽放新光彩</strong></a><a class="wordpress-adjacent-post" href="../../archives/4331/index.html"><span>下一篇</span><strong>阿里通义千问登顶 Hugging Face 开源榜：中国AI的高光时刻</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,380 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,017 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,939 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,774 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,797 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

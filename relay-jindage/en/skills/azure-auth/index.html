@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - Azure Auth Skill Details</title><meta name="description" content="Microsoft Entra ID (Azure AD) authentication for React SPAs with MSAL.js and Cloudflare Workers JWT validation using jose library. Full-stack pattern with Authorization Code Flow + PKCE. Prevents 8 documented errors.
+
+Use when: implementing Microsoft SSO, troubleshooting AADSTS50058 loops, AADSTS700084 refresh token errors, React Router redirects, setActiveAccount re-render issues, or validating Entra ID tokens in Workers."><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - Azure Auth Skill Details"><meta property="og:description" content="Microsoft Entra ID (Azure AD) authentication for React SPAs with MSAL.js and Cloudflare Workers JWT validation using jose library. Full-stack pattern with Authorization Code Flow + PKCE. Prevents 8 documented errors.
+
+Use when: implementing Microsoft SSO, troubleshooting AADSTS50058 loops, AADSTS700084 refresh token errors, React Router redirects, setActiveAccount re-render issues, or validating Entra ID tokens in Workers."><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - Azure Auth Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/azure-auth/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/azure-auth/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Security &amp; Compliance</span><span>API key required</span></div><h1>Azure Auth</h1><p>Microsoft Entra ID (Azure AD) authentication for React SPAs with MSAL.js and Cloudflare Workers JWT validation using jose library. Full-stack pattern with Authorization Code Flow + PKCE. Prevents 8 documented errors.
+
+Use when: implementing Microsoft SSO, troubleshooting AADSTS50058 loops, AADSTS700084 refresh token errors, React Router redirects, setActiveAccount re-render issues, or validating Entra ID tokens in Workers.</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/azure-auth" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>Repository</a><a class="primary-link" href="../../../api/skills/azure-auth/package/index.html" download="Azure Auth.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>1.8K</dd></div><div><dt>Installs</dt><dd>39</dd></div><div><dt>Stars</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>Azure Auth - Microsoft Entra ID for React + Cloudflare Workers</h1>
+<p><strong>Package Versions</strong>: @azure/msal-react@5.0.2, @azure/msal-browser@5.0.2, jose@6.1.3
+<strong>Breaking Changes</strong>: MSAL v4→v5 migration (January 2026), Azure AD B2C sunset (May 2025 - new signups blocked, existing until 2030), ADAL retirement (Sept 2025 - complete)
+<strong>Last Updated</strong>: 2026-01-21</p>
+<hr>
+<h2>Architecture Overview</h2>
+<pre><code>┌─────────────────────┐     ┌──────────────────────┐     ┌─────────────────────┐
+│   React SPA         │────▶│  Microsoft Entra ID  │────▶│  Cloudflare Worker  │
+│   @azure/msal-react │     │  (login.microsoft)   │     │  jose JWT validation│
+└─────────────────────┘     └──────────────────────┘     └─────────────────────┘
+        │                                                          │
+        │  Authorization Code + PKCE                               │
+        │  (access_token, id_token)                                │
+        └──────────────────────────────────────────────────────────┘
+                    Bearer token in Authorization header
+</code></pre>
+<p><strong>Key Constraint</strong>: MSAL.js does NOT work in Cloudflare Workers (relies on browser/Node.js APIs). Use jose library for backend token validation.</p>
+<hr>
+<h2>Quick Start</h2>
+<h3>1. Install Dependencies</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Frontend (React SPA)</span>
+npm install @azure/msal-react @azure/msal-browser
+
+<span class="hljs-comment"># Backend (Cloudflare Workers)</span>
+npm install jose
+</code></pre>
+<h3>2. Azure Portal Setup</h3>
+<ol>
+<li>Go to <strong>Microsoft Entra ID</strong> → <strong>App registrations</strong> → <strong>New registration</strong></li>
+<li>Set <strong>Redirect URI</strong> to <code>http://localhost:5173</code> (SPA type)</li>
+<li>Note the <strong>Application (client) ID</strong> and <strong>Directory (tenant) ID</strong></li>
+<li>Under <strong>Authentication</strong>:<!-- -->
+<ul>
+<li>Enable <strong>Access tokens</strong> and <strong>ID tokens</strong></li>
+<li>Add production redirect URI</li>
+</ul>
+</li>
+<li>Under <strong>API permissions</strong>:<!-- -->
+<ul>
+<li>Add <code>User.Read</code> (Microsoft Graph)</li>
+<li>Grant admin consent if required</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>Frontend: MSAL React Setup</h2>
+<h3>Configuration (src/auth/msal-config.ts)</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Configuration</span>, <span class="hljs-title class_">LogLevel</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-browser"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> <span class="hljs-attr">msalConfig</span>: <span class="hljs-title class_">Configuration</span> = {
+  <span class="hljs-attr">auth</span>: {
+    <span class="hljs-attr">clientId</span>: <span class="hljs-keyword">import</span>.<span class="hljs-property">meta</span>.<span class="hljs-property">env</span>.<span class="hljs-property">VITE_AZURE_CLIENT_ID</span>,
+    <span class="hljs-attr">authority</span>: <span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${<span class="hljs-keyword">import</span>.meta.env.VITE_AZURE_TENANT_ID}</span>`</span>,
+    <span class="hljs-attr">redirectUri</span>: <span class="hljs-variable language_">window</span>.<span class="hljs-property">location</span>.<span class="hljs-property">origin</span>,
+    <span class="hljs-attr">postLogoutRedirectUri</span>: <span class="hljs-variable language_">window</span>.<span class="hljs-property">location</span>.<span class="hljs-property">origin</span>,
+    <span class="hljs-attr">navigateToLoginRequestUrl</span>: <span class="hljs-literal">true</span>,
+  },
+  <span class="hljs-attr">cache</span>: {
+    <span class="hljs-attr">cacheLocation</span>: <span class="hljs-string">"localStorage"</span>, <span class="hljs-comment">// or "sessionStorage"</span>
+    <span class="hljs-attr">storeAuthStateInCookie</span>: <span class="hljs-literal">true</span>, <span class="hljs-comment">// Required for Safari/Edge issues</span>
+  },
+  <span class="hljs-attr">system</span>: {
+    <span class="hljs-attr">loggerOptions</span>: {
+      <span class="hljs-attr">logLevel</span>: <span class="hljs-title class_">LogLevel</span>.<span class="hljs-property">Warning</span>,
+      <span class="hljs-attr">loggerCallback</span>: <span class="hljs-function">(<span class="hljs-params">level, message</span>) =&gt;</span> {
+        <span class="hljs-keyword">if</span> (level === <span class="hljs-title class_">LogLevel</span>.<span class="hljs-property">Error</span>) <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(message);
+      },
+    },
+  },
+};
+
+<span class="hljs-comment">// Scopes for token requests</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> loginRequest = {
+  <span class="hljs-attr">scopes</span>: [<span class="hljs-string">"User.Read"</span>, <span class="hljs-string">"openid"</span>, <span class="hljs-string">"profile"</span>, <span class="hljs-string">"email"</span>],
+};
+
+<span class="hljs-comment">// Scopes for API calls (add your API scope here)</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> apiRequest = {
+  <span class="hljs-attr">scopes</span>: [<span class="hljs-string">`api://<span class="hljs-subst">${<span class="hljs-keyword">import</span>.meta.env.VITE_AZURE_CLIENT_ID}</span>/access_as_user`</span>],
+};
+</code></pre>
+<h3>MsalProvider Setup (src/main.tsx)</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> <span class="hljs-title class_">React</span> <span class="hljs-keyword">from</span> <span class="hljs-string">"react"</span>;
+<span class="hljs-keyword">import</span> <span class="hljs-title class_">ReactDOM</span> <span class="hljs-keyword">from</span> <span class="hljs-string">"react-dom/client"</span>;
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">PublicClientApplication</span>, <span class="hljs-title class_">EventType</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-browser"</span>;
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">MsalProvider</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-react"</span>;
+<span class="hljs-keyword">import</span> { msalConfig } <span class="hljs-keyword">from</span> <span class="hljs-string">"./auth/msal-config"</span>;
+<span class="hljs-keyword">import</span> <span class="hljs-title class_">App</span> <span class="hljs-keyword">from</span> <span class="hljs-string">"./App"</span>;
+
+<span class="hljs-comment">// CRITICAL: Initialize MSAL outside component tree to prevent re-instantiation</span>
+<span class="hljs-keyword">const</span> msalInstance = <span class="hljs-keyword">new</span> <span class="hljs-title class_">PublicClientApplication</span>(msalConfig);
+
+<span class="hljs-comment">// Handle redirect promise on page load</span>
+msalInstance.<span class="hljs-title function_">initialize</span>().<span class="hljs-title function_">then</span>(<span class="hljs-function">() =&gt;</span> {
+  <span class="hljs-comment">// Set active account after redirect</span>
+  <span class="hljs-comment">// IMPORTANT: Use getAllAccounts() (returns array), NOT getActiveAccount() (returns single account or null)</span>
+  <span class="hljs-keyword">const</span> accounts = msalInstance.<span class="hljs-title function_">getAllAccounts</span>();
+  <span class="hljs-keyword">if</span> (accounts.<span class="hljs-property">length</span> &gt; <span class="hljs-number">0</span>) {
+    msalInstance.<span class="hljs-title function_">setActiveAccount</span>(accounts[<span class="hljs-number">0</span>]);
+  }
+
+  <span class="hljs-comment">// Listen for sign-in events</span>
+  msalInstance.<span class="hljs-title function_">addEventCallback</span>(<span class="hljs-function">(<span class="hljs-params">event</span>) =&gt;</span> {
+    <span class="hljs-keyword">if</span> (event.<span class="hljs-property">eventType</span> === <span class="hljs-title class_">EventType</span>.<span class="hljs-property">LOGIN_SUCCESS</span> &amp;&amp; event.<span class="hljs-property">payload</span>) {
+      <span class="hljs-keyword">const</span> account = (event.<span class="hljs-property">payload</span> <span class="hljs-keyword">as</span> { <span class="hljs-attr">account</span>: <span class="hljs-built_in">any</span> }).<span class="hljs-property">account</span>;
+      msalInstance.<span class="hljs-title function_">setActiveAccount</span>(account);
+    }
+  });
+
+  <span class="hljs-title class_">ReactDOM</span>.<span class="hljs-title function_">createRoot</span>(<span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">"root"</span>)!).<span class="hljs-title function_">render</span>(
+    <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">React.StrictMode</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">MsalProvider</span> <span class="hljs-attr">instance</span>=<span class="hljs-string">{msalInstance}</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">App</span> /&gt;</span>
+      <span class="hljs-tag">&lt;/<span class="hljs-name">MsalProvider</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">React.StrictMode</span>&gt;</span></span>
+  );
+});
+</code></pre>
+<h3>Protected Route Component</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { useMsal, useIsAuthenticated } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-react"</span>;
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">InteractionStatus</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-browser"</span>;
+<span class="hljs-keyword">import</span> { loginRequest } <span class="hljs-keyword">from</span> <span class="hljs-string">"./msal-config"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">ProtectedRoute</span>(<span class="hljs-params">{ children }: { children: React.ReactNode }</span>) {
+  <span class="hljs-keyword">const</span> { instance, inProgress } = <span class="hljs-title function_">useMsal</span>();
+  <span class="hljs-keyword">const</span> isAuthenticated = <span class="hljs-title function_">useIsAuthenticated</span>();
+
+  <span class="hljs-comment">// Wait for MSAL to finish any in-progress operations</span>
+  <span class="hljs-keyword">if</span> (inProgress !== <span class="hljs-title class_">InteractionStatus</span>.<span class="hljs-property">None</span>) {
+    <span class="hljs-keyword">return</span> <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>Loading...<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>;
+  }
+
+  <span class="hljs-keyword">if</span> (!isAuthenticated) {
+    <span class="hljs-comment">// Trigger login redirect</span>
+    instance.<span class="hljs-title function_">loginRedirect</span>(loginRequest);
+    <span class="hljs-keyword">return</span> <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>Redirecting to login...<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>;
+  }
+
+  <span class="hljs-keyword">return</span> <span class="xml"><span class="hljs-tag">&lt;&gt;</span>{children}<span class="hljs-tag">&lt;/&gt;</span></span>;
+}
+</code></pre>
+<h3>Acquiring Tokens for API Calls</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { useMsal } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-react"</span>;
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">InteractionRequiredAuthError</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-browser"</span>;
+<span class="hljs-keyword">import</span> { apiRequest } <span class="hljs-keyword">from</span> <span class="hljs-string">"./msal-config"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">useApiToken</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">const</span> { instance, accounts } = <span class="hljs-title function_">useMsal</span>();
+
+  <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">getAccessToken</span>(<span class="hljs-params"></span>): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-built_in">string</span> | <span class="hljs-literal">null</span>&gt; {
+    <span class="hljs-keyword">if</span> (accounts.<span class="hljs-property">length</span> === <span class="hljs-number">0</span>) <span class="hljs-keyword">return</span> <span class="hljs-literal">null</span>;
+
+    <span class="hljs-keyword">const</span> request = {
+      ...apiRequest,
+      <span class="hljs-attr">account</span>: accounts[<span class="hljs-number">0</span>],
+    };
+
+    <span class="hljs-keyword">try</span> {
+      <span class="hljs-comment">// Try silent token acquisition first</span>
+      <span class="hljs-keyword">const</span> response = <span class="hljs-keyword">await</span> instance.<span class="hljs-title function_">acquireTokenSilent</span>(request);
+      <span class="hljs-keyword">return</span> response.<span class="hljs-property">accessToken</span>;
+    } <span class="hljs-keyword">catch</span> (error) {
+      <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> <span class="hljs-title class_">InteractionRequiredAuthError</span>) {
+        <span class="hljs-comment">// Silent acquisition failed, need interactive login</span>
+        <span class="hljs-comment">// This handles expired refresh tokens (AADSTS700084)</span>
+        <span class="hljs-keyword">await</span> instance.<span class="hljs-title function_">acquireTokenRedirect</span>(request);
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">null</span>;
+      }
+      <span class="hljs-keyword">throw</span> error;
+    }
+  }
+
+  <span class="hljs-keyword">return</span> { getAccessToken };
+}
+</code></pre>
+<hr>
+<h2>Backend: Cloudflare Workers JWT Validation</h2>
+<h3>Why jose Instead of MSAL</h3>
+<p>MSAL.js relies on browser APIs (localStorage, sessionStorage) and Node.js crypto modules that don't exist in Cloudflare Workers' V8 isolate runtime. The jose library is pure JavaScript and works perfectly in Workers.</p>
+<h3>JWT Validation (src/auth/validate-token.ts)</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> * <span class="hljs-keyword">as</span> jose <span class="hljs-keyword">from</span> <span class="hljs-string">"jose"</span>;
+
+<span class="hljs-keyword">interface</span> <span class="hljs-title class_">EntraTokenPayload</span> {
+  <span class="hljs-attr">aud</span>: <span class="hljs-built_in">string</span>;       <span class="hljs-comment">// Audience (your client ID or API URI)</span>
+  <span class="hljs-attr">iss</span>: <span class="hljs-built_in">string</span>;       <span class="hljs-comment">// Issuer (https://login.microsoftonline.com/{tenant}/v2.0)</span>
+  <span class="hljs-attr">sub</span>: <span class="hljs-built_in">string</span>;       <span class="hljs-comment">// Subject (user's unique ID)</span>
+  <span class="hljs-attr">oid</span>: <span class="hljs-built_in">string</span>;       <span class="hljs-comment">// Object ID (user's Azure AD object ID)</span>
+  <span class="hljs-attr">preferred_username</span>: <span class="hljs-built_in">string</span>;
+  <span class="hljs-attr">name</span>: <span class="hljs-built_in">string</span>;
+  <span class="hljs-attr">email</span>?: <span class="hljs-built_in">string</span>;
+  <span class="hljs-attr">roles</span>?: <span class="hljs-built_in">string</span>[];  <span class="hljs-comment">// App roles if configured</span>
+  <span class="hljs-attr">scp</span>?: <span class="hljs-built_in">string</span>;      <span class="hljs-comment">// Scopes (space-separated)</span>
+}
+
+<span class="hljs-comment">// Cache JWKS to avoid fetching on every request</span>
+<span class="hljs-keyword">let</span> <span class="hljs-attr">jwksCache</span>: jose.<span class="hljs-property">JWTVerifyGetKey</span> | <span class="hljs-literal">null</span> = <span class="hljs-literal">null</span>;
+<span class="hljs-keyword">let</span> jwksCacheTime = <span class="hljs-number">0</span>;
+<span class="hljs-keyword">const</span> <span class="hljs-variable constant_">JWKS_CACHE_DURATION</span> = <span class="hljs-number">3600000</span>; <span class="hljs-comment">// 1 hour</span>
+
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">getJWKS</span>(<span class="hljs-params"><span class="hljs-attr">tenantId</span>: <span class="hljs-built_in">string</span></span>): <span class="hljs-title class_">Promise</span>&lt;jose.<span class="hljs-property">JWTVerifyGetKey</span>&gt; {
+  <span class="hljs-keyword">const</span> now = <span class="hljs-title class_">Date</span>.<span class="hljs-title function_">now</span>();
+
+  <span class="hljs-keyword">if</span> (jwksCache &amp;&amp; now - jwksCacheTime &lt; <span class="hljs-variable constant_">JWKS_CACHE_DURATION</span>) {
+    <span class="hljs-keyword">return</span> jwksCache;
+  }
+
+  <span class="hljs-comment">// CRITICAL: Azure AD JWKS is NOT at .well-known/jwks.json</span>
+  <span class="hljs-comment">// Must fetch from openid-configuration first</span>
+  <span class="hljs-keyword">const</span> configUrl = <span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${tenantId}</span>/v2.0/.well-known/openid-configuration`</span>;
+  <span class="hljs-keyword">const</span> configResponse = <span class="hljs-keyword">await</span> <span class="hljs-title function_">fetch</span>(configUrl);
+  <span class="hljs-keyword">const</span> config = <span class="hljs-keyword">await</span> configResponse.<span class="hljs-title function_">json</span>() <span class="hljs-keyword">as</span> { <span class="hljs-attr">jwks_uri</span>: <span class="hljs-built_in">string</span> };
+
+  <span class="hljs-comment">// Now fetch JWKS from the correct URL</span>
+  jwksCache = jose.<span class="hljs-title function_">createRemoteJWKSet</span>(<span class="hljs-keyword">new</span> <span class="hljs-title function_">URL</span>(config.<span class="hljs-property">jwks_uri</span>));
+  jwksCacheTime = now;
+
+  <span class="hljs-keyword">return</span> jwksCache;
+}
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">validateEntraToken</span>(<span class="hljs-params">
+  <span class="hljs-attr">token</span>: <span class="hljs-built_in">string</span>,
+  <span class="hljs-attr">env</span>: {
+    AZURE_TENANT_ID: <span class="hljs-built_in">string</span>;
+    AZURE_CLIENT_ID: <span class="hljs-built_in">string</span>;
+  }
+</span>): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-title class_">EntraTokenPayload</span> | <span class="hljs-literal">null</span>&gt; {
+  <span class="hljs-keyword">try</span> {
+    <span class="hljs-keyword">const</span> jwks = <span class="hljs-keyword">await</span> <span class="hljs-title function_">getJWKS</span>(env.<span class="hljs-property">AZURE_TENANT_ID</span>);
+
+    <span class="hljs-keyword">const</span> { payload } = <span class="hljs-keyword">await</span> jose.<span class="hljs-title function_">jwtVerify</span>(token, jwks, {
+      <span class="hljs-attr">issuer</span>: <span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${env.AZURE_TENANT_ID}</span>/v2.0`</span>,
+      <span class="hljs-attr">audience</span>: env.<span class="hljs-property">AZURE_CLIENT_ID</span>, <span class="hljs-comment">// or your API URI: api://{client_id}</span>
+    });
+
+    <span class="hljs-keyword">return</span> payload <span class="hljs-keyword">as</span> <span class="hljs-built_in">unknown</span> <span class="hljs-keyword">as</span> <span class="hljs-title class_">EntraTokenPayload</span>;
+  } <span class="hljs-keyword">catch</span> (error) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">"Token validation failed:"</span>, error);
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">null</span>;
+  }
+}
+</code></pre>
+<h3>Worker Middleware Pattern</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { validateEntraToken } <span class="hljs-keyword">from</span> <span class="hljs-string">"./auth/validate-token"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> {
+  <span class="hljs-keyword">async</span> <span class="hljs-title function_">fetch</span>(<span class="hljs-attr">request</span>: <span class="hljs-title class_">Request</span>, <span class="hljs-attr">env</span>: <span class="hljs-title class_">Env</span>): <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-title class_">Response</span>&gt; {
+    <span class="hljs-comment">// Skip auth for public routes</span>
+    <span class="hljs-keyword">const</span> url = <span class="hljs-keyword">new</span> <span class="hljs-title function_">URL</span>(request.<span class="hljs-property">url</span>);
+    <span class="hljs-keyword">if</span> (url.<span class="hljs-property">pathname</span> === <span class="hljs-string">"/"</span> || url.<span class="hljs-property">pathname</span>.<span class="hljs-title function_">startsWith</span>(<span class="hljs-string">"/public"</span>)) {
+      <span class="hljs-keyword">return</span> <span class="hljs-title function_">handlePublicRoute</span>(request, env);
+    }
+
+    <span class="hljs-comment">// Extract Bearer token</span>
+    <span class="hljs-keyword">const</span> authHeader = request.<span class="hljs-property">headers</span>.<span class="hljs-title function_">get</span>(<span class="hljs-string">"Authorization"</span>);
+    <span class="hljs-keyword">if</span> (!authHeader?.<span class="hljs-title function_">startsWith</span>(<span class="hljs-string">"Bearer "</span>)) {
+      <span class="hljs-keyword">return</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Response</span>(<span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>({ <span class="hljs-attr">error</span>: <span class="hljs-string">"Missing authorization"</span> }), {
+        <span class="hljs-attr">status</span>: <span class="hljs-number">401</span>,
+        <span class="hljs-attr">headers</span>: { <span class="hljs-string">"Content-Type"</span>: <span class="hljs-string">"application/json"</span> },
+      });
+    }
+
+    <span class="hljs-keyword">const</span> token = authHeader.<span class="hljs-title function_">slice</span>(<span class="hljs-number">7</span>);
+    <span class="hljs-keyword">const</span> user = <span class="hljs-keyword">await</span> <span class="hljs-title function_">validateEntraToken</span>(token, env);
+
+    <span class="hljs-keyword">if</span> (!user) {
+      <span class="hljs-keyword">return</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Response</span>(<span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>({ <span class="hljs-attr">error</span>: <span class="hljs-string">"Invalid token"</span> }), {
+        <span class="hljs-attr">status</span>: <span class="hljs-number">401</span>,
+        <span class="hljs-attr">headers</span>: { <span class="hljs-string">"Content-Type"</span>: <span class="hljs-string">"application/json"</span> },
+      });
+    }
+
+    <span class="hljs-comment">// Add user to request context</span>
+    <span class="hljs-keyword">const</span> requestWithUser = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Request</span>(request);
+    <span class="hljs-comment">// Pass user info downstream (e.g., via headers or context)</span>
+
+    <span class="hljs-keyword">return</span> <span class="hljs-title function_">handleProtectedRoute</span>(request, env, user);
+  },
+};
+</code></pre>
+<hr>
+<h2>Common Errors &amp; Fixes</h2>
+<h3>1. AADSTS50058 - Silent Sign-In Loop</h3>
+<p><strong>Error</strong>: "A silent sign-in request was sent but no user is signed in"</p>
+<p><strong>Cause</strong>: <code>acquireTokenSilent</code> called when no cached user exists.</p>
+<p><strong>Fix</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Always check for accounts before silent acquisition</span>
+<span class="hljs-keyword">const</span> accounts = instance.<span class="hljs-title function_">getAllAccounts</span>();
+<span class="hljs-keyword">if</span> (accounts.<span class="hljs-property">length</span> === <span class="hljs-number">0</span>) {
+  <span class="hljs-comment">// No cached user, trigger interactive login</span>
+  <span class="hljs-keyword">await</span> instance.<span class="hljs-title function_">loginRedirect</span>(loginRequest);
+  <span class="hljs-keyword">return</span>;
+}
+</code></pre>
+<h3>2. AADSTS700084 - Refresh Token Expired</h3>
+<p><strong>Error</strong>: "The refresh token was issued to a single page app (SPA), and therefore has a fixed, limited lifetime of 1.00:00:00"</p>
+<p><strong>Cause</strong>: SPA refresh tokens expire after 24 hours. Cannot be extended.</p>
+<p><strong>Fix</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">try</span> {
+  <span class="hljs-keyword">const</span> response = <span class="hljs-keyword">await</span> instance.<span class="hljs-title function_">acquireTokenSilent</span>(request);
+} <span class="hljs-keyword">catch</span> (error) {
+  <span class="hljs-keyword">if</span> (error <span class="hljs-keyword">instanceof</span> <span class="hljs-title class_">InteractionRequiredAuthError</span>) {
+    <span class="hljs-comment">// Refresh token expired, need fresh login</span>
+    <span class="hljs-keyword">await</span> instance.<span class="hljs-title function_">acquireTokenRedirect</span>(request);
+  }
+}
+</code></pre>
+<h3>3. React Router v6 Redirect Loop</h3>
+<p><strong>Error</strong>: Infinite redirects between login page and app.</p>
+<p><strong>Cause</strong>: React Router v6 may strip the hash fragment containing auth response.</p>
+<p><strong>Fix</strong>: Use custom NavigationClient:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">NavigationClient</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-browser"</span>;
+<span class="hljs-keyword">import</span> { useNavigate } <span class="hljs-keyword">from</span> <span class="hljs-string">"react-router-dom"</span>;
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">CustomNavigationClient</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_ inherited__">NavigationClient</span> {
+  <span class="hljs-keyword">private</span> <span class="hljs-attr">navigate</span>: <span class="hljs-title class_">ReturnType</span>&lt;<span class="hljs-keyword">typeof</span> useNavigate&gt;;
+
+  <span class="hljs-title function_">constructor</span>(<span class="hljs-params"><span class="hljs-attr">navigate</span>: <span class="hljs-title class_">ReturnType</span>&lt;<span class="hljs-keyword">typeof</span> useNavigate&gt;</span>) {
+    <span class="hljs-variable language_">super</span>();
+    <span class="hljs-variable language_">this</span>.<span class="hljs-property">navigate</span> = navigate;
+  }
+
+  <span class="hljs-keyword">async</span> <span class="hljs-title function_">navigateInternal</span>(<span class="hljs-params"><span class="hljs-attr">url</span>: <span class="hljs-built_in">string</span>, <span class="hljs-attr">options</span>: { noHistory: <span class="hljs-built_in">boolean</span> }</span>) {
+    <span class="hljs-keyword">const</span> relativePath = url.<span class="hljs-title function_">replace</span>(<span class="hljs-variable language_">window</span>.<span class="hljs-property">location</span>.<span class="hljs-property">origin</span>, <span class="hljs-string">""</span>);
+    <span class="hljs-keyword">if</span> (options.<span class="hljs-property">noHistory</span>) {
+      <span class="hljs-variable language_">this</span>.<span class="hljs-title function_">navigate</span>(relativePath, { <span class="hljs-attr">replace</span>: <span class="hljs-literal">true</span> });
+    } <span class="hljs-keyword">else</span> {
+      <span class="hljs-variable language_">this</span>.<span class="hljs-title function_">navigate</span>(relativePath);
+    }
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>; <span class="hljs-comment">// Prevent MSAL from doing its own navigation</span>
+  }
+}
+
+<span class="hljs-comment">// In your App component:</span>
+<span class="hljs-keyword">const</span> navigate = <span class="hljs-title function_">useNavigate</span>();
+<span class="hljs-title function_">useEffect</span>(<span class="hljs-function">() =&gt;</span> {
+  <span class="hljs-keyword">const</span> navigationClient = <span class="hljs-keyword">new</span> <span class="hljs-title class_">CustomNavigationClient</span>(navigate);
+  instance.<span class="hljs-title function_">setNavigationClient</span>(navigationClient);
+}, [instance, navigate]);
+</code></pre>
+<h3>4. NextJS Dynamic Route Error</h3>
+<p><strong>Error</strong>: <code>no_cached_authority_error</code> in dynamic routes.</p>
+<p><strong>Cause</strong>: MSAL instance not properly initialized before component renders.</p>
+<p><strong>Fix</strong>: Initialize MSAL in <code>_app.tsx</code> before any routing:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// pages/_app.tsx</span>
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">PublicClientApplication</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-browser"</span>;
+<span class="hljs-keyword">import</span> { <span class="hljs-title class_">MsalProvider</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"@azure/msal-react"</span>;
+<span class="hljs-keyword">import</span> { msalConfig } <span class="hljs-keyword">from</span> <span class="hljs-string">"../auth/msal-config"</span>;
+
+<span class="hljs-comment">// Initialize outside component</span>
+<span class="hljs-keyword">const</span> msalInstance = <span class="hljs-keyword">new</span> <span class="hljs-title class_">PublicClientApplication</span>(msalConfig);
+
+<span class="hljs-comment">// Ensure initialization completes before render</span>
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">App</span>(<span class="hljs-params">{ Component, pageProps }</span>) {
+  <span class="hljs-keyword">const</span> [isInitialized, setIsInitialized] = <span class="hljs-title function_">useState</span>(<span class="hljs-literal">false</span>);
+
+  <span class="hljs-title function_">useEffect</span>(<span class="hljs-function">() =&gt;</span> {
+    msalInstance.<span class="hljs-title function_">initialize</span>().<span class="hljs-title function_">then</span>(<span class="hljs-function">() =&gt;</span> <span class="hljs-title function_">setIsInitialized</span>(<span class="hljs-literal">true</span>));
+  }, []);
+
+  <span class="hljs-keyword">if</span> (!isInitialized) <span class="hljs-keyword">return</span> <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>Loading...<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>;
+
+  <span class="hljs-keyword">return</span> (
+    <span class="xml"><span class="hljs-tag">&lt;<span class="hljs-name">MsalProvider</span> <span class="hljs-attr">instance</span>=<span class="hljs-string">{msalInstance}</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">Component</span> {<span class="hljs-attr">...pageProps</span>} /&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">MsalProvider</span>&gt;</span></span>
+  );
+}
+</code></pre>
+<h3>5. Safari/Edge Cookie Issues</h3>
+<p><strong>Error</strong>: Auth state lost, infinite loop on Safari or Edge. On iOS 18 Safari specifically, silent token refresh fails with AADSTS50058 even when third-party cookies are enabled.</p>
+<p><strong>Source</strong>: <a href="https://github.com/AzureAD/microsoft-authentication-library-for-js/issues/7384">GitHub Issue #7384</a></p>
+<p><strong>Cause</strong>: These browsers have stricter cookie policies affecting session storage. iOS 18 Safari doesn't store the required session cookies for login.microsoftonline.com, even with third-party cookies explicitly allowed in settings.</p>
+<p><strong>Testing Note</strong>: Works in Chrome on iOS 18, but fails in Safari on iOS 18.</p>
+<p><strong>Fix</strong>: Enable cookie storage in MSAL config:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">cache</span>: {
+  <span class="hljs-attr">cacheLocation</span>: <span class="hljs-string">"localStorage"</span>,
+  <span class="hljs-attr">storeAuthStateInCookie</span>: <span class="hljs-literal">true</span>, <span class="hljs-comment">// REQUIRED for Safari/Edge</span>
+}
+</code></pre>
+<p><strong>iOS 18 Safari Limitation</strong>: If users still experience issues on iOS 18 Safari after enabling cookie storage, this is a known browser limitation with no current workaround. Recommend using Chrome on iOS or desktop browser.</p>
+<h3>6. JWKS URL Not Found (Workers)</h3>
+<p><strong>Error</strong>: Failed to fetch JWKS from <code>.well-known/jwks.json</code>.</p>
+<p><strong>Cause</strong>: Azure AD doesn't serve JWKS at the standard OpenID Connect path.</p>
+<p><strong>Fix</strong>: Fetch <code>openid-configuration</code> first, then use <code>jwks_uri</code>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// WRONG - Azure AD doesn't use this path</span>
+<span class="hljs-keyword">const</span> jwks = <span class="hljs-title function_">createRemoteJWKSet</span>(
+  <span class="hljs-keyword">new</span> <span class="hljs-title function_">URL</span>(<span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${tenantId}</span>/.well-known/jwks.json`</span>)
+);
+
+<span class="hljs-comment">// CORRECT - Fetch config first</span>
+<span class="hljs-keyword">const</span> config = <span class="hljs-keyword">await</span> <span class="hljs-title function_">fetch</span>(
+  <span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${tenantId}</span>/v2.0/.well-known/openid-configuration`</span>
+).<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">r</span> =&gt;</span> r.<span class="hljs-title function_">json</span>());
+<span class="hljs-keyword">const</span> jwks = <span class="hljs-title function_">createRemoteJWKSet</span>(<span class="hljs-keyword">new</span> <span class="hljs-title function_">URL</span>(config.<span class="hljs-property">jwks_uri</span>));
+</code></pre>
+<h3>7. React Router Loader State Conflict</h3>
+<p><strong>Error</strong>: React warning about updating state during render when using <code>acquireTokenSilent</code> in React Router loaders.</p>
+<p><strong>Source</strong>: <a href="https://github.com/AzureAD/microsoft-authentication-library-for-js/issues/7068">GitHub Issue #7068</a></p>
+<p><strong>Cause</strong>: Using the same <code>PublicClientApplication</code> instance in both the router loader and <code>MsalProvider</code> causes state updates during rendering.</p>
+<p><strong>Fix</strong>: Call <code>initialize()</code> again in the loader:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> <span class="hljs-title function_">protectedLoader</span> = <span class="hljs-keyword">async</span> (<span class="hljs-params"></span>) =&gt; {
+  <span class="hljs-keyword">await</span> msalInstance.<span class="hljs-title function_">initialize</span>(); <span class="hljs-comment">// Prevents state conflict</span>
+  <span class="hljs-keyword">const</span> response = <span class="hljs-keyword">await</span> msalInstance.<span class="hljs-title function_">acquireTokenSilent</span>(request);
+  <span class="hljs-keyword">return</span> { data };
+};
+</code></pre>
+<h3>8. setActiveAccount Doesn't Trigger Re-render (Community-sourced)</h3>
+<p><strong>Error</strong>: Components using <code>useMsal()</code> don't update after calling <code>setActiveAccount()</code>.</p>
+<p><strong>Source</strong>: <a href="https://github.com/AzureAD/microsoft-authentication-library-for-js/issues/6989">GitHub Issue #6989</a></p>
+<p><strong>Verified</strong>: Multiple users confirmed in GitHub issue</p>
+<p><strong>Cause</strong>: <code>setActiveAccount()</code> updates the MSAL instance but doesn't notify React of the change.</p>
+<p><strong>Fix</strong>: Force re-render with state:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> [accountKey, setAccountKey] = <span class="hljs-title function_">useState</span>(<span class="hljs-number">0</span>);
+
+<span class="hljs-keyword">const</span> <span class="hljs-title function_">switchAccount</span> = (<span class="hljs-params">newAccount</span>) =&gt; {
+  msalInstance.<span class="hljs-title function_">setActiveAccount</span>(newAccount);
+  <span class="hljs-title function_">setAccountKey</span>(<span class="hljs-function"><span class="hljs-params">prev</span> =&gt;</span> prev + <span class="hljs-number">1</span>); <span class="hljs-comment">// Force update</span>
+};
+</code></pre>
+<hr>
+<h2>Multi-Tenant vs Single-Tenant</h2>
+<h3>Single Tenant (Recommended for Enterprise)</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">authority</span>: <span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${TENANT_ID}</span>`</span>,
+</code></pre>
+<ul>
+<li>Only users from your organization can sign in</li>
+<li>Token issuer: <code>https://login.microsoftonline.com/{tenant_id}/v2.0</code></li>
+</ul>
+<h3>Multi-Tenant</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">authority</span>: <span class="hljs-string">"https://login.microsoftonline.com/common"</span>,
+<span class="hljs-comment">// or for work/school accounts only:</span>
+<span class="hljs-attr">authority</span>: <span class="hljs-string">"https://login.microsoftonline.com/organizations"</span>,
+</code></pre>
+<ul>
+<li>Users from any Azure AD tenant can sign in</li>
+<li>Token issuer varies by user's tenant</li>
+<li><strong>Backend validation must handle multiple issuers</strong>:</li>
+</ul>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Multi-tenant issuer validation</span>
+<span class="hljs-keyword">const</span> tenantId = payload.<span class="hljs-property">tid</span>; <span class="hljs-comment">// Tenant ID from token</span>
+<span class="hljs-keyword">const</span> expectedIssuer = <span class="hljs-string">`https://login.microsoftonline.com/<span class="hljs-subst">${tenantId}</span>/v2.0`</span>;
+<span class="hljs-keyword">if</span> (payload.<span class="hljs-property">iss</span> !== expectedIssuer) {
+  <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">"Invalid issuer"</span>);
+}
+</code></pre>
+<hr>
+<h2>Environment Variables</h2>
+<h3>Frontend (.env)</h3>
+<pre><code class="hljs language-bash">VITE_AZURE_CLIENT_ID=your-client-id-guid
+VITE_AZURE_TENANT_ID=your-tenant-id-guid
+</code></pre>
+<h3>Backend (wrangler.jsonc)</h3>
+<pre><code class="hljs language-jsonc"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"my-api"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"vars"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"AZURE_TENANT_ID"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-tenant-id-guid"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"AZURE_CLIENT_ID"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-client-id-guid"</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<hr>
+<h2>Azure AD B2C Sunset</h2>
+<p><strong>Timeline</strong>:</p>
+<ul>
+<li><strong>May 1, 2025</strong>: Azure AD B2C no longer available for new customer signups</li>
+<li><strong>March 15, 2026</strong>: Azure AD B2C P2 discontinued for all customers</li>
+<li><strong>May 2030</strong>: Microsoft will continue supporting existing B2C customers with standard support</li>
+</ul>
+<p><strong>Source</strong>: <a href="https://learn.microsoft.com/en-us/answers/questions/2119363/migrating-existing-azure-ad-b2c-to-microsoft-entra">Microsoft Q&amp;A</a></p>
+<p><strong>Existing B2C Customers</strong>: Can continue using B2C until 2030, but should plan migration to Entra External ID.</p>
+<p><strong>New Projects</strong>: Use <strong>Microsoft Entra External ID</strong> for consumer/customer identity scenarios.</p>
+<p><strong>Migration Status</strong>: As of January 2026, automated migration tools are in testing phase. Manual migration guidance available at Microsoft Learn.</p>
+<p><strong>Migration Path</strong>:</p>
+<ul>
+<li>Different authority URL format (<code>{tenant}.ciamlogin.com</code> vs <code>{tenant}.b2clogin.com</code>)</li>
+<li>Updated SDK support (same MSAL libraries)</li>
+<li>New pricing model (consumption-based)</li>
+<li>Self-Service Password Reset (SSPR) approach available for user migration</li>
+<li>Seamless migration samples on GitHub (preview)</li>
+</ul>
+<p>See: https://learn.microsoft.com/en-us/entra/external-id/
+Migration Guide: https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-migrate-users</p>
+<hr>
+<h2>ADAL Retirement (Complete)</h2>
+<p><strong>Status</strong>: Azure AD Authentication Library (ADAL) was retired on September 30, 2025. Apps using ADAL no longer receive security updates.</p>
+<p><strong>If you're migrating from ADAL</strong>:</p>
+<ol>
+<li>ADAL → MSAL migration is required</li>
+<li>ADAL used v1.0 endpoints; MSAL uses v2.0 endpoints</li>
+<li>Token cache format differs - users must re-authenticate</li>
+<li>Scopes replace "resources" in token requests</li>
+</ol>
+<p><strong>Key Migration Changes</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ADAL (deprecated) - resource-based</span>
+<span class="hljs-title function_">acquireToken</span>({ <span class="hljs-attr">resource</span>: <span class="hljs-string">"https://graph.microsoft.com"</span> })
+
+<span class="hljs-comment">// MSAL (current) - scope-based</span>
+<span class="hljs-title function_">acquireTokenSilent</span>({ <span class="hljs-attr">scopes</span>: [<span class="hljs-string">"https://graph.microsoft.com/User.Read"</span>] })
+</code></pre>
+<p>See: https://learn.microsoft.com/en-us/entra/msal/javascript/migration/msal-net-migration</p>
+<hr>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/entra/msal/javascript/react/">MSAL React Documentation</a></li>
+<li><a href="https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app">Microsoft Entra ID App Registration</a></li>
+<li><a href="https://github.com/AzureAD/microsoft-authentication-library-for-js/issues">MSAL.js GitHub Issues</a></li>
+<li><a href="https://github.com/panva/jose">jose Library</a></li>
+<li><a href="https://hajekj.net/2021/11/12/cloudflare-workers-and-azure-ad/">Cloudflare Workers + Azure AD Blog</a></li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API key requirement</h2><p>This skill may call third-party services or models. Prepare the required API key and configure it according to the skill introduction before running it.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>0.1.0</dd></div><div><dt>Skill files</dt><dd>11</dd></div><div><dt>Uncompressed size</dt><dd>63.1 KB</dd></div><div><dt>Updated</dt><dd>2026-06-06 13:50:47</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/t-trading/index.html"><span>wscats</span><strong>T Trading</strong><small>基于维加斯通道EMA多层通道与斐波那契回撤，提供A股和加密货币短线交易的多维度结构化技术分析和明确操作建议。</small></a><a href="../../../en/skills/verified-agent-identity/index.html"><span>obrezhniev</span><strong>Verified Agent Identity</strong><small>Billions decentralized identity for agents. Link agents to human identities using Billions ERC-8004 and Attestation Registries. Verify and generate authentic...</small></a><a href="../../../en/skills/pdf-smart-tool-cn/index.html"><span>huyong2023</span><strong>Pdf Smart Tool Cn</strong><small>PDF智能处理工具 v2.1 | PDF Smart Tool. 支持PDF转换、OCR识别、合并拆分、数字签名、批量处理、水印添加、加密解密。触发词：PDF、转换、识别。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

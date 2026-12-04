@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 股票涨跌自动监控提醒 Skill 详情</title><meta name="description" content="股票涨跌自动监控提醒 v1.0.1 — 修复quick_add TypeError、优化逐股查询(不再全市场拉取)、新增5分钟去重机制。设置价格/涨跌幅阈值，A股实时监控，突破时自动推送提醒。支持多股票同时监控、批量配置、历史提醒记录。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 股票涨跌自动监控提醒 Skill 详情"><meta property="og:description" content="股票涨跌自动监控提醒 v1.0.1 — 修复quick_add TypeError、优化逐股查询(不再全市场拉取)、新增5分钟去重机制。设置价格/涨跌幅阈值，A股实时监控，突破时自动推送提醒。支持多股票同时监控、批量配置、历史提醒记录。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 股票涨跌自动监控提醒 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/stock-price-alert-cn/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/stock-price-alert-cn/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>股票涨跌自动监控提醒</h1><p>股票涨跌自动监控提醒 v1.0.1 — 修复quick_add TypeError、优化逐股查询(不再全市场拉取)、新增5分钟去重机制。设置价格/涨跌幅阈值，A股实时监控，突破时自动推送提醒。支持多股票同时监控、批量配置、历史提醒记录。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_d9314a2a</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/stock-price-alert-cn/package/index.html" download="股票涨跌自动监控提醒.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>3.5K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><hr>
+<p>slug: stock-price-alert-cn
+name: stock-price-alert
+description: "股票涨跌自动监控提醒 v1.0.1 — 修复quick_add TypeError、优化逐股查询(不再全市场拉取)、新增5分钟去重机制。设置价格/涨跌幅阈值，A股实时监控，突破时自动推送提醒。支持多股票同时监控、批量配置、历史提醒记录。"
+version: 1.0.1
+trigger:</p>
+<ul>
+<li>股票监控</li>
+<li>股价提醒</li>
+<li>涨跌提醒</li>
+<li>价格预警</li>
+<li>股票预警</li>
+<li>股价监控</li>
+<li>设置提醒</li>
+<li>股票通知</li>
+<li>突破提醒</li>
+<li>添加监控</li>
+<li>我的监控</li>
+<li>查看提醒
+category:</li>
+<li>数据分析
+tags:</li>
+<li>股票</li>
+<li>监控</li>
+<li>提醒</li>
+<li>A股</li>
+<li>实时行情
+displayName: "股票涨跌自动监控提醒"
+summary: "股票涨跌自动监控提醒 — 设置价格/涨跌幅阈值，A 股实时监控，突破时自动推送提醒。支持多股票同时监控、批量配置、历史提醒记录、5 分钟去重。"</li>
+</ul>
+<hr>
+<h1>股票涨跌自动监控提醒 v1.0.1</h1>
+<h2>触发条件</h2>
+<p>当用户提到 股票监控/股价提醒/涨跌提醒/价格预警/股票预警/股价监控/设置提醒/股票通知/突破提醒/添加监控/查看提醒 时自动加载。</p>
+<h2>快速决策树</h2>
+<pre><code>用户请求股票监控
+  ├── 添加监控股票？→ [A] 设置监控 + 价格/涨跌幅阈值
+  ├── 查看当前监控？→ [B] 列出所有监控 + 当前价格状态
+  ├── 手动检查触发？→ [C] 轮询所有监控 → 输出触发清单
+  ├── 删除/修改监控？→ [D] 管理监控列表
+  └── 查看历史提醒？→ [E] 提醒记录查询
+</code></pre>
+<h2>依赖安装</h2>
+<pre><code class="hljs language-bash">pip install akshare pandas -q
+</code></pre>
+<p>akshare 免费无需 API Key，数据来自东方财富等公开接口。</p>
+<h2>工作流 A：添加监控</h2>
+<h3>A1: 添加价格阈值监控</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> json, os
+
+WATCHLIST_FILE = os.path.expanduser(<span class="hljs-string">"~/.hermes/stock_watchlist.json"</span>)
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">load_watchlist</span>():
+    <span class="hljs-keyword">if</span> os.path.exists(WATCHLIST_FILE):
+        <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(WATCHLIST_FILE, <span class="hljs-string">'r'</span>, encoding=<span class="hljs-string">'utf-8'</span>) <span class="hljs-keyword">as</span> f:
+            <span class="hljs-keyword">return</span> json.load(f)
+    <span class="hljs-keyword">return</span> []
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">save_watchlist</span>(<span class="hljs-params">data</span>):
+    <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(WATCHLIST_FILE, <span class="hljs-string">'w'</span>, encoding=<span class="hljs-string">'utf-8'</span>) <span class="hljs-keyword">as</span> f:
+        json.dump(data, f, ensure_ascii=<span class="hljs-literal">False</span>, indent=<span class="hljs-number">2</span>)
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">add_price_alert</span>(<span class="hljs-params">stock_code, stock_name=<span class="hljs-string">""</span>, upper_price=<span class="hljs-literal">None</span>, lower_price=<span class="hljs-literal">None</span>,
+                    upper_pct=<span class="hljs-literal">None</span>, lower_pct=<span class="hljs-literal">None</span>, note=<span class="hljs-string">""</span></span>):
+    <span class="hljs-string">"""
+    添加股票价格监控
+    stock_code: 股票代码，如 '000001' 或 '600519'
+    upper_price: 上涨到该价格时提醒（元）
+    lower_price: 下跌到该价格时提醒（元）
+    upper_pct: 涨幅超过该百分比时提醒（如 5 表示 5%）
+    lower_pct: 跌幅超过该百分比时提醒（如 -3 表示跌 3%）
+    """</span>
+    watchlist = load_watchlist()
+
+    <span class="hljs-comment"># 检查是否已存在</span>
+    code_clean = stock_code.replace(<span class="hljs-string">'sh'</span>, <span class="hljs-string">''</span>).replace(<span class="hljs-string">'sz'</span>, <span class="hljs-string">''</span>).replace(<span class="hljs-string">'.'</span>, <span class="hljs-string">''</span>)
+    <span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> watchlist:
+        <span class="hljs-keyword">if</span> item[<span class="hljs-string">'code'</span>] == code_clean:
+            <span class="hljs-comment"># 更新已有监控</span>
+            <span class="hljs-keyword">if</span> upper_price: item[<span class="hljs-string">'upper_price'</span>] = upper_price
+            <span class="hljs-keyword">if</span> lower_price: item[<span class="hljs-string">'lower_price'</span>] = lower_price
+            <span class="hljs-keyword">if</span> upper_pct <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span>: item[<span class="hljs-string">'upper_pct'</span>] = upper_pct
+            <span class="hljs-keyword">if</span> lower_pct <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> <span class="hljs-literal">None</span>: item[<span class="hljs-string">'lower_pct'</span>] = lower_pct
+            <span class="hljs-keyword">if</span> note: item[<span class="hljs-string">'note'</span>] = note
+            save_watchlist(watchlist)
+            <span class="hljs-keyword">return</span> {<span class="hljs-string">"action"</span>: <span class="hljs-string">"updated"</span>, <span class="hljs-string">"code"</span>: code_clean, <span class="hljs-string">"name"</span>: item.get(<span class="hljs-string">'name'</span>, <span class="hljs-string">''</span>)}
+
+    <span class="hljs-comment"># 新建监控</span>
+    entry = {
+        <span class="hljs-string">"code"</span>: code_clean,
+        <span class="hljs-string">"name"</span>: stock_name <span class="hljs-keyword">or</span> code_clean,
+        <span class="hljs-string">"upper_price"</span>: upper_price,
+        <span class="hljs-string">"lower_price"</span>: lower_price,
+        <span class="hljs-string">"upper_pct"</span>: upper_pct,
+        <span class="hljs-string">"lower_pct"</span>: lower_pct,
+        <span class="hljs-string">"note"</span>: note,
+        <span class="hljs-string">"created_at"</span>: <span class="hljs-built_in">__import__</span>(<span class="hljs-string">'datetime'</span>).datetime.now().isoformat(),
+        <span class="hljs-string">"last_price"</span>: <span class="hljs-literal">None</span>,
+        <span class="hljs-string">"last_check"</span>: <span class="hljs-literal">None</span>,
+    }
+    watchlist.append(entry)
+    save_watchlist(watchlist)
+    <span class="hljs-keyword">return</span> {<span class="hljs-string">"action"</span>: <span class="hljs-string">"added"</span>, <span class="hljs-string">"code"</span>: code_clean, <span class="hljs-string">"name"</span>: stock_name <span class="hljs-keyword">or</span> code_clean}
+
+<span class="hljs-comment"># 示例用法</span>
+<span class="hljs-comment"># add_price_alert("000001", "平安银行", upper_price=12.50, lower_price=10.00, note="测试")</span>
+<span class="hljs-comment"># add_price_alert("600519", "贵州茅台", upper_pct=5, lower_pct=-3)</span>
+</code></pre>
+<h3>A2: 快速添加（交互式）</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">quick_add</span>(<span class="hljs-params">stock_code, threshold_str</span>):
+    <span class="hljs-string">"""
+    快速添加监控
+    threshold_str 格式：
+      "&gt;15.5" — 突破15.5元提醒
+      "&lt;10.0" — 跌破10元提醒  
+      "12~15" — 12-15元区间监控
+      "+5%" — 涨5%提醒
+      "-3%" — 跌3%提醒
+      "&gt;15.5,-5%" — 组合条件
+    """</span>
+    <span class="hljs-keyword">import</span> re
+
+    upper_price, lower_price = <span class="hljs-literal">None</span>, <span class="hljs-literal">None</span>
+    upper_pct, lower_pct = <span class="hljs-literal">None</span>, <span class="hljs-literal">None</span>
+
+    parts = threshold_str.replace(<span class="hljs-string">'，'</span>, <span class="hljs-string">','</span>).split(<span class="hljs-string">','</span>)
+
+    <span class="hljs-keyword">for</span> part <span class="hljs-keyword">in</span> parts:
+        part = part.strip()
+        <span class="hljs-comment"># 价格阈值</span>
+        m = re.<span class="hljs-keyword">match</span>(<span class="hljs-string">r'&gt;(\d+\.?\d*)'</span>, part)
+        <span class="hljs-keyword">if</span> m: upper_price = <span class="hljs-built_in">float</span>(m.group(<span class="hljs-number">1</span>))
+
+        m = re.<span class="hljs-keyword">match</span>(<span class="hljs-string">r'&lt;(\d+\.?\d*)'</span>, part)
+        <span class="hljs-keyword">if</span> m: lower_price = <span class="hljs-built_in">float</span>(m.group(<span class="hljs-number">1</span>))
+
+        m = re.<span class="hljs-keyword">match</span>(<span class="hljs-string">r'(\d+\.?\d*)~(\d+\.?\d*)'</span>, part)
+        <span class="hljs-keyword">if</span> m:
+            lower_price = <span class="hljs-built_in">float</span>(m.group(<span class="hljs-number">1</span>))
+            upper_price = <span class="hljs-built_in">float</span>(m.group(<span class="hljs-number">2</span>))
+
+        <span class="hljs-comment"># 百分比阈值</span>
+        m = re.<span class="hljs-keyword">match</span>(<span class="hljs-string">r'\+(\d+\.?\d*)%'</span>, part)
+        <span class="hljs-keyword">if</span> m: upper_pct = <span class="hljs-built_in">float</span>(m.group(<span class="hljs-number">1</span>))
+
+        m = re.<span class="hljs-keyword">match</span>(<span class="hljs-string">r'\-(\d+\.?\d*)%'</span>, part)
+        <span class="hljs-keyword">if</span> m: lower_pct = -<span class="hljs-built_in">float</span>(m.group(<span class="hljs-number">1</span>))
+
+    <span class="hljs-keyword">return</span> add_price_alert(stock_code,
+                           upper_price=upper_price, lower_price=lower_price,
+                           upper_pct=upper_pct, lower_pct=lower_pct)
+
+<span class="hljs-comment"># 示例</span>
+<span class="hljs-comment"># quick_add("000001", "&gt;12.5,&lt;10.0")</span>
+<span class="hljs-comment"># quick_add("600519", "+5%,-3%")</span>
+</code></pre>
+<h2>工作流 B：查看监控列表</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">list_watchlist</span>():
+    <span class="hljs-string">"""列出所有监控及当前价格状态"""</span>
+    watchlist = load_watchlist()
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> watchlist:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"当前没有监控中的股票。使用「添加监控」开始。\n\n示例：监控 000001 12~15元"</span>
+
+    <span class="hljs-comment"># 获取实时价格</span>
+    prices = get_realtime_prices([w[<span class="hljs-string">'code'</span>] <span class="hljs-keyword">for</span> w <span class="hljs-keyword">in</span> watchlist])
+
+    lines = [<span class="hljs-string">"## 📊 股票监控列表\n"</span>]
+    lines.append(<span class="hljs-string">f"共 <span class="hljs-subst">{<span class="hljs-built_in">len</span>(watchlist)}</span> 只股票\n"</span>)
+
+    <span class="hljs-keyword">for</span> w <span class="hljs-keyword">in</span> watchlist:
+        code = w[<span class="hljs-string">'code'</span>]
+        name = w.get(<span class="hljs-string">'name'</span>, code)
+        current = prices.get(code, {}).get(<span class="hljs-string">'price'</span>)
+        change_pct = prices.get(code, {}).get(<span class="hljs-string">'change_pct'</span>)
+
+        lines.append(<span class="hljs-string">f"### <span class="hljs-subst">{name}</span>（<span class="hljs-subst">{code}</span>）"</span>)
+        <span class="hljs-keyword">if</span> current:
+            arrow = <span class="hljs-string">"🔺"</span> <span class="hljs-keyword">if</span> (change_pct <span class="hljs-keyword">or</span> <span class="hljs-number">0</span>) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> (<span class="hljs-string">"🔻"</span> <span class="hljs-keyword">if</span> (change_pct <span class="hljs-keyword">or</span> <span class="hljs-number">0</span>) &lt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-string">"➖"</span>)
+            lines.append(<span class="hljs-string">f"  现价: <span class="hljs-subst">{arrow}</span> <span class="hljs-subst">{current:<span class="hljs-number">.2</span>f}</span>元 (<span class="hljs-subst">{change_pct:+<span class="hljs-number">.2</span>f}</span>%)"</span>)
+        <span class="hljs-keyword">else</span>:
+            lines.append(<span class="hljs-string">f"  现价: 获取中..."</span>)
+
+        conditions = []
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'upper_price'</span>):
+            conditions.append(<span class="hljs-string">f"涨到 <span class="hljs-subst">{w[<span class="hljs-string">'upper_price'</span>]}</span>元"</span>)
+            <span class="hljs-keyword">if</span> current <span class="hljs-keyword">and</span> current &gt;= w[<span class="hljs-string">'upper_price'</span>]:
+                conditions[-<span class="hljs-number">1</span>] += <span class="hljs-string">" 🚨已触发"</span>
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'lower_price'</span>):
+            conditions.append(<span class="hljs-string">f"跌到 <span class="hljs-subst">{w[<span class="hljs-string">'lower_price'</span>]}</span>元"</span>)
+            <span class="hljs-keyword">if</span> current <span class="hljs-keyword">and</span> current &lt;= w[<span class="hljs-string">'lower_price'</span>]:
+                conditions[-<span class="hljs-number">1</span>] += <span class="hljs-string">" 🚨已触发"</span>
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'upper_pct'</span>):
+            conditions.append(<span class="hljs-string">f"涨幅超 <span class="hljs-subst">{w[<span class="hljs-string">'upper_pct'</span>]}</span>%"</span>)
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'lower_pct'</span>):
+            conditions.append(<span class="hljs-string">f"跌幅超 <span class="hljs-subst">{<span class="hljs-built_in">abs</span>(w[<span class="hljs-string">'lower_pct'</span>])}</span>%"</span>)
+
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'note'</span>):
+            conditions.append(<span class="hljs-string">f"备注: <span class="hljs-subst">{w[<span class="hljs-string">'note'</span>]}</span>"</span>)
+
+        <span class="hljs-keyword">for</span> c <span class="hljs-keyword">in</span> conditions:
+            lines.append(<span class="hljs-string">f"  - <span class="hljs-subst">{c}</span>"</span>)
+        lines.append(<span class="hljs-string">""</span>)
+
+    <span class="hljs-keyword">return</span> <span class="hljs-string">'\n'</span>.join(lines)
+</code></pre>
+<h2>工作流 C：检查并触发提醒</h2>
+<h3>C1: 获取实时价格</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">get_realtime_prices</span>(<span class="hljs-params">codes</span>):
+    <span class="hljs-string">"""批量获取股票实时价格（逐股查询东方财富API，避免全市场拉取）"""</span>
+    <span class="hljs-keyword">import</span> urllib.request, json
+    result = {}
+    <span class="hljs-keyword">for</span> code <span class="hljs-keyword">in</span> codes:
+        <span class="hljs-keyword">try</span>:
+            market = <span class="hljs-string">"1"</span> <span class="hljs-keyword">if</span> code.startswith(<span class="hljs-string">'6'</span>) <span class="hljs-keyword">else</span> <span class="hljs-string">"0"</span>
+            url = <span class="hljs-string">f"https://push2.eastmoney.com/api/qt/stock/get?secid=<span class="hljs-subst">{market}</span>.<span class="hljs-subst">{code}</span>&amp;fields=f43,f44,f45,f46,f47,f48,f50,f51,f52,f57,f58,f60,f169,f170"</span>
+            req = urllib.request.Request(url, headers={<span class="hljs-string">'User-Agent'</span>: <span class="hljs-string">'Mozilla/5.0'</span>})
+            resp = urllib.request.urlopen(req, timeout=<span class="hljs-number">10</span>)
+            data = json.loads(resp.read())
+            d = data.get(<span class="hljs-string">'data'</span>, {})
+            <span class="hljs-keyword">if</span> d:
+                result[code] = {
+                    <span class="hljs-string">'price'</span>: d.get(<span class="hljs-string">'f43'</span>, <span class="hljs-number">0</span>) / <span class="hljs-number">100</span> <span class="hljs-keyword">if</span> d.get(<span class="hljs-string">'f43'</span>) <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>,
+                    <span class="hljs-string">'change_pct'</span>: d.get(<span class="hljs-string">'f170'</span>, <span class="hljs-number">0</span>) / <span class="hljs-number">100</span> <span class="hljs-keyword">if</span> d.get(<span class="hljs-string">'f170'</span>) <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>,
+                    <span class="hljs-string">'high'</span>: d.get(<span class="hljs-string">'f44'</span>, <span class="hljs-number">0</span>) / <span class="hljs-number">100</span> <span class="hljs-keyword">if</span> d.get(<span class="hljs-string">'f44'</span>) <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>,
+                    <span class="hljs-string">'low'</span>: d.get(<span class="hljs-string">'f45'</span>, <span class="hljs-number">0</span>) / <span class="hljs-number">100</span> <span class="hljs-keyword">if</span> d.get(<span class="hljs-string">'f45'</span>) <span class="hljs-keyword">else</span> <span class="hljs-literal">None</span>,
+                    <span class="hljs-string">'volume'</span>: d.get(<span class="hljs-string">'f47'</span>, <span class="hljs-number">0</span>),
+                    <span class="hljs-string">'name'</span>: d.get(<span class="hljs-string">'f58'</span>, code),
+                }
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+            result[code] = {<span class="hljs-string">'price'</span>: <span class="hljs-literal">None</span>, <span class="hljs-string">'error'</span>: <span class="hljs-built_in">str</span>(e)}
+    <span class="hljs-keyword">return</span> result
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">get_realtime_prices_bulk</span>(<span class="hljs-params">codes</span>):
+    <span class="hljs-string">"""备选：通过 akshare 全市场拉取（适合监控5+只股票时减少请求数）"""</span>
+    <span class="hljs-keyword">try</span>:
+        <span class="hljs-keyword">import</span> akshare <span class="hljs-keyword">as</span> ak
+        df = ak.stock_zh_a_spot_em()
+        result = {}
+        <span class="hljs-keyword">for</span> code <span class="hljs-keyword">in</span> codes:
+            row = df[df[<span class="hljs-string">'代码'</span>] == code]
+            <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> row.empty:
+                r = row.iloc[<span class="hljs-number">0</span>]
+                result[code] = {
+                    <span class="hljs-string">'price'</span>: <span class="hljs-built_in">float</span>(r[<span class="hljs-string">'最新价'</span>]),
+                    <span class="hljs-string">'change_pct'</span>: <span class="hljs-built_in">float</span>(r[<span class="hljs-string">'涨跌幅'</span>]),
+                    <span class="hljs-string">'high'</span>: <span class="hljs-built_in">float</span>(r[<span class="hljs-string">'最高'</span>]),
+                    <span class="hljs-string">'low'</span>: <span class="hljs-built_in">float</span>(r[<span class="hljs-string">'最低'</span>]),
+                    <span class="hljs-string">'volume'</span>: <span class="hljs-built_in">float</span>(r[<span class="hljs-string">'成交量'</span>]),
+                    <span class="hljs-string">'name'</span>: r[<span class="hljs-string">'名称'</span>],
+                }
+        <span class="hljs-keyword">return</span> result
+    <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">f"akshare批量获取失败: <span class="hljs-subst">{e}</span>，回退到逐股查询..."</span>)
+        <span class="hljs-keyword">return</span> get_realtime_prices(codes)
+</code></pre>
+<h3>C2: 检查提醒触发</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> os, json
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+
+ALERT_LOG_FILE = os.path.expanduser(<span class="hljs-string">"~/.hermes/stock_alerts.json"</span>)
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">load_alerts_log</span>():
+    <span class="hljs-keyword">if</span> os.path.exists(ALERT_LOG_FILE):
+        <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(ALERT_LOG_FILE, <span class="hljs-string">'r'</span>, encoding=<span class="hljs-string">'utf-8'</span>) <span class="hljs-keyword">as</span> f:
+            <span class="hljs-keyword">return</span> json.load(f)
+    <span class="hljs-keyword">return</span> []
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">save_alerts_log</span>(<span class="hljs-params">data</span>):
+    <span class="hljs-keyword">with</span> <span class="hljs-built_in">open</span>(ALERT_LOG_FILE, <span class="hljs-string">'w'</span>, encoding=<span class="hljs-string">'utf-8'</span>) <span class="hljs-keyword">as</span> f:
+        json.dump(data, f, ensure_ascii=<span class="hljs-literal">False</span>, indent=<span class="hljs-number">2</span>)
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">check_alerts</span>():
+    <span class="hljs-string">"""检查所有监控，返回触发的提醒列表（v1.0.1 新增去重：同股票同类型5分钟内不重复）"""</span>
+    watchlist = load_watchlist()
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> watchlist:
+        <span class="hljs-keyword">return</span> []
+
+    codes = [w[<span class="hljs-string">'code'</span>] <span class="hljs-keyword">for</span> w <span class="hljs-keyword">in</span> watchlist]
+    prices = get_realtime_prices(codes)
+    alerts_log = load_alerts_log()
+    triggered = []
+    
+    <span class="hljs-comment"># 去重窗口：5分钟内同股票同类型不重复</span>
+    DEDUP_WINDOW = <span class="hljs-number">300</span>  <span class="hljs-comment"># 秒</span>
+    now_ts = datetime.now().timestamp()
+
+    <span class="hljs-keyword">for</span> w <span class="hljs-keyword">in</span> watchlist:
+        code = w[<span class="hljs-string">'code'</span>]
+        current = prices.get(code, {})
+        price = current.get(<span class="hljs-string">'price'</span>)
+        change_pct = current.get(<span class="hljs-string">'change_pct'</span>)
+
+        <span class="hljs-keyword">if</span> price <span class="hljs-keyword">is</span> <span class="hljs-literal">None</span>:
+            <span class="hljs-keyword">continue</span>
+
+        alerts = []
+        <span class="hljs-comment"># 价格突破检查</span>
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'upper_price'</span>) <span class="hljs-keyword">and</span> price &gt;= w[<span class="hljs-string">'upper_price'</span>]:
+            alerts.append((<span class="hljs-string">"upper_price"</span>, <span class="hljs-string">f"🔺 突破上限 <span class="hljs-subst">{w[<span class="hljs-string">'upper_price'</span>]}</span>元（现价 <span class="hljs-subst">{price:<span class="hljs-number">.2</span>f}</span>）"</span>))
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'lower_price'</span>) <span class="hljs-keyword">and</span> price &lt;= w[<span class="hljs-string">'lower_price'</span>]:
+            alerts.append((<span class="hljs-string">"lower_price"</span>, <span class="hljs-string">f"🔻 跌破下限 <span class="hljs-subst">{w[<span class="hljs-string">'lower_price'</span>]}</span>元（现价 <span class="hljs-subst">{price:<span class="hljs-number">.2</span>f}</span>）"</span>))
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'upper_pct'</span>) <span class="hljs-keyword">and</span> change_pct <span class="hljs-keyword">and</span> change_pct &gt;= w[<span class="hljs-string">'upper_pct'</span>]:
+            alerts.append((<span class="hljs-string">"upper_pct"</span>, <span class="hljs-string">f"📈 涨幅 <span class="hljs-subst">{change_pct:+<span class="hljs-number">.2</span>f}</span>% 超阈值 <span class="hljs-subst">{w[<span class="hljs-string">'upper_pct'</span>]}</span>%"</span>))
+        <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'lower_pct'</span>) <span class="hljs-keyword">and</span> change_pct <span class="hljs-keyword">and</span> change_pct &lt;= w[<span class="hljs-string">'lower_pct'</span>]:
+            alerts.append((<span class="hljs-string">"lower_pct"</span>, <span class="hljs-string">f"📉 跌幅 <span class="hljs-subst">{change_pct:+<span class="hljs-number">.2</span>f}</span>% 超阈值 <span class="hljs-subst">{w[<span class="hljs-string">'lower_pct'</span>]}</span>%"</span>))
+
+        <span class="hljs-keyword">if</span> alerts:
+            <span class="hljs-comment"># 去重：检查最近记录中是否有相同股票+类型</span>
+            <span class="hljs-keyword">for</span> alert_type, alert_msg <span class="hljs-keyword">in</span> alerts:
+                is_dup = <span class="hljs-literal">False</span>
+                <span class="hljs-keyword">for</span> past <span class="hljs-keyword">in</span> alerts_log:
+                    past_ts = datetime.fromisoformat(past[<span class="hljs-string">'time'</span>]).timestamp()
+                    <span class="hljs-keyword">if</span> (now_ts - past_ts) &lt; DEDUP_WINDOW <span class="hljs-keyword">and</span> past[<span class="hljs-string">'code'</span>] == code:
+                        <span class="hljs-comment"># 检查同一类型是否已在窗口内触发</span>
+                        <span class="hljs-keyword">for</span> past_alert <span class="hljs-keyword">in</span> past.get(<span class="hljs-string">'alerts'</span>, []):
+                            <span class="hljs-keyword">if</span> alert_type <span class="hljs-keyword">in</span> past_alert:
+                                is_dup = <span class="hljs-literal">True</span>
+                                <span class="hljs-keyword">break</span>
+                    <span class="hljs-keyword">if</span> is_dup:
+                        <span class="hljs-keyword">break</span>
+                
+                <span class="hljs-keyword">if</span> is_dup:
+                    <span class="hljs-keyword">continue</span>  <span class="hljs-comment"># 跳过重复提醒</span>
+                
+                <span class="hljs-comment"># 非重复 → 记录</span>
+                record = {
+                    <span class="hljs-string">"code"</span>: code,
+                    <span class="hljs-string">"name"</span>: w.get(<span class="hljs-string">'name'</span>, code),
+                    <span class="hljs-string">"price"</span>: price,
+                    <span class="hljs-string">"change_pct"</span>: change_pct,
+                    <span class="hljs-string">"alerts"</span>: [alert_msg],
+                    <span class="hljs-string">"time"</span>: datetime.now().isoformat(),
+                }
+                triggered.append(record)
+                alerts_log.append(record)
+
+        <span class="hljs-comment"># 更新最后价格</span>
+        w[<span class="hljs-string">'last_price'</span>] = price
+        w[<span class="hljs-string">'last_check'</span>] = datetime.now().isoformat()
+
+    save_watchlist(watchlist)
+    <span class="hljs-keyword">if</span> triggered:
+        save_alerts_log(alerts_log)
+
+    <span class="hljs-keyword">return</span> triggered
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">format_alerts</span>(<span class="hljs-params">triggered</span>):
+    <span class="hljs-string">"""格式化提醒输出"""</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> triggered:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"✅ 所有监控正常，无触发提醒。"</span>
+
+    lines = [<span class="hljs-string">"## 🚨 股票提醒触发！\n"</span>]
+    <span class="hljs-keyword">for</span> r <span class="hljs-keyword">in</span> triggered:
+        name = r[<span class="hljs-string">'name'</span>]
+        code = r[<span class="hljs-string">'code'</span>]
+        price = r[<span class="hljs-string">'price'</span>]
+        change = r.get(<span class="hljs-string">'change_pct'</span>, <span class="hljs-number">0</span>)
+        arrow = <span class="hljs-string">"🔺"</span> <span class="hljs-keyword">if</span> (change <span class="hljs-keyword">or</span> <span class="hljs-number">0</span>) &gt; <span class="hljs-number">0</span> <span class="hljs-keyword">else</span> <span class="hljs-string">"🔻"</span>
+        lines.append(<span class="hljs-string">f"### <span class="hljs-subst">{name}</span>（<span class="hljs-subst">{code}</span>）<span class="hljs-subst">{arrow}</span> <span class="hljs-subst">{price:<span class="hljs-number">.2</span>f}</span>元 (<span class="hljs-subst">{change:+<span class="hljs-number">.2</span>f}</span>%)"</span>)
+        <span class="hljs-keyword">for</span> a <span class="hljs-keyword">in</span> r[<span class="hljs-string">'alerts'</span>]:
+            lines.append(<span class="hljs-string">f"  - <span class="hljs-subst">{a}</span>"</span>)
+        lines.append(<span class="hljs-string">f"  *触发时间: <span class="hljs-subst">{r[<span class="hljs-string">'time'</span>]}</span>*"</span>)
+        lines.append(<span class="hljs-string">""</span>)
+
+    <span class="hljs-keyword">return</span> <span class="hljs-string">'\n'</span>.join(lines)
+</code></pre>
+<h3>C3: 一键检查</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">run_check</span>():
+    <span class="hljs-string">"""执行一次完整检查并输出结果"""</span>
+    triggered = check_alerts()
+    <span class="hljs-keyword">return</span> format_alerts(triggered)
+
+<span class="hljs-comment"># 使用：</span>
+<span class="hljs-comment"># print(run_check())</span>
+</code></pre>
+<h2>工作流 D：管理监控</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">remove_alert</span>(<span class="hljs-params">stock_code</span>):
+    <span class="hljs-string">"""删除某只股票的监控"""</span>
+    code_clean = stock_code.replace(<span class="hljs-string">'sh'</span>, <span class="hljs-string">''</span>).replace(<span class="hljs-string">'sz'</span>, <span class="hljs-string">''</span>).replace(<span class="hljs-string">'.'</span>, <span class="hljs-string">''</span>)
+    watchlist = load_watchlist()
+    new_list = [w <span class="hljs-keyword">for</span> w <span class="hljs-keyword">in</span> watchlist <span class="hljs-keyword">if</span> w[<span class="hljs-string">'code'</span>] != code_clean]
+    <span class="hljs-keyword">if</span> <span class="hljs-built_in">len</span>(new_list) == <span class="hljs-built_in">len</span>(watchlist):
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"未找到 <span class="hljs-subst">{code_clean}</span> 的监控"</span>
+    save_watchlist(new_list)
+    <span class="hljs-keyword">return</span> <span class="hljs-string">f"已删除 <span class="hljs-subst">{code_clean}</span> 的监控（剩余 <span class="hljs-subst">{<span class="hljs-built_in">len</span>(new_list)}</span> 只）"</span>
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">clear_all</span>():
+    <span class="hljs-string">"""清空所有监控"""</span>
+    save_watchlist([])
+    <span class="hljs-keyword">return</span> <span class="hljs-string">"已清空所有监控"</span>
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">modify_alert</span>(<span class="hljs-params">stock_code, **kwargs</span>):
+    <span class="hljs-string">"""修改监控 — 使用方法同 add_price_alert，会更新已有条目"""</span>
+    <span class="hljs-keyword">return</span> add_price_alert(stock_code, **kwargs)
+</code></pre>
+<h2>工作流 E：历史提醒</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">alert_history</span>(<span class="hljs-params">days=<span class="hljs-number">7</span></span>):
+    <span class="hljs-string">"""查看最近的提醒记录"""</span>
+    alerts = load_alerts_log()
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> alerts:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"暂无提醒记录。"</span>
+
+    cutoff = datetime.now().timestamp() - days * <span class="hljs-number">86400</span>
+    recent = [a <span class="hljs-keyword">for</span> a <span class="hljs-keyword">in</span> alerts <span class="hljs-keyword">if</span> datetime.fromisoformat(a[<span class="hljs-string">'time'</span>]).timestamp() &gt; cutoff]
+
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> recent:
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"最近 <span class="hljs-subst">{days}</span> 天无提醒记录。"</span>
+
+    lines = [<span class="hljs-string">f"## 📋 最近 <span class="hljs-subst">{days}</span> 天提醒记录\n"</span>]
+    lines.append(<span class="hljs-string">f"共 <span class="hljs-subst">{<span class="hljs-built_in">len</span>(recent)}</span> 条触发记录\n"</span>)
+
+    <span class="hljs-keyword">for</span> r <span class="hljs-keyword">in</span> <span class="hljs-built_in">reversed</span>(recent):
+        name = r[<span class="hljs-string">'name'</span>]
+        code = r[<span class="hljs-string">'code'</span>]
+        lines.append(<span class="hljs-string">f"- **<span class="hljs-subst">{r[<span class="hljs-string">'time'</span>][:<span class="hljs-number">16</span>]}</span>** | <span class="hljs-subst">{name}</span>(<span class="hljs-subst">{code}</span>) | <span class="hljs-subst">{r[<span class="hljs-string">'price'</span>]:<span class="hljs-number">.2</span>f}</span>元"</span>)
+        <span class="hljs-keyword">for</span> a <span class="hljs-keyword">in</span> r[<span class="hljs-string">'alerts'</span>]:
+            lines.append(<span class="hljs-string">f"    <span class="hljs-subst">{a}</span>"</span>)
+
+    <span class="hljs-keyword">return</span> <span class="hljs-string">'\n'</span>.join(lines)
+</code></pre>
+<h2>定时自动检查（推荐设置）</h2>
+<p>设置定时任务，每 5 分钟检查一次（仅交易时段 9:30-15:00）：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 创建检查脚本</span>
+<span class="hljs-built_in">cat</span> &gt; ~/.hermes/scripts/stock_check.py &lt;&lt; <span class="hljs-string">'EOF'</span>
+<span class="hljs-string">""</span><span class="hljs-string">"股票监控定时检查"</span><span class="hljs-string">""</span>
+import json, os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from datetime import datetime
+
+<span class="hljs-comment"># 判断是否交易时段</span>
+now = datetime.now()
+weekday = now.weekday()  <span class="hljs-comment"># 0=Mon, 6=Sun</span>
+hour, minute = now.hour, now.minute
+is_trading = (weekday &lt; 5 and (
+    (hour == 9 and minute &gt;= 30) or
+    (hour == 10) or (hour == 11 and minute &lt;= 30) or
+    (hour &gt;= 13 and hour &lt; 15)
+))
+
+<span class="hljs-keyword">if</span> not is_trading:
+    <span class="hljs-comment"># 非交易时段静默</span>
+    sys.exit(0)
+
+<span class="hljs-comment"># 执行检查</span>
+WATCHLIST_FILE = os.path.expanduser(<span class="hljs-string">"~/.hermes/stock_watchlist.json"</span>)
+<span class="hljs-keyword">if</span> not os.path.exists(WATCHLIST_FILE):
+    sys.exit(0)
+
+<span class="hljs-comment"># 简化的价格获取</span>
+import urllib.request
+
+def get_price(code):
+    market = <span class="hljs-string">"1"</span> <span class="hljs-keyword">if</span> code.startswith(<span class="hljs-string">'6'</span>) <span class="hljs-keyword">else</span> <span class="hljs-string">"0"</span>
+    url = f<span class="hljs-string">"https://push2.eastmoney.com/api/qt/stock/get?secid={market}.{code}&amp;fields=f43,f170"</span>
+    try:
+        req = urllib.request.Request(url, headers={<span class="hljs-string">'User-Agent'</span>: <span class="hljs-string">'Mozilla/5.0'</span>})
+        resp = urllib.request.urlopen(req, <span class="hljs-built_in">timeout</span>=5)
+        data = json.loads(resp.read()).get(<span class="hljs-string">'data'</span>, {})
+        <span class="hljs-built_in">return</span> data.get(<span class="hljs-string">'f43'</span>, 0) / 100, data.get(<span class="hljs-string">'f170'</span>, 0) / 100
+    except:
+        <span class="hljs-built_in">return</span> None, None
+
+with open(WATCHLIST_FILE, <span class="hljs-string">'r'</span>, encoding=<span class="hljs-string">'utf-8'</span>) as f:
+    watchlist = json.load(f)
+
+triggered = []
+<span class="hljs-keyword">for</span> w <span class="hljs-keyword">in</span> watchlist:
+    price, change = get_price(w[<span class="hljs-string">'code'</span>])
+    <span class="hljs-keyword">if</span> price is None:
+        <span class="hljs-built_in">continue</span>
+    alerts = []
+    <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'upper_price'</span>) and price &gt;= w[<span class="hljs-string">'upper_price'</span>]:
+        alerts.append(f<span class="hljs-string">"🔺突破{w['upper_price']}元→现价{price:.2f}"</span>)
+    <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'lower_price'</span>) and price &lt;= w[<span class="hljs-string">'lower_price'</span>]:
+        alerts.append(f<span class="hljs-string">"🔻跌破{w['lower_price']}元→现价{price:.2f}"</span>)
+    <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'upper_pct'</span>) and change and change &gt;= w[<span class="hljs-string">'upper_pct'</span>]:
+        alerts.append(f<span class="hljs-string">"📈涨幅{change:+.2f}%超阈值{w['upper_pct']}%"</span>)
+    <span class="hljs-keyword">if</span> w.get(<span class="hljs-string">'lower_pct'</span>) and change and change &lt;= w[<span class="hljs-string">'lower_pct'</span>]:
+        alerts.append(f<span class="hljs-string">"📉跌幅{change:+.2f}%超阈值{w['lower_pct']}%"</span>)
+    <span class="hljs-keyword">if</span> alerts:
+        triggered.append(f<span class="hljs-string">"{w.get('name',w['code'])}({w['code']}) {price:.2f}元 {change:+.2f}%\n"</span> + <span class="hljs-string">"\n"</span>.<span class="hljs-built_in">join</span>(alerts))
+
+<span class="hljs-keyword">if</span> triggered:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">"🚨 股票提醒触发！\n\n"</span> + <span class="hljs-string">"\n\n"</span>.<span class="hljs-built_in">join</span>(triggered))
+EOF
+
+<span class="hljs-comment"># 创建 cron 任务（交易时段每5分钟）</span>
+hermes cron create <span class="hljs-string">"*/5 9-11,13-14 * * 1-5"</span> --script stock_check.py --no-agent
+</code></pre>
+<h2>常见使用场景</h2>
+<h3>场景1：设置价格区间监控</h3>
+<pre><code>用户：帮我监控平安银行，12到15元区间
+</code></pre>
+<p>→ 调用 <code>quick_add("000001", "12~15")</code></p>
+<h3>场景2：涨跌幅提醒</h3>
+<pre><code>用户：贵州茅台涨3%或跌2%提醒我
+</code></pre>
+<p>→ 调用 <code>quick_add("600519", "+3%,-2%")</code></p>
+<h3>场景3：查看所有监控</h3>
+<pre><code>用户：我有哪些股票在监控？
+</code></pre>
+<p>→ 调用 <code>list_watchlist()</code></p>
+<h3>场景4：手动检查</h3>
+<pre><code>用户：现在检查一下股票有没有触发提醒
+</code></pre>
+<p>→ 调用 <code>run_check()</code></p>
+<h2>数据文件</h2>
+<p>| 文件 | 用途 |
+|------|------|
+| <code>~/.hermes/stock_watchlist.json</code> | 监控列表配置 |
+| <code>~/.hermes/stock_alerts.json</code> | 历史提醒记录 |</p>
+<h2>错误速查</h2>
+<p>| 错误 | 原因 | 解决 |
+|------|------|------|
+| 获取行情失败 | 网络问题或非交易时段 | 用备用API或稍后重试 |
+| akshare未安装 | 缺少依赖 | <code>pip install akshare pandas</code> |
+| 代码无效 | 股票代码格式错误 | 使用6位纯数字代码 |
+| 无数据返回 | 非交易时段 | 交易日9:30-15:00可用 |</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.1</dd></div><div><dt>Skill 文件</dt><dd>2</dd></div><div><dt>未压缩大小</dt><dd>19.7 KB</dd></div><div><dt>更新于</dt><dd>2026-11-04 15:30:16</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

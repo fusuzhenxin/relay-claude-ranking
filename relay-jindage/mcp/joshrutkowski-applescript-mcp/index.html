@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - applescript-mcp MCP 详情</title><meta name="description" content="一个通过AppleScript实现LLM应用与macOS交互的MCP服务器，提供标准化接口控制多种系统功能。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - applescript-mcp MCP 详情"><meta property="og:description" content="一个通过AppleScript实现LLM应用与macOS交互的MCP服务器，提供标准化接口控制多种系统功能。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - applescript-mcp MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/joshrutkowski-applescript-mcp/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/joshrutkowski-applescript-mcp/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>applescript-mcp</h1><p>一个通过AppleScript实现LLM应用与macOS交互的MCP服务器，提供标准化接口控制多种系统功能。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>153</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><h2>🚀 使用 AppleScript 与 macOS 应用交互指南</h2>
+<p>本项目聚焦于展示如何借助 AppleScript 实现与 macOS 系统及其应用程序的交互。文档涵盖项目使用方法、实现细节以及开发流程等多方面内容，助您快速掌握相关技能。</p>
+<h2>🚀 快速开始</h2>
+<p>本项目旨在通过 AppleScript 实现与 macOS 系统及应用的交互，您可参考后续内容了解具体功能及开发方法。</p>
+<h2>✨ 主要特性</h2>
+<h3>基础功能</h3>
+<h4>日历操作</h4>
+<ul>
+<li><strong>添加日历事件</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Calendar"
+    add event "Event Name" at date (current date)
+end tell
+</code></pre>
+<ul>
+<li><strong>查询日历事件</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Calendar"
+    get every event of calendar "工作"
+end tell
+</code></pre>
+<h4>系统偏好设置</h4>
+<ul>
+<li><strong>调节屏幕亮度</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "System Preferences"
+    set the brightness of display to 0.8
+end tell
+</code></pre>
+<ul>
+<li><strong>管理网络连接</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Network"
+    connect using interface "Wi-Fi" with name "MyNetwork" and password "password123"
+end tell
+</code></pre>
+<h4>文件操作</h4>
+<ul>
+<li><strong>复制文件</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Finder"
+    duplicate the item "/Users/Shared/test.txt" to folder "/Users/user/Desktop"
+end tell
+</code></pre>
+<ul>
+<li><strong>创建新文件夹</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Finder"
+    make new folder at "/Users/user/Documents" named "新建文件夹"
+end tell
+</code></pre>
+<h3>高级功能</h3>
+<h4>跨应用程序交互</h4>
+<ul>
+<li><strong>在 Safari 中打开链接</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Safari"
+    open location "https://modelcontextprotocol.io"
+end tell
+</code></pre>
+<ul>
+<li><strong>从 Finder 传输文件到其他应用</strong></li>
+</ul>
+<pre><code class="hljs language-appleScript">tell application "Finder" to get the selection
+tell application "TextEdit" to open the result
+</code></pre>
+<h2>💻 使用示例</h2>
+<h3>基础用法</h3>
+<p>以下是日历操作、系统偏好设置和文件操作的基础示例代码：</p>
+<pre><code class="hljs language-appleScript">-- 日历操作：添加日历事件
+tell application "Calendar"
+    add event "Event Name" at date (current date)
+end tell
+
+-- 系统偏好设置：调节屏幕亮度
+tell application "System Preferences"
+    set the brightness of display to 0.8
+end tell
+
+-- 文件操作：复制文件
+tell application "Finder"
+    duplicate the item "/Users/Shared/test.txt" to folder "/Users/user/Desktop"
+end tell
+</code></pre>
+<h3>高级用法</h3>
+<p>以下是跨应用程序交互的高级示例代码：</p>
+<pre><code class="hljs language-appleScript">-- 在 Safari 中打开链接
+tell application "Safari"
+    open location "https://modelcontextprotocol.io"
+end tell
+
+-- 从 Finder 传输文件到其他应用
+tell application "Finder" to get the selection
+tell application "TextEdit" to open the result
+</code></pre>
+<h2>🔧 技术细节</h2>
+<h3>技术架构</h3>
+<ul>
+<li><strong>脚本引擎</strong>：基于 AppleScript 的语言处理。</li>
+<li><strong>执行环境</strong>：使用 <code>osascript</code> 命令在终端中运行脚本。</li>
+<li><strong>通信协议</strong>：遵循 Model Context Protocol (MCP) 协议。</li>
+</ul>
+<h3>执行流程</h3>
+<ol>
+<li>接收 MCP 请求</li>
+<li>解析请求参数</li>
+<li>生成对应的 AppleScript 代码</li>
+<li>使用 <code>osascript</code> 执行脚本</li>
+<li>处理并返回执行结果</li>
+</ol>
+<h2>📚 详细文档</h2>
+<h3>开发指南</h3>
+<h4>环境配置</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 安装依赖项</span>
+npm install
+
+<span class="hljs-comment"># 构建服务器</span>
+npm run build
+
+<span class="hljs-comment"># 启动 MCP 检查工具</span>
+npx @modelcontextprotocol/inspector node 指定路径/index.js 参数...
+</code></pre>
+<h4>新功能开发</h4>
+<h5>创建新分类文件</h5>
+<p>在 <code>src/categories</code> 目录下新建一个 TypeScript 文件：</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">ScriptCategory</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"../types/index.js"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">const</span> 新分类: <span class="hljs-title class_">ScriptCategory</span> = {
+  <span class="hljs-attr">name</span>: <span class="hljs-string">"新分类名称"</span>,
+  <span class="hljs-attr">scripts</span>: [
+    {
+      <span class="hljs-attr">name</span>: <span class="hljs-string">"脚本1"</span>,
+      <span class="hljs-attr">description</span>: <span class="hljs-string">"脚本功能描述"</span>,
+      <span class="hljs-attr">execute</span>: <span class="hljs-function">(<span class="hljs-params">params</span>) =&gt;</span> {
+        <span class="hljs-comment">// 脚本执行逻辑</span>
+        <span class="hljs-keyword">return</span> result;
+      }
+    }
+  ]
+};
+</code></pre>
+<h5>添加具体实现</h5>
+<p>在 <code>scripts</code> 数组中添加具体的脚本定义，每个脚本包含名称、描述和执行函数。</p>
+<h3>高级主题</h3>
+<h4>动态脚本生成</h4>
+<p>可以根据输入参数动态生成 AppleScript 代码。例如：</p>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">generateScript</span>(<span class="hljs-attr">params</span>: <span class="hljs-built_in">any</span>): <span class="hljs-built_in">string</span> {
+    <span class="hljs-keyword">let</span> script = <span class="hljs-string">''</span>;
+    <span class="hljs-keyword">if</span> (params.<span class="hljs-property">action</span> === <span class="hljs-string">'openUrl'</span>) {
+        script = <span class="hljs-string">`tell application "Safari" to open location "<span class="hljs-subst">${params.url}</span>"`</span>;
+    }
+    <span class="hljs-keyword">return</span> script;
+}
+</code></pre>
+<h4>复杂数据处理</h4>
+<p>在脚本执行前后进行复杂的数据处理，例如：</p>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">processData</span>(<span class="hljs-attr">data</span>: <span class="hljs-built_in">any</span>): <span class="hljs-built_in">any</span> {
+    <span class="hljs-comment">// 数据清洗逻辑</span>
+    <span class="hljs-keyword">const</span> cleanedData = data.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">item</span> =&gt;</span> ({
+        <span class="hljs-attr">id</span>: item.<span class="hljs-property">id</span>,
+        <span class="hljs-attr">name</span>: item.<span class="hljs-property">name</span>.<span class="hljs-title function_">toUpperCase</span>()
+    }));
+    
+    <span class="hljs-keyword">return</span> cleanedData;
+}
+</code></pre>
+<h3>调试技巧</h3>
+<h4>使用 MCP 检查工具</h4>
+<p>通过 <code>modelcontextprotocol/inspector</code> 工具监控和调试脚本执行过程。</p>
+<h4>日志设置</h4>
+<p>在代码中添加日志输出：</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { <span class="hljs-title class_">Logger</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">'../utils/logger'</span>;
+
+<span class="hljs-comment">// 初始化日志记录器</span>
+<span class="hljs-keyword">const</span> logger = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Logger</span>(<span class="hljs-string">'script-executor'</span>);
+
+<span class="hljs-comment">// 添加日志</span>
+logger.<span class="hljs-title function_">info</span>(<span class="hljs-string">'开始执行脚本'</span>);
+<span class="hljs-keyword">try</span> {
+    <span class="hljs-comment">// 执行脚本逻辑</span>
+} <span class="hljs-keyword">catch</span> (error) {
+    logger.<span class="hljs-title function_">error</span>(<span class="hljs-string">'脚本执行失败'</span>, error);
+}
+</code></pre>
+<h3>资源链接</h3>
+<ul>
+<li><a href="https://modelcontextprotocol.io">Model Context Protocol</a></li>
+<li><a href="https://developer.apple.com/library/ios/documentation/applescript/">AppleScript 文档</a></li>
+<li><a href="https://nodejs.org/en/docs/">Node.js 官方文档</a></li>
+</ul>
+<h3>贡献指南</h3>
+<h4>如何贡献</h4>
+<ol>
+<li>Fork 项目仓库</li>
+<li>创建功能分支</li>
+<li>提交代码更改</li>
+<li>开启 Pull Request</li>
+</ol>
+<h4>代码规范</h4>
+<ul>
+<li>遵循项目编码风格</li>
+<li>提供详细的提交信息</li>
+<li>确保单元测试通过</li>
+</ul>
+<h2>📄 许可证</h2>
+<p>本项目遵循 MIT 许可证，具体内容如下：</p>
+<pre><code>MIT License
+
+版权 © 年份 作者姓名。
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+</code></pre>
+<p>通过以上指南，您可以深入了解如何使用 AppleScript 与 macOS 应用程序进行交互，并根据需要开发和扩展相关功能。</p></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>joshrutkowski</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/joshrutkowski/applescript-mcp" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-05-20 02:19:02</em></span><span><strong>ID</strong><em>joshrutkowski-applescript-mcp</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "pos": "localhost",
+  "rating": 3,
+  "dev_lang": "typescript",
+  "mcp_install": {
+    "mcpServers": {
+      "applescript-mcp-server": {
+        "args": [
+          "/path/to/applescript-mcp/dist/index.js"
+        ],
+        "command": "node"
+      }
+    }
+  }
+}</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>开发工具</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span>macOS自动化</span><span>AI交互</span><span>脚本控制</span><span>系统集成</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span>zh_cn</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 公众号数据复盘（付费版） Skill 详情</title><meta name="description" content="【零一数科·出品】公众号数据复盘（付费版）。拿后台导出的表格做一次数据复盘。容错解析（编码探测/模糊列名/多文件合并去重）+解析预览确认+选题归纳+阅读互动趋势与异常点+账号自身滚动基准对比+高低表现文章对照+可落地策略建议；可选 HTML 报告。输入是后台导出的 Excel/CSV（单个、多个或一个文件夹）。洞察一步约 30 点，解析与归纳不扣点。触发词：数据复盘、后台导出、Excel、CSV、阅读趋势、基准线、高低表现、帮我复盘这份数据。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 公众号数据复盘（付费版） Skill 详情"><meta property="og:description" content="【零一数科·出品】公众号数据复盘（付费版）。拿后台导出的表格做一次数据复盘。容错解析（编码探测/模糊列名/多文件合并去重）+解析预览确认+选题归纳+阅读互动趋势与异常点+账号自身滚动基准对比+高低表现文章对照+可落地策略建议；可选 HTML 报告。输入是后台导出的 Excel/CSV（单个、多个或一个文件夹）。洞察一步约 30 点，解析与归纳不扣点。触发词：数据复盘、后台导出、Excel、CSV、阅读趋势、基准线、高低表现、帮我复盘这份数据。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 公众号数据复盘（付费版） Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/lingyi-wx-data-review/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/lingyi-wx-data-review/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>公众号数据复盘（付费版）</h1><p>【零一数科·出品】公众号数据复盘（付费版）。拿后台导出的表格做一次数据复盘。容错解析（编码探测/模糊列名/多文件合并去重）+解析预览确认+选题归纳+阅读互动趋势与异常点+账号自身滚动基准对比+高低表现文章对照+可落地策略建议；可选 HTML 报告。输入是后台导出的 Excel/CSV（单个、多个或一个文件夹）。洞察一步约 30 点，解析与归纳不扣点。触发词：数据复盘、后台导出、Excel、CSV、阅读趋势、基准线、高低表现、帮我复盘这份数据。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->u_c19e970c</span><span><span class="material-symbols-outlined">hub</span>enterprise</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/lingyi-wx-data-review/package/index.html" download="公众号数据复盘（付费版）.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>11.5K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>公众号数据复盘</h1>
+<blockquote>
+<p>版本：v1.1.0 · 作者：零一数科</p>
+</blockquote>
+<p>后台导出表格一键复盘：解析预览确认 → 选题归纳确认 → 统计洞察五区块 → 可选 HTML 报告。</p>
+<p>解析、统计、归纳、洞察、报告渲染全部在远端服务完成。脚本 <code>scripts/wx_analyze.py</code> 负责全部 HTTP 调用，
+接口说明见 <code>references/api.md</code>。你的职责是：收集表格文件、在交互节点等用户确认、把服务端返回的
+预览与结论讲给用户听。</p>
+<h2>执行流程</h2>
+<ol start="0">
+<li><strong>读配置</strong>（任何命令之前先做）：读技能目录下 <code>config.json</code>；文件不存在就把包内 <code>config.json.example</code> 复制成 <code>config.json</code> 再读（模板里 <code>BASE_URL</code> 已是生产地址 <code>https://service.lingyishuke.com</code>，一般不用改，只需补 <code>LY_API_KEY</code>）。若 <code>config.json</code> 里 <code>BASE_URL</code> 仍是旧地址 <code>https://claw.lingyishuke.com/services</code>，就地改成新地址——域名已迁移，且 <code>config.json</code> 优先级高于 <code>config.json.example</code>，<strong>升级新包不会自动改它</strong>。</li>
+<li><strong>取 API Key</strong>：读技能目录下 <code>config.json</code> 的 <code>LY_API_KEY</code>（回退环境变量）。缺失按「鉴权」引导获取写入。<code>BASE_URL</code> 同文件配置（生产地址 <code>https://service.lingyishuke.com</code>），缺失时脚本退出码 2。</li>
+<li><strong>收集文件</strong>：单个/多个 <code>.xlsx</code>/<code>.csv</code> 路径，或一个文件夹（Glob 仅顶层扫描 <code>*.xlsx</code>、<code>*.csv</code>；检测到子目录提示"如需分析请单独指定"，不自动递归）。其它输入形式明确告知"暂不支持，请提供 Excel(.xlsx) 或 CSV(.csv) 文件路径"。边界说明：公开接口能拿到<strong>文章级</strong>互动指标（阅读、在看、分享、收藏、评论），但阅读数超过 10 万只给封顶值 <code>100001</code>，且<strong>涨粉、流量来源构成、菜单点击、完读率</strong>这些私域口径完全拿不到。数据复盘要的正是精确阅读数与这些私域指标，所以本链路仍以用户上传后台导出表格为准，不能用公众号名字/账号直连替代上传。用户只想按公众号名字看内容体系（选题结构/更新频率/定位一致性）时，改走 <code>wx-account-diagnose</code>——那条链路的全量层可由服务端自动获取。</li>
+<li><strong>上传解析</strong>：<code>data-review submit</code>（同步返回确认预览，本步不扣点）。脚本内部走「申请上传票据 → 表格直传对象存储 → 确认落库 → 只提交上传凭证」，已自动处理，命令与用户操作都不变。</li>
+<li><strong>确认预览</strong>：向用户完整展示预览并<strong>等待明确确认</strong>（见「节点 1」）。</li>
+<li><strong>选题归纳</strong>：<code>data-review groupings</code>，展示归类表并问是否调整（见「节点 2」）。</li>
+<li><strong>扣点确认</strong>：告知「生成复盘洞察预计扣 30 点，实际以服务端为准」，等用户明确同意。</li>
+<li><strong>洞察结论</strong>:<code>data-review insights</code>，五区块一次性输出（见「节点 3」）。</li>
+<li><strong>报告</strong>：固定问「要生成包含趋势图/月度聚合/错位象限散点图的 HTML 报告吗？」，确认后 <code>data-review report</code>。</li>
+<li><strong>收尾</strong>：告知实际扣点（<code>WX_ANALYZE_POINTS_USED</code>）与报告路径。</li>
+</ol>
+<h2>脚本定位（任何命令之前先做这一步）</h2>
+<p>后文命令里的 <code>"$SKILL"</code> 指本技能的安装目录。已知部分运行时（WorkBuddy）不注入
+<code>CLAUDE_SKILL_DIR</code>，所以必须按以下顺序解析（成功一级即停，marker 是 <code>scripts/wx_analyze.py</code>）：</p>
+<pre><code class="hljs language-bash">SN=wx-data-review
+SKILL=<span class="hljs-string">""</span>
+<span class="hljs-keyword">if</span> [ -n <span class="hljs-string">"<span class="hljs-variable">$CLAUDE_SKILL_DIR</span>"</span> ] &amp;&amp; [ -f <span class="hljs-string">"<span class="hljs-variable">$CLAUDE_SKILL_DIR</span>/scripts/wx_analyze.py"</span> ]; <span class="hljs-keyword">then</span>
+  SKILL=<span class="hljs-string">"<span class="hljs-variable">$CLAUDE_SKILL_DIR</span>"</span>
+<span class="hljs-keyword">else</span>
+  D=<span class="hljs-string">"<span class="hljs-variable">$PWD</span>"</span>
+  <span class="hljs-keyword">while</span> [ <span class="hljs-string">"<span class="hljs-variable">$D</span>"</span> != <span class="hljs-string">"/"</span> ]; <span class="hljs-keyword">do</span>
+    <span class="hljs-keyword">case</span> <span class="hljs-string">"<span class="hljs-variable">$D</span>"</span> <span class="hljs-keyword">in</span> */<span class="hljs-variable">$SN</span>|*/<span class="hljs-string">"<span class="hljs-variable">$SN</span>"</span>__skillhub) [ -f <span class="hljs-string">"<span class="hljs-variable">$D</span>/scripts/wx_analyze.py"</span> ] &amp;&amp; { SKILL=<span class="hljs-string">"<span class="hljs-variable">$D</span>"</span>; <span class="hljs-built_in">break</span>; };; <span class="hljs-keyword">esac</span>
+    D=$(<span class="hljs-built_in">dirname</span> <span class="hljs-string">"<span class="hljs-variable">$D</span>"</span>)
+  <span class="hljs-keyword">done</span>
+  <span class="hljs-keyword">if</span> [ -z <span class="hljs-string">"<span class="hljs-variable">$SKILL</span>"</span> ]; <span class="hljs-keyword">then</span>
+    SKILL=$(find <span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.claude"</span> <span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.codebuddy"</span> <span class="hljs-string">"<span class="hljs-variable">$HOME</span>/.workbuddy"</span> -maxdepth 9 -<span class="hljs-built_in">type</span> d \
+      \( -name <span class="hljs-string">"<span class="hljs-variable">$SN</span>"</span> -o -name <span class="hljs-string">"<span class="hljs-variable">$SN</span>"</span>__skillhub \) 2&gt;/dev/null | <span class="hljs-keyword">while</span> <span class="hljs-built_in">read</span> -r d; <span class="hljs-keyword">do</span>
+        [ -f <span class="hljs-string">"<span class="hljs-variable">$d</span>/scripts/wx_analyze.py"</span> ] &amp;&amp; <span class="hljs-built_in">echo</span> <span class="hljs-string">"<span class="hljs-variable">$d</span>"</span>; <span class="hljs-keyword">done</span> | <span class="hljs-built_in">head</span> -1)
+  <span class="hljs-keyword">fi</span>
+<span class="hljs-keyword">fi</span>
+[ -n <span class="hljs-string">"<span class="hljs-variable">$SKILL</span>"</span> ] &amp;&amp; <span class="hljs-built_in">echo</span> <span class="hljs-string">"SKILL=<span class="hljs-variable">$SKILL</span>"</span> || <span class="hljs-built_in">echo</span> <span class="hljs-string">"SKILL_DIR_UNRESOLVED"</span>
+</code></pre>
+<p>打印 <code>SKILL_DIR_UNRESOLVED</code> 时：如实告诉用户无法定位技能安装目录并停止。
+绝对禁止：猜路径、自行重写脚本逻辑、绕过脚本直接拼 HTTP 请求。
+<code>config.json</code> 固定读技能目录，报告默认写到当前工作目录。</p>
+<h2>鉴权</h2>
+<p>API Key 取技能目录下 <code>config.json</code> 的 <code>LY_API_KEY</code> 字段，回退环境变量 <code>LY_API_KEY</code>。
+脚本请求头使用 <code>Authorization: &lt;api_key&gt;</code>，裸 key，不带 Bearer。<code>config.json</code> 形如：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span> <span class="hljs-attr">"LY_API_KEY"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"你的密钥"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"BASE_URL"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://service.lingyishuke.com"</span> <span class="hljs-punctuation">}</span>
+</code></pre>
+<ol>
+<li><strong>检查是否已有 key。</strong> 读 <code>config.json</code>；没有则看环境变量。任一有值即视为就绪。</li>
+<li><strong>缺失则引导用户获取。</strong> 提示用户前往 https://claw.lingyishuke.com/webapps/01claw-auth/index.html?source=workbuddy 获取 API Key 并发给你。拿到前不要运行脚本。</li>
+<li><strong>记录用户发来的 key。</strong> 写入 <code>config.json</code> 的 <code>LY_API_KEY</code> 字段（保留其它内容），该文件已被 <code>.gitignore</code> 忽略。</li>
+<li><strong>鉴权失败（退出码 3）时。</strong> 引导用户重新获取并覆盖写入，不要反复用失效 key 重跑。</li>
+</ol>
+<p>SSL 证书错误（<code>CERTIFICATE_VERIFY_FAILED</code> 等）可设 <code>LY_SKIP_SSL_VERIFY=1</code> 后重试，仅限受控环境临时使用。</p>
+<hr>
+<h2>工作流 · 交互节点</h2>
+<h3>节点 1 · 确认预览（必须等确认）</h3>
+<pre><code class="hljs language-bash">python3 <span class="hljs-string">"<span class="hljs-variable">$SKILL</span>/scripts/wx_analyze.py"</span> data-review submit --files <span class="hljs-string">'导出1.xlsx'</span> <span class="hljs-string">'导出2.csv'</span>
+</code></pre>
+<p>脚本会逐个文件在 stderr 打一行上传进度（<code>· 上传 导出1.xlsx (123 KB) → 已确认</code>），这是脚本内部的上传流程，
+不需要用户做任何额外操作，也不必转述给用户。</p>
+<p>同步返回 <code>preview</code>，向用户完整展示以下内容后，<strong>必须等待</strong>用户明确确认（如"开始"/"继续"/"确认"）
+才可进入选题归纳，不得跳过或默认确认：</p>
+<ul>
+<li><strong>列映射表</strong>（Markdown 表格）：原始列名 → 标准字段 → 匹配方式（<code>exact</code>/<code>keyword</code>/<code>fuzzy</code>）。非 <code>exact</code> 的行标注"（请核对）"。</li>
+<li><strong>各文件行数与合并后总行数</strong>；检测到跨文件数值差异时提示"已取较大值合并"。</li>
+<li><strong>时间范围</strong>：起止日期。</li>
+<li><strong>未识别列与缺失的可选字段</strong>：未识别列为空则说明"全部列均已识别"；缺失可选字段（在看/转发/评论等）时说明"对应分析项将自动跳过并标注，不影响其余分析"。</li>
+<li><strong>已有评分产物匹配情况</strong>：匹配数 &gt; 0 时列出匹配到的文章标题，说明"这些文章将直接复用已有 7 维评分参与高低对照，无需重新评分"。</li>
+</ul>
+<p><strong><code>min_viable</code> 为 <code>false</code> 时</strong>：按 <code>missing_required_fields</code> 列出具体缺失字段（标题/发布时间/阅读量），
+提示"该导出文件缺少 {字段} 列，无法满足最低分析门槛，请确认导出的是『内容分析』明细表而非其他报表"。
+<strong>本轮流程到此结束</strong>，不强行继续。</p>
+<p>用户要求剔除个别文件或指出列映射错误时，据此调整文件列表重新 <code>submit</code>，或提示用户修正导出文件后重新提交，不强行继续。</p>
+<h3>节点 2 · 选题归纳与调整</h3>
+<pre><code class="hljs language-bash">python3 <span class="hljs-string">"<span class="hljs-variable">$SKILL</span>/scripts/wx_analyze.py"</span> data-review groupings --task-id &lt;<span class="hljs-built_in">id</span>&gt;
+</code></pre>
+<p>服务端归纳出 3-8 个选题类型并为每篇文章打标签。用一张 Markdown 表格（列：选题类型 / 篇数）展示归类结果，并询问用户："以上选题归类是否需要调整？"</p>
+<ul>
+<li>用户提出修正意见时：把调整后的完整归类写成 JSON 文件（<code>{"topics": [{"key","label"}...], "article_tags": [{"title","topic_key"}...]}</code>），再执行 <code>data-review groupings --task-id &lt;id&gt; --adjust 调整.json</code>（PUT 覆盖，服务端校验类目数量与标签引用）。</li>
+<li>用户确认或未提出异议：直接进入下一步。不强制等待逐字回复，但归类表格必须完整展示过一次，不得省略。</li>
+</ul>
+<h3>节点 3 · 洞察结论（一次性产出，先扣点确认）</h3>
+<p>洞察这一步扣 30 点，运行前完成扣点确认。</p>
+<pre><code class="hljs language-bash">python3 <span class="hljs-string">"<span class="hljs-variable">$SKILL</span>/scripts/wx_analyze.py"</span> data-review insights --task-id &lt;<span class="hljs-built_in">id</span>&gt;
+</code></pre>
+<p>读结果 JSON，在<strong>同一次响应</strong>中按固定顺序输出全部五个区块：</p>
+<ol>
+<li><strong>概览行</strong>：<code>共 {篇数} 篇 · 时间范围 {起}~{止} · 基准质量：{中文}</code>。基准质量映射：<code>full</code> → "充分"、<code>limited</code> → "样本较少仅供参考"、<code>insufficient</code> → "不充分"。为 <code>insufficient</code> 时<strong>必须</strong>明确提示："当前 {N} 篇文章样本不足以计算滚动基准，以下仅提供描述性统计，不做异常判定"，不得假装有可靠基准。</li>
+<li><strong>异常点列表</strong>：表格列为「标题 / 指标 / 倍数 / 方向 / 选题类型」。倍数格式化为"是近期均值的 {ratio} 倍"；指标区分"阅读"/"互动率"；方向显示"偏高"/"偏低"。异常为空时注明"未检测到显著异常波动"，不留空区块。</li>
+<li><strong>高低对照表 + 错位文章</strong>：高/低两组文章标题+阅读量表格及标题层面的差异归纳；已匹配评分的文章额外展示其完整七维分数表；未匹配的注明"如需完整 7 维对照，可用 wx-article-score 为高低组文章补充正文评分"。存在四象限数据时展示"高读低互"/"低读高互"错位文章列表。服务端标记跳过时原样展示其原因文案。</li>
+<li><strong>选题类型表现表</strong>：列为「选题类型 / 篇数 / 平均阅读 / 相对基准倍数」，选题用中文名展示。</li>
+<li><strong>策略建议</strong>：逐条展示 <code>strategy_suggestions</code> 的 <code>conclusion</code>/<code>evidence</code>/<code>action</code> 三段式，用编号列表呈现，<strong>逐字引用</strong>不改写——<code>evidence</code> 里的数字与来源是服务端算好的，不心算、不估算、不换措辞。</li>
+</ol>
+<h3>节点 4 · HTML 报告（每次都问）</h3>
+<p>五区块之后固定问："要生成包含趋势图/月度聚合/错位象限散点图的 HTML 报告吗？"——回答"不要"直接结束，不追问第二次。确认后：</p>
+<pre><code class="hljs language-bash">python3 <span class="hljs-string">"<span class="hljs-variable">$SKILL</span>/scripts/wx_analyze.py"</span> data-review report --task-id &lt;<span class="hljs-built_in">id</span>&gt; [--out 目录或文件]
+</code></pre>
+<p>报告为服务端渲染的单文件自包含 HTML，断网可打开，区块与对话结论五段式一一对应。</p>
+<h2>结果讲解边界</h2>
+<ul>
+<li>只讲产物字段：五区块内容全部逐字引用服务端返回。</li>
+<li>涉及评分维度时只说："7 个维度加权、每维证据定档、总分由服务端计算，evidence 与升档差距就是可直接复述的归因。"不展开权重数值与评分方法论细节。</li>
+</ul>
+<h2>输出交付</h2>
+<p>成功时 stdout 形如：</p>
+<pre><code>WX_ANALYZE_TASK_ID=&lt;任务 ID&gt;
+WX_ANALYZE_POINTS_USED=&lt;本次实际扣点，可能为空&gt;
+WX_ANALYZE_REPORT_FILE=&lt;报告文件绝对路径&gt;
+=== WX_ANALYZE_RESULT_START ===
+&lt;结构化结果 JSON&gt;
+=== WX_ANALYZE_RESULT_END ===
+</code></pre>
+<ol>
+<li><strong>讲结论</strong>：按节点顺序讲预览/归类/五区块，不把 JSON 原样丢给用户。</li>
+<li><strong>告知实际扣点</strong>：<code>WX_ANALYZE_POINTS_USED</code> 非空时说「本次任务实际扣除 {点数} 点」；为空时说「本次约扣 30 点（实际以服务端为准，可在 01Claw 账户查看）」。</li>
+<li><strong>告知报告查看方式</strong>：路径见 <code>WX_ANALYZE_REPORT_FILE</code>，可直接双击打开。</li>
+</ol>
+<h2>退出码处理</h2>
+<p>| 码 | 含义 | 处理 |
+|---|---|---|
+| 0 | 成功 | 按「输出交付」处理。 |
+| 2 | 输入/配置错误 | 文件缺失或为空、非 .xlsx/.csv、调整 JSON 非法、未配置 BASE_URL。改正后重试，不扣点。 |
+| 3 | 缺 key 或鉴权失败 | 按「鉴权」流程引导用户获取新 key 写入 <code>config.json</code> 再重试。不扣点。 |
+| 4 | 发起失败，含点数不足 | 展示服务端 message；点数不足时引导用户前往 https://claw.lingyishuke.com/webapps/01claw-auth/index.html?source=workbuddy 充值。不扣点。 |
+| 5 | 服务端把任务判为失败 | 转述 stderr 里的 <code>error_message</code>（如表格解析失败、跳步调用）。 |
+| 6 | 网络 / 限流 / 服务不可用（含表格直传失败） | 告知网络原因失败，附 stderr 信息，询问是否重试。上传阶段失败时任务尚未发起，不扣点，重跑同一条 <code>submit</code> 即可。 |
+| 7 | 完成但结果为空 | 表格可能没有有效数据行，建议核对导出文件后重新提交。 |
+| 124 | 轮询超时 | 本链路均为同步接口，正常不出现；若出现附 task_id 重试对应命令即可，不重复扣点。 |</p>
+<p>未知状态不要自行判定失败；脚本会原样透出服务端状态，继续按结果处理。</p>
+<h2>硬性要求</h2>
+<ol>
+<li><strong>不得编造或改动任何分数与统计数字。</strong> 基准、倍数、分组、表现对照全部来自服务端返回，不心算、不估算、不改写措辞。</li>
+<li><strong>报告一律来自服务端渲染。</strong> 唯一合法产出方式是 <code>data-review report</code>；绝不自行用 Write 手写 HTML/CSS/图表。</li>
+<li><strong>不跳过交互节点。</strong> 确认预览未确认不进归纳；归类表格必须完整展示过一次；扣点未确认不跑 insights；报告每次都问。</li>
+<li><strong>样本不足时不假装有基准。</strong> <code>insufficient</code> 的提示语必须原样给出。</li>
+<li><strong>评分解释只用固定话术</strong>，不展开维度权重与方法论细节。</li>
+</ol></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>6</dd></div><div><dt>未压缩大小</dt><dd>73 KB</dd></div><div><dt>更新于</dt><dd>2026-11-05 15:56:49</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

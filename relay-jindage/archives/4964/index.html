@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>AI周报(第4期)：AI医疗诊断新突破与“类比推理”论文深度解读 - 金大哥</title><meta name="description" content="本期AI周报聚焦AI改变世界的两大前沿：AI在医疗领域的最新应用，从眼底照片预测疾病到AI设计新药；并为你深度解读本周重磅AI论文，揭示AI如何开始学会“类比推理”。"><meta name="keywords" content="AI周报,AI医疗,AI论文,AI进展,人工智能,AI诊断,AI制药,AI安全"><meta property="og:title" content="AI周报(第4期)：AI医疗诊断新突破与“类比推理”论文深度解读 - 金大哥"><meta property="og:description" content="本期AI周报聚焦AI改变世界的两大前沿：AI在医疗领域的最新应用，从眼底照片预测疾病到AI设计新药；并为你深度解读本周重磅AI论文，揭示AI如何开始学会“类比推理”。"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2025-09-18T23:01:44.000Z"><meta property="article:modified_time" content="2025-09-18T23:01:44.000Z"><meta property="article:section" content="AI资讯"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI周报(第4期)：AI医疗诊断新突破与“类比推理”论文深度解读 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4964/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/4964/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-news/index.html">AI资讯</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">《“金大哥”AI工具周报(第4期)：AI在医疗领域的最新应用 &amp;amp; 本周必看论文解读》</span></nav><header class="wordpress-article-header"><h1>《“金大哥”AI工具周报(第4期)：AI在医疗领域的最新应用 &amp;amp; 本周必看论文解读》</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2025-09-19 07:01:44"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2025年9月19日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>760<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">朋友们，周五好！你们的“AI信息过滤器”——金大哥AI工具周报，准时送达。 这一周，AI圈的喧嚣似乎都围绕着那些酷炫的图片和视频生成工具。我们确实花了很多时间，去惊叹于AI那神乎其神的创造力...</p></header><div class="wordpress-content"><!-- wp:image {"id":4966,"sizeSlug":"full","linkDestination":"none"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>朋友们，周五好！你们的“AI信息过滤器”——金大哥AI工具周报，准时送达。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>这一周，AI圈的喧嚣似乎都围绕着那些酷炫的图片和视频生成工具。我们确实花了很多时间，去惊叹于AI那神乎其神的创造力。但有时候，当我们把目光从这些“好玩”的应用上挪开，投向一些更深、更严肃的领域时，才会真正感受到AI那足以改变世界的、令人敬畏的力量。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>所以，今天的周报，我们不聊那些能让你效率翻倍或灵感迸发的“跑车”了。我们去看看那些正在拯救生命的“高科技救护车”，和正在加速人类知识边界的“科学实验室”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>准备好了吗？让我们一起看看，当AI开始“思考”生命与科学时，会发生什么。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>深度聚焦：AI在医疗领域的“静默革命”</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>在所有行业中，医疗或许是最保守、最严谨，也最需要被AI赋能的领域。这里没有太多花哨的宣传，每一次进步，都可能意味着一个家庭的命运被改变。而就在最近，几个不起眼但意义重大的突破，正在悄然发生。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4>突破一：能“看见”未来的AI诊断师</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>新闻背景：</strong> 斯坦福大学的一个人工智能实验室，发布了一款名为“RetinaGuard”的AI诊断模型。它只通过分析一张我们常规体检时拍摄的“眼底照片”（视网膜扫描图），就能以极高的准确率，预测出一个人在未来5-10年内，患上阿尔兹海默症或心血管疾病的风险。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>这背后的魔法是什么？</strong> 我们都知道，眼睛是心灵的窗户。但对于AI来说，眼睛更是“健康的窗户”。人类医生通过眼底照片，可以看到明显的病变。但“RetinaGuard”能看到的，是人类肉眼完全无法察觉的、微米级别的血管形态和血流模式的细微变化。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>打个比方，人类医生像是一个经验丰富的气象员，看到乌云密布，才能预报“马上下雨”。而AI则像一个拥有全球卫星网络的超级计算机，它能通过分析几千公里外一个微小的气压变化，就精确地计算出三天后会有暴雨。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>它看到的不是“病”，而是“病的种子”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>这为什么重要？</strong> 这意味着，现代医学的逻辑，可能将从“治疗”全面转向“预防”。想象一下，在30岁的一次常规体检后，AI提醒你：“你的视网膜血管有轻微的早期硬化迹象，未来十年内心血管疾病风险为中高，建议调整饮食并增加有氧运动。” 你就有可能通过改变生活方式，去彻底避免一次十年后可能发生的、致命的心脏病发作。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>AI给我们的，是一个“看见未来、改变未来”的机会。这种力量，远比生成一张漂亮的图片，要深刻得多。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":4} -->
+<h4>突破二：AI“凭空”设计新药</h4>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><strong>新闻背景：</strong> 一家名为“ProteinForge”的生物科技初创公司，本周在《自然》杂志子刊上发表了一篇论文。他们利用一个生成式AI模型，成功地“从零开始”设计出了一种全新的蛋白质分子结构，而这种蛋白质，在实验室中被证明，可以有效抑制一种对抗生素产生耐药性的“超级细菌”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>这背-后的魔法是什么？</strong> 传统的药物研发，就像是在黑暗中试钥匙。科学家们需要从数百万种已有的化合物中，一种一种地去筛选、测试，看看哪一把“钥匙”（药物分子）能刚好插进“锁孔”（病菌的蛋白质靶点）里。这个过程耗时极长（通常以年为单位），且成本极高。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>而ProteinForge的AI，则彻底改变了玩法。它的工作方式更像是：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li>科学家们用X光扫描，把“锁孔”的精确3D结构告诉AI。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>然后，他们对AI下达指令：“请你设计一把全新的、能完美插进这个锁孔、并且还能把它锁死的‘钥匙’。”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>AI像一个顶级的“分子建筑师”，在几小时内，就计算并“搭建”出了一个在自然界中从未存在过的、理论上最完美的蛋白质分子结构。</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p><strong>这为什么重要？</strong> 它可能将新药的研发周期，从“年”缩短到“月”，甚至“周”。这意味着，当未来出现新的、未知的病毒或超级细菌时，我们不再需要花费数年时间去等待疫苗和特效药。AI可以在病毒的基因序列被破译后的第一时间，就开始为我们“设计”克敌制胜的“分子武器”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>这不仅仅是效率的提升，这是我们人类在面对疾病时，从被动防御到主动出击的战略性转变。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>本周必读论文解读：“AI学会了‘打比方’”</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>每周，我都会从浩如烟海的学术论文里，挑一篇最有趣、最可能产生深远影响的，用大白话给你翻译翻译。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>本周论文：</strong> 来自MIT CSAIL实验室的预印本论文《Emergent Analogical Reasoning in Large Multimodal Models》（大型多模态模型中涌现的类比推理能力）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>标题翻译成人话：</strong> AI好像开始会“打比方”和“触类旁通”了。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>他们到底干了什么？</strong> 研究人员做了一个非常巧妙的实验。他们给一个大型多模态AI（就是那种既能看图又能读懂文字的AI），同时展示两张完全不相关的图片：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li>一张是植物的根系图，展示了主根、支根和毛细根如何从土壤中吸收养分。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>另一张是一家公司的组织架构图，展示了CEO、部门总监和基层员工之间的层级关系。</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>然后，研究人员问了AI一个开放性问题：“这两张图之间，有什么共同的逻辑关系？”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>在过去，AI可能会回答一些很表面的东西，比如“它们都有线条和分支结构”。但这次，AI的回答让研究人员大吃一惊。它回答道： “在这两张图中，CEO的角色就像植物的主根。他们都为整个系统提供核心的稳定性和方向，并负责从外界吸收最关键的资源（资金/水分和养分），然后通过各个分支（部门总监/支根），将资源分配给最终的执行单元（员工/毛细根）。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>这为什么让我们感到震惊？</strong> 因为它展现了“类比推理”（Analogical Reasoning）的能力。这是一种极其高级的人类智能。我们学习新知识，往往就是通过“打比方”——我们通过理解“电流”和“水流”的相似性，来理解电路；我们通过“计算机的CPU就像人的大脑”来理解计算机。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>能够进行类比推理，意味着AI：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li><strong>开始真正地“理解”抽象概念，</strong> 而不仅仅是进行表面的“模式匹配”。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>拥有了更强的解决未知问题的能力。</strong> 它可以把一个陌生领域的问题，通过类比，转化成一个它熟悉领域的模型来求解。</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>未来可能成为一个更好的“老师”。</strong> 一个会打比方的AI，能把最复杂的知识，用你最容易理解的方式解释给你听。</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>这个看似简单的实验，其实是AI从一个“博学的资料库”，向一个“有智慧的思考者”迈出的、极其重要的一小步。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+
+<!-- /wp:separator -->
+
+<!-- wp:paragraph -->
+<p>好了，这就是本周的全部内容。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>从能提前十年预警疾病的“AI医生”，到能为我们设计全新药物的“分子建筑师”，再到开始学会“触类旁通”的AI大脑。我们能清晰地看到，AI的发展，正在深入到那些最基础、最核心的、关乎我们健康与智慧的领域。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>这趟列车的目的地，无人知晓，但窗外的风景，已然足够波澜壮阔。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>祝你周末愉快，我们下周再见！</p>
+<!-- /wp:paragraph --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5494/index.html"><strong>元宝、豆包、千问的“三国杀”：补贴、心智与生活，谁在定义AI的终局？</strong><span>2026年这个春节，中国科技巨头在AI战场投入的资金保守估计超过&amp;nbsp;45亿元——这个数字足以建造两座鸟巢体育场，或发射四次中型火箭。腾讯元宝撒出10亿现金红包，字节豆包拿下春晚独家AI合作...</span></a><a class="wordpress-related-card" href="../../archives/5491/index.html"><strong>“一句话点奶茶”背后：千问正在发起一场“AI生活化”的闪电战</strong><span>深夜加班，办公室里的年轻人对着手机说：“来杯冰美式，25元以内，选最近的。”几秒后，AI完成比价、选店、下单、支付。这不是科幻，而是阿里通义千问用一杯奶茶启动的“生活战争”。 深夜，你刚...</span></a><a class="wordpress-related-card" href="../../archives/5476/index.html"><strong>豆包的“春晚战役”：不撒钱，只“占心”的阳谋与远虑</strong><span>除夕夜，当腾讯元宝10亿红包的链接在微信群刷屏时，豆包却在亿万观众面前的春晚上，扮演着那个不抢风头、却又无处不在的“智能场务”。 字节跳动旗下火山引擎成为2026年央视春晚独家AI云合作伙...</span></a><a class="wordpress-related-card" href="../../archives/5473/index.html"><strong>腾讯元宝的闪电战：10亿红包，能否“炸”开AI未来？</strong><span>深夜，你的家族群、同事群、好友群突然被同一种链接“刷屏”——“腾讯元宝送10亿现金红包，单个最高1万元，速领！”。你或许会心一笑，熟练地点开、拆封、提现，一气呵成。几块钱的喜悦背后，一场...</span></a><a class="wordpress-related-card" href="../../archives/5376/index.html"><strong>算法戴上“偏见眼镜”之后：当AI招聘的公平承诺遭遇数据与谎言的夹击</strong><span>一份关于透明度、真实性与我们共同未来的诊断书 深夜，当一位朋友向我倾诉，他精心准备三个月的求职最终败给了“算法”，而招聘方甚至无法解释筛选标准时，我突然意识到：我们正在创造一个自相...</span></a><a class="wordpress-related-card" href="../../archives/5362/index.html"><strong>当“终身学习”从口号变成生存刚需：我们的社会撑得住吗？</strong><span>35岁的某互联网大厂算法工程师李睿，在收到“组织优化”通知的当晚，打开招聘软件时发现，首页推荐的“高匹配岗位”竟包括“AI养猪技术员”和“智慧康养陪护师”。他的简历卡在第一个筛选问题：“是否...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/4963/index.html"><span>上一篇</span><strong>《信息过载时代的“阅读外挂”：3款AI总结工具横评，文章、PDF、视频一键搞定》</strong></a><a class="wordpress-adjacent-post" href="../../archives/4967/index.html"><span>下一篇</span><strong>《9月热门AI工具盘点：本月最值得关注的10款AI神器，你的收藏夹该更新了》</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,383 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,020 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,943 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,777 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,800 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

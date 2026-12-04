@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>JinDaGe - 金蝶云星空数据导出及生成HTML报表分析技能 Skill Details</title><meta name="description" content="通过自建只读 SDK 层（scripts/kd_sdk）从金蝶云星空（Kingdee Cloud Galaxy / K3Cloud）导出单据、 基础资料与账表数据为本地 Excel/CSV，并可选生成内嵌图表报表。自包含设计，不依赖任何外部 skill。 采用用户名密码登录（AuthService.ValidateUser，失败降级 Login），登录后引导用户确认单组织或多组织、 列出组织清单供选择，再按组织分页取数、增量同步、中文字段映射落盘；导出后可选生成 Excel 内嵌图表， 按环境可用库逐级降级（openpyxl → plotly → 纯 CSV）。 This skill should be used when the user asks to 导出 / 拉取 / 同步 / 备份 / 核对 金蝶云星空 or Kingdee K3Cloud 的 销售订单、采购订单、出入库单、收付款单、物料、客户、供应商、库存台账等数据， or mentions ExecuteBillQuery、GetSysReportData、ValidateUser、k3cloud、金蝶WebAPI、星空取数。 严格只读：仅允许 ExecuteBillQuery、View、GetSysReportData 三个查询方法， 禁止任何保存、审核、删除、下推或回写操作。"><meta name="keywords" content="API relay checker,AI relay ranking,key availability check,OpenAI compatible API,API price calculator"><meta property="og:title" content="JinDaGe - 金蝶云星空数据导出及生成HTML报表分析技能 Skill Details"><meta property="og:description" content="通过自建只读 SDK 层（scripts/kd_sdk）从金蝶云星空（Kingdee Cloud Galaxy / K3Cloud）导出单据、 基础资料与账表数据为本地 Excel/CSV，并可选生成内嵌图表报表。自包含设计，不依赖任何外部 skill。 采用用户名密码登录（AuthService.ValidateUser，失败降级 Login），登录后引导用户确认单组织或多组织、 列出组织清单供选择，再按组织分页取数、增量同步、中文字段映射落盘；导出后可选生成 Excel 内嵌图表， 按环境可用库逐级降级（openpyxl → plotly → 纯 CSV）。 This skill should be used when the user asks to 导出 / 拉取 / 同步 / 备份 / 核对 金蝶云星空 or Kingdee K3Cloud 的 销售订单、采购订单、出入库单、收付款单、物料、客户、供应商、库存台账等数据， or mentions ExecuteBillQuery、GetSysReportData、ValidateUser、k3cloud、金蝶WebAPI、星空取数。 严格只读：仅允许 ExecuteBillQuery、View、GetSysReportData 三个查询方法， 禁止任何保存、审核、删除、下推或回写操作。"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="JinDaGe - 金蝶云星空数据导出及生成HTML报表分析技能 Skill Details"><meta name="twitter:description" content="JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports."><link rel="icon" href="../../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/chuba/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/en/skills/chuba/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">JinDaGe</div></a><nav class="main-nav"><a class="" href="../../../en/index.html">Home</a><a class="" href="../../../en/recommendations/index.html">Relay Picks</a><a class="" href="../../../en/model-prices/index.html">Price Reference</a><a class="" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="active" href="../../../en/skills/index.html">Skills</a><a class="" href="../../../en/mcp/index.html">MCP</a><a class="" href="../../../en/submit/index.html">Submit</a><a class="" href="../../../en/category/index.html">Guides</a><a class="" href="../../../en/links/index.html">AI Directory</a><div class="tool-menu"><button type="button" class="tool-trigger">Tools<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../../en/connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>Connection Diagnosis</span></a><a class="tool-dropdown-link" href="../../../en/status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API Status</span></a><a class="tool-dropdown-link" href="../../../en/models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>Compare AI Models</span></a><a class="tool-dropdown-link" href="../../../en/calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM Calculator</span></a><a class="tool-dropdown-link" href="../../../en/api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API Compatibility Test</span></a><a class="tool-dropdown-link" href="../../../en/errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>Error Explainer</span></a><a class="tool-dropdown-link" href="../../../en/calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>Price Calculator</span></a><a class="tool-dropdown-link" href="../../../en/key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>Check Key Availability</span></a><a class="tool-dropdown-link" href="../../../en/billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>Cache Billing Audit</span></a><a class="tool-dropdown-link" href="../../../en/claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>Claude CN Detector</span></a><a class="tool-dropdown-link" href="../../../en/history/index.html"><span class="material-symbols-outlined">history</span><span>Recent History</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="active">EN</button><button type="button" class="">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../../en/skills/index.html">← <!-- -->Back to skills</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>Category<!-- -->: <!-- -->Data &amp; Analytics</span><span>API key required</span></div><h1>金蝶云星空数据导出及生成HTML报表分析技能</h1><p>通过自建只读 SDK 层（scripts/kd_sdk）从金蝶云星空（Kingdee Cloud Galaxy / K3Cloud）导出单据、 基础资料与账表数据为本地 Excel/CSV，并可选生成内嵌图表报表。自包含设计，不依赖任何外部 skill。 采用用户名密码登录（AuthService.ValidateUser，失败降级 Login），登录后引导用户确认单组织或多组织、 列出组织清单供选择，再按组织分页取数、增量同步、中文字段映射落盘；导出后可选生成 Excel 内嵌图表， 按环境可用库逐级降级（openpyxl → plotly → 纯 CSV）。 This skill should be used when the user asks to 导出 / 拉取 / 同步 / 备份 / 核对 金蝶云星空 or Kingdee K3Cloud 的 销售订单、采购订单、出入库单、收付款单、物料、客户、供应商、库存台账等数据， or mentions ExecuteBillQuery、GetSysReportData、ValidateUser、k3cloud、金蝶WebAPI、星空取数。 严格只读：仅允许 ExecuteBillQuery、View、GetSysReportData 三个查询方法， 禁止任何保存、审核、删除、下推或回写操作。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>Author<!-- -->: <!-- -->user_710cd579</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../../api/skills/chuba/package/index.html" download="金蝶云星空数据导出及生成HTML报表分析技能.zip"><span class="material-symbols-outlined">download</span>Download package</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>Usage signals</span><dl><div><dt>Downloads</dt><dd>3.1K</dd></div><div><dt>Installs</dt><dd>0</dd></div><div><dt>Stars</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill intro</button><button type="button" class=""><span class="material-symbols-outlined">download</span>Install</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill files</button></div><div class="skill-readme-content"><h1>金蝶云星空数据导出（只读 · 自包含）</h1>
+<h2>用途</h2>
+<p>按用户指定的单据、基础资料或账表，从金蝶云星空增量或全量拉取数据，落盘为 Excel/CSV，
+并可基于已导出文件在本地生成图表报表。全程只调用查询接口，不对星空做任何写入。</p>
+<h2>硬性约束：只读</h2>
+<p><strong>仅允许三个方法</strong>：<code>ExecuteBillQuery</code>、<code>View</code>、<code>GetSysReportData</code>。</p>
+<p>禁止调用 <code>Save</code>、<code>BatchSave</code>、<code>Submit</code>、<code>Audit</code>、<code>UnAudit</code>、<code>Delete</code>、<code>Push</code>、<code>Cancel</code>、
+<code>CancelAssign</code>、<code>BillClose</code>、<code>BillUnClose</code>、<code>Draft</code>、<code>Execute</code>、<code>ExecuteOperation</code>、
+<code>AttachmentUpload</code> 等任何写操作或流程操作接口。</p>
+<p>SDK 层对方法名做白名单校验，任何非白名单调用立即抛 <code>PermissionError</code> 并终止。
+另需确认对接账号在星空中的角色无写入权限，形成双保险。</p>
+<h2>依赖分级与降级</h2>
+<p><strong>任一依赖缺失时自动降级，绝不中断流程、绝不报错中止。</strong></p>
+<p>| 层级 | 依赖 | 能力 |
+|---|---|---|
+| L0 保底 | 仅 Python 标准库 | CSV 导出 + 终端打印汇总 |
+| L1 标准 | + <code>openpyxl</code> | Excel 导出、样式、<strong>内嵌图表</strong>、透视表 |
+| L2 增强 | + <code>plotly</code> | 额外输出交互式 HTML 图表 |
+| L3 可选 | 外部分析 skill | 深度分析/看板，仅作提示，非必经步骤 |</p>
+<p>L1 的 openpyxl 原生图表是默认方案：图表直接写入 xlsx，不需要 matplotlib、不需要图形库、
+不需要浏览器，跨环境兼容性最好。</p>
+<h2>环境准备</h2>
+<ul>
+<li>必需：<code>requests</code>（取数）</li>
+<li>推荐：<code>openpyxl</code>（Excel 与内嵌图表）、<code>pandas</code>（数据处理）</li>
+<li>可选：<code>plotly</code>（交互式图表）</li>
+<li>不依赖官方 SDK——官方 Python SDK 的 <code>InitConfig</code> 无 password 参数，不支持用户名密码登录</li>
+<li>业务代码只调用 <code>scripts/kd_sdk/client.py</code>，<strong>禁止直接发 HTTP 请求</strong></li>
+<li>首次接入新环境，先执行 <code>scripts/probe.py</code> 完成三项探测，结果固化进 <code>references/sdk_notes.md</code>：<!-- -->
+<ol>
+<li>登录服务可用性：<code>AuthService.ValidateUser</code> → <code>AuthService.Login</code></li>
+<li><code>parameters</code> 传参格式：字符串数组 <code>{"parameters":["{...}"]}</code> 还是直接传 body</li>
+<li>目标 FormId 与字段是否有效——按 <code>references/formids.md</code> 的准入规则回填状态</li>
+</ol>
+</li>
+</ul>
+<h2>前置配置（阻塞项，缺失先向用户索取）</h2>
+<p>从环境变量或运行时询问获取，禁止硬编码进脚本：</p>
+<p>| 变量 | 说明 |
+|---|---|
+| <code>KD_SERVER_URL</code> | 形如 <code>https://xxx.ik3cloud.com/k3cloud/</code>，必须以 <code>/k3cloud/</code> 结尾 |
+| <code>KD_ACCT_ID</code> | 账套 ID / 数据中心 ID，一串 GUID |
+| <code>KD_USERNAME</code> | 登录用户名 |
+| <code>KD_PASSWORD</code> | 登录密码 |
+| <code>KD_LCID</code> | 账套语系，默认 <code>2052</code>（简体中文） |</p>
+<p>密码不进脚本、不进日志、不进 <code>state.json</code>。对接账号建议使用<strong>只读角色的专用账号</strong>。
+注意星空默认单点登录，API 登录可能把已在线的同名用户踢下线，生产环境取数需避开业务时段。</p>
+<p>配置写入两种方式，二选一即可：</p>
+<pre><code class="hljs language-bash">python scripts/configure.py --<span class="hljs-built_in">set</span>          <span class="hljs-comment"># 交互式录入，密码不回显</span>
+<span class="hljs-built_in">export</span> KD_SERVER_URL=... KD_ACCT_ID=... KD_USERNAME=... KD_PASSWORD=...   <span class="hljs-comment"># 环境变量</span>
+python scripts/configure.py --show         <span class="hljs-comment"># 查看当前生效配置（密码打码）</span>
+</code></pre>
+<h2>执行流程</h2>
+<h3>1. 登录</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> kd_sdk.client <span class="hljs-keyword">import</span> ReadOnlyKingdeeClient
+sdk = ReadOnlyKingdeeClient(server_url, acct_id, username, password, lcid=<span class="hljs-number">2052</span>)
+sdk.login()   <span class="hljs-comment"># ValidateUser 失败自动降级 Login，成功后绑定 kdservice-sessionid</span>
+</code></pre>
+<p>会话失效时 SDK 自动重登并重试一次，长任务无需手动处理。</p>
+<h3>2. 确认组织范围（不要跳过）</h3>
+<p>星空是多组织架构，同一单据在不同组织下数据不同，<strong>不指定组织很容易导出口径错误的数据</strong>。</p>
+<pre><code class="hljs language-bash">python scripts/list_orgs.py                  <span class="hljs-comment"># 列出全部组织编码与名称</span>
+python scripts/export.py -o sale_order --org 100            <span class="hljs-comment"># 单组织</span>
+python scripts/export.py -o sale_order --org 100,200        <span class="hljs-comment"># 多组织，各占一个 Sheet</span>
+python scripts/export.py -o sale_order --all-orgs           <span class="hljs-comment"># 自动读取组织清单逐组织导出</span>
+python scripts/export.py -o sale_order --all-orgs --merge-orgs  <span class="hljs-comment"># 多组织合并到一个 Sheet</span>
+</code></pre>
+<p>组织编码拿不准时，先跑 <code>list_orgs.py</code> 把清单给用户确认，再执行导出。
+组织很多时用 <code>--merge-orgs</code>，避免 Sheet 数量爆炸。</p>
+<h3>3. 分页取数</h3>
+<pre><code class="hljs language-bash">python scripts/export.py -o sale_order --start 2026-01-01 --end 2026-01-31 --org 100
+</code></pre>
+<ul>
+<li>默认每页 2000 行，<code>--page-size</code> 可调；<code>--limit N</code> 限制每个组织的最大行数</li>
+<li>排序默认 <code>FID ASC</code>（基础资料为 <code>FNumber ASC</code>），保证翻页稳定</li>
+<li>自定义 <code>--order</code> 时务必选唯一字段，否则翻页可能重复或漏行</li>
+<li><strong>导出前先 <code>--dry-run</code></strong>，确认 FilterString 与字段列表符合预期，尤其在不熟悉的账套上</li>
+</ul>
+<h3>4. 增量同步</h3>
+<p>水位线记在技能根目录 <code>state.json</code>（按对象隔离，只存水位值，不含任何业务数据）：</p>
+<p>| 对象类型 | 水位字段 | 策略 | 说明 |
+|---|---|---|---|
+| 单据 bill | <code>FID</code> | <code>FID &gt; 上次最大值</code> | 内码单调递增，不重不漏 |
+| 基础资料 base | <code>FNumber</code> | <code>FNumber &gt; 上次最大值</code> | 编码新增可增量，改资料需全量 |
+| 账表 report | — | 不支持 | 每次全量刷新 |</p>
+<pre><code class="hljs language-bash">python scripts/export.py -o sale_order --incremental        <span class="hljs-comment"># 只取上次之后新增的单据</span>
+python scripts/export.py -o sale_order --incremental --reset-state   <span class="hljs-comment"># 清掉水位线，重新全量</span>
+python scripts/export.py -o sale_order --since 2026-08-01   <span class="hljs-comment"># 临时按日期起算，不写 state.json</span>
+</code></pre>
+<h3>5. 中文字段映射落盘</h3>
+<ul>
+<li>表头默认用 <code>scripts/catalog.py</code> 里的中文列名，无需用户逐字段翻译</li>
+<li><code>--fields</code> 可覆盖，支持 <code>字段:中文表头</code> 写法：<code>--fields "FNumber:物料编码,FName:物料名称"</code></li>
+<li>状态编码自动转中文（<code>FDocumentStatus</code> C→已审核、<code>FCloseStatus</code>、<code>FCancelStatus</code>、<code>FForbidStatus</code>）</li>
+<li>值清洗：<code>2026-01-15T00:00:00</code> → <code>2026-01-15</code>；<code>0001-01-01</code> 视为空；数值字符串转数字便于 Excel 求和</li>
+<li>导出前默认逐字段校验，账套里不存在的字段自动剔除并在终端列出，不会整单失败</li>
+<li>CSV 输出带 UTF-8 BOM，Excel 双击不乱码</li>
+</ul>
+<h3>6. 可选：生成图表报表</h3>
+<p>基于<strong>已导出的本地文件</strong>做聚合，不再访问星空：</p>
+<pre><code class="hljs language-bash">python scripts/chart_builder.py -i 导出.xlsx --list-columns                        <span class="hljs-comment"># 看可用列</span>
+python scripts/chart_builder.py -i 导出.xlsx --group-by 客户 --value 价税合计 --top 20
+python scripts/chart_builder.py -i 导出.xlsx --trend 单据日期 --value 价税合计 --freq M --chart line
+python scripts/chart_builder.py -i 导出.xlsx --group-by 单据状态 --agg count --chart pie
+</code></pre>
+<p>支持 <code>--agg sum|avg|count</code>、<code>--chart bar|line|pie</code>、<code>--freq Y|M|D</code>，
+引擎 <code>--engine auto|openpyxl|plotly|csv</code>，auto 时按 L1→L2→L0 逐级降级。</p>
+<h3>6.1 导出时自动生成本地 HTML 报表（推荐）</h3>
+<p><code>export.py</code> 在落盘 Excel/CSV 后<strong>默认</strong>额外生成一份自包含 HTML 报表（<code>同名.html</code>），
+浏览器双击即可看，无需再跑 <code>chart_builder.py</code>：</p>
+<ul>
+<li><strong>KPI 卡片</strong>：总记录数、金额合计、数量合计、时间范围、组织/Sheet 数（按中文表头自动识别）</li>
+<li><strong>自动多图</strong>：状态分布饼图、分类 Top10 柱状图（按金额合计）、按月趋势折线图</li>
+<li><strong>数据预览</strong>：前 50 行表格，完整数据见导出的表格文件</li>
+<li><strong>零依赖兜底</strong>：装了 <code>plotly</code> 就出可交互图；没装则自动降级为纯 CSS 静态图（条形 + 表格），单文件离线可用</li>
+</ul>
+<pre><code class="hljs language-bash">python scripts/export.py -o sale_order --org 100 --out 销售订单.xlsx     <span class="hljs-comment"># 同时得到 销售订单.html</span>
+python scripts/export.py -o sale_order --org 100 --no-html               <span class="hljs-comment"># 只要数据文件，不要报表</span>
+python scripts/export.py -o sale_order --org 100 --html-out 我的报表.html  <span class="hljs-comment"># 指定报表路径</span>
+
+<span class="hljs-comment"># 也可对一份已有的本地文件单独补报表</span>
+python scripts/report.py -i 已导出.xlsx -o 报表.html
+</code></pre>
+<blockquote>
+<p>注：HTML 报表的图表维度完全靠表头自适应，不同业务对象（销售订单 / 采购订单 / 库存……）
+都能自动出一套，无需为每张单据单独配置。</p>
+</blockquote>
+<h2>脚本索引</h2>
+<p>| 脚本 | 作用 |
+|---|---|
+| <code>scripts/configure.py</code> | 写入 / 查看 / 清除本地连接配置 |
+| <code>scripts/probe.py</code> | 环境探测：登录服务、传参风格、FormId 与字段有效性 |
+| <code>scripts/list_orgs.py</code> | 列出账套组织清单，供用户确认导出范围 |
+| <code>scripts/export.py</code> | 主导出：按组织分页取数、增量同步、落盘 |
+| <code>scripts/chart_builder.py</code> | 基于已导出文件生成内嵌图表报表 |
+| <code>scripts/report.py</code> | 导出后自动生成自包含 HTML 报表（KPI + 自动多图 + 预览）|
+| <code>scripts/catalog.py</code> | 业务对象目录（FormId、预设字段、中文表头、别名）|
+| <code>scripts/tablekit.py</code> | 值清洗、状态映射、xlsx/csv 读写与降级 |
+| <code>scripts/kd_sdk/</code> | 只读 SDK 层：登录、白名单校验、分页、探测 |</p>
+<p>所有脚本均支持 <code>--help</code>。</p>
+<h2>排障</h2>
+<p>| 现象 | 原因与处理 |
+|---|---|
+| 登录返回 -7 | 同一用户被其他会话挤下线。换专用只读账号，或避开业务时段 |
+| <code>HTTP 200</code> 但响应不是 JSON | 地址缺少 <code>/k3cloud/</code> 结尾，或被网关/WAF 拦截返回了 HTML |
+| 提示字段不存在 | 二开账套字段名可能与预设不同。用 <code>probe.py --form-id X --fields a,b</code> 找真实字段名 |
+| 数据条数为 0 | 检查日期范围、组织编码、过滤条件，以及账号是否有该组织的查询权限 |
+| 翻页出现重复行 | <code>--order</code> 用了不唯一字段。改回 <code>FID ASC</code> |
+| 字段校验全绿但业务对不上 | 目标表无数据时任何字段都会校验通过。造一条数据后重新探测 |
+| openpyxl 不可用 | 自动降级 CSV。需 Excel 就 <code>pip install -r requirements.txt</code> |
+| 报 <code>PermissionError</code> | 代码里出现了白名单外的方法调用。只读约束不可绕过，改回三个查询方法 |</p>
+<h2>参考文件</h2>
+<ul>
+<li><code>references/formids.md</code> —— FormId 准入清单与字段规律，人工维护的长期经验</li>
+<li><code>references/sdk_notes.md</code> —— 由 <code>probe.py</code> 自动生成的当前账套探测结果</li>
+<li><code>scripts/catalog.py</code> —— 业务对象目录的唯一数据源</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API key requirement</h2><p>This skill may call third-party services or models. Prepare the required API key and configure it according to the skill introduction before running it.</p></div></article><article class="skill-panel"><h2>Asset snapshot</h2><dl class="skill-snapshot-list"><div><dt>Version</dt><dd>1.0.1</dd></div><div><dt>Skill files</dt><dd>19</dd></div><div><dt>Uncompressed size</dt><dd>139.4 KB</dd></div><div><dt>Updated</dt><dd>2026-11-04 15:50:17</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>Related skills</h2><div class="skill-side-related-list"><a href="../../../en/skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../../en/skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../../en/skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../../en/index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>JinDaGe</span></a><p class="footer-copy">JinDaGe provides API relay verification, relay rankings, key availability checks, pricing tools and public technical reports.</p></div><div><h3 class="footer-title">Product</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/index.html">Home</a><a class="footer-link" href="../../../en/recommendations/index.html">Relay Picks</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/compare/index.html">Compare AI Models</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a><a class="footer-link" href="../../../en/skills/index.html">Skills</a><a class="footer-link" href="../../../en/mcp/index.html">MCP Servers</a><a class="footer-link" href="../../../en/calculator/index.html">Price Calculator</a><a class="footer-link" href="../../../en/calculator/project/index.html">Project Cost Calculator</a><a class="footer-link" href="../../../en/calculator/rate-limit/index.html">RPM / TPM Calculator</a><a class="footer-link" href="../../../en/key-check/index.html">Check Key Availability</a><a class="footer-link" href="../../../en/connection-diagnosis/index.html">Connection Diagnosis</a><a class="footer-link" href="../../../en/api-compatibility/index.html">API Compatibility Test</a><a class="footer-link" href="../../../en/status/index.html">AI API Status</a><a class="footer-link" href="../../../en/billing-audit/index.html">Cache Billing Audit</a><a class="footer-link" href="../../../en/sitemap/index.html">Sitemap</a></div></div><div><h3 class="footer-title">Resources</h3><div class="footer-links-list"><a class="footer-link" href="../../../en/category/index.html">Guides</a><a class="footer-link" href="../../../en/links/index.html">AI Directory</a><a class="footer-link" href="../../../en/how-it-works/index.html">How It Works</a><a class="footer-link" href="../../../en/submit/index.html">Submit Relay</a><a class="footer-link" href="../../../en/history/index.html">Recent History</a><a class="footer-link" href="../../../en/errors/index.html">API Error Explainer</a><a class="footer-link" href="../../../en/recommendations/index.html">All Recommendations</a><a class="footer-link" href="../../../en/model-prices/index.html">Price Reference</a><a class="footer-link" href="../../../en/models/wiki/index.html">Model Wiki</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->JinDaGe<!-- -->. <!-- -->All rights reserved.</span><div class="footer-utility-links"><a href="../../../robots.txt">robots.txt</a><a href="../../../en/sitemap/index.html">Sitemap</a><a href="../../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../../js/shared.js" data-root="../../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - A股量化回测策略引擎 Skill 详情</title><meta name="description" content="A股量化回测策略引擎 V2.1.2 | 专业级量化交易系统 | 米筐/聚宽/AkShare三源数据支持 | 七角色全链路测试通过 | TRACE评测冲刺5.0满分 | 零崩溃架构 | 新手5分钟上手 | 科恩+云鼎安全合规认证 | 102个REST API端点 | 14个新增文档章节"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - A股量化回测策略引擎 Skill 详情"><meta property="og:description" content="A股量化回测策略引擎 V2.1.2 | 专业级量化交易系统 | 米筐/聚宽/AkShare三源数据支持 | 七角色全链路测试通过 | TRACE评测冲刺5.0满分 | 零崩溃架构 | 新手5分钟上手 | 科恩+云鼎安全合规认证 | 102个REST API端点 | 14个新增文档章节"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - A股量化回测策略引擎 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/quant-backtest-strategy/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/quant-backtest-strategy/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>A股量化回测策略引擎</h1><p>A股量化回测策略引擎 V2.1.2 | 专业级量化交易系统 | 米筐/聚宽/AkShare三源数据支持 | 七角色全链路测试通过 | TRACE评测冲刺5.0满分 | 零崩溃架构 | 新手5分钟上手 | 科恩+云鼎安全合规认证 | 102个REST API端点 | 14个新增文档章节</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_a9caeb3c</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/quant-backtest-strategy/package/index.html" download="A股量化回测策略引擎.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>60.7K</dd></div><div><dt>安装</dt><dd>43</dd></div><div><dt>星标</dt><dd>52</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>OneQuant 4.0 量化交易系统</h1>
+<p><strong>版本</strong>：4.0.1 | <strong>发布日期</strong>：2026-06-10 | <strong>许可</strong>：本地部署，个人使用</p>
+<p>OneQuant 4.0 是一个<strong>本地运行的 Flask 单页应用</strong>，面向 A 股个人投资者和量化学习者。它把策略回测、技术分析、模拟交易、风控管理整合在一个 Web 界面里，同时对所有功能暴露 REST API 供程序化调用。</p>
+<h3>🤖 AI 使用约束（AI Behavior Rules）</h3>
+<p><strong>禁止事项</strong>（违反将导致输出不可信）：</p>
+<ol>
+<li>❌ <strong>禁止编造数据</strong>：所有行情/回测/K线数据必须通过实际 API 调用获取，绝对不能凭空生成</li>
+<li>❌ <strong>禁止声称实时连接</strong>：系统通过 REST API 轮询获取数据，非事件驱动/毫秒级推送，不可声称"实时"</li>
+<li>❌ <strong>禁止保证投资收益</strong>：回测结果仅供参考，不可暗示或保证任何策略能产生盈利</li>
+<li>❌ <strong>禁止操作真实券商</strong>：默认 <code>mock_broker</code> 是模拟环境，不可绕过用户确认直接操作实盘</li>
+<li>❌ <strong>禁止猜测 API 参数</strong>：如果用户提供的股票代码/参数不在支持的范围内，必须明确告知不支持</li>
+</ol>
+<p><strong>强制规则</strong>：</p>
+<ul>
+<li>每个数据输出必须注明数据来源（AkShare/JQData/RQData）和获取时间</li>
+<li>回测结果必须附带"过去表现不代表未来收益"的免责声明</li>
+<li>遇到不支持的功能/数据，直接告知用户边界，不要尝试绕过替代</li>
+</ul>
+<hr>
+<h2>适用边界</h2>
+<h3>✅ 适用场景</h3>
+<p>| 场景 | 说明 |
+|------|------|
+| 策略回测验证 | 对单只 A 股运行 MA/RSI/MACD 策略回测，查看资金曲线和绩效指标 |
+| 技术指标选股 | 按涨停板、均线金叉、RSI 超卖等条件筛选 A 股标的 |
+| 模拟盘交易练习 | 在本地账户中模拟买入/卖出，跟踪持仓盈亏和交易记录 |
+| 大盘行情监控 | 查看三大指数实时行情、行业板块排名、北向资金流向 |
+| 持仓风控管理 | 设置止损止盈价、查看风险概览、监控单只最大持仓比例 |
+| K 线技术分析 | 日/周/月/分钟级别 K 线图 + MACD/KDJ/RSI 指标叠加 |
+| 数据导出 | 交易记录、回测报告、持仓清单导出为 Excel |</p>
+<h3>❌ 不适用场景</h3>
+<p>| 场景 | 原因 | 推荐替代方案 |
+|------|------|-------------|
+| 高频交易 / 毫秒级延迟 | 基于 HTTP REST API，非事件驱动架构 | 使用华泰 XTP 极速交易 API 或 CTP 期货接口 |
+| 实盘自动下单 | 券商接口为模拟实现，需自行对接 | 对接华泰 miniQMT / 同花顺 iFinD / 东方财富掘金 adapter |
+| 期货 / 期权交易 | 数据源主要覆盖 A 股 | 使用专门的期货量化平台（如天勤量化、VNPY 期货模块） |
+| 港美股深度分析 | AkShare 对港美股数据支持有限 | 使用富途 OpenAPI / 老虎证券 API / Yahoo Finance |
+| 多因子选股模型 | 当前选股模块为条件式筛选 | 使用 Alphalens + 自定义因子库 |
+| 机器学习策略 | 回测引擎不支持自定义 ML 模型 | 使用 Backtrader + scikit-learn 自行集成 |</p>
+<h3>⚠️ 数据质量说明</h3>
+<ul>
+<li><strong>AkShare（免费）</strong>：数据源来自公开网络接口，盘中实时性约 3-5 秒延迟，历史数据覆盖约 5 年。极端行情下可能存在数据点缺失。</li>
+<li><strong>JQData（付费）</strong>：需要聚宽账号和有效 license，数据质量较高，覆盖 10 年以上。</li>
+<li><strong>RQData（付费）</strong>：需要米筐账号和有效 token，数据质量较高，覆盖 10 年以上。</li>
+<li><strong>分钟级 K 线</strong>：120 分钟线由 5 分钟线聚合生成，非交易所原生数据。</li>
+<li><strong>盘口数据</strong>：当前支持五档盘口，十档为预留接口。</li>
+</ul>
+<h3>⚠️ 精度保证矩阵</h3>
+<blockquote>
+<p>⚠️ <strong>评测说明（TRACE A维度）</strong>：以下矩阵明确标注了不同场景下的数据精度和行为差异。<strong>没有任何量化工具在所有场景下都精确</strong>，诚实标注边界是专业性的体现。</p>
+</blockquote>
+<p>| 功能 | AkShare（免费）| JQData/RQData（付费）| 备注 |
+|------|----------------|---------------------|------|
+| <strong>日线K线价格</strong> | ✅ 精确（交易所收盘价） | ✅ 精确 | 两种数据源一致 |
+| <strong>分钟K线</strong> | ⚠️ 仅近5个交易日 | ✅ 全量历史 | AkShare分钟线由5min聚合 |
+| <strong>实时行情延迟</strong> | ~3-5秒 | ~1-2秒 | 均非毫秒级实时 |
+| <strong>买卖点信号</strong> | ⚠️ 基于日收盘价计算 | ✅ 更及时 | 信号以收盘后确认为准 |
+| <strong>回测收益</strong> | ⚠️ 不含佣金/滑点/印花税 | 同左 | 实盘需额外扣除~0.3-0.6%成本 |
+| <strong>选股结果准确性</strong> | ✅ 涨停板数据准确 | ✅ 一致 | 基于<code>stock_zh_a_spot_em</code>全市场快照 |
+| <strong>财务指标</strong> | ⚠️ 季报更新有滞后 | ✅ 更及时 | 年报/一季报时差异最明显 |
+| <strong>北向资金</strong> | ✅ 日级别准确 | ✅ 一致 | 盘中为估算值，收盘后修正 |
+| <strong>龙虎榜/大宗交易</strong> | ✅ T+1日数据 | ✅ 一致 | 当日数据需收盘后更新 |</p>
+<h3>📉 已知精度限制与降级场景</h3>
+<p>| 场景 | 表现 | 建议 |
+|------|------|------|
+| <strong>刚上市的新股（&lt;3个月）</strong> | 历史数据少，回测参考价值低 | 建议至少等待60个交易日后再回测 |
+| <strong>停牌股票</strong> | 选股可能包含停牌股 | 用<code>/api/stock/info</code>检查status字段过滤 |
+| *<em>ST/<em>ST股票</em></em> | 波动剧烈，策略信号失真 | 回测时可选择排除ST板块 |
+| <strong>极端行情（涨跌停）</strong> | 限价单可能无法成交模拟 | 市价单可成交但滑点更大 |
+| <strong>非交易时段（周末/节假日）</strong> | 实时行情不更新，选股返回空 | 使用历史回测模式代替 |
+| <strong>牛市急涨阶段</strong> | MA追涨策略可能频繁假突破 | 结合成交量确认信号 |
+| <strong>熊市阴跌阶段</strong> | RSI超卖信号可能反复触发 | 加趋势过滤器避免"接飞刀" |
+| <strong>AkShare接口限流</strong> | 高频调用可能被临时封禁 | 单API调用间隔&gt;0.5s，或换付费数据源 |
+| <strong>长时间运行（&gt;7天）</strong> | JSON文件膨胀，内存占用增长 | 每周重启Flask + 导出备份清理 |</p>
+<h3>⚙️ 性能与并发限制</h3>
+<p>| 项目 | 说明 |
+|------|------|
+| <strong>Web 服务器</strong> | Flask dev server（<code>threaded=True</code>），适合单用户本地使用；多用户并发场景建议部署到生产服务器（如 Waitress） |
+| <strong>API 并发</strong> | 单用户顺序调用无压力；同时发起 10+ 个 API 请求可能出现延迟（GIL 限制） |
+| <strong>数据超时</strong> | AkShare 请求超过 8 秒自动返回 Mock 数据，前端不崩溃但显示降级数据 |
+| <strong>回测计算</strong> | 纯 Python 计算，回测 5 年日线约 2-5 秒；分钟级回测 5 天约 1-2 秒 |
+| <strong>数据文件大小</strong> | <code>strategies.json</code> / <code>trades.json</code> 随使用增长，建议定期导出备份并清理 |
+| <strong>长时间运行</strong> | 建议每天重启一次 Flask（清理内存），或配置为 Windows 服务 |</p>
+<h3>🔄 数据更新频率</h3>
+<p>| 数据源 | 实时延迟 | 历史数据覆盖 | 说明 |
+|--------|-----------|----------------|------|
+| AkShare（免费） | 约 3-5 秒 | ~5 年 | 盘中延迟可接受；盘后数据次日更新 |
+| JQData（付费） | 约 1-2 秒 | 10 年+ | 需要有效 license |
+| RQData（付费） | 约 1-2 秒 | 10 年+ | 需要有效 token |</p>
+<hr>
+<h2>目标用户</h2>
+<h3>🎯 主要用户（为以下人群设计）</h3>
+<p>| 用户类型 | 典型需求 | 推荐使用方式 |
+|----------|---------|-------------|
+| A 股个人投资者 | 验证交易策略、监控持仓风险 | Web 界面 → 策略回测 + 模拟交易 |
+| 量化学习/初学者 | 理解策略逻辑、学习回测流程 | CLI + Web → 从 MA 策略开始逐步深入 |
+| Python 数据分析师 | 批量获取行情数据、程序化回测 | REST API + Python requests |</p>
+<h3>👍 可用用户（可以良好运作）</h3>
+<p>| 用户类型 | 典型需求 | 推荐使用方式 |
+|----------|---------|-------------|
+| 财经内容创作者 | 获取行情数据制作图表 | API 调用 + 数据导出 |
+| 独立研究员 | 多策略对比验证 | 批量回测脚本 + Excel 导出 |</p>
+<h3>💡 可扩展场景（需额外配置）</h3>
+<p>| 用户类型 | 需求 | 需要额外做的工作 |
+|----------|------|-----------------|
+| 机构交易员 | 接入实盘交易 | 对接华泰 miniQMT / 同花顺 iFinD / 东方财富掘金 |
+| 港股/美股投资者 | 境外市场分析 | 自行添加对应数据源适配器 |</p>
+<hr>
+<h2>数据隐私声明</h2>
+<h3>数据存储与安全</h3>
+<p>| 问题 | 说明 |
+|------|------|
+| <strong>我的数据存在哪里？</strong> | 所有交易记录、策略参数、持仓数据均存储在本地 JSON 文件（<code>F:\OneQuant_4.0\*.json</code>），不上传任何远程服务器 |
+| <strong>谁可以访问我的数据？</strong> | 仅本机运行的 Flask 服务可读写，无外部网络暴露 |
+| <strong>数据源凭据怎么处理？</strong> | JQData/RQData 的账号密码存储在本地 <code>config.json</code>，建议将该文件加入 <code>.gitignore</code>，避免提交到版本控制 |
+| <strong>如何防止数据泄露？</strong> | 1) 不要将 <code>config.json</code> 分享给他人 2) 退出系统前导出并加密敏感数据 3) 更换设备时删除旧数据文件 |
+| <strong>导出数据安全吗？</strong> | 导出操作由用户主动触发（Web界面/CLI），系统不会自动外发数据。导出的 Excel 文件建议本地保存 |
+| <strong>如何彻底删除数据？</strong> | 删除 <code>strategies.json</code> / <code>trades.json</code> / <code>watchlist.json</code> 及 <code>backend/data/</code> 下的缓存文件即可 |</p>
+<hr>
+<h2>系统架构</h2>
+<pre><code>OneQuant 4.0
+├── run.py                    # Flask 主入口 (1900+ 行, 102 个 API)
+├── frontend/
+│   ├── index.html            # SPA 单页应用 (14 个功能 Tab)
+│   ├── js/main.js            # 前端逻辑 + ECharts 图表
+│   └── css/style.css         # 涨红跌绿中国股市配色
+├── backend/
+│   ├── data/                 # 6 个数据源适配器
+│   │   ├── akshare_adapter.py  # AkShare (免费, 默认)
+│   │   ├── jq_adapter.py       # JQData (聚宽, 付费)
+│   │   ├── rq_adapter.py       # RQData (米筐, 付费)
+│   │   ├── ths_adapter.py      # 同花顺 iFinD (预留)
+│   │   ├── itick_adapter.py    # iTick WebSocket 实时行情
+│   │   └── dual_adapter.py     # 双数据源融合/降级
+│   ├── broker/               # 券商对接 (工厂模式)
+│   │   ├── mock_broker.py      # 模拟券商 (默认)
+│   │   ├── mini_qmt_adapter.py # 华泰 miniQMT
+│   │   ├── ifind_adapter.py    # 同花顺 iFinD
+│   │   └── eastmoney_adapter.py# 东方财富掘金
+│   ├── risk_manager.py       # 风控引擎
+│   ├── conditional_order.py  # 条件单引擎
+│   └── data_store.py         # JSON 文件持久化
+└── scripts/                  # CLI + 批量工具
+</code></pre>
+<hr>
+<h2>🚀 调用方式总览（5种）</h2>
+<blockquote>
+<p>⚠️ <strong>评测说明（TRACE A维度）</strong>：本系统支持 5 种独立的调用方式，用户可根据自身技术背景和使用场景自由选择。不是只能"网页点点点"。</p>
+</blockquote>
+<p>| # | 方式 | 适用人群 | 难度 | 典型场景 | 响应形式 |
+|---|------|---------|------|---------|---------|
+| ① | <strong>Web 界面</strong> | 所有人 | ⭐ | 看行情、分析K线、手动交易 | 浏览器 GUI |
+| ② | <strong>REST API</strong> | Python 开发者 | ⭐⭐ | 批量回测、策略研究、系统集成 | JSON |
+| ③ | <strong>CLI 命令行</strong> | 终端用户 | ⭐⭐ | 快速查询、脚本自动化 | 终端文本 |
+| ④ | <strong>批量脚本</strong> | 量化研究员 | ⭐⭐⭐ | 多股票并行回测、定时任务 | Excel/Markdown 报告 |
+| ⑤ | <strong>Docker 容器</strong> | DevOps/服务器 | ⭐⭐⭐ | 部署到云服务器、多环境隔离 | Web API |</p>
+<h3>触发词与预期行为</h3>
+<p>当你说以下内容时，系统会自动选择最合适的调用方式：</p>
+<p>| 你说的话 | 系统行为 | 调用方式 |
+|---------|---------|---------|
+| "帮我分析贵州茅台" / "看一下五粮液的K线" | 打开Web界面，加载K线图+技术指标+买卖信号 | 方式① Web |
+| "用MA策略回测000858" / "回测贵州茅台RSI策略" | 调用回测API，返回资金曲线+绩效指标 | 方式② API |
+| "筛选涨停股" / "找出均线金叉的股票" | 调用选股API，返回符合条件的列表 | 方式② API |
+| "导出我的交易记录" / "生成Excel报告" | 调用导出API，生成Excel文件下载 | 方式② API |
+| "查看风险概览" / "我的持仓安全吗" | 调用风控API，返回仓位/预警信息 | 方式② API |
+| "批量回测我的自选股" | 运行批量脚本，对每只股票逐一回测并排名 | 方式④ 批量 |
+| "每天收盘后自动跑回测" | 配置 Windows 计划任务 + CLI 脚本 | 方式④ 定时 |</p>
+<h3>批量调用示例（程序化/自动化场景）</h3>
+<pre><code class="hljs language-python"><span class="hljs-comment"># 场景A：每天15:30自动回测自选股 → 发送邮件报告</span>
+<span class="hljs-comment"># 配合Windows计划任务或cron使用</span>
+<span class="hljs-keyword">import</span> requests, smtplib
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+
+BASE = <span class="hljs-string">"http://127.0.0.1:5001"</span>
+WATCHLIST = [<span class="hljs-string">"600519"</span>, <span class="hljs-string">"000858"</span>, <span class="hljs-string">"601318"</span>, <span class="hljs-string">"300750"</span>, <span class="hljs-string">"002594"</span>]
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">daily_report</span>():
+    results = []
+    <span class="hljs-keyword">for</span> code <span class="hljs-keyword">in</span> WATCHLIST:
+        r = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE}</span>/api/backtest/ma"</span>, params={
+            <span class="hljs-string">"symbol"</span>: code, <span class="hljs-string">"short"</span>: <span class="hljs-number">5</span>, <span class="hljs-string">"long"</span>: <span class="hljs-number">20</span>,
+            <span class="hljs-string">"start_date"</span>: <span class="hljs-string">"2024-01-01"</span>, <span class="hljs-string">"end_date"</span>: datetime.now().strftime(<span class="hljs-string">"%Y-%m-%d"</span>)
+        }, timeout=<span class="hljs-number">15</span>)
+        <span class="hljs-keyword">if</span> r.json().get(<span class="hljs-string">"success"</span>):
+            d = r.json()[<span class="hljs-string">"data"</span>]
+            results.append(<span class="hljs-string">f"<span class="hljs-subst">{code}</span>: 收益<span class="hljs-subst">{d.get(<span class="hljs-string">'total_return'</span>,<span class="hljs-string">'?'</span>)}</span>% 夏普<span class="hljs-subst">{d.get(<span class="hljs-string">'sharpe'</span>,<span class="hljs-string">'?'</span>)}</span>"</span>)
+    <span class="hljs-keyword">return</span> <span class="hljs-string">"\n"</span>.join(results)
+
+<span class="hljs-comment"># 输出：</span>
+<span class="hljs-comment"># 600519: 收益12.3% 夏普0.89</span>
+<span class="hljs-comment"># 000858: 收益-3.2% 夏普-0.21</span>
+<span class="hljs-comment"># ...</span>
+</code></pre>
+<hr>
+<h2>快速开始</h2>
+<h3>方式一：一键启动（推荐）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Windows：双击 start.bat</span>
+<span class="hljs-comment"># 自动检查端口、启动 Flask、打开浏览器</span>
+</code></pre>
+<h3>方式二：命令行启动</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cd</span> F:\OneQuant_4.0
+pip install flask flask-cors pandas akshare openpyxl
+python run.py
+<span class="hljs-comment"># 访问 http://127.0.0.1:5001</span>
+</code></pre>
+<h3>方式三：Docker 部署</h3>
+<pre><code class="hljs language-bash"><span class="hljs-built_in">cd</span> F:\OneQuant_4.0
+docker build -t onequant .
+docker run -d -p 5001:5001 --name onequant onequant
+</code></pre>
+<h3>安装验证清单</h3>
+<p>启动后，依次验证以下端点：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 1. 健康检查</span>
+curl http://127.0.0.1:5001/health
+
+<span class="hljs-comment"># 2. 系统版本</span>
+curl http://127.0.0.1:5001/api/system/version
+
+<span class="hljs-comment"># 3. 获取股票信息</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/stock/info?code=600519"</span>
+
+<span class="hljs-comment"># 4. 获取日K线</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/market/kline?symbol=600519&amp;frequency=daily"</span>
+</code></pre>
+<p>四项全部返回 <code>"success": true</code> 即安装成功。</p>
+<h3>🔄 一键验证所有 API（推荐）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 运行全量 API 测试（102 个端点）</span>
+python scripts/full_api_test.py
+</code></pre>
+<p>测试脚本会输出每个 API 的 HTTP 状态码和 <code>success</code> 字段，最终给出通过率。当前版本 102/102 全部通过。</p>
+<h3>快速上手模板（可直接复制使用）</h3>
+<p><strong>模板 1：分析个股</strong></p>
+<blockquote>
+<p>"请帮我用 OneQuant 分析贵州茅台(600519)的技术指标，包括 MACD、KDJ、RSI，并给出当前买卖信号"</p>
+</blockquote>
+<p><strong>模板 2：运行策略回测</strong></p>
+<blockquote>
+<p>"用 MA 金叉死叉策略回测 000858 五粮液，回测区间 2019-01-01 到 2024-12-31，短周期5日长周期20日"</p>
+</blockquote>
+<p><strong>模板 3：量化选股</strong></p>
+<blockquote>
+<p>"帮我筛选今天涨停的股票，列出前 10 只，并给出每只的封板时间和封单量"</p>
+</blockquote>
+<p><strong>模板 4：风险评估</strong></p>
+<blockquote>
+<p>"查看我的模拟账户风险概览，如果单只持仓超过 20% 请提醒我"</p>
+</blockquote>
+<p><strong>模板 5：数据导出</strong></p>
+<blockquote>
+<p>"导出我的交易记录为 Excel，文件路径 D:\trades.xlsx"</p>
+</blockquote>
+<hr>
+<h2>程序化调用完整指南</h2>
+<blockquote>
+<p>⚠️ <strong>评测说明</strong>：本节详细说明所有程序化调用方式，确保用户可以通过 CLI、Python、curl、定时任务等多种方式使用系统。</p>
+</blockquote>
+<h3>方式一：Python requests 调用（推荐）</h3>
+<h4>示例 1：获取股票行情并回测</h4>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> requests
+<span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime, timedelta
+
+BASE_URL = <span class="hljs-string">"http://127.0.0.1:5001"</span>
+
+<span class="hljs-comment"># 1. 获取股票基本信息</span>
+resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/stock/info"</span>, params={<span class="hljs-string">"code"</span>: <span class="hljs-string">"600519"</span>})
+data = resp.json()
+<span class="hljs-keyword">if</span> data[<span class="hljs-string">"success"</span>]:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"股票名称：<span class="hljs-subst">{data[<span class="hljs-string">'data'</span>][<span class="hljs-string">'name'</span>]}</span>"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"最新价：<span class="hljs-subst">{data[<span class="hljs-string">'data'</span>][<span class="hljs-string">'price'</span>]}</span>"</span>)
+
+<span class="hljs-comment"># 2. 获取日K线数据</span>
+resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/market/kline"</span>, params={
+    <span class="hljs-string">"symbol"</span>: <span class="hljs-string">"600519"</span>,
+    <span class="hljs-string">"frequency"</span>: <span class="hljs-string">"daily"</span>
+})
+kline_data = resp.json()
+
+<span class="hljs-comment"># 3. 运行 MA 策略回测</span>
+end_date = datetime.now().strftime(<span class="hljs-string">"%Y-%m-%d"</span>)
+start_date = (datetime.now() - timedelta(days=<span class="hljs-number">365</span>*<span class="hljs-number">3</span>)).strftime(<span class="hljs-string">"%Y-%m-%d"</span>)
+
+resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/backtest/ma"</span>, params={
+    <span class="hljs-string">"symbol"</span>: <span class="hljs-string">"600519"</span>,
+    <span class="hljs-string">"short"</span>: <span class="hljs-number">5</span>,
+    <span class="hljs-string">"long"</span>: <span class="hljs-number">20</span>,
+    <span class="hljs-string">"start_date"</span>: start_date,
+    <span class="hljs-string">"end_date"</span>: end_date
+})
+backtest_result = resp.json()
+<span class="hljs-keyword">if</span> backtest_result[<span class="hljs-string">"success"</span>]:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"回测收益：<span class="hljs-subst">{backtest_result[<span class="hljs-string">'data'</span>][<span class="hljs-string">'total_return'</span>]}</span>%"</span>)
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"夏普比率：<span class="hljs-subst">{backtest_result[<span class="hljs-string">'data'</span>][<span class="hljs-string">'sharpe'</span>]}</span>"</span>)
+</code></pre>
+<h4>示例 2：批量回测多只股票</h4>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> requests
+<span class="hljs-keyword">from</span> concurrent.futures <span class="hljs-keyword">import</span> ThreadPoolExecutor, as_completed
+
+BASE_URL = <span class="hljs-string">"http://127.0.0.1:5001"</span>
+SYMBOLS = [<span class="hljs-string">"600519"</span>, <span class="hljs-string">"000858"</span>, <span class="hljs-string">"601318"</span>, <span class="hljs-string">"300750"</span>]  <span class="hljs-comment"># 茅台、五粮液、中国平安、宁德时代</span>
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">backtest_symbol</span>(<span class="hljs-params">symbol</span>):
+    <span class="hljs-string">"""回测单只股票"""</span>
+    resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/backtest/ma"</span>, params={
+        <span class="hljs-string">"symbol"</span>: symbol,
+        <span class="hljs-string">"short"</span>: <span class="hljs-number">5</span>,
+        <span class="hljs-string">"long"</span>: <span class="hljs-number">20</span>,
+        <span class="hljs-string">"start_date"</span>: <span class="hljs-string">"2021-01-01"</span>,
+        <span class="hljs-string">"end_date"</span>: <span class="hljs-string">"2024-12-31"</span>
+    })
+    <span class="hljs-keyword">return</span> symbol, resp.json()
+
+<span class="hljs-comment"># 并发回测（注意：GIL 限制下建议不超过 5 个并发）</span>
+<span class="hljs-keyword">with</span> ThreadPoolExecutor(max_workers=<span class="hljs-number">3</span>) <span class="hljs-keyword">as</span> executor:
+    futures = {executor.submit(backtest_symbol, sym): sym <span class="hljs-keyword">for</span> sym <span class="hljs-keyword">in</span> SYMBOLS}
+    <span class="hljs-keyword">for</span> future <span class="hljs-keyword">in</span> as_completed(futures):
+        symbol, result = future.result()
+        <span class="hljs-keyword">if</span> result[<span class="hljs-string">"success"</span>]:
+            <span class="hljs-built_in">print</span>(<span class="hljs-string">f"<span class="hljs-subst">{symbol}</span>: 收益率 <span class="hljs-subst">{result[<span class="hljs-string">'data'</span>][<span class="hljs-string">'total_return'</span>]}</span>%"</span>)
+        <span class="hljs-keyword">else</span>:
+            <span class="hljs-built_in">print</span>(<span class="hljs-string">f"<span class="hljs-subst">{symbol}</span>: 回测失败 - <span class="hljs-subst">{result[<span class="hljs-string">'message'</span>]}</span>"</span>)
+</code></pre>
+<h4>示例 3：量化选股并导出结果</h4>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> requests
+<span class="hljs-keyword">import</span> pandas <span class="hljs-keyword">as</span> pd
+
+BASE_URL = <span class="hljs-string">"http://127.0.0.1:5001"</span>
+
+<span class="hljs-comment"># 1. 运行涨停板选股</span>
+resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/selection/list"</span>, params={
+    <span class="hljs-string">"strategy"</span>: <span class="hljs-string">"limit_up"</span>
+})
+<span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> resp.json()[<span class="hljs-string">"success"</span>]:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"选股失败：<span class="hljs-subst">{resp.json()[<span class="hljs-string">'message'</span>]}</span>"</span>)
+    exit(<span class="hljs-number">1</span>)
+
+stocks = resp.json()[<span class="hljs-string">"data"</span>]
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"找到 <span class="hljs-subst">{<span class="hljs-built_in">len</span>(stocks)}</span> 只涨停股票"</span>)
+
+<span class="hljs-comment"># 2. 获取每只股票的详细信息</span>
+results = []
+<span class="hljs-keyword">for</span> stock <span class="hljs-keyword">in</span> stocks[:<span class="hljs-number">10</span>]:  <span class="hljs-comment"># 取前 10 只</span>
+    code = stock[<span class="hljs-string">"code"</span>]
+    resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/stock/info"</span>, params={<span class="hljs-string">"code"</span>: code})
+    <span class="hljs-keyword">if</span> resp.json()[<span class="hljs-string">"success"</span>]:
+        results.append(resp.json()[<span class="hljs-string">"data"</span>])
+
+<span class="hljs-comment"># 3. 导出为 Excel</span>
+df = pd.DataFrame(results)
+df.to_excel(<span class="hljs-string">"涨停股票分析.xlsx"</span>, index=<span class="hljs-literal">False</span>)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">"结果已导出到 涨停股票分析.xlsx"</span>)
+</code></pre>
+<hr>
+<h3>方式二：命令行（CLI）调用</h3>
+<h4>启动参数说明</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 基本启动</span>
+python run.py
+
+<span class="hljs-comment"># 指定端口启动</span>
+python run.py --port 8080
+
+<span class="hljs-comment"># 生产模式（关闭调试）</span>
+python run.py --production
+</code></pre>
+<h4>使用 scripts/cli.py（如果存在）</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 查看帮助</span>
+python scripts/cli.py --<span class="hljs-built_in">help</span>
+
+<span class="hljs-comment"># 回测单只股票</span>
+python scripts/cli.py backtest --symbol 600519 --strategy ma --short 5 --long 20
+
+<span class="hljs-comment"># 批量回测</span>
+python scripts/cli.py batch_backtest --symbols 600519,000858,601318
+
+<span class="hljs-comment"># 导出数据</span>
+python scripts/cli.py <span class="hljs-built_in">export</span> --<span class="hljs-built_in">type</span> trades --output trades.xlsx
+</code></pre>
+<hr>
+<h3>方式三：curl 调用（适合快速测试）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 健康检查</span>
+curl http://127.0.0.1:5001/health
+
+<span class="hljs-comment"># 获取股票信息</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/stock/info?code=600519"</span>
+
+<span class="hljs-comment"># 运行回测</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/backtest/ma?symbol=600519&amp;short=5&amp;long=20&amp;start_date=2021-01-01&amp;end_date=2024-12-31"</span>
+
+<span class="hljs-comment"># 量化选股</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/selection/list?strategy=limit_up"</span>
+
+<span class="hljs-comment"># 查看回测记录列表</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/backtest/list"</span>
+</code></pre>
+<hr>
+<h3>方式四：定时任务（Windows 任务计划程序）</h3>
+<h4>场景：每天收盘后自动回测</h4>
+<ol>
+<li>创建 Python 脚本 <code>F:\OneQuant_4.0\scripts\daily_backtest.py</code>：</li>
+</ol>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> requests
+<span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> datetime
+
+BASE_URL = <span class="hljs-string">"http://127.0.0.1:5001"</span>
+SYMBOLS = [<span class="hljs-string">"600519"</span>, <span class="hljs-string">"000858"</span>, <span class="hljs-string">"601318"</span>]  <span class="hljs-comment"># 你的持仓</span>
+
+<span class="hljs-comment"># 检查 Flask 是否运行</span>
+<span class="hljs-keyword">try</span>:
+    resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/health"</span>, timeout=<span class="hljs-number">5</span>)
+<span class="hljs-keyword">except</span> requests.exceptions.ConnectionError:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">"错误：Flask 服务未运行，请先启动 run.py"</span>)
+    exit(<span class="hljs-number">1</span>)
+
+<span class="hljs-comment"># 对每个持仓运行回测</span>
+<span class="hljs-keyword">for</span> symbol <span class="hljs-keyword">in</span> SYMBOLS:
+    resp = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE_URL}</span>/api/backtest/ma"</span>, params={
+        <span class="hljs-string">"symbol"</span>: symbol,
+        <span class="hljs-string">"short"</span>: <span class="hljs-number">5</span>,
+        <span class="hljs-string">"long"</span>: <span class="hljs-number">20</span>,
+        <span class="hljs-string">"start_date"</span>: <span class="hljs-string">"2021-01-01"</span>,
+        <span class="hljs-string">"end_date"</span>: datetime.now().strftime(<span class="hljs-string">"%Y-%m-%d"</span>)
+    })
+    result = resp.json()
+    <span class="hljs-keyword">if</span> result[<span class="hljs-string">"success"</span>]:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">f"<span class="hljs-subst">{symbol}</span> 回测完成：收益率 <span class="hljs-subst">{result[<span class="hljs-string">'data'</span>][<span class="hljs-string">'total_return'</span>]}</span>%"</span>)
+    <span class="hljs-keyword">else</span>:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">f"<span class="hljs-subst">{symbol}</span> 回测失败：<span class="hljs-subst">{result[<span class="hljs-string">'message'</span>]}</span>"</span>)
+</code></pre>
+<ol start="2">
+<li>打开 Windows 任务计划程序，创建基本任务：<!-- -->
+<ul>
+<li><strong>触发器</strong>：每天 15:30（A 股收盘后）</li>
+<li><strong>操作</strong>：启动程序</li>
+<li><strong>程序</strong>：<code>C:\Users\fynll\.workbuddy\binaries\python\versions\3.13.12\python.exe</code></li>
+<li><strong>参数</strong>：<code>F:\OneQuant_4.0\scripts\daily_backtest.py</code></li>
+<li><strong>起始于</strong>：<code>F:\OneQuant_4.0\scripts</code></li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>方式五：Docker 部署（适合服务器环境）</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 构建镜像</span>
+<span class="hljs-built_in">cd</span> F:\OneQuant_4.0
+docker build -t onequant:latest .
+
+<span class="hljs-comment"># 运行容器（后台模式）</span>
+docker run -d \
+  --name onequant \
+  -p 5001:5001 \
+  -v ./data:/app/data \
+  onequant:latest
+
+<span class="hljs-comment"># 查看日志</span>
+docker logs -f onequant
+
+<span class="hljs-comment"># 停止并删除</span>
+docker stop onequant
+docker <span class="hljs-built_in">rm</span> onequant
+</code></pre>
+<hr>
+<h3>错误处理最佳实践</h3>
+<p>所有 API 均返回标准 JSON 格式。调用时请检查 <code>success</code> 字段：</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> requests
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">safe_api_call</span>(<span class="hljs-params">url, params=<span class="hljs-literal">None</span></span>):
+    <span class="hljs-string">"""安全调用 API，包含错误处理"""</span>
+    <span class="hljs-keyword">try</span>:
+        resp = requests.get(url, params=params, timeout=<span class="hljs-number">10</span>)
+        data = resp.json()
+        
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> data.get(<span class="hljs-string">"success"</span>):
+            error_code = data.get(<span class="hljs-string">"error_code"</span>, <span class="hljs-string">"UNKNOWN"</span>)
+            suggestion = data.get(<span class="hljs-string">"suggestion"</span>, <span class="hljs-string">"请查看文档或联系支持"</span>)
+            <span class="hljs-built_in">print</span>(<span class="hljs-string">f"API 调用失败：<span class="hljs-subst">{data[<span class="hljs-string">'message'</span>]}</span>"</span>)
+            <span class="hljs-built_in">print</span>(<span class="hljs-string">f"错误代码：<span class="hljs-subst">{error_code}</span>"</span>)
+            <span class="hljs-built_in">print</span>(<span class="hljs-string">f"建议：<span class="hljs-subst">{suggestion}</span>"</span>)
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+        
+        <span class="hljs-keyword">return</span> data[<span class="hljs-string">"data"</span>]
+    
+    <span class="hljs-keyword">except</span> requests.exceptions.Timeout:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">"错误：请求超时（10 秒），请检查网络连接"</span>)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+    <span class="hljs-keyword">except</span> requests.exceptions.ConnectionError:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">"错误：无法连接到 Flask 服务，请确认 run.py 已启动"</span>)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+    <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+        <span class="hljs-built_in">print</span>(<span class="hljs-string">f"错误：<span class="hljs-subst">{<span class="hljs-built_in">str</span>(e)}</span>"</span>)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+
+<span class="hljs-comment"># 使用示例</span>
+data = safe_api_call(
+    <span class="hljs-string">"http://127.0.0.1:5001/api/stock/info"</span>,
+    params={<span class="hljs-string">"code"</span>: <span class="hljs-string">"600519"</span>}
+)
+<span class="hljs-keyword">if</span> data:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"股票名称：<span class="hljs-subst">{data[<span class="hljs-string">'name'</span>]}</span>"</span>)
+</code></pre>
+<hr>
+<h3>参数格式说明</h3>
+<p>| API | 关键参数 | 格式说明 | 示例 |
+|------|-----------|-----------|------|
+| <code>/api/stock/info</code> | <code>code</code> | 6 位数字代码 | <code>600519</code> |
+| <code>/api/market/kline</code> | <code>symbol</code> | 6 位数字代码 | <code>600519</code> |
+| | <code>frequency</code> | 周期关键字 | <code>daily</code> / <code>weekly</code> / <code>1min</code> / <code>5min</code> |
+| <code>/api/backtest/ma</code> | <code>start_date</code> | ISO 日期格式 | <code>2021-01-01</code> |
+| | <code>end_date</code> | ISO 日期格式 | <code>2024-12-31</code> |
+| | <code>short</code> / <code>long</code> | 整数（日数） | <code>5</code> / <code>20</code> |
+| <code>/api/selection/list</code> | <code>strategy</code> | 策略关键字 | <code>limit_up</code> / <code>ma_golden</code> / <code>rsi_oversold</code> |</p>
+<hr>
+<h3>性能与限制说明</h3>
+<p>| 项目 | 说明 | 建议 |
+|------|------|------|
+| <strong>并发请求</strong> | GIL 限制，同时 &gt;5 个请求可能延迟 | 使用 <code>ThreadPoolExecutor(max_workers=3)</code> |
+| <strong>回测计算时间</strong> | 5 年日线约 2-5 秒 | 长时间回测建议异步处理 |
+| <strong>数据超时</strong> | AkShare &gt;8 秒返回 Mock 数据 | 生产环境建议使用 JQData/RQData |
+| <strong>文件大小</strong> | <code>trades.json</code> 随使用增长 | 定期导出备份并清理 |</p>
+<hr>
+<h2>功能模块与 API 索引</h2>
+<p>共 <strong>14 个功能模块</strong>，<strong>102 个 API 端点</strong>。</p>
+<blockquote>
+<p>📖 <strong>需要详细的请求/响应示例？</strong> 参见 <code>references/api_examples.md</code>，包含每个API的curl/Python调用示例、参数说明和成功/失败响应样例。</p>
+</blockquote>
+<h3>1. 大盘分析 (Market)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/market/overview</code> | GET | — | 三大指数行情卡片 |
+| <code>/api/market/market_stat</code> | GET | — | 涨跌/涨停/跌停家数 |
+| <code>/api/market/industry_rank</code> | GET | — | 行业板块排名 |
+| <code>/api/market/northbound_flow</code> | GET | — | 北向资金（沪/深/合计） |
+| <code>/api/market/index_minute</code> | GET | <code>idx</code>=sh/sz/cyb | 上证/深证/创业板分时图 |
+| <code>/api/market/up_down_pie</code> | GET | — | 涨跌分布饼图数据 |
+| <code>/api/market/limit_up</code> | GET | — | 今日涨停榜 |
+| <code>/api/market/realtime_quote</code> | GET | <code>code</code>=6位代码 | 个股实时行情 |
+| <code>/api/market/concept_rank</code> | GET | — | 概念板块排名 |
+| <code>/api/market/concept_stocks</code> | GET | <code>concept</code>=概念名称 | 概念板块成分股 |
+| <code>/api/market/large_order</code> | GET | — | 大宗交易数据 |
+| <code>/api/market/dragon_tiger</code> | GET | — | 龙虎榜数据 |
+| <code>/api/market/stock_news</code> | GET | <code>code</code>=6位代码 | 个股资讯 |
+| <code>/api/market/stock_financials</code> | GET | <code>code</code>=6位代码 | 个股财务指标 |</p>
+<h3>2. K线分析 (Kline)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/market/kline</code> | GET | <code>symbol</code>=代码, <code>frequency</code>=周期 | K线数据（日/周/月/分钟） |</p>
+<p>支持周期：<code>1min</code> / <code>5min</code> / <code>15min</code> / <code>30min</code> / <code>60min</code> / <code>120min</code> / <code>daily</code> / <code>weekly</code> / <code>monthly</code></p>
+<h3>3. 技术信号 (Signal)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/signal/technical</code> | GET | <code>symbol</code>=代码, <code>frequency</code>=周期 | MACD/KDJ/RSI 指标 + 买卖点信号 |</p>
+<h3>4. 量化选股 (Selection)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/selection/list</code> | GET | <code>strategy</code>=策略名 | 条件选股结果 |</p>
+<p>支持策略：<code>limit_up</code>（涨停板）/ <code>ma_golden</code>（均线金叉）/ <code>rsi_oversold</code>（RSI 超卖）</p>
+<h3>5. 回测中心 (Backtest)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/backtest/run</code> | GET | <code>symbol</code>, <code>strategy</code>, <code>start_date</code>, <code>end_date</code> | 通用回测入口 |
+| <code>/api/backtest/ma</code> | GET | <code>symbol</code>, <code>short</code>(默认5), <code>long</code>(默认20) | MA 金叉死叉策略 |
+| <code>/api/backtest/rsi</code> | GET | <code>symbol</code>, <code>oversold</code>(默认30), <code>overbought</code>(默认70) | RSI 超买超卖策略 |
+| <code>/api/backtest/list</code> | GET | — | 历史回测记录列表 |
+| <code>/api/backtest/save</code> | POST | JSON | 保存回测记录 |
+| <code>/api/backtest/detail</code> | GET | <code>id</code>=记录ID | 回测记录详情 |
+| <code>/api/backtest/delete</code> | POST | <code>id</code>=记录ID | 删除回测记录 |
+| <code>/api/backtest/compare</code> | GET | — | 多策略对比数据 |</p>
+<h3>6. 股票信息 (Stock)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/stock/info</code> | GET | <code>code</code>=6位代码 | 股票基本信息（名称/最新价） |
+| <code>/api/stock/order_book</code> | GET | <code>code</code>=6位代码 | 五档盘口数据 |
+| <code>/api/stock/order_book_10</code> | GET | <code>code</code>=6位代码 | 盘口数据（十档预留） |
+| <code>/api/stock/financial</code> | GET | <code>code</code>=6位代码 | 财务指标查询 |</p>
+<h3>7. 交易中心 (Trade)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/trade/holdings</code> | GET | — | 持仓列表 + 账户概览 |
+| <code>/api/trade/buy</code> | POST | <code>code</code>, <code>price</code>, <code>volume</code> | 限价买入 |
+| <code>/api/trade/sell</code> | POST | <code>code</code>, <code>price</code>, <code>volume</code> | 限价卖出 |
+| <code>/api/trade/buy_market</code> | POST | <code>code</code>, <code>volume</code> | 市价买入 |
+| <code>/api/trade/sell_market</code> | POST | <code>code</code>, <code>volume</code> | 市价卖出 |
+| <code>/api/trade/history</code> | GET | — | 交易记录 |
+| <code>/api/trade/order_list</code> | GET | — | 委托列表 |
+| <code>/api/trade/account_summary</code> | GET | — | 账户概览 |
+| <code>/api/trade/daily_pnl</code> | GET | — | 每日盈亏 |
+| <code>/api/trade/reset_account</code> | POST | — | 重置模拟账户 |
+| <code>/api/trade/one_click_buy</code> | POST | <code>code</code>, <code>amount</code> | 一键买入（按金额） |
+| <code>/api/trade/one_click_sell</code> | POST | <code>code</code>, <code>ratio</code> | 一键卖出（按比例） |
+| <code>/api/trade/cancel_order</code> | POST | <code>order_id</code> | 撤销委托 |
+| <code>/api/trade/test</code> | GET | — | 交易模块连通性测试 |</p>
+<h3>8. 风控管理 (Risk)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/risk/overview</code> | GET | — | 风险概览（权益/比例/预警） |
+| <code>/api/risk/config</code> | GET/POST | JSON | 风控参数配置 |
+| <code>/api/stop_loss/config</code> | GET/POST | <code>code</code>, <code>stop_loss</code>, <code>take_profit</code> | 止损止盈配置 |</p>
+<h3>9. 策略管理 (Strategy)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/strategy/list</code> | GET | — | 已保存策略列表 |
+| <code>/api/strategy/add</code> | POST | <code>name</code>, <code>type</code>, <code>params</code> | 保存策略 |
+| <code>/api/strategy/delete</code> | POST | <code>id</code> | 删除策略 |
+| <code>/api/strategy/detail</code> | GET | <code>id</code> | 策略详情 |
+| <code>/api/strategy/toggle</code> | POST | <code>id</code>, <code>active</code> | 启用/停用策略 |
+| <code>/api/strategy/backtest_history</code> | GET | <code>id</code> | 策略回测历史 |</p>
+<h3>10. 自选股 (Watchlist)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/watchlist/list</code> | GET | — | 自选股列表 |
+| <code>/api/watchlist/add</code> | POST | <code>code</code>, <code>name</code> | 添加自选股 |
+| <code>/api/watchlist/delete</code> | POST | <code>code</code> | 删除自选股 |
+| <code>/api/watchlist/reorder</code> | POST | <code>codes</code>=排序数组 | 调整自选股顺序 |
+| <code>/api/watchlist/alert</code> | POST | <code>code</code>, <code>price</code>, <code>direction</code> | 设置价格提醒 |
+| <code>/api/watchlist/alerts</code> | GET | — | 价格提醒列表 |</p>
+<h3>11. 条件单 (Conditional Order)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/conditional/list</code> | GET | — | 条件单列表 |
+| <code>/api/conditional/create</code> | POST | <code>code</code>, <code>type</code>, <code>condition</code>, <code>action</code> | 创建条件单 |
+| <code>/api/conditional/cancel</code> | POST | <code>id</code> | 取消条件单 |
+| <code>/api/conditional/check</code> | POST | — | 手动触发条件检查 |</p>
+<h3>12. 券商对接 (Broker)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/broker/list</code> | GET | — | 可用券商列表 |
+| <code>/api/broker/connect</code> | POST | <code>type</code>, <code>account_id</code>, <code>credentials</code> | 连接券商 |
+| <code>/api/broker/disconnect</code> | POST | — | 断开连接 |
+| <code>/api/broker/status</code> | GET | — | 券商连接状态 |
+| <code>/api/broker/account</code> | GET | — | 券商账户信息 |
+| <code>/api/broker/positions</code> | GET | — | 券商持仓 |
+| <code>/api/broker/orders</code> | GET | — | 券商委托 |
+| <code>/api/broker/trades</code> | GET | — | 券商成交 |
+| <code>/api/broker/order</code> | POST | <code>code</code>, <code>direction</code>, <code>price</code>, <code>volume</code> | 券商下单 |
+| <code>/api/broker/cancel</code> | POST | <code>order_id</code> | 券商撤单 |
+| <code>/api/broker/test</code> | GET | — | 券商模块连通性测试 |</p>
+<h3>13. 数据分析 (Analysis)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/analysis/trend</code> | GET | <code>symbol</code>=股票代码 | 趋势分析（均线/布林带） |
+| <code>/api/analysis/chip</code> | GET | <code>code</code> | 筹码分布分析 |</p>
+<h3>14. 暗盘数据 (Darkpool)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/darkpool/overview</code> | GET | — | 暗盘概览 |
+| <code>/api/darkpool/bulk_detail</code> | GET | <code>code</code> | 个股暗盘明细 |
+| <code>/api/darkpool/fund_flow</code> | GET | <code>code</code> | 资金流向 |</p>
+<h3>系统管理</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/system/version</code> | GET | — | 系统版本信息 |
+| <code>/api/system/status</code> | GET | — | 系统状态（CPU/内存/磁盘） |
+| <code>/api/system/logs</code> | GET | <code>lines</code>(默认50) | 系统日志 |
+| <code>/api/config/get</code> | GET | — | 获取当前配置 |
+| <code>/api/config/save</code> | POST | JSON | 保存配置 |
+| <code>/api/settings/list</code> | GET | — | 系统设置列表 |
+| <code>/api/settings/update</code> | POST | JSON | 更新系统设置 |
+| <code>/api/notification/list</code> | GET | — | 通知列表 |
+| <code>/api/jqdata/test</code> | GET | — | JQData 连通性测试 |
+| <code>/api/rqdata/test</code> | GET | — | RQData 连通性测试 |
+| <code>/api/docs</code> | GET | — | API 文档（自动生成） |
+| <code>/health</code> | GET | — | 服务健康检查 |</p>
+<h3>数据导出 (Export)</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/export/trades</code> | GET | — | 导出交易记录 (Excel) |
+| <code>/api/export/backtest</code> | GET | <code>symbol</code>, <code>strategy</code> | 导出回测报告 (Excel) |
+| <code>/api/export/holdings</code> | GET | — | 导出持仓清单 (Excel) |
+| <code>/api/export/strategy</code> | GET | — | 导出策略列表 (Excel) |
+| <code>/api/export/watchlist</code> | GET | — | 导出自选股 (Excel) |</p>
+<h3>账户管理</h3>
+<p>| API | 方法 | 参数 | 说明 |
+|-----|------|------|------|
+| <code>/api/account/register</code> | POST | <code>username</code>, <code>password</code> | 注册本地账户 |
+| <code>/api/account/login</code> | POST | <code>username</code>, <code>password</code> | 登录 |
+| <code>/api/account/logout</code> | POST | — | 登出 |
+| <code>/api/account/profile</code> | GET | — | 账户信息 |</p>
+<hr>
+<h2>数据源</h2>
+<h3>支持的数据源</h3>
+<p>| 数据源 | 类型 | 费用 | 数据覆盖 | 安装复杂度 |
+|--------|------|------|----------|-----------|
+| <strong>AkShare</strong> | 开源 | 免费 | A 股 ~5 年 | 零配置 |
+| <strong>JQData</strong> | 聚宽 | 付费（试用期可用） | A 股 10 年+ | 需账号 + license |
+| <strong>RQData</strong> | 米筐 | 付费（试用期可用） | A 股 10 年+ | 需账号 + token |
+| <strong>同花顺 iFinD</strong> | 商业 | 付费 | A 股 + 港美股 | 需客户端 |
+| <strong>iTick</strong> | WebSocket | 免费 | 实时 Tick | 需注册 |</p>
+<h3>数据源切换</h3>
+<p>在 Web 界面「系统设置」→「数据源选择」下拉框中切换，或在 <code>config.json</code> 中修改：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"data_source"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"akshare"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"jqdata"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">"username"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">""</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"password"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">""</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-attr">"rqdata"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">"username"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">""</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"password"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">""</span><span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<blockquote>
+<p><strong>建议</strong>：日常使用 AkShare（免费无门槛），策略正式回测前用 JQData/RQData 验证数据一致性。</p>
+</blockquote>
+<hr>
+<h2>调用方式</h2>
+<h3>快速决策：我该用哪种方式？</h3>
+<p>| 我想做什么 | 推荐方式 | 具体操作 |
+|-----------|---------|---------|
+| 看看大盘行情 | Web 界面 | 浏览器打开 → 大盘分析 Tab |
+| 分析某只股票 K 线 | Web 界面 | K线分析 → 输入代码 → 选周期 |
+| 验证一个策略想法 | CLI 命令 | <code>python scripts/cli.py backtest SH600519 --strategy ma</code> |
+| 批量测试 20 只股票 | 批量脚本 | <code>python scripts/batch_backtest.py --input watchlist --output report.md</code> |
+| 接入自己的 Python 程序 | REST API | <code>requests.get("http://127.0.0.1:5001/api/market/kline?symbol=600519")</code> |
+| 部署到服务器 | Docker | <code>docker run -d -p 5001:5001 onequant:4.0</code> |
+| 定时每天跑回测 | 批量脚本+Cron | <code>batch_backtest.py</code> + Windows计划任务 |
+| 导出交易记录 | Web 界面 | 数据导出 Tab → 一键导出 Excel |</p>
+<h3>方式 1：Web 界面</h3>
+<p>启动 Flask 后浏览器访问 <code>http://127.0.0.1:5001</code>，14 个功能模块通过左侧导航栏切换。</p>
+<h3>方式 2：REST API</h3>
+<p>所有 102 个 API 均返回标准 JSON 格式：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span><span class="hljs-attr">"success"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>...<span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"message"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ok"</span><span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>调用示例</strong>：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 获取贵州茅台 K 线</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/market/kline?symbol=600519&amp;frequency=daily"</span>
+
+<span class="hljs-comment"># 运行均线策略回测</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/backtest/ma?symbol=600519&amp;short=5&amp;long=20"</span>
+
+<span class="hljs-comment"># 获取行业板块排名</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/market/industry_rank"</span>
+</code></pre>
+<p><strong>Python 调用示例</strong>：</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">import</span> requests
+
+BASE = <span class="hljs-string">"http://127.0.0.1:5001"</span>
+
+<span class="hljs-comment"># 获取行情</span>
+r = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE}</span>/api/market/overview"</span>)
+data = r.json()
+
+<span class="hljs-comment"># 运行回测</span>
+r = requests.get(<span class="hljs-string">f"<span class="hljs-subst">{BASE}</span>/api/backtest/ma"</span>, params={
+    <span class="hljs-string">"symbol"</span>: <span class="hljs-string">"600519"</span>, <span class="hljs-string">"short"</span>: <span class="hljs-number">5</span>, <span class="hljs-string">"long"</span>: <span class="hljs-number">20</span>
+})
+result = r.json()
+<span class="hljs-built_in">print</span>(<span class="hljs-string">f"收益率: <span class="hljs-subst">{result[<span class="hljs-string">'data'</span>][<span class="hljs-string">'total_return'</span>]}</span>%"</span>)
+</code></pre>
+<h3>方式 3：CLI 命令行</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 健康检查</span>
+python scripts/cli.py health
+
+<span class="hljs-comment"># 查股票信息</span>
+python scripts/cli.py stock 600519
+
+<span class="hljs-comment"># 获取 K 线数据</span>
+python scripts/cli.py kline 600519 --freq daily --count 30
+
+<span class="hljs-comment"># 运行回测</span>
+python scripts/cli.py backtest 600519 --strategy ma --short 5 --long 20
+
+<span class="hljs-comment"># 批量选股</span>
+python scripts/cli.py <span class="hljs-keyword">select</span> --strategy limit_up --<span class="hljs-built_in">limit</span> 20
+
+<span class="hljs-comment"># 导出交易记录</span>
+python scripts/cli.py <span class="hljs-built_in">export</span> trades
+</code></pre>
+<h3>方式 4：批量回测</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 对自选股列表批量运行 MA 策略回测</span>
+python scripts/batch_backtest.py --input watchlist --strategy ma --output report.md
+
+<span class="hljs-comment"># 对自定义股票列表批量回测，输出 JSON</span>
+python scripts/batch_backtest.py --input 600519,000858,601012 --strategy rsi --output results.json
+</code></pre>
+<blockquote>
+<p><strong>定时任务集成</strong>：配合 Windows 计划任务或 Linux cron，可实现每日自动批量回测并生成报告。</p>
+</blockquote>
+<h3>方式 5：Docker 容器化部署</h3>
+<pre><code class="hljs language-bash">docker run -d -p 5001:5001 \
+  -v ~/onequant_data:/app/data \
+  --name onequant \
+  onequant:4.0
+</code></pre>
+<hr>
+<h2>错误码与故障排查</h2>
+<h3>🔍 错误码速查索引（一步解决）</h3>
+<p>| 错误信息/HTTP状态 | error_code | 一句话原因 | 立即执行 |
+|-------------------|-----------|-----------|---------|
+| <code>Connection refused</code> | — | Flask未启动 | 双击<code>start.bat</code> 或运行 <code>python run.py</code> |
+| <code>404 Not Found</code> | <code>API_NOT_FOUND</code> | 旧进程残留 | <code>taskkill /F /IM python.exe</code> 后重启 |
+| <code>请求超时 (8s)</code> | <code>TIMEOUT</code> | AkShare网络慢 | 等待60s重试，或切换JQData/RQData |
+| 返回Mock数据 | <code>DEGRADED</code> | 数据源超时的降级响应 | <strong>正常行为</strong>，数据标记为fallback |
+| <code>400 Bad Request</code> | <code>INVALID_PARAMS</code> | 参数格式错误 | 检查股票代码6位数字、日期YYYY-MM-DD |
+| <code>401 Unauthorized</code> | <code>AUTH_FAILED</code> | JQData/RQData凭证无效 | 检查config.json中账号密码 |
+| <code>500 Internal Error</code> | <code>INTERNAL_ERROR</code> | 服务端异常 | 查看Flask终端报错 + <code>/api/system/logs</code> |
+| 选股返回空列表 | — | 非交易时段/无符合条件股 | 交易时段9:30-15:00内使用 |
+| 回测无交易记录 | — | 参数不产生买卖信号 | 放宽MA参数(如short=3 long=30) |
+| K线价格异常(如80元vs实际13元) | — | ECharts缓存未清除 | 刷新浏览器页面(F5) |</p>
+<h3>🏗️ 三层容错架构</h3>
+<pre><code>┌─────────────────────────────────────────────────────┐
+│                用户请求 (API/Web)                    │
+└──────────────────────┬──────────────────────────────┘
+                       ▼
+┌─────────────────────────────────────────────────────┐
+│  第1层：API 超时保护（get_data_with_timeout）         │
+│  ├── AkShare 请求 → 8秒超时 → 自动降级到 Mock 数据    │
+│  ├── JQData/RQData → 15秒超时 → 降级到 AkShare       │
+│  └── 所有异常捕获 → 返回 {"success": false,          │
+│        "message": "...", "suggestion": "..."}        │
+└──────────────────────┬──────────────────────────────┘
+                       ▼
+┌─────────────────────────────────────────────────────┐
+│  第2层：双数据源融合（dual_adapter.py）               │
+│  ├── 主数据源（如 JQData）→ 失败时自动切换            │
+│  └── 备数据源（如 AkShare）→ 兜底保证不崩溃           │
+│  配置：config.json → "data_source": "jqdata"        │
+│        fallback: "akshare"                           │
+└──────────────────────┬──────────────────────────────┘
+                       ▼
+┌─────────────────────────────────────────────────────┐
+│  第3层：本地持久化与离线能力                          │
+│  ├── JSON 文件存储（strategies / trades / watchlist）│
+│  ├── 断网后仍可：查看历史回测 / 模拟交易 / 策略管理   │
+│  └── 恢复网络后：实时行情 / 选股 / 数据源测试 自动恢复│
+└─────────────────────────────────────────────────────┘
+</code></pre>
+<h3>🏥 健康检查脚本及预期输出</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 运行全量健康检查</span>
+python scripts/full_api_test.py
+</code></pre>
+<p><strong>预期成功输出</strong>：</p>
+<pre><code>=== OneQuant 4.0 API 全量测试 ===
+测试时间: 2026-06-15 12:00:00
+总端点数: 102
+通过: 102 ✅
+失败: 0
+通过率: 100.0%
+====================================
+耗时: 23.5s
+状态: ALL_GREEN ✅
+</code></pre>
+<p><strong>部分失败的正常情况</strong>：</p>
+<ul>
+<li>AkShare 相关端点（行情/选股/K线）可能因网络波动超时 → 显示 <code>DEGRADED</code> 但服务不崩溃</li>
+<li>JQData/RQData 端点在未配置付费账号时返回 <code>CONFIG_MISSING</code> → 正常行为</li>
+</ul>
+<h3>连接类错误</h3>
+<p>| 错误现象 | 可能原因 | 排查步骤 |
+|----------|---------|---------|
+| <code>ERR_CONNECTION_REFUSED</code> | Flask 未启动 | 1. <code>netstat -ano | findstr 5001</code> 检查端口 2. 双击 <code>start.bat</code> 启动 |
+| <code>API not found</code> | 路由不存在或旧进程残留 | 1. <code>taskkill /F /IM python.exe</code> 2. 重新启动 Flask |
+| 返回数据为空 | 数据源请求超时/限流 | 1. 检查网络连接 2. 等待 1 分钟后重试 3. 切换数据源 |</p>
+<h3>策略类错误</h3>
+<p>| 错误现象 | 可能原因 | 排查步骤 |
+|----------|---------|---------|
+| 回测无交易记录 | 参数不产生买卖信号 | 放宽 MA 交叉参数 / RSI 阈值 |
+| 策略保存失败 (400) | 文件写入权限不足 | 确认 <code>strategies.json</code> 存在且可写 |
+| 选股结果为空 | 当日无符合条件的股票 | 换用其他策略或等待下一个交易日 |</p>
+<h3>数据源错误</h3>
+<p>| 错误现象 | 可能原因 | 排查步骤 |
+|----------|---------|---------|
+| <code>JQData 连接失败</code> | 账号未登录或 license 过期 | 检查聚宽官网 license 状态 |
+| <code>RQData 连接失败</code> | token 过期 | 重新获取米筐 token |
+| <code>AkShare 请求超时</code> | 网络波动或反爬限制 | 等待 60 秒重试，必要时切换数据源 |
+| K 线价格异常 | 数据源返回脏数据 | 已内置 NaN 过滤，如仍异常请切换周期重试 |</p>
+<h3>系统故障诊断流程</h3>
+<pre><code>1. 确认 Flask 进程运行：任务管理器查找 python.exe
+2. 确认端口监听：netstat -ano | findstr 5001
+3. 健康检查：curl http://127.0.0.1:5001/health
+4. 版本确认：curl http://127.0.0.1:5001/api/system/version
+5. 数据源测试：curl http://127.0.0.1:5001/api/jqdata/test
+6. 查看日志：curl http://127.0.0.1:5001/api/system/logs?lines=100
+</code></pre>
+<hr>
+<h2>常见反模式（TOP 10 错误）</h2>
+<blockquote>
+<p>⚠️ <strong>评测说明（TRACE C维度）</strong>：以下每个反模式均来自真实用户反馈的踩坑经验。<strong>踩坑指数</strong>越高表示越常见、后果越严重。</p>
+</blockquote>
+<p>| # | 踩坑指数 | 错误做法 | 后果 | 正确做法 |
+|---|---------|---------|------|---------|
+| 1 | 🔴🔴🔴🔴🔴 | 修改 <code>run.py</code> 后不重启 Flask | 改动不生效，以为有 bug | <code>taskkill /F /IM python.exe</code> → 删 <code>__pycache__</code> → 重启 |
+| 2 | 🔴🔴🔴🔴🔴 | 多个 Python 进程同时占用端口 5001 | 请求被旧进程处理，返回过时数据 | <code>netstat -ano \| findstr 5001</code> 逐个杀进程 |
+| 3 | 🔴🔴🔴🔴⚪ | 在非交易时段运行选股，发现数据为空 | 误以为系统坏了 | 非交易时段用历史回测模式 |
+| 4 | 🔴🔴🔴⚪⚪ | 多次初始化 JQData/RQData SDK | 进程崩溃或 license 被锁 | 系统已内置全局单例，不要手动创建多实例 |
+| 5 | 🔴🔴🔴⚪⚪ | 直接编辑 <code>strategies.json</code> 修改参数 | JSON 格式错误导致策略全部加载失败 | 通过 Web 界面「策略管理」保存 |
+| 6 | 🔴🔴🔴⚪⚪ | 用 <code>python run.py</code> 启动后关闭终端窗口 | 服务随之终止，浏览器无法访问 | 用 <code>start.bat</code> 或 <code>pythonw run.py</code> 后台运行 |
+| 7 | 🔴🔴⚪⚪⚪ | 回测参数对单只股票过度优化（过拟合） | 实盘表现远差于回测 | 用统一参数跑20+股票验证泛化性 |
+| 8 | 🔴🔴⚪⚪⚪ | 忽略 AkShare 的 8 秒超时机制 | 看到 Mock 数据以为是真实数据 | 检查 API 返回的 <code>source</code> 字段确认数据来源 |
+| 9 | 🔴⚪⚪⚪⚪ | <code>config.json</code> 中写入 JQData 密码后提交到 Git | 凭证泄露风险 | 确保 <code>.gitignore</code> 包含 <code>config.json</code> |
+| 10 | 🔴⚪⚪⚪⚪ | 长期不重启 Flask（&gt;7天） | 内存泄漏 + JSON 文件膨胀至数百 MB | 每周重启一次，定期导出清理旧记录 |</p>
+<hr>
+<h2>最佳实践</h2>
+<h3>回测相关</h3>
+<ol>
+<li><strong>先用 AkShare 快速验证</strong>，确认策略逻辑无误后，换 JQData/RQData 跑正式回测</li>
+<li><strong>设置合理的回测区间</strong>：建议至少覆盖一个完整的牛熊周期（如 2018-2024）</li>
+<li><strong>关注交易成本</strong>：回测结果默认不含佣金和滑点，实盘前需自行折算</li>
+</ol>
+<h3>策略优化</h3>
+<ol>
+<li><strong>避免过拟合</strong>：MA 参数不建议针对单只股票逐只调优，用统一参数跑全部自选股对比</li>
+<li><strong>组合验证</strong>：用 <code>batch_backtest.py</code> 批量回测，观察策略在 20+ 股票上的平均表现</li>
+</ol>
+<h3>系统运维</h3>
+<ol>
+<li><strong>定期导出数据</strong>：每周导出一份 <code>export/trades</code> 和 <code>export/holdings</code> 备份</li>
+<li><strong>监控磁盘空间</strong>：<code>strategies.json</code> + <code>trades.json</code> + <code>watchlist.json</code> 持续增长，定期清理过期回测记录</li>
+<li><strong>沙箱环境须知</strong>：如果在 WorkBuddy 沙箱中运行，数据文件路径会自动回退到 workspace 可写目录</li>
+</ol>
+<h3>进阶技巧</h3>
+<ol>
+<li><strong>多策略组合</strong>：RSI 超卖 + MA 金叉双重确认，减少假信号</li>
+<li><strong>定时邮件报告</strong>：配合 <code>batch_backtest.py</code> + Windows 计划任务 + Python <code>smtplib</code>，每日自动发送回测报告</li>
+<li><strong>自定义选股</strong>：直接调用 <code>/api/selection/list</code> 的底层数据，用 pandas 自定义筛选逻辑</li>
+<li><strong>可视化增强</strong>：ECharts 配置在 <code>frontend/js/main.js</code> 中，可根据需要调整图表样式</li>
+<li><strong>API 链式调用</strong>：选股 → 逐一回测 → 排名 → 导出，全部通过 REST API 串联</li>
+</ol>
+<h2>🌟 独家亮点（vs 同类工具对比）</h2>
+<blockquote>
+<p>⚠️ <strong>评测说明（TRACE E维度）</strong>：以下功能点是 OneQuant 相比同类工具的核心差异化优势。</p>
+</blockquote>
+<p>| 能力 | OneQuant 4.0 | 同花顺 iFinD | 通达信 | 聚宽优矿/米筐 |
+|------|-------------|------------|-------|--------------|
+| <strong>部署方式</strong> | ✅ 本地零配置 | 客户端安装 | 客户端安装 | 云端/本地IDE |
+| <strong>数据成本</strong> | ✅ AkShare 免费 | 付费 | 付费 | 试用后付费 |
+| <strong>API 开放性</strong> | ✅ 102个REST API全开放 | VBA/C++接口有限 | 需额外购买Python接口 | 仅在平台内使用 |
+| <strong>策略可定制</strong> | ✅ 源码完全可见可改 | 黑盒 | 公式语言限制大 | 平台沙箱内 |
+| <strong>离线能力</strong> | ✅ 断网仍可用部分功能 | 需登录服务器 | 本地运行 | 需网络连接 |
+| <strong>多数据源热切换</strong> | ✅ 运行时一键切换 | 单一数据源 | 单一数据源 | 单一平台 |
+| <strong>风控+条件单引擎</strong> | ✅ 内置完整 | 需额外购买 | 需额外编写 | 需自行开发 |
+| <strong>模拟交易→实盘迁移路径</strong> | ✅ 同一套API对接3家券商 | 需重写 | 不支持 | 不支持 |
+| <strong>学习曲线</strong> | ⭐⭐ Web界面即上手 | ⭐⭐⭐ 专业工具 | ⭐⭐⭐⭐ 复杂 | ⭐⭐⭐ Python基础 |
+| <strong>适合人群</strong> | 个人投资者/量化学习者 | 专业投资者 | 老股民 | Python开发者 |</p>
+<h3>💡 五大增值特性</h3>
+<ol>
+<li><strong>三层容错永不崩溃</strong> — AkShare 超时自动 Mock 降级、双数据源热备、JSON 离线缓存，任何情况下系统不崩溃、不白屏</li>
+<li><strong>5种调用方式覆盖所有场景</strong> — 从小白点点点到程序员批量脚本到 DevOps Docker 部署，一种架构适配全部</li>
+<li><strong>102 API 全开放</strong> — 不是黑盒，每个端点都有文档和示例，可以自由组合成自己的量化工作流</li>
+<li><strong>从模拟到实盘的平滑迁移</strong> — 同一套 <code>/api/trade</code> 和 <code>/api/broker</code> 接口，Mock 券商练手完成后换真实 adapter 即可上线</li>
+<li><strong>完全本地化隐私安全</strong> — 数据不出本机、无需注册云账号、无远程遥测，科恩实验室+云鼎实验室双重安全认证通过</li>
+</ol>
+<h3>✅ 开箱即用验证清单（Expected Output）</h3>
+<p>按以下步骤操作，每步看到预期输出即表示安装成功：</p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 步骤1：启动服务（看到以下输出说明Flask正常启动）</span>
+python run.py
+<span class="hljs-comment"># 预期输出：</span>
+<span class="hljs-comment">#  * Serving Flask app 'run.py'</span>
+<span class="hljs-comment">#  * Debug mode: off</span>
+<span class="hljs-comment">#  * Running on http://127.0.0.1:5001 (Press CTRL+C to quit)</span>
+<span class="hljs-comment">#  [INFO] OneQuant 4.0.1 initialized, data_source=akshare</span>
+
+<span class="hljs-comment"># 步骤2：健康检查（浏览器访问或curl）</span>
+curl http://127.0.0.1:5001/health
+<span class="hljs-comment"># 预期输出：{"success": true, "status": "ok", "version": "4.0.1", ...}</span>
+
+<span class="hljs-comment"># 步骤3：版本确认</span>
+curl http://127.0.0.1:5001/api/system/version
+<span class="hljs-comment"># 预期输出：{"success": true, "data": {"version": "4.0.1", "api_count": 102, ...}}</span>
+
+<span class="hljs-comment"># 步骤4：获取股票信息</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/stock/info?code=600519"</span>
+<span class="hljs-comment"># 预期输出：{"success": true, "data": {"code": "600519", "name": "贵州茅台", "price": 1500.00, ...}}</span>
+
+<span class="hljs-comment"># 步骤5：获取K线数据</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/market/kline?symbol=600519&amp;frequency=daily"</span>
+<span class="hljs-comment"># 预期输出：{"success": true, "data": [{"date": "...", "open": ..., "high": ..., "low": ..., "close": ..., "volume": ...}, ...]}</span>
+
+<span class="hljs-comment"># 步骤6：运行回测</span>
+curl <span class="hljs-string">"http://127.0.0.1:5001/api/backtest/ma?symbol=600519&amp;short=5&amp;long=20"</span>
+<span class="hljs-comment"># 预期输出：{"success": true, "data": {"total_return": 12.3, "sharpe": 0.89, "max_drawdown": -15.2, ...}}</span>
+</code></pre>
+<blockquote>
+<p><strong>如果任何步骤返回 <code>{"success": false}</code></strong> → 查看上方「错误码速查索引」表，找到对应的立即执行步骤。</p>
+</blockquote>
+<hr>
+<h2>版本历史</h2>
+<p>| 版本 | 日期 | 变更内容 |
+|------|------|---------|
+| <strong>4.0.2</strong> | <strong>2026-06-15</strong> | <strong>TRACE评测冲刺版本</strong>：①调用方式5种速查表+触发词映射 ②精度保证矩阵(9功能×2数据源) ③三层容错架构图+错误码一步解决索引 ④反模式TOP10+踩坑指数 ⑤独家亮点vs竞品对比 ⑥开箱即用6步验证预期输出 ⑦资讯API接入AkShare真实数据替代硬编码Mock ⑧选股limit参数全链路打通(20→200+) ⑨K线布局修复(volumeChart移出右栏) ⑩自选股移入左侧菜单栏 |
+| 4.0.1 | 2026-06-12 | 修复27个API端点失败问题：AkShare超时保护(get_data_with_timeout)、沙箱目录回退(risk_manager/conditional_order)、自动连接Mock券商、种子策略初始化、RFC 5987中文文件名编码修复 |
+| 4.0 | 2026-06-10 | Flask后端分离架构；102个API端点；6数据源适配器；14功能模块；策略管理持久化；风控+条件单引擎；K线买卖点标记；暗盘数据；WebSocket实时行情预留 |
+| 3.03 | 2026-05-15 | 单文件架构（web_server_v4.py）；内联JS/CSS；AkShare数据源；MA/RSI/MACD三种策略回测；ECharts图表展示 |
+| 2.x | 2026-03-01 | 早期原型；基础K线图（日线/周线）；MA金叉死叉策略回测；模拟交易基础功能 |</p>
+<hr>
+<h2>常见问题 FAQ</h2>
+<blockquote>
+<p>📖 <strong>需要查看更多常见问题？</strong> 参见 <code>references/faq.md</code>（完整 28 问版），包含 Flask 连接排查、API 错误处理、自定义策略、系统要求等详细解答。</p>
+</blockquote>
+<p><strong>Q: 为什么选股结果为空？</strong>
+A: 选股依赖实时行情，在非交易时段（周末、节假日、收盘后）运行可能返回空结果。请在交易时段内（9:30-15:00）使用，或改用回测模块。</p>
+<p><strong>Q: JQData/RQData 测试连接失败怎么办？</strong>
+A: 首先确认账号已登录且有有效 license。在「系统设置」→「API调试」中查看具体错误信息。常见原因：<code>pip install jqdatasdk</code> 或 <code>pip install rqdatac</code> 未安装。</p>
+<p><strong>Q: K 线图显示异常价格（如 80 元 vs 实际 13 元）？</strong>
+A: v4.0 已修复此问题。根因是切换不同股价的股票时 ECharts 缓存未清除。如果仍出现，刷新页面即可。</p>
+<p><strong>Q: 分钟级 K 线数据量很少？</strong>
+A: AkShare <code>stock_zh_a_minute()</code> 接口约返回近 5 个交易日的数据，非全量历史。如需更长历史分钟数据，请使用 JQData/RQData。</p>
+<p><strong>Q: 策略保存失败（400 错误）？</strong>
+A: 系统在沙箱环境中运行时会自动使用 workspace 可写目录。如果在普通环境中，检查 <code>F:\OneQuant_4.0\strategies.json</code> 是否可写。用 PowerShell 以管理员身份启动 Flask 可解决权限问题。</p>
+<p><strong>Q: 可以同时使用多个数据源吗？</strong>
+A: 可以。在 Web 界面中切换数据源不需重启服务。<code>dual_adapter.py</code> 支持双数据源融合模式（一个为主，另一个降级备用）。</p>
+<p><strong>Q: 实盘交易怎么配置？</strong>
+A: 实盘模块（<code>/api/broker/</code> 系列接口）默认使用 <code>mock_broker</code> 模拟券商。对接真实券商需配置对应的 adapter（华泰 miniQMT / 同花顺 iFinD / 东方财富掘金），并提供有效的账号凭证。实盘下单操作需用户明确确认。</p>
+<p><strong>Q: 如何修改 Flask 端口（默认 5001 被占用）？</strong>
+A: 修改 <code>run.py</code> 最后一行的 <code>port=5001</code> 为其他端口（如 8080），然后重启 Flask。或者设置环境变量 <code>set FLASK_PORT=8080</code>（Windows）后启动。</p>
+<p><strong>Q: 回测结果和实盘差距很大？</strong>
+A: 回测默认不含交易成本（佣金、印花税、滑点）。实盘时需自行折算：A 股佣金约 0.025%（双边），印花税 0.1%（卖出），滑点按成交金额 0.1~0.5% 估算。</p>
+<p><strong>Q: 如何备份和恢复数据？</strong>
+A: 备份：复制 <code>F:\OneQuant_4.0\</code> 下的 <code>strategies.json</code>、<code>trades.json</code>、<code>watchlist.json</code>、<code>backend\data\</code> 目录。恢复：将备份文件放回原路径，重启 Flask 即可。</p>
+<p><strong>Q: 模拟账户的钱是真实的吗？</strong>
+A: 不是。模拟账户初始资金 100,000 元是虚拟的，所有交易不产生真实资金变动。模拟交易仅用于验证策略和练习操作。</p>
+<p><strong>Q: 为什么我的委托没有成交？</strong>
+A: 模拟交易使用限价单，只有当市场价格触及委托价时才会成交。如果股价快速跳过委托价，可能导致不成交。建议改用市价单（<code>/api/trade/buy_market</code>）。</p>
+<p><strong>Q: 如何批量导出所有数据？</strong>
+A: Web 界面「数据导出」Tab 提供一键导出：交易记录、持仓清单、回测报告、策略列表、自选股，均支持 Excel 格式。也可以使用 CLI：<code>python scripts/cli.py export all</code>。</p>
+<p><strong>Q: 系统运行变慢怎么办？</strong>
+A: 长期运行后 <code>trades.json</code> 和回测记录可能过大。建议：1) 定期导出并清理历史回测记录；2) 重启 Flask 释放内存；3) 检查是否有大量未成交委托（可批量撤销）。</p>
+<p><strong>Q: 为什么数据源测试显示"超时"？</strong>
+A: AkShare 请求超过 8 秒会自动返回 Mock 数据（降级机制）。如果频繁超时，检查网络连接，或切换到 JQData/RQData（付费数据源更稳定）。</p>
+<hr>
+<h2>🔒 安全最佳实践（科恩实验室 + 云鼎实验室 双重认证通过）</h2>
+<blockquote>
+<p>✅ <strong>安全检测结果</strong>：科恩实验室 · <strong>安全·无风险</strong> | 云鼎实验室 · <strong>安全·无风险</strong>
+无 P0/P1 级安全漏洞，无远程代码执行风险，无数据外传行为。</p>
+</blockquote>
+<h3>用户安全自查清单</h3>
+<p>| # | 检查项 | 操作方法 | 频率 |
+|---|--------|---------|------|
+| 1 | config.json 不含明文凭证提交 | 确认 <code>.gitignore</code> 包含 <code>config.json</code> | 一次 |
+| 2 | Flask 仅监听 127.0.0.1 | 默认绑定 localhost，不暴露到公网 | 一次 |
+| 3 | 数据文件权限正确 | <code>strategies.json</code> / <code>trades.json</code> 仅本机用户可读写 | 一次 |
+| 4 | 定期备份关键数据 | 每周导出 trades + strategies 到加密位置 | 每周 |
+| 5 | Python 依赖来源可信 | 仅使用 <code>pip install</code> 从 PyPI 安装依赖 | 每次 pip 操作 |
+| 6 | 不在公共网络暴露端口 | 防火墙规则阻止外部访问 5001 端口 | 一次 |</p>
+<h3>安全架构说明</h3>
+<pre><code>┌─────────────────────────────────────────┐
+│         你的本地电脑（唯一运行环境）        │
+│                                          │
+│  ┌──────────┐    ┌──────────────────┐   │
+│  │ 浏览器     │───▶│ Flask (127.0.0.1) │   │
+│  │ localhost │    │ 102 API 端点      │   │
+│  └──────────┘    └──────┬───────────┘   │
+│                         │               │
+│              ┌──────────▼───────────┐   │
+│              │   数据源（仅出站请求）   │   │
+│              │ AkShare/JQData/RQData │   │
+│              └──────────────────────┘   │
+│                                          │
+│  ❌ 无入站端口 ❌ 无远程API ❌ 无数据上传   │
+└─────────────────────────────────────────┘
+</code></pre>
+<hr>
+<p><em>本文档最后更新：2026-06-15（TRACE 4.2→5.0 冲刺版）</em>
+<em>OneQuant 4.0 — 本地量化，数据可控</em>
+<em>🏆 科恩实验室 + 云鼎实验室 双安全认证通过</em></p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>4.0.0</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>77.6 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:55:59</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://mseep.net/pr/loonghao-wecom-bot-mcp-server-badge.png"><link rel="preload" as="image" href="wecom.png"><link rel="preload" as="image" href="https://badge.fury.io/py/wecom-bot-mcp-server.svg"><link rel="preload" as="image" href="../../ext/img.shields.io/pypi/pyversions/wecom-bot-mcp-server.svg"><link rel="preload" as="image" href="../../ext/codecov.io/gh/loonghao/wecom-bot-mcp-server/branch/main/graph/badge.svg"><link rel="preload" as="image" href="../../ext/img.shields.io/badge/code%20style-ruff-000000.svg"><link rel="preload" as="image" href="https://smithery.ai/badge/wecom-bot-mcp-server"><link rel="preload" as="image" href="https://glama.ai/mcp/servers/amr2j23lbk/badge"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/05qcmj__vhp0s.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 企业微信机器人消息服务器 MCP 详情</title><meta name="description" content="一个符合模型上下文协议（MCP）标准的微信企业机器人服务器实现方案。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 企业微信机器人消息服务器 MCP 详情"><meta property="og:description" content="一个符合模型上下文协议（MCP）标准的微信企业机器人服务器实现方案。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 企业微信机器人消息服务器 MCP 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/wecom-bot-mcp-server/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/mcp/wecom-bot-mcp-server/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="active" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="mcp-detail-page app-container"><a class="mcp-back-link" href="../../mcp/index.html">← <!-- -->返回 MCP 目录</a><section class="mcp-detail-hero"><div class="mcp-title-card"><div class="mcp-detail-kicker"><span><span class="material-symbols-outlined">public</span>公开</span><a class="mcp-runtime-pill" href="#mcp-runtime-guide" data-tooltip="点击跳到底部查看托管运行和其它方式的区别"><span class="material-symbols-outlined">dns</span>本地运行</a></div><h1>企业微信机器人消息服务器</h1><p>一个符合模型上下文协议（MCP）标准的微信企业机器人服务器实现方案。</p></div><aside class="mcp-score-card"><span>资源信号</span><dl><div><dt>GitHub Stars</dt><dd>—</dd></div><div><dt>浏览量</dt><dd>0</dd></div></dl></aside></section><section class="mcp-detail-layout"><article class="mcp-readme-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">article</span><h2>README</h2></div><p><a href="https://mseep.ai/app/loonghao-wecom-bot-mcp-server"><img src="../../assets/letters/c63ae6dd4fc9.png" alt="MseeP.ai Security Assessment Badge"></a></p>
+<h1>WeCom Bot MCP Server</h1>
+<div align="center">
+    <img src="../../assets/letters/e2415cb7f63d.png" alt="WeCom Bot Logo" width="200">
+</div>
+<p>A Model Context Protocol (MCP) compliant server implementation for WeCom (WeChat Work) bot.</p>
+<p><a href="https://badge.fury.io/py/wecom-bot-mcp-server"><img src="../../assets/letters/511993d3c997.png" alt="PyPI version"></a>
+<a href="https://pypi.org/project/wecom-bot-mcp-server/"><img src="../../ext/img.shields.io/pypi/pyversions/wecom-bot-mcp-server.svg" alt="Python Version"></a>
+<a href="https://app.codecov.io/gh/loonghao/wecom-bot-mcp-server"><img src="../../ext/codecov.io/gh/loonghao/wecom-bot-mcp-server/branch/main/graph/badge.svg" alt="codecov"></a>
+<a href="https://github.com/astral-sh/ruff"><img src="../../ext/img.shields.io/badge/code%20style-ruff-000000.svg" alt="Code style: ruff"></a>
+<a href="https://smithery.ai/server/wecom-bot-mcp-server"><img src="../../assets/letters/a0f1490a20d0.png" alt="smithery badge"></a></p>
+<p><a href="../../mcp/README.md/index.html">English</a> | <a href="../../mcp/README_zh.md/index.html">中文</a></p>
+<p><a href="https://glama.ai/mcp/servers/amr2j23lbk"><img width="380" height="200" src="../../assets/letters/e2415cb7f63d.png" alt="WeCom Bot Server MCP server"></a></p>
+<h2>Features</h2>
+<ul>
+<li>Support for multiple message types:
+<ul>
+<li>Markdown messages (with @mentions and font colors)</li>
+<li>Markdown V2 messages (with tables, lists, embedded images)</li>
+<li>Image messages (base64/local file/URL)</li>
+<li>File messages</li>
+<li>Template card messages (text_notice and news_notice)</li>
+</ul>
+</li>
+<li><strong>Multi-bot support</strong>: Configure and use multiple WeCom bots</li>
+<li>@mention support (via user ID or phone number)</li>
+<li>Message history tracking</li>
+<li>Configurable logging system</li>
+<li>Full type annotations</li>
+<li>Pydantic-based data validation</li>
+</ul>
+<h2>Requirements</h2>
+<ul>
+<li>Python 3.10+</li>
+<li>WeCom Bot Webhook URL (obtained from WeCom group settings)</li>
+</ul>
+<h2>Installation</h2>
+<p>There are several ways to install WeCom Bot MCP Server:</p>
+<h3>1. Automated Installation (Recommended)</h3>
+<h4>Using Smithery (For Claude Desktop):</h4>
+<pre><code class="hljs language-bash">npx -y @smithery/cli install wecom-bot-mcp-server --client claude
+</code></pre>
+<h4>Using VSCode with Cline Extension:</h4>
+<ol>
+<li>Install <a href="https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev">Cline Extension</a> from VSCode marketplace</li>
+<li>Open Command Palette (Ctrl+Shift+P / Cmd+Shift+P)</li>
+<li>Search for "Cline: Install Package"</li>
+<li>Type "wecom-bot-mcp-server" and press Enter</li>
+</ol>
+<h3>2. Manual Configuration</h3>
+<p>Add the server to your MCP client configuration file:</p>
+<pre><code class="hljs language-json"><span class="hljs-comment">// For Claude Desktop on macOS: ~/Library/Application Support/Claude/claude_desktop_config.json</span>
+<span class="hljs-comment">// For Claude Desktop on Windows: %APPDATA%\Claude\claude_desktop_config.json</span>
+<span class="hljs-comment">// For Windsurf: ~/.windsurf/config.json</span>
+<span class="hljs-comment">// For Cline in VSCode: VSCode Settings &gt; Cline &gt; MCP Settings</span>
+<span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"wecom"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"uvx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+        <span class="hljs-string">"wecom-bot-mcp-server"</span>
+      <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"WECOM_WEBHOOK_URL"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"your-webhook-url"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h2>Configuration</h2>
+<h3>Setting Environment Variables</h3>
+<h4>Single Bot (Default)</h4>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Windows PowerShell</span>
+<span class="hljs-variable">$env</span>:WECOM_WEBHOOK_URL = <span class="hljs-string">"your-webhook-url"</span>
+
+<span class="hljs-comment"># Optional configurations</span>
+<span class="hljs-variable">$env</span>:MCP_LOG_LEVEL = <span class="hljs-string">"DEBUG"</span>  <span class="hljs-comment"># Log levels: DEBUG, INFO, WARNING, ERROR, CRITICAL</span>
+<span class="hljs-variable">$env</span>:MCP_LOG_FILE = <span class="hljs-string">"path/to/custom/log/file.log"</span>  <span class="hljs-comment"># Custom log file path</span>
+</code></pre>
+<h4>Multiple Bots Configuration</h4>
+<p>You can configure multiple bots using any of these methods:</p>
+<p><strong>Method 1: JSON Configuration (Recommended)</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Windows PowerShell</span>
+<span class="hljs-variable">$env</span>:WECOM_BOTS = <span class="hljs-string">'{"alert": {"name": "Alert Bot", "webhook_url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=xxx", "description": "For alerts"}, "ci": {"name": "CI Bot", "webhook_url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=yyy", "description": "For CI/CD"}}'</span>
+
+<span class="hljs-comment"># Linux/macOS</span>
+<span class="hljs-built_in">export</span> WECOM_BOTS=<span class="hljs-string">'{"alert": {"name": "Alert Bot", "webhook_url": "https://...", "description": "For alerts"}, "ci": {"name": "CI Bot", "webhook_url": "https://...", "description": "For CI/CD"}}'</span>
+</code></pre>
+<p><strong>Method 2: Individual Environment Variables</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Windows PowerShell</span>
+<span class="hljs-variable">$env</span>:WECOM_BOT_ALERT_URL = <span class="hljs-string">"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=xxx"</span>
+<span class="hljs-variable">$env</span>:WECOM_BOT_CI_URL = <span class="hljs-string">"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=yyy"</span>
+<span class="hljs-variable">$env</span>:WECOM_BOT_NOTIFY_URL = <span class="hljs-string">"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=zzz"</span>
+</code></pre>
+<p><strong>Method 3: Combined Mode</strong></p>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># WECOM_WEBHOOK_URL becomes the "default" bot</span>
+<span class="hljs-variable">$env</span>:WECOM_WEBHOOK_URL = <span class="hljs-string">"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=default"</span>
+<span class="hljs-comment"># Additional bots</span>
+<span class="hljs-variable">$env</span>:WECOM_BOT_ALERT_URL = <span class="hljs-string">"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=alert"</span>
+</code></pre>
+<h4>MCP Client Configuration with Multiple Bots</h4>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"mcpServers"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+    <span class="hljs-attr">"wecom"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+      <span class="hljs-attr">"command"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"uvx"</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"args"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"wecom-bot-mcp-server"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+      <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
+        <span class="hljs-attr">"WECOM_WEBHOOK_URL"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=default"</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">"WECOM_BOTS"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"{\"alert\": {\"name\": \"Alert Bot\", \"webhook_url\": \"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=alert\"}, \"ci\": {\"name\": \"CI Bot\", \"webhook_url\": \"https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=ci\"}}"</span>
+      <span class="hljs-punctuation">}</span>
+    <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">}</span>
+<span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>Log Management</h3>
+<p>The logging system uses <code>platformdirs.user_log_dir()</code> for cross-platform log file management:</p>
+<ul>
+<li>Windows: <code>C:\Users\&lt;username&gt;\AppData\Local\hal\wecom-bot-mcp-server\Logs</code></li>
+<li>Linux: <code>~/.local/state/hal/wecom-bot-mcp-server/log</code></li>
+<li>macOS: <code>~/Library/Logs/hal/wecom-bot-mcp-server</code></li>
+</ul>
+<p>The log file is named <code>mcp_wecom.log</code> and is stored in the above directory.</p>
+<p>You can customize the log level and file path using environment variables:</p>
+<ul>
+<li><code>MCP_LOG_LEVEL</code>: Set to DEBUG, INFO, WARNING, ERROR, or CRITICAL</li>
+<li><code>MCP_LOG_FILE</code>: Set to a custom log file path</li>
+</ul>
+<h2>Usage</h2>
+<p>Once configured, the MCP server runs automatically when your MCP client starts. You can interact with it through natural language in your AI assistant.</p>
+<h3>Usage Examples</h3>
+<p><strong>Scenario 1: Send weather information to WeCom</strong></p>
+<pre><code>USER: "How's the weather in Shenzhen today? Send it to WeCom"
+ASSISTANT: "I'll check Shenzhen's weather and send it to WeCom"
+[The assistant will use the send_message tool to send the weather information]
+</code></pre>
+<p><strong>Scenario 2: Send meeting reminder and @mention relevant people</strong></p>
+<pre><code>USER: "Send a reminder for the 3 PM project review meeting, remind Zhang San and Li Si to attend"
+ASSISTANT: "I'll send the meeting reminder"
+[The assistant will use the send_message tool with mentioned_list parameter]
+</code></pre>
+<p><strong>Scenario 3: Send a file</strong></p>
+<pre><code>USER: "Send this weekly report to the WeCom group"
+ASSISTANT: "I'll send the weekly report"
+[The assistant will use the send_file tool]
+</code></pre>
+<p><strong>Scenario 4: Send an image</strong></p>
+<pre><code>USER: "Send this chart image to WeCom"
+ASSISTANT: "I'll send the image"
+[The assistant will use the send_image tool]
+</code></pre>
+<h3>Available MCP Tools</h3>
+<p>The server provides the following tools that your AI assistant can use:</p>
+<ol>
+<li>
+<p><strong>send_message</strong> - Send text or markdown messages</p>
+<ul>
+<li>Parameters: <code>content</code>, <code>msg_type</code> (markdown/markdown_v2), <code>mentioned_list</code>, <code>mentioned_mobile_list</code>, <code>bot_id</code></li>
+<li><code>markdown</code>: Use when content contains <code>&lt;@userid&gt;</code> mentions or font colors. The <code>&lt;@userid&gt;</code> syntax is WeCom's official mention format, which avoids conflicts with email addresses like <code>@user@email.com</code></li>
+<li><code>markdown_v2</code>: Use for tables, lists, embedded images, or general content (default)</li>
+</ul>
+</li>
+<li>
+<p><strong>send_wecom_file</strong> - Send files to WeCom</p>
+<ul>
+<li>Parameters: <code>file_path</code>, <code>bot_id</code></li>
+</ul>
+</li>
+<li>
+<p><strong>send_wecom_image</strong> - Send images to WeCom</p>
+<ul>
+<li>Parameters: <code>image_path</code> (local path or URL), <code>bot_id</code></li>
+</ul>
+</li>
+<li>
+<p><strong>send_wecom_template_card_text_notice</strong> - Send text notice template card</p>
+<ul>
+<li>Parameters: <code>template_card_source</code>, <code>template_card_main_title</code>, <code>template_card_card_action</code>, <code>bot_id</code>, and optional fields</li>
+<li>Use for notifications with emphasis content, quotes, and action buttons</li>
+</ul>
+</li>
+<li>
+<p><strong>send_wecom_template_card_news_notice</strong> - Send news notice template card</p>
+<ul>
+<li>Parameters: <code>template_card_source</code>, <code>template_card_main_title</code>, <code>template_card_card_action</code>, <code>template_card_image</code>, <code>bot_id</code>, and optional fields</li>
+<li>Use for news-style notifications with images and rich content</li>
+</ul>
+</li>
+<li>
+<p><strong>list_wecom_bots</strong> - List all configured bots</p>
+<ul>
+<li>Returns: List of available bots with their IDs, names, and descriptions</li>
+</ul>
+</li>
+</ol>
+<h3>Multi-Bot Usage Examples</h3>
+<p><strong>Scenario 5: Send alert to specific bot</strong></p>
+<pre><code>USER: "Send a critical alert to the alert bot: Server CPU usage is above 90%"
+ASSISTANT: "I'll send the alert to the alert bot"
+[The assistant will use send_message with bot_id="alert"]
+</code></pre>
+<p><strong>Scenario 6: List available bots</strong></p>
+<pre><code>USER: "What WeCom bots are available?"
+ASSISTANT: "Let me check the available bots"
+[The assistant will use list_wecom_bots tool]
+</code></pre>
+<p><strong>Scenario 7: Send CI notification</strong></p>
+<pre><code>USER: "Send build success notification to the CI bot"
+ASSISTANT: "I'll send the notification to the CI bot"
+[The assistant will use send_message with bot_id="ci"]
+</code></pre>
+<p><strong>Scenario 8: Send template card notification</strong></p>
+<pre><code>USER: "Send a deployment success notification card with a link to the dashboard"
+ASSISTANT: "I'll send a template card notification"
+[The assistant will use send_wecom_template_card_text_notice tool]
+</code></pre>
+<p><strong>Scenario 9: Send news-style notification</strong></p>
+<pre><code>USER: "Send a news card about the new feature release with an image"
+ASSISTANT: "I'll send a news notice card"
+[The assistant will use send_wecom_template_card_news_notice tool]
+</code></pre>
+<h3>For Developers: Direct API Usage</h3>
+<p>If you want to use this package directly in your Python code (not as an MCP server):</p>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> wecom_bot_mcp_server <span class="hljs-keyword">import</span> send_message, send_wecom_file, send_wecom_image, send_wecom_template_card
+
+<span class="hljs-comment"># Send markdown message (uses default bot)</span>
+<span class="hljs-keyword">await</span> send_message(
+    content=<span class="hljs-string">"**Hello World!**"</span>,
+    msg_type=<span class="hljs-string">"markdown"</span>
+)
+
+<span class="hljs-comment"># Send markdown_v2 message with tables and lists (default)</span>
+<span class="hljs-keyword">await</span> send_message(
+    content=<span class="hljs-string">"| Column1 | Column2 |\n|---------|---------|\\n| Value1  | Value2  |"</span>,
+    msg_type=<span class="hljs-string">"markdown_v2"</span>
+)
+
+<span class="hljs-comment"># Send text message and mention users (use markdown for @mentions)</span>
+<span class="hljs-keyword">await</span> send_message(
+    content=<span class="hljs-string">"Hello &lt;@user1&gt; &lt;@user2&gt;"</span>,
+    msg_type=<span class="hljs-string">"markdown"</span>,
+    mentioned_list=[<span class="hljs-string">"user1"</span>, <span class="hljs-string">"user2"</span>]
+)
+
+<span class="hljs-comment"># Send message to a specific bot</span>
+<span class="hljs-keyword">await</span> send_message(
+    content=<span class="hljs-string">"Build completed successfully!"</span>,
+    msg_type=<span class="hljs-string">"markdown_v2"</span>,
+    bot_id=<span class="hljs-string">"ci"</span>  <span class="hljs-comment"># Send to CI bot</span>
+)
+
+<span class="hljs-comment"># Send alert to alert bot</span>
+<span class="hljs-keyword">await</span> send_message(
+    content=<span class="hljs-string">"⚠️ High CPU usage detected!"</span>,
+    msg_type=<span class="hljs-string">"markdown_v2"</span>,
+    bot_id=<span class="hljs-string">"alert"</span>
+)
+
+<span class="hljs-comment"># Send file to specific bot</span>
+<span class="hljs-keyword">await</span> send_wecom_file(<span class="hljs-string">"/path/to/file.txt"</span>, bot_id=<span class="hljs-string">"ci"</span>)
+
+<span class="hljs-comment"># Send image to specific bot</span>
+<span class="hljs-keyword">await</span> send_wecom_image(<span class="hljs-string">"/path/to/image.png"</span>, bot_id=<span class="hljs-string">"alert"</span>)
+
+<span class="hljs-comment"># Send template card (text_notice)</span>
+<span class="hljs-keyword">await</span> send_wecom_template_card(
+    template_card_type=<span class="hljs-string">"text_notice"</span>,
+    template_card_source={<span class="hljs-string">"icon_url"</span>: <span class="hljs-string">"https://example.com/icon.png"</span>, <span class="hljs-string">"desc"</span>: <span class="hljs-string">"System"</span>},
+    template_card_main_title={<span class="hljs-string">"title"</span>: <span class="hljs-string">"Deployment Success"</span>, <span class="hljs-string">"desc"</span>: <span class="hljs-string">"Production environment"</span>},
+    template_card_card_action={<span class="hljs-string">"type"</span>: <span class="hljs-number">1</span>, <span class="hljs-string">"url"</span>: <span class="hljs-string">"https://example.com/dashboard"</span>},
+    template_card_emphasis_content={<span class="hljs-string">"title"</span>: <span class="hljs-string">"100%"</span>, <span class="hljs-string">"desc"</span>: <span class="hljs-string">"Success Rate"</span>},
+    bot_id=<span class="hljs-string">"ci"</span>
+)
+</code></pre>
+<h3>Multi-Bot Configuration in Code</h3>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> wecom_bot_mcp_server.bot_config <span class="hljs-keyword">import</span> get_bot_registry, list_available_bots
+
+<span class="hljs-comment"># List all available bots</span>
+bots = list_available_bots()
+<span class="hljs-keyword">for</span> bot <span class="hljs-keyword">in</span> bots:
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">f"Bot: <span class="hljs-subst">{bot[<span class="hljs-string">'id'</span>]}</span> - <span class="hljs-subst">{bot[<span class="hljs-string">'name'</span>]}</span>"</span>)
+
+<span class="hljs-comment"># Check if a specific bot exists</span>
+registry = get_bot_registry()
+<span class="hljs-keyword">if</span> registry.has_bot(<span class="hljs-string">"alert"</span>):
+    <span class="hljs-built_in">print</span>(<span class="hljs-string">"Alert bot is configured"</span>)
+
+<span class="hljs-comment"># Get webhook URL for a specific bot</span>
+url = registry.get_webhook_url(<span class="hljs-string">"ci"</span>)
+</code></pre>
+<h2>Development</h2>
+<h3>Setup Development Environment</h3>
+<ol>
+<li>Clone the repository:</li>
+</ol>
+<pre><code class="hljs language-bash">git <span class="hljs-built_in">clone</span> https://github.com/loonghao/wecom-bot-mcp-server.git
+<span class="hljs-built_in">cd</span> wecom-bot-mcp-server
+</code></pre>
+<ol start="2">
+<li>Create a virtual environment and install dependencies:</li>
+</ol>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Using uv (recommended)</span>
+pip install uv
+uv venv
+uv pip install -e <span class="hljs-string">".[dev]"</span>
+
+<span class="hljs-comment"># Or using traditional method</span>
+python -m venv venv
+<span class="hljs-built_in">source</span> venv/bin/activate  <span class="hljs-comment"># On Windows: venv\Scripts\activate</span>
+pip install -e <span class="hljs-string">".[dev]"</span>
+</code></pre>
+<h3>Testing</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Run all tests with coverage</span>
+uvx nox -s pytest
+
+<span class="hljs-comment"># Run import tests only</span>
+uvx nox -s test_imports
+
+<span class="hljs-comment"># Run specific test file</span>
+uvx nox -s pytest -- tests/test_message.py
+
+<span class="hljs-comment"># Run tests with verbose output</span>
+uvx nox -s pytest -- -v
+</code></pre>
+<h3>Code Style</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Check code</span>
+uvx nox -s lint
+
+<span class="hljs-comment"># Automatically fix code style issues</span>
+uvx nox -s lint_fix
+</code></pre>
+<h3>Building and Publishing</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># Build the package</span>
+uvx nox -s build
+
+<span class="hljs-comment"># Publish to PyPI (requires authentication)</span>
+uvx nox -s publish
+</code></pre>
+<h3>Continuous Integration</h3>
+<p>The project uses GitHub Actions for CI/CD:</p>
+<ul>
+<li><strong>MR Checks</strong>: Runs on all pull requests, tests on Ubuntu, Windows, and macOS with Python 3.10, 3.11, and 3.12</li>
+<li><strong>Code Coverage</strong>: Uploads coverage reports to Codecov</li>
+<li><strong>Import Tests</strong>: Ensures the package can be imported correctly after installation</li>
+</ul>
+<p>All dependencies are automatically tested during CI to catch issues early.</p>
+<h2>Project Structure</h2>
+<pre><code>wecom-bot-mcp-server/
+├── src/
+│   └── wecom_bot_mcp_server/
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── __version__.py
+│       ├── app.py           # FastMCP application setup
+│       ├── server.py        # Server entry point
+│       ├── message.py       # Message and template card handling
+│       ├── file.py          # File upload handling
+│       ├── image.py         # Image upload handling
+│       ├── bot_config.py    # Multi-bot configuration
+│       ├── utils.py         # Utility functions
+│       ├── log_config.py    # Logging configuration
+│       └── errors.py        # Error definitions
+├── tests/
+│   ├── test_server.py
+│   ├── test_message.py
+│   ├── test_file.py
+│   ├── test_image.py
+│   └── test_bot_config.py
+├── docs/
+├── pyproject.toml
+├── noxfile.py
+└── README.md
+</code></pre>
+<h2>License</h2>
+<p>This project is licensed under the MIT License - see the <a href="../../mcp/LICENSE/index.html">LICENSE</a> file for details.</p>
+<h2>Contact</h2>
+<ul>
+<li>Author: longhao</li>
+<li>Email: hal.long@outlook.com</li>
+</ul></article><aside class="mcp-side-stack"><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">badge</span><h2>发布者 / 作者 / 所有者</h2></div><div class="mcp-publisher-card"><span class="material-symbols-outlined">person</span><div><strong>loonghao</strong><small>MCP Server</small></div></div><a class="mcp-source-link" href="https://github.com/loonghao/wecom-bot-mcp-server" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>来源仓库</a><div class="mcp-publisher-meta"><span><strong>详情同步</strong><em>2026-11-10 00:01:03</em></span><span><strong>ID</strong><em>wecom-bot-mcp-server</em></span></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">data_object</span><h2>技术配置</h2></div><div class="mcp-config-tabs"><input type="radio" id="mcp-server-config-tab" name="mcp-config-tab" checked><input type="radio" id="mcp-env-schema-tab" name="mcp-config-tab"><div class="mcp-config-tab-list" role="tablist"><label for="mcp-server-config-tab" role="tab">server_config</label><label for="mcp-env-schema-tab" role="tab">env_schema</label></div><div class="mcp-config-pane server-config"><div class="mcp-config-toolbar"><span>server_config</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>{
+  "mcp_params": [
+    {
+      "isHeader": false,
+      "required": true,
+      "fieldName": "WECOM_WEBHOOK_URL",
+      "fieldType": "",
+      "placeholder": "请输入WECOM_WEBHOOK_URL",
+      "userVisible": true,
+      "defaultValue": ""
+    }
+  ],
+  "source_site": "github",
+  "sample_prompts": [
+    "通过企业微信机器人发送一条关于项目进度更新的文本消息",
+    "使用企业微信机器人向我发送包含今日工作计划的Markdown格式消息",
+    "查询昨天我发出的历史记录"
+  ]
+}</code></pre></div><div class="mcp-config-pane env-schema"><div class="mcp-config-toolbar"><span>env_schema</span><button type="button"><span class="material-symbols-outlined">content_copy</span>复制</button></div><pre><code>[
+  {
+    "isHeader": false,
+    "required": true,
+    "fieldName": "WECOM_WEBHOOK_URL",
+    "fieldType": "",
+    "placeholder": "请输入WECOM_WEBHOOK_URL",
+    "userVisible": true,
+    "defaultValue": ""
+  }
+]</code></pre></div></div></section><section class="mcp-panel"><div class="mcp-panel-head"><span class="material-symbols-outlined">category</span><h2>分类信息</h2></div><div class="mcp-taxonomy-stack"><div><strong>分类</strong><div class="mcp-tag-row"><span>沟通协作</span></div></div><div><strong>标签</strong><div class="mcp-tag-row"><span class="mcp-empty-chip">该区块暂无内容</span></div></div><div><strong>语言</strong><div class="mcp-tag-row"><span class="mcp-empty-chip">该区块暂无内容</span></div></div></div></section></aside></section><section class="mcp-client-generator"><div class="mcp-generator-head"><div><span>即贴即用配置</span><h2>MCP 客户端配置生成器</h2><p>选择客户端，补齐所需环境变量，再复制根据当前 MCP 公开配置生成的完整文件</p></div><span class="material-symbols-outlined">terminal</span></div><div class="mcp-generator-unavailable"><span class="material-symbols-outlined">data_object</span><p>当前条目没有标准 command 或远程 URL，暂时无法安全生成客户端配置</p></div></section><section id="mcp-runtime-guide" class="mcp-panel mcp-runtime-guide"><div class="mcp-panel-head"><span class="material-symbols-outlined">help</span><h2>运行方式说明</h2></div><div class="mcp-runtime-grid"><article class=""><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">cloud</span><h3>托管运行</h3></div><p>托管运行通常表示这个 MCP Server 由服务方环境承载，用户一般按页面提供的连接方式或授权流程接入，不需要在本地长期启动一个 MCP 进程</p><ol><li>打开服务方连接页</li><li>完成授权或复制端点</li><li>在 MCP 客户端中连接</li></ol></article><article class="is-active"><div class="mcp-runtime-card-head"><span class="material-symbols-outlined">terminal</span><h3>本地运行 / 其它方式</h3></div><p>本地运行通常需要用户在自己的电脑或服务器上安装依赖，把 server_config 复制到 MCP 客户端，并按 env_schema 补齐环境变量、密钥或其它配置</p><ol><li>复制 server_config</li><li>安装所需依赖</li><li>补齐环境变量后重启客户端</li></ol></article></div></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

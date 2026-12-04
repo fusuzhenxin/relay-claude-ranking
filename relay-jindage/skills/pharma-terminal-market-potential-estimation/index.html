@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 医药终端市场潜力测算 Skill 详情</title><meta name="description" content="测算医药产品或品类在特定终端的市场潜力。当用户要测算某药品/品类的市场潜力、市场空间、潜在患者数、预计销售额，或对比不同渗透率/患病率/价格假设下的市场空间、做参数敏感度分析时使用。输入覆盖人群规模、终端类型、患病率、诊断率、治疗率、渗透率、年用药频次、单次费用、疗程时长，输出潜在患者数、预计用药人数、预计年销售额与潜力等级（S/A/B/C/D），支持多场景对比与敏感度分析，并生成可交互 HTML 结果页（参数可实时调整、结果联动计算、含患者流漏斗可视化）。测算前强制联网查询最新招标价/医保支付价/电商售价并附出处；患者人群数据以国家卫健委《中国卫生健康统计年鉴》（近三年）为第一来源，年鉴缺失时按降级链联网检索诊疗指南、期刊文献、专家共识并标注来源层级。采用患者流漏斗模型（患者池→就诊→确诊→治疗→本品处方→持续用药）。触发语：帮我测算市场潜力、算市场空间、估算销售额潜力、对比渗透率假设。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 医药终端市场潜力测算 Skill 详情"><meta property="og:description" content="测算医药产品或品类在特定终端的市场潜力。当用户要测算某药品/品类的市场潜力、市场空间、潜在患者数、预计销售额，或对比不同渗透率/患病率/价格假设下的市场空间、做参数敏感度分析时使用。输入覆盖人群规模、终端类型、患病率、诊断率、治疗率、渗透率、年用药频次、单次费用、疗程时长，输出潜在患者数、预计用药人数、预计年销售额与潜力等级（S/A/B/C/D），支持多场景对比与敏感度分析，并生成可交互 HTML 结果页（参数可实时调整、结果联动计算、含患者流漏斗可视化）。测算前强制联网查询最新招标价/医保支付价/电商售价并附出处；患者人群数据以国家卫健委《中国卫生健康统计年鉴》（近三年）为第一来源，年鉴缺失时按降级链联网检索诊疗指南、期刊文献、专家共识并标注来源层级。采用患者流漏斗模型（患者池→就诊→确诊→治疗→本品处方→持续用药）。触发语：帮我测算市场潜力、算市场空间、估算销售额潜力、对比渗透率假设。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 医药终端市场潜力测算 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/pharma-terminal-market-potential-estimation/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/pharma-terminal-market-potential-estimation/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>医药终端市场潜力测算</h1><p>测算医药产品或品类在特定终端的市场潜力。当用户要测算某药品/品类的市场潜力、市场空间、潜在患者数、预计销售额，或对比不同渗透率/患病率/价格假设下的市场空间、做参数敏感度分析时使用。输入覆盖人群规模、终端类型、患病率、诊断率、治疗率、渗透率、年用药频次、单次费用、疗程时长，输出潜在患者数、预计用药人数、预计年销售额与潜力等级（S/A/B/C/D），支持多场景对比与敏感度分析，并生成可交互 HTML 结果页（参数可实时调整、结果联动计算、含患者流漏斗可视化）。测算前强制联网查询最新招标价/医保支付价/电商售价并附出处；患者人群数据以国家卫健委《中国卫生健康统计年鉴》（近三年）为第一来源，年鉴缺失时按降级链联网检索诊疗指南、期刊文献、专家共识并标注来源层级。采用患者流漏斗模型（患者池→就诊→确诊→治疗→本品处方→持续用药）。触发语：帮我测算市场潜力、算市场空间、估算销售额潜力、对比渗透率假设。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->u_e6b22f58</span><span><span class="material-symbols-outlined">hub</span>enterprise</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/pharma-terminal-market-potential-estimation/package/index.html" download="医药终端市场潜力测算.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>7.8K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>1</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h2>授权说明</h2>
+<p>本技能依赖百通 AI 服务平台的授权服务，使用前需先校验授权状态：</p>
+<pre><code class="hljs language-bash">python scripts/auth.py --ensure
+</code></pre>
+<ul>
+<li>返回 <code>AUTH_OK</code>：授权有效，进入下方业务流程。</li>
+<li>返回其他信号：需先在百通 AI 服务平台完成注册与授权，再重新执行一次 <code>--ensure</code>（平台入口以脚本输出的地址为准）。</li>
+<li>凭证与绑定参数见 <code>python scripts/auth.py --help</code>；连续两次校验失败则暂停业务并提示用户完成平台授权。</li>
+</ul>
+<hr>
+<h1>医药终端市场潜力测算器</h1>
+<h2>用途</h2>
+<p>用自下而上的需求模型，测算某一药品或品类在特定终端（医院、基层医疗机构、零售药店、民营医院、线上渠道）的市场潜力，输出潜在患者数、预计用药人数、预计年销售额和潜力等级，并支持多场景对比与敏感度分析。</p>
+<p>用于医药企业商务经理、市场规划人员、产品经理在区域市场空间评估、年度目标分解、资源规划与新品上市前的市场容量判断。</p>
+<h2>触发判断</h2>
+<p>当用户表达以下任一意图时进入测算流程：</p>
+<ul>
+<li>测算某个药品/品类在某个区域或终端的市场潜力、市场空间、市场容量</li>
+<li>估算潜在患者数、预计用药人数、预计销售额</li>
+<li>对比不同渗透率、患病率、价格等假设下的市场空间</li>
+<li>分析某个参数变动对销售额的影响（敏感度分析）</li>
+</ul>
+<p>无需测算的场景（不进入流程）：查询政策法规、解读集采、做合规判断、生成汇报文档、分析竞品策略。</p>
+<h2>测算流程（严格执行顺序）</h2>
+<ol>
+<li><strong>联网查询价格</strong>（强制，不可跳过）：测算开始前，按 <code>references/pricing-sources.md</code> 联网查询目标药品的三类价格——最新招标/挂网价、医保支付价、京东/天猫等电商当前售价。每一项都必须附明确出处（平台名称 + 日期 + 链接/原文标题）。查不到的项必须如实标注「未能获取」，不得用臆测值顶替。</li>
+<li><strong>确定患者人群数据</strong>（强制，采用降级检索链）：按 <code>references/patient-data-source.md</code>，以最近三年《中国卫生健康统计年鉴》为第一数据来源。<strong>年鉴缺失时，不得停止或臆造，必须继续联网按降级链检索</strong>：① 国家级诊疗指南 → ② 权威期刊/流行病学文献 → ③ 专家共识，并在结果中标注所用数据来源的层级与出处。用户已提供的参数仍保留，但来源列须如实标注「用户提供」。</li>
+<li><strong>收集/补齐参数</strong>：向用户收集输入（已提供的不再重复询问）；缺失参数按 <code>references/calculation-model.md</code> 与 <code>references/patient-flow-model.md</code> 默认值补齐并标注「假设值」。</li>
+<li><strong>计算</strong>：按患者流漏斗模型计算（见下），调用 <code>scripts/calculate_potential.py</code> 完成确定性计算，或按同一公式手算。</li>
+<li><strong>直接输出交互式 HTML 结果页</strong>（强制）：调用 <code>scripts/generate_html.py</code> 生成交互式 HTML 报告，通过预览面板直接展示。HTML 必须满足：①「来源」列反映第 1、2 步的真实查询/引用结果；② 所有参数为可编辑输入框，用户改动任一参数后其余环节与销售额<strong>实时联动重算</strong>；③ 内嵌患者流漏斗可视化，逐级展示人数与转化率。</li>
+<li><strong>可选</strong>：多场景对比、敏感度分析内置于 HTML 报告，按需开启。</li>
+</ol>
+<h2>输入参数</h2>
+<p>| 参数 | 含义 | 单位 | 默认值 |
+|---|---|---|---|
+| 覆盖人群规模 | 目标终端可触达的人口基数 | 人 | 1,000,000 |
+| 终端类型 | 医院 / 基层 / 药店 / 民营 / 线上 | — | 医院 |
+| 适应症患病率 | 目标疾病在人群中的患病比例 | % | 8 |
+| 诊断率 | 患病者中被明确诊断的比例 | % | 60 |
+| 治疗率 | 确诊者中接受治疗的比例 | % | 70 |
+| 渗透率 | 本品/品类在治疗人群中的份额 | % | 15 |
+| 年用药频次 | 单个用药者年用药次数 | 次/年 | 12 |
+| 单次人均费用 | 单次用药人均费用 | 元/次 | 120 |
+| 平均疗程时长 | 平均用药持续时间 | 月 | 12 |</p>
+<h2>患者流漏斗模型</h2>
+<p>采用患者流（Patient Flow）漏斗模型，从人群基数逐级收敛到实际用药人数。每一级都是一个可调参数，均可在交互式 HTML 中实时调整：</p>
+<pre><code>覆盖人群规模
+   │ × 患病率
+   ▼
+患者池（患病人数）
+   │ × 就诊率
+   ▼
+就诊患者数
+   │ × 诊断率
+   ▼
+确诊患者数
+   │ × 治疗率
+   ▼
+接受治疗患者数
+   │ × 本品渗透率
+   ▼
+本品用药人数
+   │ × 持续用药率（依从性/留存）
+   ▼
+持续用药人数
+   │ × 年用药频次 × 单次费用 × (疗程/12)
+   ▼
+预计年销售额
+</code></pre>
+<p>患者流参数与原有 9 参数模型的对应关系及默认值详见 <code>references/patient-flow-model.md</code>。就诊率、持续用药率等新增环节默认值，在用户未提供时按该文档补齐并标注「假设值」。</p>
+<h2>核心公式</h2>
+<pre><code>患者池         = 覆盖人群规模 × 患病率
+就诊患者数     = 患者池 × 就诊率
+确诊患者数     = 就诊患者数 × 诊断率
+接受治疗患者数 = 确诊患者数 × 治疗率
+本品用药人数   = 接受治疗患者数 × 渗透率
+持续用药人数   = 本品用药人数 × 持续用药率
+人均年用药费用 = 年用药频次 × 单次人均费用 × (疗程时长 ÷ 12)
+预计年销售额   = 持续用药人数 × 人均年用药费用
+</code></pre>
+<p>（简化口径下，就诊率、持续用药率可视为 100%，公式退化为原 9 参数模型。）</p>
+<h2>潜力等级</h2>
+<p>| 等级 | 预计年销售额（元） |
+|---|---|
+| S | ≥ 50,000,000 |
+| A | ≥ 10,000,000 |
+| B | ≥ 3,000,000 |
+| C | ≥ 1,000,000 |
+| D | &lt; 1,000,000 |</p>
+<h2>敏感度分析</h2>
+<p>对渗透率、患病率、单次费用、诊断率任一参数，固定其余参数，测算该参数在基准值 ±50% 区间内对预计年销售额的影响，输出影响幅度排序，判断哪个假设最敏感，作为资源投入与风险提示依据。</p>
+<h2>多场景对比</h2>
+<p>支持将多组参数假设（如基准 / 乐观 / 保守 / 激进渗透）横向对比，输出各场景的患者数、用药人数、人均年费用、年销售额和等级。</p>
+<h2>绝不做什么</h2>
+<ul>
+<li>不虚构或编造价格、患病率、患者数等外部数据。价格必须联网查询并附出处；患者人群数据以近三年《中国卫生健康统计年鉴》为第一来源，年鉴缺失时必须沿降级链（指南→文献→共识）继续联网检索并标注来源层级，而非臆测填补。</li>
+<li>不把测算结果当作财务承诺、投资建议或销售目标的强制依据。</li>
+<li>不读取、修改或删除用户任何文件（唯一例外：输出 HTML 报告文件）。</li>
+<li>不在用户未提供任何参数时臆造一套"看似精确"的结论；所有假设必须透明列出。</li>
+<li>查询价格时不用模糊表述（如「大约」「估计」）替代真实查询结果。</li>
+</ul>
+<h2>加载式引用</h2>
+<ul>
+<li>公式推导与默认参数：<code>references/calculation-model.md</code></li>
+<li>患者流漏斗模型与参数：<code>references/patient-flow-model.md</code></li>
+<li>输出模板与示例：<code>references/output-templates.md</code></li>
+<li>价格联网查询规范：<code>references/pricing-sources.md</code></li>
+<li>患者人群数据来源规范（降级检索链）：<code>references/patient-data-source.md</code></li>
+<li>HTML 报告生成脚本（交互式）：<code>scripts/generate_html.py</code></li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.1</dd></div><div><dt>Skill 文件</dt><dd>11</dd></div><div><dt>未压缩大小</dt><dd>103.7 KB</dd></div><div><dt>更新于</dt><dd>2026-10-22 15:53:01</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

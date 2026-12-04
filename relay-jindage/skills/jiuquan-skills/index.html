@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 韭圈儿基金数据统一查询 Skill 详情</title><meta name="description" content="韭圈儿基金数据「全家桶」——想查的基金数据，这里基本都有。韭圈儿基金数据统一查询。整合 7 大模块：基金经理简介、基金历史净值、基金详情、QDII 申购/赎回限额、韭圈恐贪指数、股债性价比（含十年期国债收益率/股市温度/FED风险溢价），以及指数估值分栏列表（行业/主题/策略/规模/精选/境外/其他分类的 PE/PB/股息率/ROE 估值分位与区间收益）。就像手里揣了本基金界的「百科全书」，问什么答什么。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 韭圈儿基金数据统一查询 Skill 详情"><meta property="og:description" content="韭圈儿基金数据「全家桶」——想查的基金数据，这里基本都有。韭圈儿基金数据统一查询。整合 7 大模块：基金经理简介、基金历史净值、基金详情、QDII 申购/赎回限额、韭圈恐贪指数、股债性价比（含十年期国债收益率/股市温度/FED风险溢价），以及指数估值分栏列表（行业/主题/策略/规模/精选/境外/其他分类的 PE/PB/股息率/ROE 估值分位与区间收益）。就像手里揣了本基金界的「百科全书」，问什么答什么。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 韭圈儿基金数据统一查询 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/jiuquan-skills/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/jiuquan-skills/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>韭圈儿基金数据统一查询</h1><p>韭圈儿基金数据「全家桶」——想查的基金数据，这里基本都有。韭圈儿基金数据统一查询。整合 7 大模块：基金经理简介、基金历史净值、基金详情、QDII 申购/赎回限额、韭圈恐贪指数、股债性价比（含十年期国债收益率/股市温度/FED风险溢价），以及指数估值分栏列表（行业/主题/策略/规模/精选/境外/其他分类的 PE/PB/股息率/ROE 估值分位与区间收益）。就像手里揣了本基金界的「百科全书」，问什么答什么。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_24b33f9d</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/jiuquan-skills/package/index.html" download="韭圈儿基金数据统一查询.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.5K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>韭圈儿基金数据统一查询（jiucaishuo）</h1>
+<blockquote>
+<p><strong>Goal</strong>：把原先分散的韭圈儿相关 skill 合并为<strong>单一 skill</strong>，并在其上扩展<strong>股债性价比</strong>模块（国债收益率 / 股市温度 / FED风险溢价），通过 <code>scripts/jiucaishuo.py</code> 一个 CLI 暴露全部能力。所有请求统一走脚本，<strong>不要把请求细节写死在对话里</strong>。</p>
+</blockquote>
+<h2>能力总览</h2>
+<p>| 子命令 | 能力 | 数据源 API |
+| --- | --- | --- |
+| <code>manager</code> | 基金经理简介（履历/规模/年化/在管基金/持仓风格/获奖） | <code>POST v4/open-ai-v2/person-desc11</code> |
+| <code>nav</code> | 基金历史单位净值（走势/统计/CSV/JSON 导出） | <code>GET v4/open-ai/jz</code>（无需鉴权） |
+| <code>info</code> | 基金详情（基本信息/套牢天数/年化/收益率/换手率） | <code>POST v2/account-book/get-fund-info</code> |
+| <code>qdii</code> | QDII 申购/赎回限额（暂停/限大额/开放/场内，可筛选导出） | <code>POST v4/open-ai/fund-sx-qdii</code> |
+| <code>fear-greed</code> | 韭圈恐贪指数（最新读数/分档/走势） | <code>GET v4/open-ai/kt</code> |
+| <code>gz</code> | 股债性价比总览（国债收益率+股市温度+FED风险溢价，三接口汇总） | <code>POST vip.jiucaishuo.com/gz/gz/{zhai,fed,gu}</code> |
+| <code>bond</code> | 中国十年期国债收益率（最新值+债券温度） | <code>POST vip.jiucaishuo.com/gz/gz/zhai</code> |
+| <code>fed</code> | 股债性价比风险溢价（FED/股息率，可指定指数与回看年数） | <code>POST vip.jiucaishuo.com/gz/gz/fed</code> |
+| <code>temp</code> | 股市温度（万得全A，温度+3年盈利概率） | <code>POST vip.jiucaishuo.com/gz/gz/gu</code> |
+| <code>index</code> | 指数估值分栏列表（行业/主题/策略/规模/精选/境外/其他 的 PE/PB/股息率/ROE 估值分位与区间收益，可排序/翻页/导出） | <code>POST govip.jiucaishuo.com/indexvaluation/industry/group-list</code> |
+| <code>index-data</code> | 指数估值详细历史数据（指定指数 code 的收盘价/PE/PB/ROE 时间序列，支持时间范围筛选） | <code>POST pre.jiucaishuo.com/v4/open-ai/index-data</code> |
+| <code>stage</code> | 基金阶段涨幅（涨跌幅/同类平均/同类排名，覆盖近1日~成立来等区间，可筛选区间/多基金/导出） | <code>POST govip.jiucaishuo.com/funddetail/changepercent/achieve</code> |</p>
+<h2>When to Use（按意图路由）</h2>
+<ul>
+<li><strong>基金经理类</strong>："朱少醒是谁""查一下张坤的资料""基金经理简介" → <code>manager</code></li>
+<li><strong>净值类</strong>："查 159801 历史净值""基金净值走势""导出净值 CSV" → <code>nav</code></li>
+<li><strong>基金详情类</strong>："159801 的详情""这只基金套牢多少天/年化多少" → <code>info</code></li>
+<li><strong>QDII 限额类</strong>："哪些 QDII 暂停申购""QDII 限额""查 006555 申购状态" → <code>qdii</code></li>
+<li><strong>情绪类</strong>："恐贪指数多少""市场恐惧还是贪婪""韭圈恐贪" → <code>fear-greed</code></li>
+<li><strong>股债性价比类</strong>："股债性价比多少""国债收益率多少""股市温度""FED风险溢价""股息率溢价""现在该买股还是买债""股票便宜还是债券便宜" → <code>gz</code>（总览）/ <code>bond</code> / <code>fed</code> / <code>temp</code></li>
+<li><strong>指数估值分栏类</strong>："查行业指数估值""主题指数 PE 百分位""境外指数列表""指数估值分栏""排序看 PB 百分位最低的指数""导出指数估值 CSV" → <code>index</code></li>
+<li><strong>指数估值详细历史数据类</strong>："查 399975.SZ 历史估值""某指数 PE 历史走势""指数估值时间序列""指数历史 PE/PB/ROE" → <code>index-data</code></li>
+<li><strong>基金阶段涨幅类</strong>："查 005851 阶段涨幅""近1年涨了多少""同类排名多少""和同类平均比怎么样""区间涨幅""成立以来收益""阶段收益" → <code>stage</code></li>
+</ul>
+<h2>股债性价比（gz / bond / fed / temp）</h2>
+<blockquote>
+<p>数据源为 <code>vip.jiucaishuo.com/gz/gz/{zhai,fed,gu}</code>，<strong>需要鉴权</strong>：脚本默认内置一个 authtoken，也可用环境变量 <code>JIUCAISHUO_GZ_AUTHTOKEN</code> 覆盖（token 失效时只改这个变量即可，无需改脚本）。</p>
+</blockquote>
+<p>三个底层接口与含义：</p>
+<ul>
+<li><code>zhai</code> → 中国十年期国债收益率（债券端机会成本）</li>
+<li><code>fed</code> → 股债性价比风险溢价（股票端相对债券的便宜程度）</li>
+<li><code>gu</code> → 股市温度（万得全A 估值温度 + 买入持有3年盈利概率）</li>
+</ul>
+<h3>调用方式</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 股债性价比总览（一键看三件事）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py gz
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py gz --gu-code 沪深300 --pe-category gxl --year 10
+
+<span class="hljs-comment"># 单独查：国债收益率</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py bond
+
+<span class="hljs-comment"># 单独查：股债性价比风险溢价（FED风险溢价 / 股息率溢价，可换指数）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fed
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fed --gu-code 沪深300
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fed --gu-code 中证500 --pe-category gxl --year 10
+
+<span class="hljs-comment"># 单独查：股市温度</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py temp
+
+<span class="hljs-comment"># 任意子命令加 --raw 输出原始 JSON</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py gz --raw
+</code></pre>
+<h3><code>fed</code> / <code>gz</code> 参数</h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>--gu-code</code> | 否 | 指数名称或代码，默认万得全A；支持 沪深300/中证500/上证50/中证1000/中证800/恒生指数 或对应代码 |
+| <code>--pe-category</code> | 否 | <code>fed</code>（FED风险溢价 = 1/市盈率 − 国债收益率，默认）/ <code>gxl</code>（股息率溢价 = 股息率 − 国债收益率） |
+| <code>--year</code> | 否 | 历史分位回看年数，默认 5，可选 10 |</p>
+<h3>输出要点</h3>
+<ul>
+<li><code>bond</code>：最新十年期国债收益率 + 债券温度（平台指标，越高代表国债收益率处历史越低位 → 债券越贵）。</li>
+<li><code>temp</code>：股市温度 0–100 + 平台直白的「温度适中/均衡配置」结论 + 该温度带买入持有3年盈利概率。</li>
+<li><code>fed</code>/<code>gz</code>：风险溢价数值、区间均值、历史分位（如 23.13% 表示仅比历史上 23.13% 的时间更便宜）、平台温度带（极低温～极高温）、以及平台原文解读（含回测持有一年收益率/胜率）。</li>
+<li>三者均属<strong>估值/温度类指标</strong>，不是投资建议；呈现时建议附「风险溢价越高 = 股票相对债券越便宜，越适合多配股票」。</li>
+</ul>
+<h3>依赖 / 鉴权</h3>
+<ul>
+<li>标准库即可，需可访问外网 <code>vip.jiucaishuo.com</code>。</li>
+<li>authtoken 通过环境变量 <code>JIUCAISHUO_GZ_AUTHTOKEN</code> 提供，缺省使用脚本内置默认值。</li>
+</ul>
+<h2>通用约定</h2>
+<ul>
+<li>脚本为纯 Python（标准库 <code>urllib</code>/<code>json</code>/<code>csv</code>/<code>argparse</code>），<strong>跨平台</strong>：Windows/Linux/macOS 均可 <code>python3</code>/<code>python</code> 直接运行，无需安装第三方包，无需 bash。</li>
+<li>仅 <code>qdii</code> 需要浏览器式 <code>User-Agent</code>（脚本已内置，无需关心）。</li>
+<li>正文输出到 <strong>stdout</strong>，提示/错误输出到 <strong>stderr</strong>，互不污染，便于二次处理。</li>
+<li>数据源为 <code>pre.jiucaishuo.com</code>（jz/kt/person-desc11/fund-sx-qdii/index-data）与 <code>govip.jiucaishuo.com</code>（get-fund-info、get-a-fund-info、indexvaluation/industry/group-list、<code>funddetail/changepercent/achieve</code> 阶段涨幅），均为只读查询，不携带用户凭证（阶段涨幅为公开数据，authtoken 可留空；group-list 的公开分类连 authtoken 都不需要；仅「自选」等需登录分类才传 token）；股债性价比模块（<code>gz/bond/fed/temp</code>）数据源为 <code>vip.jiucaishuo.com/gz/gz</code>，需 authtoken（见上节，可用环境变量覆盖）。</li>
+</ul>
+<h3>调用方式</h3>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 用受管 Python 运行（推荐）</span>
+PY=~/.workbuddy/binaries/python/versions/3.13.12/bin/python3
+SKILL=~/.workbuddy/skills/jiucaishuo
+
+<span class="hljs-comment"># 基金经理简介</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py manager <span class="hljs-string">"朱少醒"</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py manager --person 张坤
+
+<span class="hljs-comment"># 基金历史净值（最近 10 日 + 统计）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py nav 159801 --last 10 --stats
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py nav 159801 --start 2025-01-01 --end 2025-06-30
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py nav 159801 --format csv -o /workspace/nav.csv
+
+<span class="hljs-comment"># 基金详情（单只 / 多只 / 原始 JSON / 结构化 JSON）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py info 159801
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py info 159801 510300
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py info 159801 --raw
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py info 159801 --json
+
+
+<span class="hljs-comment"># QDII 限额</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii                      <span class="hljs-comment"># 全量表格</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --suspended          <span class="hljs-comment"># 仅暂停申购</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --code 006555        <span class="hljs-comment"># 指定代码</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --name 纳斯达克       <span class="hljs-comment"># 名称模糊</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --category QDII债券 --limited --<span class="hljs-built_in">sort</span> <span class="hljs-built_in">limit</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --status suspended    <span class="hljs-comment"># 申购侧筛选</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --on-exchange         <span class="hljs-comment"># 仅场内</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --format summary      <span class="hljs-comment"># 分布统计</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py qdii --format csv --output qdii.csv
+
+<span class="hljs-comment"># 韭圈恐贪指数</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fear-greed                 <span class="hljs-comment"># 最新 + 近 10 日走势</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fear-greed --days 20
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fear-greed --<span class="hljs-built_in">date</span> 2026-07-28
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py fear-greed --raw           <span class="hljs-comment"># 全量历史 JSON</span>
+
+<span class="hljs-comment"># 指数估值分栏列表（group-list）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --categories          <span class="hljs-comment"># 列出全部可用分类（id/名称/types/是否展示）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 境外        <span class="hljs-comment"># 境外指数估值（默认第 1 页，含 PE/PB/股息率/ROE 分位 + 标签）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 5 --page 2  <span class="hljs-comment"># 用 id 指定，翻到第 2 页</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 行业 --<span class="hljs-built_in">sort</span> PE百分位 --order asc   <span class="hljs-comment"># 按列排序</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 主题 --all  <span class="hljs-comment"># 抓该分类全部记录（自动翻页去重）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 境外 --format json   <span class="hljs-comment"># 结构化 JSON</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 境外 --format csv -o /workspace/abroad.csv
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index --category 境外 --page 1 --raw   <span class="hljs-comment"># 指定页原始 JSON</span>
+
+<span class="hljs-comment"># 指数估值详细历史数据（index-data）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index-data 399975.SZ                       <span class="hljs-comment"># 默认近一个月</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index-data 399975.SZ --start 2026-05-01    <span class="hljs-comment"># 从 5-01 到当天</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index-data 399975.SZ --start 2026-10-01 --end 2026-10-14  <span class="hljs-comment"># 指定区间</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index-data 399975.SZ --format json         <span class="hljs-comment"># 结构化 JSON</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index-data 399975.SZ --format csv -o /workspace/idx.csv
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py index-data 399975.SZ --raw                 <span class="hljs-comment"># 原始二维表 JSON</span>
+
+<span class="hljs-comment"># 基金阶段涨幅（stage）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851                              <span class="hljs-comment"># 默认表格：涨跌幅/同类平均/同类排名（全区间）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851 159801                      <span class="hljs-comment"># 多基金（位置参数）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851 -c 159801                   <span class="hljs-comment"># 多基金（等价写法）</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851 --periods 近1月,近1年,成立来   <span class="hljs-comment"># 仅看指定区间</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851 --format json               <span class="hljs-comment"># 结构化 JSON</span>
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851 --format csv -o /workspace/stage.csv
+<span class="hljs-variable">$PY</span> <span class="hljs-variable">$SKILL</span>/scripts/jiucaishuo.py stage 005851 --raw                       <span class="hljs-comment"># 原始 JSON 响应</span>
+</code></pre>
+<blockquote>
+<p>Windows 把 <code>~/.workbuddy/...</code> 换成对应绝对路径，分隔符用反斜杠；命令用 <code>python</code> 而非 <code>python3</code>。</p>
+</blockquote>
+<h2>各子命令参数</h2>
+<h3><code>manager</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>person</code> | 是 | 基金经理姓名，如 朱少醒（位置参数或 <code>--person</code>） |</p>
+<ul>
+<li>退出码：<code>0</code> 成功 / <code>1</code> 参数缺失 / <code>2</code> 接口或网络错误 / <code>3</code> 查无此人</li>
+<li><code>is_many=1</code>（同名多人）时会在 stderr 提示，照常呈现 stdout 结果即可。</li>
+</ul>
+<h3><code>nav</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>fund_code</code> | 是 | 基金代码，如 159801 |
+| <code>--start</code> / <code>--end</code> | 否 | 日期范围（含） |
+| <code>--last N</code> | 否 | 最近 N 个交易日 |
+| <code>--format</code> | 否 | <code>table</code>(默认)/<code>json</code>/<code>csv</code> |
+| <code>--stats</code> | 否 | 附加统计摘要（区间最高/最低、累计涨跌幅等） |
+| <code>-o,--output</code> | 否 | 写入文件 |</p>
+<h3><code>info</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>fund_codes</code> | 是 | 一个或多个基金代码（位置参数或 <code>-c/--fund-code</code>） |
+| <code>--raw</code> | 否 | 输出原始 JSON 响应 |
+| <code>--json</code> | 否 | 输出结构化 JSON（含解析后分段，与 <code>--raw</code> 互斥） |
+| <code>--url</code> | 否 | 自定义接口地址（默认官方） |</p>
+<h3><code>qdii</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>--code</code> | 否 | 按基金代码精确筛选 |
+| <code>--name</code> | 否 | 按名称关键词模糊筛选 |
+| <code>--category</code> | 否 | 按细分类型筛选，如 QDII债券 / QDII股票 |
+| <code>--status</code> | 否 | <code>open</code>/<code>limited</code>/<code>suspended</code>/<code>redeem-open</code>/<code>redeem-suspended</code> |
+| <code>--suspended</code> / <code>--limited</code> / <code>--on-exchange</code> | 否 | 快捷筛选 |
+| <code>--sort</code> | 否 | <code>limit</code>（按限额）/ <code>code</code>（按代码） |
+| <code>--format</code> | 否 | <code>table</code>(默认)/<code>json</code>/<code>csv</code>/<code>summary</code> |
+| <code>--output</code> | 否 | 写入文件 |</p>
+<ul>
+<li><code>sx</code> 标签含义：开放申购 / 限大额(单日限X元) / 暂停申购 / 开放赎回 / 暂停赎回 / 场内交易。</li>
+<li>详见 <code>references/api_reference.md</code>。</li>
+</ul>
+<h3><code>fear-greed</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>--raw</code> | 否 | 输出完整原始 JSON 列表（全量历史） |
+| <code>--days N</code> | 否 | 展示最近 N 个交易日（默认 10） |
+| <code>--date</code> | 否 | 查询指定日期读数，如 2026-07-28 |</p>
+<ul>
+<li>分档：0–10 极度恐惧 / 10–30 恐惧 / 30–50 中性 / 50–70 贪婪 / 70–100 极度贪婪。</li>
+<li>退出码：<code>0</code> 成功 / <code>1</code> 参数错误 / <code>2</code> 接口或网络错误 / <code>3</code> 无数据或日期不存在。</li>
+</ul>
+<h3><code>index</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>--categories</code> | 否 | 列出全部可用分类（id/名称/types/是否展示），来自接口 <code>titles</code> 字段 |
+| <code>--category</code> | 否 | 分类名称或 id，如 <code>行业</code> / <code>5</code> / <code>境外</code>（名称支持精确与模糊匹配） |
+| <code>--page</code> | 否 | 页码，默认 1（注意：第 1 页通常是「精选预览」子集，第 2 页起才是完整列表） |
+| <code>--all</code> | 否 | 抓取该分类全部记录（自动翻页并去重，公开分类无需 token） |
+| <code>--sort</code> | 否 | 按列名排序，如 <code>PE百分位</code> / <code>最新PE</code> / <code>近1年</code>（自动映射为接口的 <code>field</code> val） |
+| <code>--order</code> | 否 | 排序方向 <code>asc</code> / <code>desc</code> |
+| <code>--field</code> | 否 | 原始排序字段 val（与 <code>--sort</code> 二选一，优先级更高） |
+| <code>--authtoken</code> | 否 | 鉴权 token（仅「自选」等需登录的分类需要；公开分类留空即可） |
+| <code>--format</code> | 否 | <code>table</code>(默认)/<code>json</code>/<code>csv</code> |
+| <code>--raw</code> | 否 | 输出指定页原始 JSON（不翻页） |
+| <code>-o,--output</code> | 否 | 写入文件 |</p>
+<ul>
+<li><strong>列名动态取自接口的 <code>head</code> 字段</strong>：估值类分类（行业/主题/策略/规模/精选/境外）展示 最新PE / PE百分位 / 最新PB / PB百分位 / 股息率 / 股息率分位 / ROE；收益类分类（其他）展示 近1日 / 本周 / 本月 / 今年以来 / 近1月 / 近3月 / 近6月 / 近1年。</li>
+<li><strong><code>tag</code> 标签</strong>（估值类有）含义：极低 / 较低 / 适中 / 较高 / 极高，对应估值分位的高低——分位越低（极低/较低）通常表示相对历史更便宜，但只是估值维度参考，不构成买卖建议。</li>
+<li>退出码：<code>0</code> 成功 / <code>1</code> 参数错误 / <code>2</code> 接口或网络错误。</li>
+</ul>
+<h3><code>index-data</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>code</code> | 是 | 指数代码，如 <code>399975.SZ</code>（位置参数或 <code>--code</code>） |
+| <code>--start</code> | 否 | 起始日期 <code>start_time</code>（YYYY-MM-DD，含）；<strong>仅传此项</strong>时接口返回从起始日到当天的数据 |
+| <code>--end</code> | 否 | 截止日期 <code>end_time</code>（YYYY-MM-DD，含） |
+| <code>--format</code> | 否 | <code>table</code>(默认)/<code>json</code>/<code>csv</code> |
+| <code>--raw</code> | 否 | 输出原始 JSON 响应（二维表：首行为表头） |
+| <code>-o,--output</code> | 否 | 写入文件 |</p>
+<ul>
+<li>三种日期组合（与接口约定一致）：<code>code</code> 不传日期 → 默认近一个月；只传 <code>--start</code> → 从起始日到当天；同时传 <code>--start --end</code> → 按给定区间。</li>
+<li>返回为二维表，首行表头（<code>日期</code>/<code>收盘价</code>/<code>pe</code>/<code>pb</code>/<code>roe</code> 等），后续为数据行；表格默认按日期升序排列。</li>
+<li>退出码：<code>0</code> 成功 / <code>1</code> 参数错误（缺 code）/ <code>2</code> 接口或网络错误 / <code>3</code> 无数据或无法解析。</li>
+</ul>
+<h3><code>stage</code></h3>
+<p>| 参数 | 必填 | 说明 |
+|------|------|------|
+| <code>fund_codes</code> | 是 | 一个或多个基金代码（位置参数或 <code>-c/--fund-code</code>，可多次） |
+| <code>--periods</code> | 否 | 仅展示指定区间，逗号分隔，如 <code>近1月,近1年,成立来</code>（精确匹配优先，其次子串包含） |
+| <code>--authtoken</code> | 否 | 鉴权 token（阶段涨幅为公开数据，默认留空即可，无需个人 token） |
+| <code>--format</code> | 否 | <code>table</code>(默认)/<code>json</code>/<code>csv</code> |
+| <code>--raw</code> | 否 | 输出原始 JSON 响应（与 <code>--json</code> 互斥） |
+| <code>--json</code> | 否 | 输出结构化 JSON（含解析后的区间、指标与对比分类，与 <code>--raw</code> 互斥） |
+| <code>--url</code> | 否 | 自定义接口地址（默认官方） |
+| <code>-o,--output</code> | 否 | 写入文件 |</p>
+<ul>
+<li>返回三行指标：<strong>涨跌幅</strong>（基金自身）、<strong>同类平均</strong>（同分类均值）、<strong>同类排名</strong>（<code>名次/总数</code>，已去 HTML 灰字，如 <code>612/6642</code>）。</li>
+<li><strong>对比分类</strong>取自接口的 <code>two_category[two_category_index]</code>（如 <code>韭圈-权益型</code>），即排名所依据的同分类口径；<code>基金分类</code> 列出该基金在多套分类体系下的归属，<code>风格标签</code> 为接口附带风格标记。</li>
+<li>区间列（表头）随基金成立时间动态变化：老基金含 <code>2019年/2020年/2019牛市来/2020疫情来</code> 等历史列，新基金只有 <code>近1日~成立来</code> 等常规列——以接口实际返回为准。</li>
+<li>退出码：<code>0</code> 成功 / <code>1</code> 参数错误（缺基金代码）/ <code>2</code> 接口或网络错误 / <code>3</code> 无数据或无法解析。</li>
+</ul>
+<h2>向用户呈现结果的建议</h2>
+<ol>
+<li>拿到 stdout 正文后<strong>直接展示</strong>是最忠实的做法；也可提炼关键卡片（如经理：姓名/机构/从业年限/规模/年化/代表基金；基金：名称/类型/规模/套牢/年化）。</li>
+<li>净值/恐贪等含多行数据，保留换行或表格更易读。</li>
+<li>失败场景给出<strong>可读的中文原因</strong>，不要抛出原始 JSON 堆栈。</li>
+<li>恐贪指数属<strong>情绪指标</strong>而非投资建议，呈现时可附带"恐惧常对应阶段性低位、贪婪警惕过热，但不构成买卖依据"。</li>
+<li>指数估值分栏（<code>index</code>）的 <code>tag</code> 标签（极低/较低/适中/较高/极高）反映估值分位高低——分位越低相对历史越便宜，但仅作估值维度参考，不构成买卖建议；估值类分类看 PE/PB/股息率分位，收益类分类（其他）看近1日~近1年区间收益。</li>
+</ol>
+<h2>依赖</h2>
+<ul>
+<li><code>python3</code>（或 Windows 的 <code>python</code>），仅标准库，无需安装第三方包。</li>
+<li>可访问外网以调用 <code>jiucaishuo.com</code> 相关域名。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.2.3</dd></div><div><dt>Skill 文件</dt><dd>4</dd></div><div><dt>未压缩大小</dt><dd>90.8 KB</dd></div><div><dt>更新于</dt><dd>2026-11-08 15:56:46</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

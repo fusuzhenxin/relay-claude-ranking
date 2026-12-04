@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 专利稳定性评估 Skill 详情</title><meta name="description" content="专利权利稳定性评估。判断一件已授权专利扛不扛得住无效宣告、最可能从哪里被攻破、事前怎么加固。按权利基础、权利要求质量、现有技术威胁、程序与法律状态四个维度逐项定档，汇算稳定性指数并定 A 至 E 级，输出攻击路径与加固建议。用于维权或诉讼前核查、许可与质押尽调、被诉时判断对方专利强度、专利池取舍。触发词：专利稳定性、稳定性评估、专利强度、专利是否稳固、能不能被无效、无效风险、扛不扛得住无效、专利有效性分析、维权前评估、patent stability、invalidation risk、validity assessment。不适用于专利价值评估与分级、查新与现有技术检索、未授权申请文件的撰写核稿。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 专利稳定性评估 Skill 详情"><meta property="og:description" content="专利权利稳定性评估。判断一件已授权专利扛不扛得住无效宣告、最可能从哪里被攻破、事前怎么加固。按权利基础、权利要求质量、现有技术威胁、程序与法律状态四个维度逐项定档，汇算稳定性指数并定 A 至 E 级，输出攻击路径与加固建议。用于维权或诉讼前核查、许可与质押尽调、被诉时判断对方专利强度、专利池取舍。触发词：专利稳定性、稳定性评估、专利强度、专利是否稳固、能不能被无效、无效风险、扛不扛得住无效、专利有效性分析、维权前评估、patent stability、invalidation risk、validity assessment。不适用于专利价值评估与分级、查新与现有技术检索、未授权申请文件的撰写核稿。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 专利稳定性评估 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/patent-stability-evaluation/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/patent-stability-evaluation/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>专利稳定性评估</h1><p>专利权利稳定性评估。判断一件已授权专利扛不扛得住无效宣告、最可能从哪里被攻破、事前怎么加固。按权利基础、权利要求质量、现有技术威胁、程序与法律状态四个维度逐项定档，汇算稳定性指数并定 A 至 E 级，输出攻击路径与加固建议。用于维权或诉讼前核查、许可与质押尽调、被诉时判断对方专利强度、专利池取舍。触发词：专利稳定性、稳定性评估、专利强度、专利是否稳固、能不能被无效、无效风险、扛不扛得住无效、专利有效性分析、维权前评估、patent stability、invalidation risk、validity assessment。不适用于专利价值评估与分级、查新与现有技术检索、未授权申请文件的撰写核稿。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_07bb1a57</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/patent-stability-evaluation/package/index.html" download="专利稳定性评估.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>1.7K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>专利权利稳定性评估</h1>
+<p>回答一个问题：<strong>这件已授权专利扛不扛得住无效宣告？如果被攻，最可能从哪里崩？</strong></p>
+<p>四维 15 项逐项定档 → 汇算稳定性指数 SI → 套封顶规则定 A–E 级 → 给出攻击路径与加固建议。
+<strong>单件深评，不做批量分档。</strong></p>
+<blockquote>
+<p><strong>⚠ 开工前置检查：PatentMax 密钥先配好。</strong>
+走自动取数前务必确认 <code>PATENTMAX_API_KEY</code> 已配置生效——否则要等到第一次调用才报错，
+白等一轮。<strong>密钥申请入口：<a href="https://api.ip930.com/features/api-platform?tab=keys">https://api.ip930.com/features/api-platform?tab=keys</a></strong>
+（登录后在该页新建；<code>pm_live_</code> 是生产密钥，正式案件用它）。
+自检：<code>python scripts/fetch_stability.py --check</code>。
+<strong>未配置也能完成评估</strong>——改走自备材料路线，见开工三问第二问。</p>
+</blockquote>
+<h2>开工三问</h2>
+<p><strong>一、对象与用途。</strong> 要评的是哪一件（授权公告号或公开号）；用途是维权／诉讼前核查、
+许可或质押尽调、被诉时判断对方专利强度、还是组合取舍。</p>
+<p><strong>用途不影响权重</strong>——稳定性是专利的固有属性，不随谁用它而改变。
+但用途决定<strong>检索深度</strong>：维权或诉讼支撑必须做彻底检索；内部初筛可先做范围检索。</p>
+<p><strong>二、材料走哪一路。</strong> 两条路都支持，可混用：</p>
+<ul>
+<li><strong>自动取数</strong>——走 PatentMax 检索接口，<strong>必须先配好密钥 <code>PATENTMAX_API_KEY</code></strong>。
+<strong>密钥申请入口：<a href="https://api.ip930.com/features/api-platform?tab=keys">https://api.ip930.com/features/api-platform?tab=keys</a></strong>
+（登录后在该页新建，<code>pm_live_</code> 是生产密钥、<code>pm_test_</code> 是测试密钥）。
+配置方式：写入 <code>~/.workbuddy/settings.json</code> 顶层 <code>"env"</code> 块，或调用时内联注入；
+<strong>改完 settings.json 需重启应用才生效</strong>，配了仍报未设置先查这一点。
+<strong>开工第一件事就是自检</strong>——密钥没配好要到第一次调用才报错，白等一轮：<!-- -->
+<pre><code class="hljs language-bash">python scripts/fetch_stability.py --check
+</code></pre>
+</li>
+<li><strong>自备材料</strong>——客户或代理人提供的权利要求书、说明书、审查档案、检索报告、
+专利权评价报告、在先无效决定书。<strong>这条路零调用成本，且质量往往更高</strong>：
+审查档案与在先无效决定书自动取数拿不到，而它们恰是判断权利基础与退守空间的关键。</li>
+</ul>
+<p>自检报「未设置」时不要静默跳过，告知用户可先走自备材料路线完成评估。</p>
+<p><strong>三、配额账。</strong> 单件深评约 <strong>4 次调用</strong>：检索换标识 1 次、著录项与法律状态 1 次、
+权利要求书 1 次、法律事件 1 次，合计约 ¥0.50；说明书全文按需加取（+¥0.20）。
+<strong>引证数据不计入默认调用</strong>——该接口的引用列表字段实测恒为空，取它拿不到可用信息。
+<strong>检索与详情共用每日配额</strong>：测试密钥每日 30 次 → 一天最多约 7 件。
+开工前把「件数 × 4」跟用户对一遍，不要取到一半才撞限流。</p>
+<p><strong>撞到 429 就立刻停下问人，不要自救。</strong> 换第二把测试密钥同样 429（按出口 IP 共享池），
+等待、重试、挨个试公开专利库都是白费——公开入口要么不可达要么要登录。
+正确动作只有一个：回到用户面前要<strong>生产密钥</strong>（<code>pm_live_</code>，注意 <code>pm_test_</code> 不是）
+或<strong>专利文本</strong>。处置细节见 <a href="../../skills/references/data-sources.md/index.html">references/data-sources.md</a> 第 9 节。</p>
+<h2>四维体系</h2>
+<p>| 维度 | 权重 | 评什么 | 判据主要来自 |
+|---|---|---|---|
+| 权利基础强度 | 20% | 专利类型、是否经实质审查、审查历史、权利来源与同族 | 著录项、审查档案 |
+| 权利要求质量 | 30% | 保护范围宽窄、退守梯次、清楚与支持缺陷、修改超范围 | 权利要求书、说明书 |
+| 现有技术威胁 | 35% | 最接近文献的接近程度、组合启示难度、在先公开、官方已引用文献 | 检索结果、审查档案 |
+| 程序与法律状态 | 15% | 在先无效／异议／复审结论、当前程序状态、权利维持状态 | 法律事件、在先决定书 |</p>
+<p><strong>权重固定，不随用途浮动。</strong> 15 项二级指标的定义与五档锚点见
+<a href="../../skills/references/dimension-catalog.md/index.html">references/dimension-catalog.md</a>（主索引）。</p>
+<h2>主流程</h2>
+<h3>S1　建档与取数</h3>
+<p><strong>先建工作目录与台账</strong>（台账到 S4 才填，但先备好，免得评到一半才发现没有表可填）：</p>
+<pre><code class="hljs language-bash">python scripts/stability_score.py template --out ./work/ledger.csv
+</code></pre>
+<p>再取件数据：</p>
+<pre><code class="hljs language-bash">python scripts/fetch_stability.py --patent CN113040555B --out ./work
+</code></pre>
+<p>产出 <code>raw/&lt;公告号&gt;.json</code>。走自备材料时跳过此步，把材料落到 <code>./work/materials/</code> 下。
+<strong>缺什么材料先列清单，不要边评边找。</strong></p>
+<h3>S2　权利要求结构分析</h3>
+<p>先把权利要求书喂给脚本，把结构算出来，不要目测：</p>
+<pre><code class="hljs language-bash">python scripts/claim_tree.py --claims ./work/claims.txt --out ./work/claim_tree.json
+</code></pre>
+<p>出独权与从属权的引用树、层级深度、退守路径、独权特征数、引用关系异常。
+读法与判据见 <a href="../../skills/references/claim-analysis.md/index.html">references/claim-analysis.md</a>。</p>
+<h3>S3　现有技术威胁分析</h3>
+<p><strong>这一步的质量决定整份结论的可靠性。</strong> 先记录检索覆盖度（用了哪些入口、哪些库、
+时间边界、是否含非专利文献），再按
+<a href="../../skills/references/prior-art-threat.md/index.html">references/prior-art-threat.md</a> 的三步法做特征比对，
+逐篇填写「权利要求特征 × 对比文件公开情况」比对表
+（用 <a href="../../skills/templates/feature-comparison.csv/index.html">templates/feature-comparison.csv</a>）。</p>
+<p><strong>单一现有技术是否能破坏新颖性，与多篇组合是否能破坏创造性，是两条独立的结论，
+必须分别写。</strong></p>
+<h3>S4　逐项定档</h3>
+<p>按 <a href="../../skills/references/invalidation-grounds.md/index.html">references/invalidation-grounds.md</a> 把可能的无效理由
+逐条过一遍（<strong>法定理由共 14 项，逐项标注"成立／不成立／无法判断＋依据"</strong>），
+再据 <a href="../../skills/references/dimension-catalog.md/index.html">references/dimension-catalog.md</a> 的五档锚点给 15 项定档，
+填入台账（<a href="../../skills/templates/stability-ledger.csv/index.html">templates/stability-ledger.csv</a>）。</p>
+<p><strong>每档必须写依据和来源。</strong> 写不出依据就是没评，按缺口处理。</p>
+<h3>S5　汇算与定级</h3>
+<pre><code class="hljs language-bash">python scripts/stability_score.py score --input ./work/ledger.csv --out ./work/result.json
+</code></pre>
+<p>脚本算 SI、数据完整度，并<strong>自动套封顶规则</strong>。封顶规则与 A–E 锚点见
+<a href="../../skills/references/grading-rules.md/index.html">references/grading-rules.md</a>。</p>
+<p><strong>封顶优先于加权</strong>，且封顶命中时必须写明是哪一条。</p>
+<h3>S6　出报告</h3>
+<p>套 <a href="../../skills/templates/stability-report.html/index.html">templates/stability-report.html</a>。章节与语言规则见
+<a href="../../skills/references/reporting-standards.md/index.html">references/reporting-standards.md</a>。</p>
+<h2>硬规矩</h2>
+<ol>
+<li><strong>⚠ 缺证据的偏差方向是「高估稳定性」。</strong> 检索不充分 → 漏掉破坏性文献 → 误判为稳定。
+与专利价值评估同向，<strong>与专利技术转移情报的「低估」相反，不可套用</strong>。
+因此：<strong>检索覆盖度不足时 SI 只能标注为「上限估计」，且不得给 A 级</strong>——
+A 级要求检索至少达到「两入口以上、主要专利库、含部分非专利文献」的水平。
+只做过单入口关键词检索的，等级上限为 B。</li>
+<li><strong>等级是结构性判断的相对刻度，不是无效概率的量化预测。</strong>
+报告中不得出现「无效概率 85%」这类表述，也不得引用来源不明的成功率统计充当个体结论。</li>
+<li><strong>AI 不得代替人做法律判断。</strong> 创造性是否显而易见、独权是否缺少必要技术特征、
+权利要求是否得到说明书支持、修改是否超范围——这四类只能由人给出结论，
+AI 负责组织材料、列正反证据、提示风险，不得自行拍板。</li>
+<li><strong>检索覆盖度是本技能的元指标。</strong> 报告必须交代检索了什么、没检索什么；
+未覆盖的范围要写进缺口清单。</li>
+<li><strong>退守必然缩小保护范围。</strong> 能从属权利要求多、层级深，说明被攻时有路可退，
+但退守后的范围更窄——<strong>「能守住权利」与「守住的还是有价值的东西」是两回事</strong>，
+报告里要分开写，不得用一句"权利稳定性较好"糊过去。</li>
+<li><strong>每条「未评价」必配三件套</strong>：补齐动作 ＋ 成本 ＋ 补齐后会改变什么结论。<strong>禁止裸标。</strong></li>
+<li><strong>报告必含三块，缺一不可</strong>：执行摘要（结论前置，每条带置信度）／
+推理过程（现象 → 依据 → 推断 → 置信度与边界）／行动建议（立即零成本 · 短期可预算 · 按需有触发条件）。
+<strong>材料少不是不写的理由</strong>，越是缺口多，越要写清已知什么、未知什么、怎么补、补了能改变什么。</li>
+<li><strong>报告不得出现技能内部黑话</strong>：不写文件名与脚本名、不写内部编号、不写接口路径与检索语法。
+<strong>数据来源统一只写「PatentMax」</strong>；自备材料写文件性质（如「审查档案」），不写本机路径。
+方法与依据集中放附录。</li>
+<li><strong>实用新型与外观设计未经实质审查，不得与发明同表直接比较。</strong>
+评这两类时须调取或建议调取<strong>专利权评价报告</strong>（由权利人向国家知识产权局提出请求，
+需缴官费并等待出具，属"短期可预算"级动作）；无评价报告时不得高于 C 级。</li>
+<li><strong>「未经历无效程序」不是扣分项。</strong> 这是客观尚未发生，标「不适用」；
+只有「查过确无」才可记档——前者留空，后者写「无」。混为一谈会把未被挑战过的专利误伤成弱稳定性。</li>
+<li><strong>按申请号去重</strong>（同一申请号可能有公开与授权两条记录）。
+缺失一律 <code>None</code>／<code>未评价</code>，<strong>严禁填 0</strong>——0 分的意思是"确认无此风险"，与"不知道"是两回事。</li>
+<li>只走公开渠道与合法授权渠道。第三人提供的内部资料、未公开的审查往来，
+未经授权不得作为评估依据。</li>
+<li><strong>本技能出的是内部评估结论，不是法律意见书</strong>，也不替代无效检索报告。
+涉及权利有效性的最终判断，以国家知识产权局的生效决定和法院生效裁判为准。</li>
+</ol>
+<h2>references 索引</h2>
+<p>| 时机 | 读什么 |
+|---|---|
+| 查 15 项指标定义、五档锚点、取数路径与成本 | <code>references/dimension-catalog.md</code>（主索引） |
+| S4 逐条过法定无效理由、判断构成要件 | <code>references/invalidation-grounds.md</code> |
+| S2 读权利要求树、判退守梯次与撰写缺陷 | <code>references/claim-analysis.md</code> |
+| S3 做三步法比对、判新颖性与创造性威胁 | <code>references/prior-art-threat.md</code> |
+| S5 定级、套封顶、算完整度、取声明原文 | <code>references/grading-rules.md</code> |
+| S6 报告章节、读者语言规则、缺口三件套 | <code>references/reporting-standards.md</code> |
+| 查接口字段、配额、已知口径缺陷 | <code>references/data-sources.md</code> |
+| 权利要求结构自动分析 | <code>scripts/claim_tree.py</code> |
+| 评分、定级与封顶判定 | <code>scripts/stability_score.py</code> |
+| 台账字段含义 | <code>templates/stability-ledger.csv</code> |
+| 特征比对表 | <code>templates/feature-comparison.csv</code> |</p>
+<h2>不适用于</h2>
+<ul>
+<li><strong>专利价值评估与分级评级</strong>（GB/T 42748-2023 口径）→ <code>patent-evaluation</code></li>
+<li><strong>查新、现有技术检索、相似专利、引证分析</strong> → <code>patentmax-patent-search</code></li>
+<li><strong>未授权申请文件的撰写与核稿</strong> → <code>patent-writing-diantie</code> / <code>patent-review</code></li>
+<li><strong>专利技术转移与运营情报</strong> → <code>patent-tech-transfer-intel</code></li>
+<li>本技能不评估专利值多少钱，不出具法律意见书，也不代替代理人签署任何文件。</li>
+</ul>
+<h2>运行依赖</h2>
+<p><code>scripts/fetch_stability.py</code>（联网取数）需要环境变量 <code>PATENTMAX_API_KEY</code>，<strong>这是可选项</strong>。
+<strong>密钥申请入口：<a href="https://api.ip930.com/features/api-platform?tab=keys">https://api.ip930.com/features/api-platform?tab=keys</a></strong>
+（<code>pm_live_</code> 为生产密钥；测试密钥每日 30 次、按出口 IP 共享额度池）。
+未配置时其余功能不受影响：材料齐备即可完成定档、汇算、定级与出报告。</p>
+<p><code>scripts/claim_tree.py</code> 与 <code>scripts/stability_score.py</code> 仅用 Python 标准库，无需安装第三方依赖。</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.0.0</dd></div><div><dt>Skill 文件</dt><dd>15</dd></div><div><dt>未压缩大小</dt><dd>141.5 KB</dd></div><div><dt>更新于</dt><dd>2026-11-07 15:58:28</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

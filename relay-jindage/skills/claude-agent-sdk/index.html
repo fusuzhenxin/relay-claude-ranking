@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - Claude Agent Sdk Skill 详情</title><meta name="description" content="使用 Claude Agent SDK 构建自主 AI 代理。结构化输出保证 JSON 模式验证，支持插件系统和事件驱动工作流钩子，可防止 14 种已知错误。适用场景：构建编码代理、SRE 系统、安全审计，或排查 CLI 未找到、结构化输出验证、会话分叉错误、MCP 配置问题、子代理清理。"><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - Claude Agent Sdk Skill 详情"><meta property="og:description" content="使用 Claude Agent SDK 构建自主 AI 代理。结构化输出保证 JSON 模式验证，支持插件系统和事件驱动工作流钩子，可防止 14 种已知错误。适用场景：构建编码代理、SRE 系统、安全审计，或排查 CLI 未找到、结构化输出验证、会话分叉错误、MCP 配置问题、子代理清理。"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - Claude Agent Sdk Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/claude-agent-sdk/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/claude-agent-sdk/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->安全与合规</span><span>需要 API Key</span></div><h1>Claude Agent Sdk</h1><p>使用 Claude Agent SDK 构建自主 AI 代理。结构化输出保证 JSON 模式验证，支持插件系统和事件驱动工作流钩子，可防止 14 种已知错误。适用场景：构建编码代理、SRE 系统、安全审计，或排查 CLI 未找到、结构化输出验证、会话分叉错误、MCP 配置问题、子代理清理。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->veeramanikandanr48</span><span><span class="material-symbols-outlined">hub</span>clawhub</span></div><div class="skill-detail-actions"><a href="https://clawhub.ai/veeramanikandanr48/claude-agent-sdk" target="_blank" rel="noreferrer"><span class="material-symbols-outlined">open_in_new</span>仓库</a><a class="primary-link" href="../../api/skills/claude-agent-sdk/package/index.html" download="Claude Agent Sdk.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>2.2K</dd></div><div><dt>安装</dt><dd>1</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>Claude Agent SDK - Structured Outputs &amp; Error Prevention Guide</h1>
+<p><strong>Package</strong>: @anthropic-ai/claude-agent-sdk@0.2.12
+<strong>Breaking Changes</strong>: v0.1.45 - Structured outputs (Nov 2025), v0.1.0 - No default system prompt, settingSources required</p>
+<hr>
+<h2>What's New in v0.1.45+ (Nov 2025)</h2>
+<p><strong>Major Features:</strong></p>
+<h3>1. Structured Outputs (v0.1.45, Nov 14, 2025)</h3>
+<ul>
+<li><strong>JSON schema validation</strong> - Guarantees responses match exact schemas</li>
+<li><strong><code>outputFormat</code> parameter</strong> - Define output structure with JSON schema or Zod</li>
+<li><strong>Access validated results</strong> - Via <code>message.structured_output</code></li>
+<li><strong>Beta header required</strong>: <code>structured-outputs-2025-11-13</code></li>
+<li><strong>Type safety</strong> - Full TypeScript inference with Zod schemas</li>
+</ul>
+<p><strong>Example:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> { query } <span class="hljs-keyword">from</span> <span class="hljs-string">"@anthropic-ai/claude-agent-sdk"</span>;
+<span class="hljs-keyword">import</span> { z } <span class="hljs-keyword">from</span> <span class="hljs-string">"zod"</span>;
+<span class="hljs-keyword">import</span> { zodToJsonSchema } <span class="hljs-keyword">from</span> <span class="hljs-string">"zod-to-json-schema"</span>;
+
+<span class="hljs-keyword">const</span> schema = z.<span class="hljs-title function_">object</span>({
+  <span class="hljs-attr">summary</span>: z.<span class="hljs-title function_">string</span>(),
+  <span class="hljs-attr">sentiment</span>: z.<span class="hljs-title function_">enum</span>([<span class="hljs-string">'positive'</span>, <span class="hljs-string">'neutral'</span>, <span class="hljs-string">'negative'</span>]),
+  <span class="hljs-attr">confidence</span>: z.<span class="hljs-title function_">number</span>().<span class="hljs-title function_">min</span>(<span class="hljs-number">0</span>).<span class="hljs-title function_">max</span>(<span class="hljs-number">1</span>)
+});
+
+<span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Analyze this code review feedback"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">model</span>: <span class="hljs-string">"claude-sonnet-4-5"</span>,
+    <span class="hljs-attr">outputFormat</span>: {
+      <span class="hljs-attr">type</span>: <span class="hljs-string">"json_schema"</span>,
+      <span class="hljs-attr">json_schema</span>: {
+        <span class="hljs-attr">name</span>: <span class="hljs-string">"AnalysisResult"</span>,
+        <span class="hljs-attr">strict</span>: <span class="hljs-literal">true</span>,
+        <span class="hljs-attr">schema</span>: <span class="hljs-title function_">zodToJsonSchema</span>(schema)
+      }
+    }
+  }
+});
+
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> response) {
+  <span class="hljs-keyword">if</span> (message.<span class="hljs-property">type</span> === <span class="hljs-string">'result'</span> &amp;&amp; message.<span class="hljs-property">structured_output</span>) {
+    <span class="hljs-comment">// Guaranteed to match schema</span>
+    <span class="hljs-keyword">const</span> validated = schema.<span class="hljs-title function_">parse</span>(message.<span class="hljs-property">structured_output</span>);
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">`Sentiment: <span class="hljs-subst">${validated.sentiment}</span>`</span>);
+  }
+}
+</code></pre>
+<p><strong>Zod Compatibility (v0.1.71+):</strong> SDK supports both Zod v3.24.1+ and Zod v4.0.0+ as peer dependencies. Import remains <code>import { z } from "zod"</code> for either version.</p>
+<h3>2. Plugins System (v0.1.27)</h3>
+<ul>
+<li><strong><code>plugins</code> array</strong> - Load local plugin paths</li>
+<li><strong>Custom plugin support</strong> - Extend agent capabilities</li>
+</ul>
+<h3>3. Hooks System (v0.1.0+)</h3>
+<p><strong>All 12 Hook Events:</strong></p>
+<p>| Hook | When Fired | Use Case |
+|------|------------|----------|
+| <code>PreToolUse</code> | Before tool execution | Validate, modify, or block tool calls |
+| <code>PostToolUse</code> | After tool execution | Log results, trigger side effects |
+| <code>Notification</code> | Agent notifications | Display status updates |
+| <code>UserPromptSubmit</code> | User prompt received | Pre-process or validate input |
+| <code>SubagentStart</code> | Subagent spawned | Track delegation, log context |
+| <code>SubagentStop</code> | Subagent completed | Aggregate results, cleanup |
+| <code>PreCompact</code> | Before context compaction | Save state before truncation |
+| <code>PermissionRequest</code> | Permission needed | Custom approval workflows |
+| <code>Stop</code> | Agent stopping | Cleanup, final logging |
+| <code>SessionStart</code> | Session begins | Initialize state |
+| <code>SessionEnd</code> | Session ends | Persist state, cleanup |
+| <code>Error</code> | Error occurred | Custom error handling |</p>
+<p><strong>Hook Configuration:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"..."</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">hooks</span>: {
+      <span class="hljs-title class_">PreToolUse</span>: <span class="hljs-title function_">async</span> (input) =&gt; {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">`Tool: <span class="hljs-subst">${input.toolName}</span>`</span>);
+        <span class="hljs-keyword">return</span> { <span class="hljs-attr">allow</span>: <span class="hljs-literal">true</span> };  <span class="hljs-comment">// or { allow: false, message: "..." }</span>
+      },
+      <span class="hljs-title class_">PostToolUse</span>: <span class="hljs-title function_">async</span> (input) =&gt; {
+        <span class="hljs-keyword">await</span> <span class="hljs-title function_">logToolUsage</span>(input.<span class="hljs-property">toolName</span>, input.<span class="hljs-property">result</span>);
+      }
+    }
+  }
+});
+</code></pre>
+<h3>4. Additional Options</h3>
+<ul>
+<li><strong><code>fallbackModel</code></strong> - Automatic model fallback on failures</li>
+<li><strong><code>maxThinkingTokens</code></strong> - Control extended thinking budget</li>
+<li><strong><code>strictMcpConfig</code></strong> - Strict MCP configuration validation</li>
+<li><strong><code>continue</code></strong> - Resume with new prompt (differs from <code>resume</code>)</li>
+<li><strong><code>permissionMode: 'plan'</code></strong> - New permission mode for planning workflows</li>
+</ul>
+<p>📚 <strong>Docs</strong>: https://platform.claude.com/docs/en/agent-sdk/structured-outputs</p>
+<hr>
+<h2>The Complete Claude Agent SDK Reference</h2>
+<h2>Table of Contents</h2>
+<ol>
+<li><a href="#core-query-api">Core Query API</a></li>
+<li><a href="#tool-integration-built-in--custom">Tool Integration</a></li>
+<li><a href="#mcp-servers-model-context-protocol">MCP Servers</a></li>
+<li><a href="#subagent-orchestration">Subagent Orchestration</a></li>
+<li><a href="#session-management">Session Management</a></li>
+<li><a href="#permission-control">Permission Control</a></li>
+<li><a href="#sandbox-settings-security-critical">Sandbox Settings</a></li>
+<li><a href="#file-checkpointing">File Checkpointing</a></li>
+<li><a href="#filesystem-settings">Filesystem Settings</a></li>
+<li><a href="#query-object-methods">Query Object Methods</a></li>
+<li><a href="#message-types--streaming">Message Types &amp; Streaming</a></li>
+<li><a href="#error-handling">Error Handling</a></li>
+<li><a href="#known-issues-prevention">Known Issues</a></li>
+</ol>
+<hr>
+<h2>Core Query API</h2>
+<p><strong>Key signature:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">query</span>(<span class="hljs-attr">prompt</span>: <span class="hljs-built_in">string</span> | <span class="hljs-title class_">AsyncIterable</span>&lt;<span class="hljs-title class_">SDKUserMessage</span>&gt;, <span class="hljs-attr">options</span>?: <span class="hljs-title class_">Options</span>)
+  -&gt; <span class="hljs-title class_">AsyncGenerator</span>&lt;<span class="hljs-title class_">SDKMessage</span>&gt;
+</code></pre>
+<p><strong>Critical Options:</strong></p>
+<ul>
+<li><code>outputFormat</code> - Structured JSON schema validation (v0.1.45+)</li>
+<li><code>settingSources</code> - Filesystem settings loading ('user'|'project'|'local')</li>
+<li><code>canUseTool</code> - Custom permission logic callback</li>
+<li><code>agents</code> - Programmatic subagent definitions</li>
+<li><code>mcpServers</code> - MCP server configuration</li>
+<li><code>permissionMode</code> - 'default'|'acceptEdits'|'bypassPermissions'|'plan'</li>
+<li><code>betas</code> - Enable beta features (e.g., 1M context window)</li>
+<li><code>sandbox</code> - Sandbox settings for secure execution</li>
+<li><code>enableFileCheckpointing</code> - Enable file state snapshots</li>
+<li><code>systemPrompt</code> - System prompt (string or preset object)</li>
+</ul>
+<h3>Extended Context (1M Tokens)</h3>
+<p>Enable 1 million token context window:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Analyze this large codebase"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">betas</span>: [<span class="hljs-string">'context-1m-2025-08-07'</span>],  <span class="hljs-comment">// Enable 1M context</span>
+    <span class="hljs-attr">model</span>: <span class="hljs-string">"claude-sonnet-4-5"</span>
+  }
+});
+</code></pre>
+<h3>System Prompt Configuration</h3>
+<p>Two forms of systemPrompt:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// 1. Simple string</span>
+<span class="hljs-attr">systemPrompt</span>: <span class="hljs-string">"You are a helpful coding assistant."</span>
+
+<span class="hljs-comment">// 2. Preset with optional append (preserves Claude Code defaults)</span>
+<span class="hljs-attr">systemPrompt</span>: {
+  <span class="hljs-attr">type</span>: <span class="hljs-string">'preset'</span>,
+  <span class="hljs-attr">preset</span>: <span class="hljs-string">'claude_code'</span>,
+  <span class="hljs-attr">append</span>: <span class="hljs-string">"\n\nAdditional context: Focus on security."</span>
+}
+</code></pre>
+<p><strong>Use preset form</strong> when you want Claude Code's default behaviors plus custom additions.</p>
+<hr>
+<h2>Tool Integration (Built-in + Custom)</h2>
+<p><strong>Tool Control:</strong></p>
+<ul>
+<li><code>allowedTools</code> - Whitelist (takes precedence)</li>
+<li><code>disallowedTools</code> - Blacklist</li>
+<li><code>canUseTool</code> - Custom permission callback (see Permission Control section)</li>
+</ul>
+<p><strong>Built-in Tools:</strong> Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch, Task, NotebookEdit, BashOutput, KillBash, ListMcpResources, ReadMcpResource, AskUserQuestion</p>
+<h3>AskUserQuestion Tool (v0.1.71+)</h3>
+<p>Enable user interaction during agent execution:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Review and refactor the codebase"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">allowedTools</span>: [<span class="hljs-string">"Read"</span>, <span class="hljs-string">"Write"</span>, <span class="hljs-string">"Edit"</span>, <span class="hljs-string">"AskUserQuestion"</span>]
+  }
+});
+
+<span class="hljs-comment">// Agent can now ask clarifying questions</span>
+<span class="hljs-comment">// Questions appear in message stream as tool_call with name "AskUserQuestion"</span>
+</code></pre>
+<p><strong>Use cases:</strong></p>
+<ul>
+<li>Clarify ambiguous requirements mid-task</li>
+<li>Get user approval before destructive operations</li>
+<li>Present options and get selection</li>
+</ul>
+<h3>Tools Configuration (v0.1.57+)</h3>
+<p><strong>Three forms of tool configuration:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// 1. Exact allowlist (string array)</span>
+<span class="hljs-attr">tools</span>: [<span class="hljs-string">"Read"</span>, <span class="hljs-string">"Write"</span>, <span class="hljs-string">"Grep"</span>]
+
+<span class="hljs-comment">// 2. Disable all tools (empty array)</span>
+<span class="hljs-attr">tools</span>: []
+
+<span class="hljs-comment">// 3. Preset with defaults (object form)</span>
+<span class="hljs-attr">tools</span>: { <span class="hljs-attr">type</span>: <span class="hljs-string">'preset'</span>, <span class="hljs-attr">preset</span>: <span class="hljs-string">'claude_code'</span> }
+</code></pre>
+<p><strong>Note:</strong> <code>allowedTools</code> and <code>disallowedTools</code> still work but <code>tools</code> provides more flexibility.</p>
+<hr>
+<h2>MCP Servers (Model Context Protocol)</h2>
+<p><strong>Server Types:</strong></p>
+<ul>
+<li><strong>In-process</strong> - <code>createSdkMcpServer()</code> with <code>tool()</code> definitions</li>
+<li><strong>External</strong> - stdio, HTTP, SSE transport</li>
+</ul>
+<p><strong>Tool Definition:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-title function_">tool</span>(<span class="hljs-attr">name</span>: <span class="hljs-built_in">string</span>, <span class="hljs-attr">description</span>: <span class="hljs-built_in">string</span>, zodSchema, handler)
+</code></pre>
+<p><strong>Handler Return:</strong></p>
+<pre><code class="hljs language-typescript">{ <span class="hljs-attr">content</span>: [{ <span class="hljs-attr">type</span>: <span class="hljs-string">"text"</span>, <span class="hljs-attr">text</span>: <span class="hljs-string">"..."</span> }], <span class="hljs-attr">isError</span>?: <span class="hljs-built_in">boolean</span> }
+</code></pre>
+<h3>External MCP Servers (stdio)</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"List files and analyze Git history"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">mcpServers</span>: {
+      <span class="hljs-comment">// Filesystem server</span>
+      <span class="hljs-string">"filesystem"</span>: {
+        <span class="hljs-attr">command</span>: <span class="hljs-string">"npx"</span>,
+        <span class="hljs-attr">args</span>: [<span class="hljs-string">"@modelcontextprotocol/server-filesystem"</span>],
+        <span class="hljs-attr">env</span>: {
+          <span class="hljs-attr">ALLOWED_PATHS</span>: <span class="hljs-string">"/Users/developer/projects:/tmp"</span>
+        }
+      },
+      <span class="hljs-comment">// Git operations server</span>
+      <span class="hljs-string">"git"</span>: {
+        <span class="hljs-attr">command</span>: <span class="hljs-string">"npx"</span>,
+        <span class="hljs-attr">args</span>: [<span class="hljs-string">"@modelcontextprotocol/server-git"</span>],
+        <span class="hljs-attr">env</span>: {
+          <span class="hljs-attr">GIT_REPO_PATH</span>: <span class="hljs-string">"/Users/developer/projects/my-repo"</span>
+        }
+      }
+    },
+    <span class="hljs-attr">allowedTools</span>: [
+      <span class="hljs-string">"mcp__filesystem__list_files"</span>,
+      <span class="hljs-string">"mcp__filesystem__read_file"</span>,
+      <span class="hljs-string">"mcp__git__log"</span>,
+      <span class="hljs-string">"mcp__git__diff"</span>
+    ]
+  }
+});
+</code></pre>
+<h3>External MCP Servers (HTTP/SSE)</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Analyze data from remote service"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">mcpServers</span>: {
+      <span class="hljs-string">"remote-service"</span>: {
+        <span class="hljs-attr">url</span>: <span class="hljs-string">"https://api.example.com/mcp"</span>,
+        <span class="hljs-attr">headers</span>: {
+          <span class="hljs-string">"Authorization"</span>: <span class="hljs-string">"Bearer your-token-here"</span>,
+          <span class="hljs-string">"Content-Type"</span>: <span class="hljs-string">"application/json"</span>
+        }
+      }
+    },
+    <span class="hljs-attr">allowedTools</span>: [<span class="hljs-string">"mcp__remote-service__analyze"</span>]
+  }
+});
+</code></pre>
+<h3>MCP Tool Naming Convention</h3>
+<p><strong>Format</strong>: <code>mcp__&lt;server-name&gt;__&lt;tool-name&gt;</code></p>
+<p><strong>CRITICAL:</strong></p>
+<ul>
+<li>Server name and tool name MUST match configuration</li>
+<li>Use double underscores (<code>__</code>) as separators</li>
+<li>Include in <code>allowedTools</code> array</li>
+</ul>
+<p><strong>Examples:</strong> <code>mcp__weather-service__get_weather</code>, <code>mcp__filesystem__read_file</code></p>
+<hr>
+<h2>Subagent Orchestration</h2>
+<h3>AgentDefinition Type</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">type</span> <span class="hljs-title class_">AgentDefinition</span> = {
+  <span class="hljs-attr">description</span>: <span class="hljs-built_in">string</span>;        <span class="hljs-comment">// When to use this agent</span>
+  <span class="hljs-attr">prompt</span>: <span class="hljs-built_in">string</span>;             <span class="hljs-comment">// System prompt for agent</span>
+  <span class="hljs-attr">tools</span>?: <span class="hljs-built_in">string</span>[];           <span class="hljs-comment">// Allowed tools (optional)</span>
+  <span class="hljs-attr">model</span>?: <span class="hljs-string">'sonnet'</span> | <span class="hljs-string">'opus'</span> | <span class="hljs-string">'haiku'</span> | <span class="hljs-string">'inherit'</span>;  <span class="hljs-comment">// Model (optional)</span>
+  <span class="hljs-attr">skills</span>?: <span class="hljs-built_in">string</span>[];          <span class="hljs-comment">// Skills to load (v0.2.10+)</span>
+  <span class="hljs-attr">maxTurns</span>?: <span class="hljs-built_in">number</span>;          <span class="hljs-comment">// Maximum turns before stopping (v0.2.10+)</span>
+}
+</code></pre>
+<p><strong>Field Details:</strong></p>
+<ul>
+<li><strong>description</strong>: When to use agent (used by main agent for delegation)</li>
+<li><strong>prompt</strong>: System prompt (defines role, inherits main context)</li>
+<li><strong>tools</strong>: Allowed tools (if omitted, inherits from main agent)</li>
+<li><strong>model</strong>: Model override (<code>haiku</code>/<code>sonnet</code>/<code>opus</code>/<code>inherit</code>)</li>
+<li><strong>skills</strong>: Skills to load for agent (v0.2.10+)</li>
+<li><strong>maxTurns</strong>: Limit agent to N turns before returning control (v0.2.10+)</li>
+</ul>
+<p><strong>Usage:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-attr">agents</span>: {
+  <span class="hljs-string">"security-checker"</span>: {
+    <span class="hljs-attr">description</span>: <span class="hljs-string">"Security audits and vulnerability scanning"</span>,
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">"You check security. Scan for secrets, verify OWASP compliance."</span>,
+    <span class="hljs-attr">tools</span>: [<span class="hljs-string">"Read"</span>, <span class="hljs-string">"Grep"</span>, <span class="hljs-string">"Bash"</span>],
+    <span class="hljs-attr">model</span>: <span class="hljs-string">"sonnet"</span>,
+    <span class="hljs-attr">skills</span>: [<span class="hljs-string">"security-best-practices"</span>],  <span class="hljs-comment">// Load specific skills</span>
+    <span class="hljs-attr">maxTurns</span>: <span class="hljs-number">10</span>  <span class="hljs-comment">// Limit to 10 turns</span>
+  }
+}
+</code></pre>
+<h3>⚠️ Subagent Cleanup Warning</h3>
+<p><strong>Known Issue</strong>: Subagents don't stop when parent agent stops (<a href="https://github.com/anthropics/claude-agent-sdk-typescript/issues/132">Issue #132</a>)</p>
+<p>When a parent agent is stopped (via cancellation or error), spawned subagents continue running as orphaned processes. This can lead to:</p>
+<ul>
+<li>Resource leaks</li>
+<li>Continued tool execution after parent stopped</li>
+<li>RAM out-of-memory in recursive scenarios (<a href="https://github.com/anthropics/claude-code/issues/4850">Claude Code Issue #4850</a>)</li>
+</ul>
+<p><strong>Workaround</strong>: Implement cleanup in Stop hooks:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Deploy to production"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">agents</span>: {
+      <span class="hljs-string">"deployer"</span>: {
+        <span class="hljs-attr">description</span>: <span class="hljs-string">"Handle deployments"</span>,
+        <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Deploy the application"</span>,
+        <span class="hljs-attr">tools</span>: [<span class="hljs-string">"Bash"</span>]
+      }
+    },
+    <span class="hljs-attr">hooks</span>: {
+      <span class="hljs-title class_">Stop</span>: <span class="hljs-title function_">async</span> (input) =&gt; {
+        <span class="hljs-comment">// Manual cleanup of spawned processes</span>
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">"Parent stopped - cleaning up subagents"</span>);
+        <span class="hljs-comment">// Implement process tracking and termination</span>
+      }
+    }
+  }
+});
+</code></pre>
+<p><strong>Enhancement Tracking</strong>: <a href="https://github.com/anthropics/claude-agent-sdk-typescript/issues/142">Issue #142</a> proposes auto-termination</p>
+<hr>
+<h2>Session Management</h2>
+<p><strong>Options:</strong></p>
+<ul>
+<li><code>resume: sessionId</code> - Continue previous session</li>
+<li><code>forkSession: true</code> - Create new branch from session</li>
+<li><code>continue: prompt</code> - Resume with new prompt (differs from <code>resume</code>)</li>
+</ul>
+<p><strong>Session Forking Pattern (Unique Capability):</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Explore alternative without modifying original</span>
+<span class="hljs-keyword">const</span> forked = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Try GraphQL instead of REST"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">resume</span>: sessionId,
+    <span class="hljs-attr">forkSession</span>: <span class="hljs-literal">true</span>  <span class="hljs-comment">// Creates new branch, original session unchanged</span>
+  }
+});
+</code></pre>
+<p><strong>Capture Session ID:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> response) {
+  <span class="hljs-keyword">if</span> (message.<span class="hljs-property">type</span> === <span class="hljs-string">'system'</span> &amp;&amp; message.<span class="hljs-property">subtype</span> === <span class="hljs-string">'init'</span>) {
+    sessionId = message.<span class="hljs-property">session_id</span>;  <span class="hljs-comment">// Save for later resume/fork</span>
+  }
+}
+</code></pre>
+<h3>V2 Session APIs (Preview - v0.1.54+)</h3>
+<p><strong>Simpler multi-turn conversation pattern:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">import</span> {
+  unstable_v2_createSession,
+  unstable_v2_resumeSession,
+  unstable_v2_prompt
+} <span class="hljs-keyword">from</span> <span class="hljs-string">"@anthropic-ai/claude-agent-sdk"</span>;
+
+<span class="hljs-comment">// Create a new session</span>
+<span class="hljs-keyword">const</span> session = <span class="hljs-keyword">await</span> <span class="hljs-title function_">unstable_v2_createSession</span>({
+  <span class="hljs-attr">model</span>: <span class="hljs-string">"claude-sonnet-4-5"</span>,
+  <span class="hljs-attr">workingDirectory</span>: process.<span class="hljs-title function_">cwd</span>(),
+  <span class="hljs-attr">allowedTools</span>: [<span class="hljs-string">"Read"</span>, <span class="hljs-string">"Grep"</span>, <span class="hljs-string">"Glob"</span>]
+});
+
+<span class="hljs-comment">// Send prompts and stream responses</span>
+<span class="hljs-keyword">const</span> stream = <span class="hljs-title function_">unstable_v2_prompt</span>(session, <span class="hljs-string">"Analyze the codebase structure"</span>);
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> stream) {
+  <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(message);
+}
+
+<span class="hljs-comment">// Continue conversation in same session</span>
+<span class="hljs-keyword">const</span> stream2 = <span class="hljs-title function_">unstable_v2_prompt</span>(session, <span class="hljs-string">"Now suggest improvements"</span>);
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> stream2) {
+  <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(message);
+}
+
+<span class="hljs-comment">// Resume a previous session</span>
+<span class="hljs-keyword">const</span> resumedSession = <span class="hljs-keyword">await</span> <span class="hljs-title function_">unstable_v2_resumeSession</span>(session.<span class="hljs-property">sessionId</span>);
+</code></pre>
+<p><strong>Note:</strong> V2 APIs are in preview (<code>unstable_</code> prefix). The <code>.receive()</code> method was renamed to <code>.stream()</code> in v0.1.72.</p>
+<hr>
+<h2>Permission Control</h2>
+<p><strong>Permission Modes:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">type</span> <span class="hljs-title class_">PermissionMode</span> = <span class="hljs-string">"default"</span> | <span class="hljs-string">"acceptEdits"</span> | <span class="hljs-string">"bypassPermissions"</span> | <span class="hljs-string">"plan"</span>;
+</code></pre>
+<ul>
+<li><code>default</code> - Standard permission checks</li>
+<li><code>acceptEdits</code> - Auto-approve file edits</li>
+<li><code>bypassPermissions</code> - Skip ALL checks (use in CI/CD only)</li>
+<li><code>plan</code> - Planning mode (v0.1.45+)</li>
+</ul>
+<h3>Custom Permission Logic</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Deploy application to production"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">permissionMode</span>: <span class="hljs-string">"default"</span>,
+    <span class="hljs-attr">canUseTool</span>: <span class="hljs-title function_">async</span> (toolName, input) =&gt; {
+      <span class="hljs-comment">// Allow read-only operations</span>
+      <span class="hljs-keyword">if</span> ([<span class="hljs-string">'Read'</span>, <span class="hljs-string">'Grep'</span>, <span class="hljs-string">'Glob'</span>].<span class="hljs-title function_">includes</span>(toolName)) {
+        <span class="hljs-keyword">return</span> { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"allow"</span> };
+      }
+
+      <span class="hljs-comment">// Deny destructive bash commands</span>
+      <span class="hljs-keyword">if</span> (toolName === <span class="hljs-string">'Bash'</span>) {
+        <span class="hljs-keyword">const</span> dangerous = [<span class="hljs-string">'rm -rf'</span>, <span class="hljs-string">'dd if='</span>, <span class="hljs-string">'mkfs'</span>, <span class="hljs-string">'&gt; /dev/'</span>];
+        <span class="hljs-keyword">if</span> (dangerous.<span class="hljs-title function_">some</span>(<span class="hljs-function"><span class="hljs-params">pattern</span> =&gt;</span> input.<span class="hljs-property">command</span>.<span class="hljs-title function_">includes</span>(pattern))) {
+          <span class="hljs-keyword">return</span> {
+            <span class="hljs-attr">behavior</span>: <span class="hljs-string">"deny"</span>,
+            <span class="hljs-attr">message</span>: <span class="hljs-string">"Destructive command blocked for safety"</span>
+          };
+        }
+      }
+
+      <span class="hljs-comment">// Require confirmation for deployments</span>
+      <span class="hljs-keyword">if</span> (input.<span class="hljs-property">command</span>?.<span class="hljs-title function_">includes</span>(<span class="hljs-string">'deploy'</span>) || input.<span class="hljs-property">command</span>?.<span class="hljs-title function_">includes</span>(<span class="hljs-string">'kubectl apply'</span>)) {
+        <span class="hljs-keyword">return</span> {
+          <span class="hljs-attr">behavior</span>: <span class="hljs-string">"ask"</span>,
+          <span class="hljs-attr">message</span>: <span class="hljs-string">"Confirm deployment to production?"</span>
+        };
+      }
+
+      <span class="hljs-comment">// Allow by default</span>
+      <span class="hljs-keyword">return</span> { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"allow"</span> };
+    }
+  }
+});
+</code></pre>
+<h3>canUseTool Callback</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">type</span> <span class="hljs-title class_">CanUseToolCallback</span> = <span class="hljs-function">(<span class="hljs-params">
+  <span class="hljs-attr">toolName</span>: <span class="hljs-built_in">string</span>,
+  <span class="hljs-attr">input</span>: <span class="hljs-built_in">any</span>
+</span>) =&gt;</span> <span class="hljs-title class_">Promise</span>&lt;<span class="hljs-title class_">PermissionDecision</span>&gt;;
+
+<span class="hljs-keyword">type</span> <span class="hljs-title class_">PermissionDecision</span> =
+  | { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"allow"</span> }
+  | { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"deny"</span>; <span class="hljs-attr">message</span>?: <span class="hljs-built_in">string</span> }
+  | { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"ask"</span>; <span class="hljs-attr">message</span>?: <span class="hljs-built_in">string</span> };
+</code></pre>
+<p><strong>Examples:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// Block all file writes</span>
+<span class="hljs-attr">canUseTool</span>: <span class="hljs-title function_">async</span> (toolName, input) =&gt; {
+  <span class="hljs-keyword">if</span> (toolName === <span class="hljs-string">'Write'</span> || toolName === <span class="hljs-string">'Edit'</span>) {
+    <span class="hljs-keyword">return</span> { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"deny"</span>, <span class="hljs-attr">message</span>: <span class="hljs-string">"No file modifications allowed"</span> };
+  }
+  <span class="hljs-keyword">return</span> { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"allow"</span> };
+}
+
+<span class="hljs-comment">// Require confirmation for specific files</span>
+<span class="hljs-attr">canUseTool</span>: <span class="hljs-title function_">async</span> (toolName, input) =&gt; {
+  <span class="hljs-keyword">const</span> sensitivePaths = [<span class="hljs-string">'/etc/'</span>, <span class="hljs-string">'/root/'</span>, <span class="hljs-string">'.env'</span>, <span class="hljs-string">'credentials.json'</span>];
+  <span class="hljs-keyword">if</span> ((toolName === <span class="hljs-string">'Write'</span> || toolName === <span class="hljs-string">'Edit'</span>) &amp;&amp;
+      sensitivePaths.<span class="hljs-title function_">some</span>(<span class="hljs-function"><span class="hljs-params">path</span> =&gt;</span> input.<span class="hljs-property">file_path</span>?.<span class="hljs-title function_">includes</span>(path))) {
+    <span class="hljs-keyword">return</span> {
+      <span class="hljs-attr">behavior</span>: <span class="hljs-string">"ask"</span>,
+      <span class="hljs-attr">message</span>: <span class="hljs-string">`Modify sensitive file <span class="hljs-subst">${input.file_path}</span>?`</span>
+    };
+  }
+  <span class="hljs-keyword">return</span> { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"allow"</span> };
+}
+
+<span class="hljs-comment">// Log all tool usage</span>
+<span class="hljs-attr">canUseTool</span>: <span class="hljs-title function_">async</span> (toolName, input) =&gt; {
+  <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">`Tool requested: <span class="hljs-subst">${toolName}</span>`</span>, input);
+  <span class="hljs-keyword">await</span> <span class="hljs-title function_">logToDatabase</span>(toolName, input);
+  <span class="hljs-keyword">return</span> { <span class="hljs-attr">behavior</span>: <span class="hljs-string">"allow"</span> };
+}
+</code></pre>
+<hr>
+<h2>Sandbox Settings (Security-Critical)</h2>
+<p><strong>Enable sandboxed execution for Bash commands:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Run system diagnostics"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">sandbox</span>: {
+      <span class="hljs-attr">enabled</span>: <span class="hljs-literal">true</span>,
+      <span class="hljs-attr">autoAllowBashIfSandboxed</span>: <span class="hljs-literal">true</span>,  <span class="hljs-comment">// Auto-approve bash in sandbox</span>
+      <span class="hljs-attr">excludedCommands</span>: [<span class="hljs-string">"rm"</span>, <span class="hljs-string">"dd"</span>, <span class="hljs-string">"mkfs"</span>],  <span class="hljs-comment">// Never auto-approve these</span>
+      <span class="hljs-attr">allowUnsandboxedCommands</span>: <span class="hljs-literal">false</span>  <span class="hljs-comment">// Deny unsandboxable commands</span>
+    }
+  }
+});
+</code></pre>
+<h3>SandboxSettings Type</h3>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">type</span> <span class="hljs-title class_">SandboxSettings</span> = {
+  <span class="hljs-attr">enabled</span>: <span class="hljs-built_in">boolean</span>;
+  <span class="hljs-attr">autoAllowBashIfSandboxed</span>?: <span class="hljs-built_in">boolean</span>;  <span class="hljs-comment">// Default: false</span>
+  <span class="hljs-attr">excludedCommands</span>?: <span class="hljs-built_in">string</span>[];
+  <span class="hljs-attr">allowUnsandboxedCommands</span>?: <span class="hljs-built_in">boolean</span>;  <span class="hljs-comment">// Default: false</span>
+  <span class="hljs-attr">network</span>?: <span class="hljs-title class_">NetworkSandboxSettings</span>;
+  <span class="hljs-attr">ignoreViolations</span>?: <span class="hljs-title class_">SandboxIgnoreViolations</span>;
+};
+
+<span class="hljs-keyword">type</span> <span class="hljs-title class_">NetworkSandboxSettings</span> = {
+  <span class="hljs-attr">enabled</span>: <span class="hljs-built_in">boolean</span>;
+  <span class="hljs-attr">proxyUrl</span>?: <span class="hljs-built_in">string</span>;  <span class="hljs-comment">// HTTP proxy for network requests</span>
+};
+</code></pre>
+<p><strong>Key Options:</strong></p>
+<ul>
+<li><code>enabled</code> - Activate sandbox isolation</li>
+<li><code>autoAllowBashIfSandboxed</code> - Skip permission prompts for safe bash commands</li>
+<li><code>excludedCommands</code> - Commands that always require permission</li>
+<li><code>allowUnsandboxedCommands</code> - Allow commands that can't be sandboxed (risky)</li>
+<li><code>network.proxyUrl</code> - Route network through proxy for monitoring</li>
+</ul>
+<p><strong>Best Practice:</strong> Always use sandbox in production agents handling untrusted input.</p>
+<hr>
+<h2>File Checkpointing</h2>
+<p><strong>Enable file state snapshots for rollback capability:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Refactor the authentication module"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">enableFileCheckpointing</span>: <span class="hljs-literal">true</span>  <span class="hljs-comment">// Enable file snapshots</span>
+  }
+});
+
+<span class="hljs-comment">// Later: rewind file changes to a specific point</span>
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> response) {
+  <span class="hljs-keyword">if</span> (message.<span class="hljs-property">type</span> === <span class="hljs-string">'user'</span> &amp;&amp; message.<span class="hljs-property">uuid</span>) {
+    <span class="hljs-comment">// Can rewind to this point later</span>
+    <span class="hljs-keyword">const</span> userMessageUuid = message.<span class="hljs-property">uuid</span>;
+
+    <span class="hljs-comment">// To rewind (call on Query object)</span>
+    <span class="hljs-keyword">await</span> response.<span class="hljs-title function_">rewindFiles</span>(userMessageUuid);
+  }
+}
+</code></pre>
+<p><strong>Use cases:</strong></p>
+<ul>
+<li>Undo failed refactoring attempts</li>
+<li>A/B test code changes</li>
+<li>Safe exploration of alternatives</li>
+</ul>
+<hr>
+<h2>Filesystem Settings</h2>
+<p><strong>Setting Sources:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">type</span> <span class="hljs-title class_">SettingSource</span> = <span class="hljs-string">'user'</span> | <span class="hljs-string">'project'</span> | <span class="hljs-string">'local'</span>;
+</code></pre>
+<ul>
+<li><code>user</code> - <code>~/.claude/settings.json</code> (global)</li>
+<li><code>project</code> - <code>.claude/settings.json</code> (team-shared)</li>
+<li><code>local</code> - <code>.claude/settings.local.json</code> (gitignored overrides)</li>
+</ul>
+<p><strong>Default:</strong> NO settings loaded (<code>settingSources: []</code>)</p>
+<h3>Settings Priority</h3>
+<p>When multiple sources loaded, settings merge in this order (highest priority first):</p>
+<ol>
+<li><strong>Programmatic options</strong> (passed to <code>query()</code>) - Always win</li>
+<li><strong>Local settings</strong> (<code>.claude/settings.local.json</code>)</li>
+<li><strong>Project settings</strong> (<code>.claude/settings.json</code>)</li>
+<li><strong>User settings</strong> (<code>~/.claude/settings.json</code>)</li>
+</ol>
+<p><strong>Example:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// .claude/settings.json</span>
+{
+  <span class="hljs-string">"allowedTools"</span>: [<span class="hljs-string">"Read"</span>, <span class="hljs-string">"Write"</span>, <span class="hljs-string">"Edit"</span>]
+}
+
+<span class="hljs-comment">// .claude/settings.local.json</span>
+{
+  <span class="hljs-string">"allowedTools"</span>: [<span class="hljs-string">"Read"</span>]  <span class="hljs-comment">// Overrides project settings</span>
+}
+
+<span class="hljs-comment">// Programmatic</span>
+<span class="hljs-keyword">const</span> response = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">settingSources</span>: [<span class="hljs-string">"project"</span>, <span class="hljs-string">"local"</span>],
+    <span class="hljs-attr">allowedTools</span>: [<span class="hljs-string">"Read"</span>, <span class="hljs-string">"Grep"</span>]  <span class="hljs-comment">// ← This wins</span>
+  }
+});
+
+<span class="hljs-comment">// Actual allowedTools: ["Read", "Grep"]</span>
+</code></pre>
+<p><strong>Best Practice:</strong> Use <code>settingSources: ["project"]</code> in CI/CD for consistent behavior.</p>
+<hr>
+<h2>Query Object Methods</h2>
+<p>The <code>query()</code> function returns a <code>Query</code> object with these methods:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">const</span> q = <span class="hljs-title function_">query</span>({ <span class="hljs-attr">prompt</span>: <span class="hljs-string">"..."</span> });
+
+<span class="hljs-comment">// Async iteration (primary usage)</span>
+<span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> q) { ... }
+
+<span class="hljs-comment">// Runtime model control</span>
+<span class="hljs-keyword">await</span> q.<span class="hljs-title function_">setModel</span>(<span class="hljs-string">"claude-opus-4-5"</span>);           <span class="hljs-comment">// Change model mid-session</span>
+<span class="hljs-keyword">await</span> q.<span class="hljs-title function_">setMaxThinkingTokens</span>(<span class="hljs-number">4096</span>);            <span class="hljs-comment">// Set thinking budget</span>
+
+<span class="hljs-comment">// Introspection</span>
+<span class="hljs-keyword">const</span> models = <span class="hljs-keyword">await</span> q.<span class="hljs-title function_">supportedModels</span>();     <span class="hljs-comment">// List available models</span>
+<span class="hljs-keyword">const</span> commands = <span class="hljs-keyword">await</span> q.<span class="hljs-title function_">supportedCommands</span>(); <span class="hljs-comment">// List available commands</span>
+<span class="hljs-keyword">const</span> account = <span class="hljs-keyword">await</span> q.<span class="hljs-title function_">accountInfo</span>();        <span class="hljs-comment">// Get account details</span>
+
+<span class="hljs-comment">// MCP status</span>
+<span class="hljs-keyword">const</span> status = <span class="hljs-keyword">await</span> q.<span class="hljs-title function_">mcpServerStatus</span>();     <span class="hljs-comment">// Check MCP server status</span>
+<span class="hljs-comment">// Returns: { [serverName]: { status: 'connected' | 'failed', error?: string } }</span>
+
+<span class="hljs-comment">// File operations (requires enableFileCheckpointing)</span>
+<span class="hljs-keyword">await</span> q.<span class="hljs-title function_">rewindFiles</span>(userMessageUuid);         <span class="hljs-comment">// Rewind to checkpoint</span>
+</code></pre>
+<p><strong>Use cases:</strong></p>
+<ul>
+<li>Dynamic model switching based on task complexity</li>
+<li>Monitoring MCP server health</li>
+<li>Adjusting thinking budget for reasoning tasks</li>
+</ul>
+<hr>
+<h2>Message Types &amp; Streaming</h2>
+<p><strong>Message Types:</strong></p>
+<ul>
+<li><code>system</code> - Session init/completion (includes <code>session_id</code>)</li>
+<li><code>assistant</code> - Agent responses</li>
+<li><code>tool_call</code> - Tool execution requests</li>
+<li><code>tool_result</code> - Tool execution results</li>
+<li><code>error</code> - Error messages</li>
+<li><code>result</code> - Final result (includes <code>structured_output</code> for v0.1.45+)</li>
+</ul>
+<p><strong>Streaming Pattern:</strong></p>
+<pre><code class="hljs language-typescript"><span class="hljs-keyword">for</span> <span class="hljs-title function_">await</span> (<span class="hljs-keyword">const</span> message <span class="hljs-keyword">of</span> response) {
+  <span class="hljs-keyword">if</span> (message.<span class="hljs-property">type</span> === <span class="hljs-string">'system'</span> &amp;&amp; message.<span class="hljs-property">subtype</span> === <span class="hljs-string">'init'</span>) {
+    sessionId = message.<span class="hljs-property">session_id</span>;  <span class="hljs-comment">// Capture for resume/fork</span>
+  }
+  <span class="hljs-keyword">if</span> (message.<span class="hljs-property">type</span> === <span class="hljs-string">'result'</span> &amp;&amp; message.<span class="hljs-property">structured_output</span>) {
+    <span class="hljs-comment">// Structured output available (v0.1.45+)</span>
+    <span class="hljs-keyword">const</span> validated = schema.<span class="hljs-title function_">parse</span>(message.<span class="hljs-property">structured_output</span>);
+  }
+}
+</code></pre>
+<hr>
+<h2>Error Handling</h2>
+<p><strong>Error Codes:</strong></p>
+<p>| Error Code | Cause | Solution |
+|------------|-------|----------|
+| <code>CLI_NOT_FOUND</code> | Claude Code not installed | Install: <code>npm install -g @anthropic-ai/claude-code</code> |
+| <code>AUTHENTICATION_FAILED</code> | Invalid API key | Check ANTHROPIC_API_KEY env var |
+| <code>RATE_LIMIT_EXCEEDED</code> | Too many requests | Implement retry with backoff |
+| <code>CONTEXT_LENGTH_EXCEEDED</code> | Prompt too long | Use session compaction, reduce context |
+| <code>PERMISSION_DENIED</code> | Tool blocked | Check permissionMode, canUseTool |
+| <code>TOOL_EXECUTION_FAILED</code> | Tool error | Check tool implementation |
+| <code>SESSION_NOT_FOUND</code> | Invalid session ID | Verify session ID |
+| <code>MCP_SERVER_FAILED</code> | Server error | Check server configuration |</p>
+<hr>
+<h2>Known Issues Prevention</h2>
+<p>This skill prevents <strong>14</strong> documented issues:</p>
+<h3>Issue #1: CLI Not Found Error</h3>
+<p><strong>Error</strong>: <code>"Claude Code CLI not installed"</code>
+<strong>Source</strong>: SDK requires Claude Code CLI
+<strong>Why It Happens</strong>: CLI not installed globally
+<strong>Prevention</strong>: Install before using SDK: <code>npm install -g @anthropic-ai/claude-code</code></p>
+<h3>Issue #2: Authentication Failed</h3>
+<p><strong>Error</strong>: <code>"Invalid API key"</code>
+<strong>Source</strong>: Missing or incorrect ANTHROPIC_API_KEY
+<strong>Why It Happens</strong>: Environment variable not set
+<strong>Prevention</strong>: Always set <code>export ANTHROPIC_API_KEY="sk-ant-..."</code></p>
+<h3>Issue #3: Permission Denied Errors</h3>
+<p><strong>Error</strong>: Tool execution blocked
+<strong>Source</strong>: <code>permissionMode</code> restrictions
+<strong>Why It Happens</strong>: Tool not allowed by permissions
+<strong>Prevention</strong>: Use <code>allowedTools</code> or custom <code>canUseTool</code> callback</p>
+<h3>Issue #4: Context Length Exceeded (Session-Breaking)</h3>
+<p><strong>Error</strong>: <code>"Prompt too long"</code>
+<strong>Source</strong>: Input exceeds model context window (<a href="https://github.com/anthropics/claude-agent-sdk-typescript/issues/138">Issue #138</a>)
+<strong>Why It Happens</strong>: Large codebase, long conversations</p>
+<p><strong>⚠️ Critical Behavior</strong>: Once a session hits context limit:</p>
+<ol>
+<li>All subsequent requests to that session return "Prompt too long"</li>
+<li><code>/compact</code> command fails with same error</li>
+<li><strong>Session is permanently broken and must be abandoned</strong></li>
+</ol>
+<p><strong>Prevention Strategies</strong>:</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// 1. Proactive session forking (create checkpoints before hitting limit)</span>
+<span class="hljs-keyword">const</span> checkpoint = <span class="hljs-title function_">query</span>({
+  <span class="hljs-attr">prompt</span>: <span class="hljs-string">"Checkpoint current state"</span>,
+  <span class="hljs-attr">options</span>: {
+    <span class="hljs-attr">resume</span>: sessionId,
+    <span class="hljs-attr">forkSession</span>: <span class="hljs-literal">true</span>  <span class="hljs-comment">// Create branch before hitting limit</span>
+  }
+});
+
+<span class="hljs-comment">// 2. Monitor time and rotate sessions proactively</span>
+<span class="hljs-keyword">const</span> <span class="hljs-variable constant_">MAX_SESSION_TIME</span> = <span class="hljs-number">80</span> * <span class="hljs-number">60</span> * <span class="hljs-number">1000</span>;  <span class="hljs-comment">// 80 minutes (before 90-min crash)</span>
+<span class="hljs-keyword">let</span> sessionStartTime = <span class="hljs-title class_">Date</span>.<span class="hljs-title function_">now</span>();
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">shouldRotateSession</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">return</span> <span class="hljs-title class_">Date</span>.<span class="hljs-title function_">now</span>() - sessionStartTime &gt; <span class="hljs-variable constant_">MAX_SESSION_TIME</span>;
+}
+
+<span class="hljs-comment">// 3. Start new sessions before hitting context limits</span>
+<span class="hljs-keyword">if</span> (<span class="hljs-title function_">shouldRotateSession</span>()) {
+  <span class="hljs-keyword">const</span> summary = <span class="hljs-keyword">await</span> <span class="hljs-title function_">getSummary</span>(currentSession);
+  <span class="hljs-keyword">const</span> newSession = <span class="hljs-title function_">query</span>({
+    <span class="hljs-attr">prompt</span>: <span class="hljs-string">`Continue with context: <span class="hljs-subst">${summary}</span>`</span>
+  });
+  sessionStartTime = <span class="hljs-title class_">Date</span>.<span class="hljs-title function_">now</span>();
+}
+</code></pre>
+<p><strong>Note</strong>: SDK auto-compacts, but if limit is reached, session becomes unrecoverable</p>
+<h3>Issue #5: Tool Execution Timeout</h3>
+<p><strong>Error</strong>: Tool doesn't respond
+<strong>Source</strong>: Long-running tool execution
+<strong>Why It Happens</strong>: Tool takes too long (&gt;5 minutes default)
+<strong>Prevention</strong>: Implement timeout handling in tool implementations</p>
+<h3>Issue #6: Session Not Found</h3>
+<p><strong>Error</strong>: <code>"Invalid session ID"</code>
+<strong>Source</strong>: Session expired or invalid
+<strong>Why It Happens</strong>: Session ID incorrect or too old
+<strong>Prevention</strong>: Capture <code>session_id</code> from <code>system</code> init message</p>
+<h3>Issue #7: MCP Server Connection Failed</h3>
+<p><strong>Error</strong>: Server not responding
+<strong>Source</strong>: Server not running or misconfigured
+<strong>Why It Happens</strong>: Command/URL incorrect, server crashed
+<strong>Prevention</strong>: Test MCP server independently, verify command/URL</p>
+<h3>Issue #8: Subagent Definition Errors</h3>
+<p><strong>Error</strong>: Invalid AgentDefinition
+<strong>Source</strong>: Missing required fields
+<strong>Why It Happens</strong>: <code>description</code> or <code>prompt</code> missing
+<strong>Prevention</strong>: Always include <code>description</code> and <code>prompt</code> fields</p>
+<h3>Issue #9: Settings File Not Found</h3>
+<p><strong>Error</strong>: <code>"Cannot read settings"</code>
+<strong>Source</strong>: Settings file doesn't exist
+<strong>Why It Happens</strong>: <code>settingSources</code> includes non-existent file
+<strong>Prevention</strong>: Check file exists before including in sources</p>
+<h3>Issue #10: Tool Name Collision</h3>
+<p><strong>Error</strong>: Duplicate tool name
+<strong>Source</strong>: Multiple tools with same name
+<strong>Why It Happens</strong>: Two MCP servers define same tool name
+<strong>Prevention</strong>: Use unique tool names, prefix with server name</p>
+<h3>Issue #11: Zod Schema Validation Error</h3>
+<p><strong>Error</strong>: Invalid tool input
+<strong>Source</strong>: Input doesn't match Zod schema
+<strong>Why It Happens</strong>: Agent provided wrong data type
+<strong>Prevention</strong>: Use descriptive Zod schemas with <code>.describe()</code></p>
+<h3>Issue #12: Filesystem Permission Denied</h3>
+<p><strong>Error</strong>: Cannot access path
+<strong>Source</strong>: Restricted filesystem access
+<strong>Why It Happens</strong>: Path outside <code>workingDirectory</code> or no permissions
+<strong>Prevention</strong>: Set correct <code>workingDirectory</code>, check file permissions</p>
+<h3>Issue #13: MCP Server Config Missing <code>type</code> Field</h3>
+<p><strong>Error</strong>: <code>"Claude Code process exited with code 1"</code> (cryptic, no context)
+<strong>Source</strong>: <a href="https://github.com/anthropics/claude-agent-sdk-typescript/issues/131">GitHub Issue #131</a>
+<strong>Why It Happens</strong>: URL-based MCP servers require explicit <code>type: "http"</code> or <code>type: "sse"</code> field
+<strong>Prevention</strong>: Always specify transport type for URL-based MCP servers</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// ❌ Wrong - missing type field (causes cryptic exit code 1)</span>
+<span class="hljs-attr">mcpServers</span>: {
+  <span class="hljs-string">"my-server"</span>: {
+    <span class="hljs-attr">url</span>: <span class="hljs-string">"https://api.example.com/mcp"</span>
+  }
+}
+
+<span class="hljs-comment">// ✅ Correct - type field required for URL-based servers</span>
+<span class="hljs-attr">mcpServers</span>: {
+  <span class="hljs-string">"my-server"</span>: {
+    <span class="hljs-attr">url</span>: <span class="hljs-string">"https://api.example.com/mcp"</span>,
+    <span class="hljs-attr">type</span>: <span class="hljs-string">"http"</span>  <span class="hljs-comment">// or "sse" for Server-Sent Events</span>
+  }
+}
+</code></pre>
+<p><strong>Diagnostic Clue</strong>: If you see "process exited with code 1" with no other context, check your MCP server configuration for missing <code>type</code> fields.</p>
+<h3>Issue #14: MCP Tool Result with Unicode Line Separators</h3>
+<p><strong>Error</strong>: JSON parse error, agent hangs
+<strong>Source</strong>: <a href="https://github.com/anthropics/claude-agent-sdk-typescript/issues/137">GitHub Issue #137</a>
+<strong>Why It Happens</strong>: Unicode U+2028 (line separator) and U+2029 (paragraph separator) are valid in JSON but break JavaScript parsing
+<strong>Prevention</strong>: Escape these characters in MCP tool results</p>
+<pre><code class="hljs language-typescript"><span class="hljs-comment">// MCP tool handler - sanitize external data</span>
+<span class="hljs-title function_">tool</span>(<span class="hljs-string">"fetch_content"</span>, <span class="hljs-string">"Fetch text content"</span>, {}, <span class="hljs-title function_">async</span> (args) =&gt; {
+  <span class="hljs-keyword">const</span> content = <span class="hljs-keyword">await</span> <span class="hljs-title function_">fetchExternalData</span>();
+
+  <span class="hljs-comment">// ✅ Sanitize Unicode line/paragraph separators</span>
+  <span class="hljs-keyword">const</span> sanitized = content
+    .<span class="hljs-title function_">replace</span>(<span class="hljs-regexp">/\u2028/g</span>, <span class="hljs-string">'\\u2028'</span>)
+    .<span class="hljs-title function_">replace</span>(<span class="hljs-regexp">/\u2029/g</span>, <span class="hljs-string">'\\u2029'</span>);
+
+  <span class="hljs-keyword">return</span> {
+    <span class="hljs-attr">content</span>: [{ <span class="hljs-attr">type</span>: <span class="hljs-string">"text"</span>, <span class="hljs-attr">text</span>: sanitized }]
+  };
+});
+</code></pre>
+<p><strong>When This Matters</strong>: External data sources (APIs, web scraping, user input) that may contain these characters</p>
+<p><strong>Related</strong>: <a href="https://github.com/modelcontextprotocol/python-sdk/issues/1356">MCP Python SDK Issue #1356</a></p>
+<hr>
+<h2>Official Documentation</h2>
+<ul>
+<li><strong>Agent SDK Overview</strong>: https://platform.claude.com/docs/en/api/agent-sdk/overview</li>
+<li><strong>TypeScript API</strong>: https://platform.claude.com/docs/en/api/agent-sdk/typescript</li>
+<li><strong>Structured Outputs</strong>: https://platform.claude.com/docs/en/agent-sdk/structured-outputs</li>
+<li><strong>GitHub (TypeScript)</strong>: https://github.com/anthropics/claude-agent-sdk-typescript</li>
+<li><strong>CHANGELOG</strong>: https://github.com/anthropics/claude-agent-sdk-typescript/blob/main/CHANGELOG.md</li>
+</ul>
+<hr>
+<p><strong>Token Efficiency</strong>:</p>
+<ul>
+<li><strong>Without skill</strong>: ~15,000 tokens (MCP setup, permission patterns, session APIs, sandbox config, hooks, structured outputs, error handling)</li>
+<li><strong>With skill</strong>: ~4,500 tokens (comprehensive v0.2.12 coverage + error prevention + advanced patterns)</li>
+<li><strong>Savings</strong>: ~70% (~10,500 tokens)</li>
+</ul>
+<p><strong>Errors prevented</strong>: 14 documented issues with exact solutions (including 2 community-sourced gotchas)
+<strong>Key value</strong>: V2 Session APIs, Sandbox Settings, File Checkpointing, Query methods, AskUserQuestion tool, structured outputs (v0.1.45+), session forking, canUseTool patterns, complete hooks system (12 events), Zod v4 support, subagent cleanup patterns</p>
+<hr>
+<p><strong>Last verified</strong>: 2026-01-20 | <strong>Skill version</strong>: 3.1.0 | <strong>Changes</strong>: Added Issue #13 (MCP type field), Issue #14 (Unicode U+2028/U+2029), expanded Issue #4 (session-breaking), added subagent cleanup warning with Stop hook pattern</p></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>0.1.0</dd></div><div><dt>Skill 文件</dt><dd>23</dd></div><div><dt>未压缩大小</dt><dd>141.4 KB</dd></div><div><dt>更新于</dt><dd>2026-06-10 13:09:42</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/t-trading/index.html"><span>wscats</span><strong>T Trading</strong><small>基于维加斯通道EMA多层通道与斐波那契回撤，提供A股和加密货币短线交易的多维度结构化技术分析和明确操作建议。</small></a><a href="../../skills/verified-agent-identity/index.html"><span>obrezhniev</span><strong>Verified Agent Identity</strong><small>用于代理的去中心化身份系统。利用Billions ERC-8004和证明注册库将代理与人类身份关联。验证并生成真实可信的凭证。</small></a><a href="../../skills/pdf-smart-tool-cn/index.html"><span>huyong2023</span><strong>Pdf Smart Tool Cn</strong><small>PDF智能处理工具 v2.1 | PDF Smart Tool. 支持PDF转换、OCR识别、合并拆分、数字签名、批量处理、水印添加、加密解密。触发词：PDF、转换、识别。</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

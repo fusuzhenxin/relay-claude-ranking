@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - 股票筛选器 Skill 详情</title><meta name="description" content='统一选股技能包，整合11种策略（ROE筛选、MACD底背离、高股息、低估值、 费雪成长股、长期低位、近期放量、趋势分析、K线形态、布林带下轨、筹码集中、 现金流质量），支持单策略、多策略组合筛选。 触发词（精准触发，覆盖明确选股意图）： 按策略名：ROE选股、ROE筛选、MACD选股、MACD筛选、MACD底背离、 股息选股、高股息选股、估值选股、低估值、成长股筛选、费雪成长股、 低位放量选股、长期低位选股、近期放量、趋势选股、形态选股、K线形态筛选、 布林带选股、筹码集中选股、现金流质量 按组合意图：组合选股、筛选股票、多策略选股、综合选股、并发选股、全部策略选股 按结果要求：按ROE排名、按评分排名、按股息率排名、取交集、取并集 明确排除（这些场景应激活其他skill）： - 任何包含具体股票代码/名称的个股分析请求 - "帮我看看XX股票"、"XX公司怎么样"、"XX值不值得买" - "查一下行情"、"看资金流向"等纯数据查询'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - 股票筛选器 Skill 详情"><meta property="og:description" content='统一选股技能包，整合11种策略（ROE筛选、MACD底背离、高股息、低估值、 费雪成长股、长期低位、近期放量、趋势分析、K线形态、布林带下轨、筹码集中、 现金流质量），支持单策略、多策略组合筛选。 触发词（精准触发，覆盖明确选股意图）： 按策略名：ROE选股、ROE筛选、MACD选股、MACD筛选、MACD底背离、 股息选股、高股息选股、估值选股、低估值、成长股筛选、费雪成长股、 低位放量选股、长期低位选股、近期放量、趋势选股、形态选股、K线形态筛选、 布林带选股、筹码集中选股、现金流质量 按组合意图：组合选股、筛选股票、多策略选股、综合选股、并发选股、全部策略选股 按结果要求：按ROE排名、按评分排名、按股息率排名、取交集、取并集 明确排除（这些场景应激活其他skill）： - 任何包含具体股票代码/名称的个股分析请求 - "帮我看看XX股票"、"XX公司怎么样"、"XX值不值得买" - "查一下行情"、"看资金流向"等纯数据查询'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - 股票筛选器 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/stock-selecter/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/stock-selecter/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>无需 API Key</span></div><h1>股票筛选器</h1><p>统一选股技能包，整合11种策略（ROE筛选、MACD底背离、高股息、低估值、 费雪成长股、长期低位、近期放量、趋势分析、K线形态、布林带下轨、筹码集中、 现金流质量），支持单策略、多策略组合筛选。 触发词（精准触发，覆盖明确选股意图）： 按策略名：ROE选股、ROE筛选、MACD选股、MACD筛选、MACD底背离、 股息选股、高股息选股、估值选股、低估值、成长股筛选、费雪成长股、 低位放量选股、长期低位选股、近期放量、趋势选股、形态选股、K线形态筛选、 布林带选股、筹码集中选股、现金流质量 按组合意图：组合选股、筛选股票、多策略选股、综合选股、并发选股、全部策略选股 按结果要求：按ROE排名、按评分排名、按股息率排名、取交集、取并集 明确排除（这些场景应激活其他skill）： - 任何包含具体股票代码/名称的个股分析请求 - "帮我看看XX股票"、"XX公司怎么样"、"XX值不值得买" - "查一下行情"、"看资金流向"等纯数据查询</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->user_108ed35f</span><span><span class="material-symbols-outlined">hub</span>community</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/stock-selecter/package/index.html" download="股票筛选器.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>114.7K</dd></div><div><dt>安装</dt><dd>651</dd></div><div><dt>星标</dt><dd>103</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>stock-selecter 统一选股技能包 v3.2</h1>
+<h2>概述</h2>
+<p>将11种选股策略聚合为单一入口，支持单策略独立运行、多策略组合（AND/OR/SCORE），
+以及并发加速和 HTML 可视化报告。</p>
+<h2>可用策略</h2>
+<p>| 策略名 | 说明 | 核心条件 | 评分维度 |
+|--------|------|----------|----------|
+| <code>roe</code> | ROE盈利能力 | ROE≥15%, ROA≥5% | ROE/ROA/毛利/净利/负债率/ROE趋势 |
+| <code>macd</code> | MACD底背离 | K线下行+MACD向上+底背离+放量 | K线斜率/MACD斜率/放量倍数/RSI |
+| <code>dividend</code> | 高股息 | 股息率≥3%+连续分红3年+ROE≥8% | 股息率/ROE/连续年数/估值/派息率 |
+| <code>valuation</code> | 低估值 | PE≤25+PB≤3+PEG≤1.5+ROE≥8% | PE/PB/PEG/ROE/行业折价/PB历史分位 |
+| <code>growth</code> | 费雪成长股 | 营收/净利双增≥20%+毛利≥30% | 营收增速/利润增速/毛利率/ROE |
+| <code>low_position</code> | 长期低位 | 价格分位≤25%+RSI≤40 | 价格分位/RSI/距低点天数 |
+| <code>volume_surge</code> | 近期放量 | 放量≥2倍+RSI≤45+反弹≥3% | 放量倍数/RSI/反弹幅度/连续放量天数 |
+| <code>trend</code> | 趋势分析 | 均线多头+R²≥0.5+ADX≥25 | 趋势斜率/R²/ADX/RSI/波动率/均线排列 |
+| <code>pattern</code> | K线形态 | 命中1种+形态（双底/吞没/早晨之星等） | 命中形态数量 |
+| <code>bollinger</code> | 布林带下轨 | 股价触及布林带下轨+RSI超卖 | 触及程度/RSI/距下轨空间 |
+| <code>shareholder_concentration</code> | 筹码集中 | 股东户数连续3期减少+ROE≥8% | 累计减少幅度/持续期数/ROE |
+| <code>cashflow_quality</code> | 现金流质量 | 经营现金流≥净利润3期+商誉&lt;30% | 满足季度数/平均比率/ROE |</p>
+<h2>评分体系</h2>
+<p>所有策略统一返回 0-100 分，分数越高表示股票质量越好。
+多策略组合时，<code>score</code> 为各策略得分之和（AND 模式）或之和（OR/SCORE 模式）。</p>
+<p>评分参考基准：</p>
+<ul>
+<li>ROE  满分参考值 ≥25%</li>
+<li>毛利率满分参考值 ≥40-60%</li>
+<li>ADX  满分参考值 ≥50</li>
+<li>放量倍数满分参考值 ≥3x</li>
+</ul>
+<h2>组合模式</h2>
+<pre><code>AND   ：多策略交集（股票必须同时通过所有策略，条件最严）
+OR    ：多策略并集（通过任意一个即入选）
+SCORE ：综合评分（全部策略打分，按总分排名，最宽松）
+</code></pre>
+<h2>命令行用法</h2>
+<pre><code class="hljs language-bash"><span class="hljs-comment"># 单策略（默认 AND）</span>
+python main.py --strategy roe --roe_threshold 15
+
+<span class="hljs-comment"># 多策略交集（最严）</span>
+python main.py --strategy roe,macd,dividend --mode and
+
+<span class="hljs-comment"># 多策略并集（宽松）</span>
+python main.py --strategy roe,macd --mode or --top 50
+
+<span class="hljs-comment"># 综合评分（适合 --strategy all）</span>
+python main.py --strategy all --mode score --top 50
+
+<span class="hljs-comment"># 并发执行（8线程，适合技术面策略）</span>
+python main.py --strategy macd,trend,volume_surge --workers 8
+
+<span class="hljs-comment"># 生成 HTML 可视化报告</span>
+python main.py --strategy roe,macd,dividend --report --output_dir ~/Desktop
+
+<span class="hljs-comment"># 调试（只分析前20只）</span>
+python main.py --strategy roe,trend --<span class="hljs-built_in">limit</span> 20 --verbose
+</code></pre>
+<h2>代码调用</h2>
+<pre><code class="hljs language-python"><span class="hljs-keyword">from</span> main <span class="hljs-keyword">import</span> execute
+
+<span class="hljs-comment"># 基础用法</span>
+result = execute({<span class="hljs-string">"strategy"</span>: <span class="hljs-string">"roe"</span>, <span class="hljs-string">"roe_threshold"</span>: <span class="hljs-number">15</span>})
+
+<span class="hljs-comment"># 多策略 AND 交集</span>
+result = execute({
+    <span class="hljs-string">"strategy"</span>: <span class="hljs-string">"roe,macd,valuation"</span>,
+    <span class="hljs-string">"mode"</span>: <span class="hljs-string">"and"</span>,
+    <span class="hljs-string">"roe_threshold"</span>: <span class="hljs-number">15</span>,
+    <span class="hljs-string">"max_pe"</span>: <span class="hljs-number">20</span>,
+})
+
+<span class="hljs-comment"># 全策略综合评分，并发 + HTML</span>
+result = execute({
+    <span class="hljs-string">"strategy"</span>: <span class="hljs-string">"all"</span>,
+    <span class="hljs-string">"mode"</span>: <span class="hljs-string">"score"</span>,
+    <span class="hljs-string">"top_n"</span>: <span class="hljs-number">50</span>,
+    <span class="hljs-string">"workers"</span>: <span class="hljs-number">8</span>,
+    <span class="hljs-string">"report"</span>: <span class="hljs-literal">True</span>,
+})
+
+<span class="hljs-comment"># 策略专属参数（支持 namespace 前缀）</span>
+result = execute({
+    <span class="hljs-string">"strategy"</span>: <span class="hljs-string">"roe,valuation"</span>,
+    <span class="hljs-string">"roe.roe_threshold"</span>: <span class="hljs-number">20</span>,    <span class="hljs-comment"># ROE策略参数</span>
+    <span class="hljs-string">"valuation.max_pe"</span>: <span class="hljs-number">15</span>,     <span class="hljs-comment"># 估值策略参数</span>
+})
+</code></pre>
+<h2>返回格式</h2>
+<pre><code class="hljs language-python">{
+  <span class="hljs-string">"success"</span>: <span class="hljs-literal">True</span>,
+  <span class="hljs-string">"results"</span>: [
+    {
+      <span class="hljs-string">"ts_code"</span>: <span class="hljs-string">"000001.SZ"</span>,
+      <span class="hljs-string">"name"</span>: <span class="hljs-string">"平安银行"</span>,
+      <span class="hljs-string">"industry"</span>: <span class="hljs-string">"银行"</span>,
+      <span class="hljs-string">"score"</span>: <span class="hljs-number">78.5</span>,
+      <span class="hljs-string">"strategies_hit"</span>: [<span class="hljs-string">"roe"</span>, <span class="hljs-string">"valuation"</span>],
+      <span class="hljs-string">"scores"</span>: {<span class="hljs-string">"roe"</span>: <span class="hljs-number">45.2</span>, <span class="hljs-string">"valuation"</span>: <span class="hljs-number">33.3</span>},
+      <span class="hljs-comment"># 以下为各策略专属字段</span>
+      <span class="hljs-string">"roe"</span>: <span class="hljs-number">16.5</span>, <span class="hljs-string">"roa"</span>: <span class="hljs-number">8.2</span>, <span class="hljs-string">"gross_margin"</span>: <span class="hljs-number">35.1</span>,
+      <span class="hljs-string">"pe_ttm"</span>: <span class="hljs-number">12.3</span>, <span class="hljs-string">"pb"</span>: <span class="hljs-number">1.1</span>, <span class="hljs-string">"peg"</span>: <span class="hljs-number">0.74</span>,
+    },
+    ...
+  ],
+  <span class="hljs-string">"count"</span>: <span class="hljs-number">42</span>,
+  <span class="hljs-string">"message"</span>: <span class="hljs-string">"[stock-selecter] AND 模式，耗时 89.3s"</span>,
+  <span class="hljs-string">"metadata"</span>: {
+    <span class="hljs-string">"strategies_used"</span>: [<span class="hljs-string">"roe"</span>, <span class="hljs-string">"valuation"</span>],
+    <span class="hljs-string">"mode"</span>: <span class="hljs-string">"and"</span>,
+    <span class="hljs-string">"execution_time"</span>: <span class="hljs-number">89.3</span>,
+    <span class="hljs-string">"per_strategy_counts"</span>: {<span class="hljs-string">"roe"</span>: <span class="hljs-number">312</span>, <span class="hljs-string">"valuation"</span>: <span class="hljs-number">185</span>},
+    <span class="hljs-string">"saved_files"</span>: {
+      <span class="hljs-string">"json"</span>: <span class="hljs-string">"/path/to/..."</span>,
+      <span class="hljs-string">"csv"</span>:  <span class="hljs-string">"/path/to/..."</span>,
+      <span class="hljs-string">"html"</span>: <span class="hljs-string">"/path/to/..."</span>,
+    }
+  }
+}
+</code></pre>
+<h2>参数说明</h2>
+<h3>公共参数</h3>
+<p>| 参数 | 默认 | 说明 |
+|------|------|------|
+| <code>strategy</code> | <code>roe</code> | 策略名，逗号分隔，<code>all</code>=全部 |
+| <code>mode</code> | <code>and</code> | <code>and</code>/<code>or</code>/<code>score</code> |
+| <code>top_n</code> | <code>0</code> | 结果截断（0=不限） |
+| <code>workers</code> | <code>1</code> | 并发线程数（&gt;1启用并发） |
+| <code>report</code> | <code>False</code> | 是否生成 HTML 报告 |
+| <code>save</code> | <code>True</code> | 是否保存 JSON/CSV |
+| <code>output_dir</code> | <code>自动</code> | 输出目录 |</p>
+<h3>各策略专属参数</h3>
+<p><strong>ROE (<code>roe</code>)</strong></p>
+<pre><code>roe_threshold=15.0      # ROE 最低阈值（%）
+roa_threshold=5.0      # ROA 最低阈值（%）
+include_roa=True        # 是否同时筛选 ROA
+min_report_periods=4   # 最少财报期数
+</code></pre>
+<p><strong>MACD (<code>macd</code>)</strong></p>
+<pre><code>k_slope_max=0.0         # K线斜率上限（正值=向上）
+k_r2_min=0.3            # K线趋势 R² 下限
+macd_slope_min=0.0      # MACD 斜率下限（正值=向上）
+macd_r2_min=0.2         # MACD 趋势 R² 下限
+require_divergence=True # 要求底背离
+require_volume_surge=True# 要求放量
+volume_surge_weeks=5    # 放量对比周数
+volume_surge_threshold=1.5 # 放量倍数阈值
+</code></pre>
+<p><strong>股息 (<code>dividend</code>)</strong></p>
+<pre><code>min_dv_ratio=3.0        # 最低股息率（%）
+min_consecutive_years=3 # 最少连续分红年数
+min_roe=8.0             # 最低 ROE（%）
+max_pe=30               # PE 上限
+</code></pre>
+<p><strong>估值 (<code>valuation</code>)</strong></p>
+<pre><code>max_pe=25.0             # PE 上限
+max_pb=3.0             # PB 上限
+max_peg=1.5            # PEG 上限（&lt;1为低估）
+industry_discount=0.85  # 行业基准折扣
+min_roe=8.0            # 最低 ROE（%）
+</code></pre>
+<p><strong>成长股 (<code>growth</code>)</strong></p>
+<pre><code>min_revenue_growth=20.0   # 营收增速下限（%）
+min_profit_growth=20.0   # 净利润增速下限（%）
+min_gross_margin=30.0     # 毛利率下限（%）
+min_consecutive_quarters=3# 连续净利润正增长季度数
+min_roe=12.0             # 最低 ROE（%）
+</code></pre>
+<p><strong>长期低位 (<code>low_position</code>)</strong></p>
+<pre><code>lookback_days=250       # 历史价格窗口
+low_position_pct=25.0  # 底部分位阈值（%）
+rsi_max=40.0           # RSI 上限
+rsi_window=14          # RSI 计算周期
+data_period_years=2     # 数据拉取年数
+</code></pre>
+<p><strong>近期放量 (<code>volume_surge</code>)</strong></p>
+<pre><code>volume_surge_ratio=2.0   # 放量倍数阈值
+volume_avg_days=20        # 均量计算周期
+rsi_max=45.0            # RSI 上限
+rebound_pct_min=3.0     # 最小反弹幅度（%）
+rebound_days=5          # 反弹检测窗口
+price_change_max=10.0  # 当日涨幅上限（%）
+data_period_years=1     # 数据拉取年数
+</code></pre>
+<p><strong>趋势 (<code>trend</code>)</strong></p>
+<pre><code>ma_short=5             # 短期均线周期
+ma_mid=20              # 中期均线周期
+ma_long=60             # 长期均线周期
+trend_r2_min=0.5       # 趋势 R² 下限
+adx_min=25.0           # ADX 趋势强度下限
+require_ma_bullish=True # 要求均线多头排列
+</code></pre>
+<p><strong>形态 (<code>pattern</code>)</strong></p>
+<pre><code>detect_double_bottom=True
+detect_head_shoulders_bottom=True
+detect_flag_breakout=True
+detect_golden_cross=True
+detect_morning_star=True
+detect_bullish_engulfing=True
+detect_cup_handle=True
+min_pattern_score=1    # 最少命中形态数
+</code></pre>
+<p><strong>布林带下轨 (<code>bollinger</code>)</strong></p>
+<pre><code>bb_window=20           # 布林带周期
+bb_std=2.0            # 标准差倍数
+rsi_max=45.0          # RSI 上限
+rsi_window=14         # RSI 周期
+lookback_days=120     # 回看天数
+price_change_max=9.0  # 当日涨幅上限（排除涨停）
+</code></pre>
+<p><strong>筹码集中 (<code>shareholder_concentration</code>)</strong></p>
+<pre><code>min_consecutive_quarters=3  # 连续减少季度数
+max_holder_growth=-5.0     # 最大季度增长上限
+min_roe=8.0               # 最低ROE
+data_period_quarters=8      # 数据拉取期数
+</code></pre>
+<p><strong>现金流质量 (<code>cashflow_quality</code>)</strong></p>
+<pre><code>min_match_quarters=3      # 经营现金流&gt;=净利润的季度数
+total_periods=4            # 检测总期数
+min_cashflow_ratio=0.8   # 经营现金流/净利润最小比率
+min_roe=8.0              # 最低ROE
+max_goodwill_pct=30.0    # 商誉/净资产上限（%）
+</code></pre>
+<h2>输出文件</h2>
+<p>自动保存到 <code>/Volumes/Alan HD/股票筛选/</code>（Mac 外置硬盘），或指定目录：</p>
+<ul>
+<li><code>screener_{策略}_{时间}.json</code> — 完整原始数据</li>
+<li><code>screener_{策略}_{时间}.csv</code> — 表格格式</li>
+<li><code>选股报告_{时间}.html</code> — 可交互可视化报告（需 <code>--report</code>）</li>
+</ul>
+<h2>目录结构</h2>
+<pre><code>stock-selecter/
+├── main.py              ← 统一入口（CLI + execute()）
+├── SKILL.md             ← 本文件
+├── config.json          ← 默认配置
+├── strategies/
+│   ├── base.py          ← 抽象基类（含并发执行引擎）
+│   ├── roe.py
+│   ├── macd.py
+│   ├── dividend.py
+│   ├── valuation.py
+│   ├── growth.py
+│   ├── low_position.py
+│   ├── volume_surge.py
+│   ├── trend.py
+│   ├── pattern.py
+│   ├── bollinger.py       ← v3.2 新增
+│   ├── shareholder_concentration.py  ← v3.2 新增
+│   └── cashflow_quality.py          ← v3.2 新增
+└── utils/
+    ├── loader.py        ← 共享库动态加载
+    └── report.py        ← HTML 报告生成器
+</code></pre>
+<h2>并发说明</h2>
+<ul>
+<li><code>workers=1</code>（默认）：串行执行，稳定可靠</li>
+<li><code>workers&gt;1</code>：ThreadPoolExecutor 并发，<strong>适合 IO 密集型</strong>（大量 API 调用等待）</li>
+<li>MACD/趋势/放量等技术面策略建议开启并发（<code>--workers 8</code>）</li>
+<li>ROE/股息/估值等财务面策略数据量小，并发收益有限</li>
+<li>建议并发数不超过 16，避免触发 API 限流</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note"><span class="material-symbols-outlined">key_off</span><div><h2>API Key 说明</h2><p>这个 Skill 标记为无需 API Key。运行前仍建议查看 Skill 介绍，确认是否有可选环境变量或其它配置说明。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>3.2.0</dd></div><div><dt>Skill 文件</dt><dd>24</dd></div><div><dt>未压缩大小</dt><dd>149.5 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:58:23</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

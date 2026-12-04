@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/0p31lqpfu-9.8.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>AI工具的“整合之道”：如何让多个AI协同工作，而不是各自为战 - 金大哥</title><meta name="description" content="电脑上开着6个AI标签页，却还在手动复制粘贴？本文提出三种协作模式（接力/并行/裁判）、实战案例，以及n8n等自动化工具，帮你把散落的AI组建成一支“数字团队”，让1+1&amp;gt;2。
+
+"><meta name="keywords" content="AI工具整合， 多AI协同， AI工作流"><meta property="og:title" content="AI工具的“整合之道”：如何让多个AI协同工作，而不是各自为战 - 金大哥"><meta property="og:description" content="电脑上开着6个AI标签页，却还在手动复制粘贴？本文提出三种协作模式（接力/并行/裁判）、实战案例，以及n8n等自动化工具，帮你把散落的AI组建成一支“数字团队”，让1+1&amp;gt;2。
+
+"><meta property="og:site_name" content="金大哥"><meta property="og:image" content="../../og-default.png"><meta property="og:type" content="article"><meta property="article:published_time" content="2026-03-05T22:08:10.000Z"><meta property="article:modified_time" content="2026-03-05T22:08:10.000Z"><meta property="article:section" content="AI 效率办公教程"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI工具的“整合之道”：如何让多个AI协同工作，而不是各自为战 - 金大哥"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/5561/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/archives/5561/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="active" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="wordpress-page wordpress-article-page"><div class="wordpress-container wordpress-layout"><article class="wordpress-main-column"><nav class="wordpress-breadcrumb" aria-label="面包屑"><a href="../../index.html">首页</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><a href="../../category/ai-productivity-office-tutorials/index.html">AI 效率办公教程</a><span class="wordpress-breadcrumb-sep" aria-hidden="true">/</span><span class="wordpress-breadcrumb-current" aria-current="page">AI工具的“整合之道”：如何让多个AI协同工作，而不是各自为战</span></nav><header class="wordpress-article-header"><h1>AI工具的“整合之道”：如何让多个AI协同工作，而不是各自为战</h1><div class="wordpress-article-meta"><p class="wordpress-kicker">AI 知识库</p><time datetime="2026-03-06 06:08:10"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>2026年3月6日</time><span><span class="material-symbols-outlined" aria-hidden="true">visibility</span>1611<!-- --> <!-- -->次浏览</span></div><p class="wordpress-excerpt">下午三点，产品经理林薇的电脑屏幕上开着六个标签页：Perplexity在搜资料，Claude在分析数据，ChatGPT在写方案初稿，Midjourney在生成配图，NotebookLM在整理参考文献，还有一个刚打开的Gemi...</p></header><div class="wordpress-content"><!-- wp:image {"id":5564,"sizeSlug":"full","linkDestination":"none"} -->
+<figure><img src="../../assets/letters/02aa629c8b16.png" alt=""></figure>
+<!-- /wp:image -->
+
+<!-- wp:quote -->
+<blockquote><!-- wp:paragraph -->
+<p>下午三点，产品经理林薇的电脑屏幕上开着六个标签页：Perplexity在搜资料，Claude在分析数据，ChatGPT在写方案初稿，Midjourney在生成配图，NotebookLM在整理参考文献，还有一个刚打开的Gemini，她还没想好用它干什么。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>她在这六个窗口间来回切换，像一只忙碌的蜜蜂。一个小时后，资料有了，分析有了，方案有了，图也有了——但它们各自待在各自的窗口里，像六个素不相识的陌生人。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>她突然意识到一个问题：<strong>我拥有六个AI，但我没有一个“团队”。</strong></p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:paragraph -->
+<p>这不是你一个人的困境。2026年的一项调查显示：<strong>深度AI用户平均每周使用4.7个不同工具，但只有12%的人建立了跨工具的协作流程</strong>。大多数人处于“工具多但效率没涨”的状态。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>今天，我们不聊单个工具怎么用，只聊一件事：怎么让你的AI们“组队作战”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>01 为什么需要“AI团队”？</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>先想一个问题：如果你手下有六个实习生，你会让他们各自为战，还是给他们分工？</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当然是分工。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>AI也一样。2026年的真相是：<strong>没有一个AI是万能的，但每个AI都有自己最擅长的那个维度</strong>。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>我实测整理了一份主流AI的“能力剖面”：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul><!-- wp:list-item -->
+<li><strong>Perplexity</strong>：资料搜索和事实核查能力最强，适合做“侦察兵”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Claude</strong>：长文档分析和逻辑推理最细腻，适合做“参谋”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>ChatGPT</strong>：创意生成和文案写作最灵活，适合做“主笔”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Midjourney</strong>：图像生成质量最高，适合做“美工”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>NotebookLM</strong>：基于个人资料库的问答最准确，适合做“档案员”</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Gemini</strong>：多模态理解和工具调用能力最强，适合做“联络员”</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>让侦察兵去写文案，让主笔去搜资料，不是不行，是浪费。<strong>真正高效的用法，是让它们各司其职，然后串联起来。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>02 三种经典协作模式</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>根据一年多来的实践，我总结出三种最实用的多AI协作模式：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>模式一：接力模式——流水线作业</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>这是最简单也最常用的模式：A的输出，是B的输入；B的输出，是C的输入。像工厂里的流水线。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>实战案例：做一份竞品分析报告</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第一棒（侦察兵-Perplexity）</strong>：<br>“帮我搜集A、B、C三家竞品的最新动态，包括产品更新、定价策略、用户评价。输出格式：按公司分类，每条信息带来源链接。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Perplexity返回一份带引用的资料包。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第二棒（参谋-Claude）</strong>：<br>“这是Perplexity搜集的竞品资料。请分析三家公司的差异化策略、各自的优劣势，以及对我们产品的启示。输出格式：先用三段概括核心洞察，再附详细分析。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Claude输出一份结构清晰的分析报告。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第三棒（主笔-ChatGPT）</strong>：<br>“这是Claude的分析报告。请基于它写一份面向管理层的竞品分析PPT文案，每页要点不超过三点，语言简洁有力，最后加一页行动建议。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ChatGPT输出可直接用的PPT文案。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>整个过程，我只需要在每棒结束时把输出复制给下一个AI。三个AI接力，两小时的工作压缩到二十分钟。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>模式二：并行模式——多路同时推进</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>有些任务的不同模块之间没有依赖关系，可以同时进行，最后整合。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>实战案例：做一个新品发布物料包</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>美工（Midjourney）</strong>：生成海报主视觉<br><strong>主笔（ChatGPT）</strong>：写公众号推文<br><strong>参谋（Claude）</strong>：准备FAQ话术<br><strong>助理（ElevenLabs）</strong>：生成短视频配音</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>三十分钟后，四路同时完成。我只需要把它们组装起来。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3>模式三：裁判模式——让AI评AI</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>这个模式最反常识，但也最有效：<strong>用一个AI评估另一个AI的输出</strong>。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>实战案例：优化一份重要邮件</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第一轮（主笔-ChatGPT）</strong>：写初稿<br><strong>第二轮（裁判-Claude）</strong>：<br>“这是ChatGPT写的邮件初稿。请从三个角度评估：语气是否合适？逻辑是否清晰？有没有更好的表达方式？给出具体修改建议。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Claude指出：“第二段语气略生硬，建议加一个过渡句；结尾的行动呼吁不够明确，建议直接给出截止时间。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第三轮（执行-ChatGPT）</strong>：“根据Claude的建议修改。”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>结果：比单用ChatGPT反复调教三轮的效果还好。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>03 进阶：用自动化工具搭建“AI流水线”</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>手动复制粘贴虽然能用，但次数多了也烦。2026年，已经有工具可以让AI们自动“对话”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>n8n</strong>（<a href="https://n8n.io/" target="_blank" rel="noreferrer noopener">https://n8n.io</a>）是我最常用的自动化平台。它是一个开源的工作流工具，可以连接几百个不同的应用和服务——包括各种AI的API。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>我建了一条“每日简报”流水线：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true,"start":1} -->
+<ol><!-- wp:list-item -->
+<li><strong>触发器</strong>：每天早上8点自动启动</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Perplexity</strong>：搜索我关注的三个领域的最新动态</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Claude</strong>：把搜索结果总结成300字简报</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>ChatGPT</strong>：把简报改写成适合发到团队群的语气</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Slack</strong>：自动发到指定的频道</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>全程无人干预，每天准时送达。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Zapier</strong>（<a href="https://zapier.com/" target="_blank" rel="noreferrer noopener">https://zapier.com</a>）和<strong>Make</strong>（<a href="https://www.make.com/" target="_blank" rel="noreferrer noopener">https://www.make.com</a>）是更易上手的选择，不需要写代码，通过图形界面就能搭建自动化流程。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>一个实用场景：把Notion里新加的文档，自动推给NotebookLM学习，然后发通知给我。这样我的“知识库AI”永远是最新状态。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>04 实战：从零到一搭建你的“AI团队”</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>如果你之前没试过多AI协作，可以从这个最小可行流程开始：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第一步：选定一个“核心枢纽”</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>选一个你最常用的AI作为“队长”，通常是ChatGPT或Claude，因为它们最灵活。所有任务从它开始，由它判断需要调用哪些“队员”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第二步：建一个“队员档案”</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>在队长的记忆里（或你的笔记里）存一份文档：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>text</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:preformatted -->
+<pre>【我的AI团队】
+- Perplexity：擅长搜资料，用它的场景是……
+- Midjourney：擅长画图，提示词要包含……
+- NotebookLM：擅长处理我的私人文档，用它的方法是……
+- 调用方式：需要时，我会把输出复制给你，你继续处理</pre>
+<!-- /wp:preformatted -->
+
+<!-- wp:paragraph -->
+<p>这样队长就知道怎么和你配合。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第三步：从一个简单任务开始试</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>比如：让Perplexity搜资料→让Claude分析→让ChatGPT写摘要。手动跑一遍，感受一下“接力”的感觉。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>第四步：逐步固化常用流程</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>把那些反复用的流程（写周报、做调研、改方案）固化成“指令模板”。以后每次直接复制模板，替换核心内容就行。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2>05 一个反常识的视角</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>最后，我想给你一个反常识的观点：</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>最好的AI协同，是你感觉不到在切换。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>当你熟悉了每个AI的特长，建立了固定的协作流程，甚至用自动化工具把重复环节跑通之后，会发生一件事：你不再想“这个任务该用哪个AI”，而是直接想“这个任务该怎么完成”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>AI们变成了你思维的外延，而不是你面前的一个个对话框。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>就像你不会想“我现在要用食指打字”，你只是想“把这句话写出来”，手指自动就动了。当AI团队磨合到位，它们也会变成你的“数字手指”。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>下午五点，林薇关掉那六个标签页，打开n8n开始搭她的第一条自动化流程。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>她给这条流程起了个名字：<strong>“调研-分析-输出”流水线</strong>。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>她知道，从明天开始，那些来回切换的半个小时，可以省下来了。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>窗外，无数人的屏幕上还开着密密麻麻的AI标签页。每一个标签页背后，都是一个孤军奋战的AI，和一个在它们之间来回奔波的自己。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>而你已经知道，该让它们组队了。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>工具清单</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure><table><thead><tr><th>工具</th><th>用途</th><th>地址</th></tr></thead><tbody><tr><td>n8n</td><td>开源自动化工作流</td><td><a href="https://n8n.io/" target="_blank" rel="noreferrer noopener">https://n8n.io</a></td></tr><tr><td>Zapier</td><td>易上手的自动化平台</td><td><a href="https://zapier.com/" target="_blank" rel="noreferrer noopener">https://zapier.com</a></td></tr><tr><td>Make</td><td>可视化流程搭建</td><td><a href="https://www.make.com/" target="_blank" rel="noreferrer noopener">https://www.make.com</a></td></tr><tr><td>Perplexity</td><td>资料搜索与事实核查</td><td><a href="https://www.perplexity.ai/" target="_blank" rel="noreferrer noopener">https://www.perplexity.ai</a></td></tr><tr><td>Claude</td><td>长文档分析与推理</td><td><a href="https://claude.ai/" target="_blank" rel="noreferrer noopener">https://claude.ai</a></td></tr><tr><td>ChatGPT</td><td>创意与文案生成</td><td><a href="https://chat.openai.com/" target="_blank" rel="noreferrer noopener">https://chat.openai.com</a></td></tr><tr><td>NotebookLM</td><td>个人资料库问答</td><td><a href="https://notebooklm.google/" target="_blank" rel="noreferrer noopener">https://notebooklm.google</a></td></tr></tbody></table></figure>
+<!-- /wp:table --></div><section class="wordpress-related" aria-label="相关工具与模型"><h2>相关工具与模型</h2><div class="wordpress-article-tags"><a class="wordpress-category-tag" href="../../recommendations/index.html">API 中转站推荐</a><a class="wordpress-category-tag" href="../../model-prices/index.html">模型价格对比</a></div></section><section class="wordpress-related" aria-label="相关文章"><h2>相关文章</h2><div class="wordpress-related-grid"><a class="wordpress-related-card" href="../../archives/5732/index.html"><strong>用AI做Excel图表：从数据到可视化，一套自动出图的方案</strong><span>你每周做图表要花多少时间 先说我自己的数据。每周五要做一份销售周报，四个区域、八条产品线、十来个指标。每张图都得调坐标轴、改配色、调图例位置。做了一年，能背出每一步的菜单路径，但...</span></a><a class="wordpress-related-card" href="../../archives/5728/index.html"><strong>AI做“会议纪要”的进阶玩法：不只是转录，从信息堆里自动提炼结论</strong><span>你有没有过这种经历：开会时开了录音，会后用AI转成了文字，拿到一份几十页的逐字稿。然后你盯着这份稿子，不知道该从哪看起。有人问“今天决定了什么”，你还是得从头翻一遍。你发现，转录不...</span></a><a class="wordpress-related-card" href="../../archives/5710/index.html"><strong>《我常用的8款AI工具：哪些还在用、哪些已经弃了》</strong><span>这两年多，我试过的AI工具大概有四十多个。有些只用了一次就再也没打开，有些坚持用了一周还是放弃了，最后真正留在日常工作流里的，也就那么几个。 今天不聊虚的，就说说我真实的使用习惯——...</span></a><a class="wordpress-related-card" href="../../archives/5691/index.html"><strong>用AI做婚礼筹备：从预算分配到流程设计，一套新人的省心方案</strong><span>晚上十点，林薇和未婚夫对着Excel表格发呆。婚庆公司报价8万，他们不知道哪些该砍、哪些该留。酒店、摄影、化妆、司仪……每项都不便宜，但又不知道是不是“值这个价”。他们已经吵了两架了。 她...</span></a><a class="wordpress-related-card" href="../../archives/5653/index.html"><strong>用AI做个人财务管理：从记账分析到预算规划，一套省心的理财助手方案</strong><span>晚上十点，林薇对着手机银行里的账单发愁。这个月又没存下钱，明明没买大件，钱就是不见了。她翻了翻消费记录：奶茶、外卖、打车、会员续费……每一笔都不多，加起来吓人。 她下决心记账。三天...</span></a><a class="wordpress-related-card" href="../../archives/5644/index.html"><strong>用AI养宠：从健康监测到行为训练，一套铲屎官的智能助手方案</strong><span>凌晨两点，林薇被猫的呕吐声惊醒。她跑过去看，地上有一小滩黄水。猫蹲在旁边，精神看起来还行。她拍了张照片，在宠物群里问：“这是吐毛球还是生病了？”群里有人说没事，有人说赶紧去医院。...</span></a></div></section><nav class="wordpress-adjacent-nav" aria-label="上一篇和下一篇文章"><a class="wordpress-adjacent-post" href="../../archives/5557/index.html"><span>上一篇</span><strong>如何让AI写的文章更像你：一份可复用的个人风格注入指南</strong></a><a class="wordpress-adjacent-post" href="../../archives/5565/index.html"><span>下一篇</span><strong>实测8款小众但好用的AI工具：从音乐生成到视频剪辑，总有一款你用得着</strong></a></nav></article><aside class="wordpress-sidebar" aria-label="WordPress 文章侧边栏"><section class="wordpress-sidebar-card" aria-labelledby="wordpress-latest-posts-title"><h2 id="wordpress-latest-posts-title"><span class="material-symbols-outlined" aria-hidden="true">schedule</span>最新文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/5753/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做读书笔记：从划线段落到知识卡片，一套读过的书不白读的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5750/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI写年终总结：从数据梳理到亮点提炼，一套让领导眼前一亮的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5747/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做投诉维权：从客服话术到12315投诉，一套让商家认真处理你的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5744/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做活动复盘：从会议记录到改进清单，一套让下次活动更好的方案</span></a><a class="wordpress-sidebar-link" href="../../archives/5741/index.html"><span class="wordpress-sidebar-dot" aria-hidden="true"></span><span class="wordpress-sidebar-link-title">用AI做装修预算：从半包全包到主材选购，一套开工前就能避坑的方案</span></a></div></section><section class="wordpress-sidebar-card" aria-labelledby="wordpress-popular-posts-title"><h2 id="wordpress-popular-posts-title"><span class="material-symbols-outlined" aria-hidden="true">leaderboard</span>热门文章</h2><div class="wordpress-sidebar-list"><a class="wordpress-sidebar-link" href="../../archives/1153/index.html"><span class="wordpress-sidebar-rank">01</span><span class="wordpress-sidebar-link-title">夸克AI新媒体文章：智能文章创作，一键发布新体验</span><small>73,383 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3081/index.html"><span class="wordpress-sidebar-rank">02</span><span class="wordpress-sidebar-link-title">即创平台 - 一站式智能创意生产与管理</span><small>61,020 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/4299/index.html"><span class="wordpress-sidebar-rank">03</span><span class="wordpress-sidebar-link-title">SayloAI：解锁AI角色故事聊天的奇妙世界</span><small>58,943 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/3217/index.html"><span class="wordpress-sidebar-rank">04</span><span class="wordpress-sidebar-link-title">Noiz AI：AI驱动的语音合成技术</span><small>58,777 次浏览</small></a><a class="wordpress-sidebar-link" href="../../archives/1783/index.html"><span class="wordpress-sidebar-rank">05</span><span class="wordpress-sidebar-link-title">Fish Audio：AI文本转语音和声音克隆工具</span><small>51,800 次浏览</small></a></div></section><section class="wordpress-sidebar-card wordpress-history-card" aria-labelledby="wordpress-reading-history-title"><h2 id="wordpress-reading-history-title"><span class="material-symbols-outlined" aria-hidden="true">history</span>浏览历史</h2><p class="wordpress-sidebar-empty">暂无浏览记录</p></section></aside></div></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>

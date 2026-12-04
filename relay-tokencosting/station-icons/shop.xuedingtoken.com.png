@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loading</title>
+  <script>
+    (() => {
+      const cacheKey = 'dujiao_site_branding'
+      const locale = localStorage.getItem('locale') || 'zh-CN'
+      const apiBaseUrl = '%VITE_API_BASE_URL%'
+      const defaultProjectLogoFile = 'dj' + '.svg'
+      const isDefaultProjectLogo = (path) => {
+        const value = String(path || '').trim().split('?')[0].split('#')[0].toLowerCase()
+        return value.endsWith(`/${defaultProjectLogoFile}`) || value === defaultProjectLogoFile
+      }
+      const normalizeImageUrl = (path) => {
+        if (typeof path !== 'string' || !path.trim()) return ''
+        const value = path.trim()
+        if (isDefaultProjectLogo(value)) return ''
+        if (/^https?:\/\//i.test(value) || value.startsWith('data:') || value.startsWith('blob:')) return value
+        return `${apiBaseUrl}${value.startsWith('/') ? value : `/${value}`}`
+      }
+      const applyIcon = (href) => {
+        if (!href) return
+        document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach((link) => link.remove())
+        ;['icon', 'shortcut icon', 'apple-touch-icon'].forEach((rel) => {
+          const link = document.createElement('link')
+          link.rel = rel
+          link.href = href
+          document.head.appendChild(link)
+        })
+      }
+      try {
+        const raw = localStorage.getItem(cacheKey)
+        if (!raw) return
+        const branding = JSON.parse(raw)
+        const seoTitle = branding?.seo?.title?.[locale]
+        const siteName = branding?.brand?.site_name
+        const iconUrl = normalizeImageUrl(branding?.brand?.favicon_url || branding?.brand?.logo_url)
+        const title = typeof seoTitle === 'string' && seoTitle.trim()
+          ? seoTitle.trim()
+          : (typeof siteName === 'string' && siteName.trim() ? siteName.trim() : '')
+        if (title) {
+          document.title = title
+        }
+        applyIcon(iconUrl)
+      } catch (error) {
+        console.warn('Failed to apply cached site branding:', error)
+      }
+    })()
+  </script>
+  <script data-cfasync="false" type="module" crossorigin src="/assets/index-DWk1c7pP.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/vendor-vue-IUbcDoXI.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-D-pgIY-g.css">
+</head>
+
+<body>
+  <div id="app"></div>
+</body>
+
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="h-full antialiased" data-scroll-behavior="smooth"><head><meta name="replica-site" content="jindage-com"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../_next/static/chunks/0f86a1xat.xen.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/02qd~8s~0uljz.css" data-precedence="next"><link rel="stylesheet" href="../../_next/static/chunks/107orqm7dbzji.css" data-precedence="next"><link rel="preload" href="../../_next/static/chunks/0g_axrgsvf3-2.css" as="style"><title>金大哥 - B站个人主页视频采集 Skill 详情</title><meta name="description" content='B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点"时使用本 skill。提交 space.bilibili.com/&lt;数字ID&gt; 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。'><meta name="keywords" content="API 中转站检测,AI 中转站推荐,Key 可用性检测,OpenAI 兼容接口,API 价格计算"><meta property="og:title" content="金大哥 - B站个人主页视频采集 Skill 详情"><meta property="og:description" content='B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点"时使用本 skill。提交 space.bilibili.com/&lt;数字ID&gt; 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。'><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="金大哥 - B站个人主页视频采集 Skill 详情"><meta name="twitter:description" content="金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。"><meta name="twitter:image" content="../../og-default.png"><link rel="icon" href="../../favicon_92438fd7.ico" sizes="256x256" type="image/x-icon"><link rel="stylesheet" href="../../css/extra.css"><link rel="canonical" href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/b-profile/">
+<meta property="og:url" content="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/skills/b-profile/">
+</head><body class="min-h-full flex flex-col"><script src="/relay-claude-ranking/relay-jindage/pages-runtime.js"></script><div hidden=""><!--$--><!--/$--></div><div class="app-shell"><header class="site-header site-header-transparent"><div class="site-nav app-container"><div class="nav-left"><a class="brand-link" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><div class="brand-name">金大哥</div></a><nav class="main-nav"><a class="" href="../../index.html">首页</a><a class="" href="../../recommendations/index.html">中转站推荐</a><a class="" href="../../model-prices/index.html">价格参考</a><a class="" href="../../models/wiki/index.html">模型百科</a><a class="active" href="../../skills/index.html">Skill 资源</a><a class="" href="../../mcp/index.html">MCP 服务</a><a class="" href="../../submit/index.html">提交收录</a><a class="" href="../../category/index.html">知识库</a><a class="" href="../../links/index.html">AI 工具库</a><div class="tool-menu"><button type="button" class="tool-trigger">工具<span class="material-symbols-outlined">expand_more</span></button><div class="tool-dropdown"><a class="tool-dropdown-link" href="../../connection-diagnosis/index.html"><span class="material-symbols-outlined">account_tree</span><span>AI API 连接诊断</span></a><a class="tool-dropdown-link" href="../../status/index.html"><span class="material-symbols-outlined">monitoring</span><span>AI API 状态</span></a><a class="tool-dropdown-link" href="../../models/compare/index.html"><span class="material-symbols-outlined">compare_arrows</span><span>大模型横向对比</span></a><a class="tool-dropdown-link" href="../../calculator/rate-limit/index.html"><span class="material-symbols-outlined">speed</span><span>RPM / TPM 并发计算器</span></a><a class="tool-dropdown-link" href="../../api-compatibility/index.html"><span class="material-symbols-outlined">science</span><span>API 兼容性测试</span></a><a class="tool-dropdown-link" href="../../errors/index.html"><span class="material-symbols-outlined">bug_report</span><span>错误码解释器</span></a><a class="tool-dropdown-link" href="../../calculator/index.html"><span class="material-symbols-outlined">calculate</span><span>价格计算器</span></a><a class="tool-dropdown-link" href="../../key-check/index.html"><span class="material-symbols-outlined">shield_lock</span><span>检测 Key 可用性</span></a><a class="tool-dropdown-link" href="../../billing-audit/index.html"><span class="material-symbols-outlined">receipt_long</span><span>缓存账单核对</span></a><a class="tool-dropdown-link" href="../../claude-cn-check/index.html"><span class="material-symbols-outlined">travel_explore</span><span>检测 Claude 中国用户</span></a><a class="tool-dropdown-link" href="../../history/index.html"><span class="material-symbols-outlined">history</span><span>最近检测历史</span></a></div></div></nav></div><div class="nav-actions"><div class="contact-menu"><a class="contact-link" href="mailto:2201219073@qq.com">QQ 2201219073</a></div><div class="nav-divider"></div><div class="lang-switch"><button type="button" class="">EN</button><button type="button" class="active">中文</button></div><button type="button" class="mobile-menu-toggle" aria-label="打开导航菜单" aria-expanded="false"><span class="material-symbols-outlined">menu</span></button></div></div></header><main class="skill-detail-page app-container"><a class="skill-back-link" href="../../skills/index.html">← <!-- -->返回 Skill 列表</a><section class="skill-detail-hero"><div><div class="skill-title-card"><span class="skill-title-icon material-symbols-outlined">extension</span><div><div class="skill-detail-kicker"><span>分类<!-- -->: <!-- -->数据与分析</span><span>需要 API Key</span></div><h1>B站个人主页视频采集</h1><p>B站UP主主页投稿采集工具。当用户需要采集某个 B站 UP主/博主主页下的投稿视频列表——标题、简介、播放量、弹幕、评论数、封面、发布时间、视频链接，导出投稿 CSV（Excel 直开），或提到"B站主页采集/UP主投稿/博主作品列表/达人稿件盘点"时使用本 skill。提交 space.bilibili.com/&lt;数字ID&gt; 主页链接，由内网浏览器节点真人翻页采集，按页计费（一页约 42 条 = 5 点数，注册送 10 点）。适合竞品/达人内容盘点、选题调研、UP主更新监测、投放选号等场景。</p></div></div><div class="skill-detail-toolbar"><div class="skill-detail-meta-row"><span><span class="material-symbols-outlined">person</span>作者<!-- -->: <!-- -->u_bf7e074f</span><span><span class="material-symbols-outlined">hub</span>enterprise</span></div><div class="skill-detail-actions"><a class="primary-link" href="../../api/skills/b-profile/package/index.html" download="B站个人主页视频采集.zip"><span class="material-symbols-outlined">download</span>下载资源包</a></div></div></div><aside class="skill-score-card skill-signal-card"><span>使用信号</span><dl><div><dt>下载</dt><dd>73.4K</dd></div><div><dt>安装</dt><dd>0</dd></div><div><dt>星标</dt><dd>0</dd></div></dl></aside></section><section class="skill-detail-layout"><article class="skill-readme-panel"><div class="skill-panel-head"><button type="button" class="active"><span class="material-symbols-outlined">article</span>Skill 介绍</button><button type="button" class=""><span class="material-symbols-outlined">download</span>安装</button><button type="button" class=""><span class="material-symbols-outlined">folder</span>Skill 文件</button></div><div class="skill-readme-content"><h1>B站UP主主页投稿采集 Skill（b-profile）</h1>
+<h2>AI 调用来源参数（必填）</h2>
+<p>所有会访问后端 API 的命令必须携带 <code>--skill-name b-profile</code> 和 <code>--ai-entry &lt;AI工具标识&gt;</code>（例如 <code>claude-code</code>、<code>codex</code>、<code>workbuddy</code>）。IP 无需传递，由服务端自动获取。首次缺参会告警放行，第二次起拒绝。</p>
+<p>示例：<code>node cli.js quota --skill-name b-profile --ai-entry claude-code</code>。</p>
+<p>封装「小红书能力平台」（FastAPI，<code>/api/v1</code>）的 CLI，供 AI agent 调用：提交 B站 UP主主页链接 → 平台调度内网浏览器节点打开主页并<strong>点分页器翻页</strong>，拦截官方投稿接口（<code>x/space/wbi/arc/search</code>）响应 → 采集投稿视频列表。</p>
+<ul>
+<li><strong>能采什么</strong>：投稿视频的标题、简介、播放量（<code>view_count</code>）、弹幕（<code>danmaku_count</code>）、评论数（<code>comment_count</code>）、封面、发布时间、BV 号与视频链接、UP 主昵称。</li>
+<li><strong>不返回</strong>：收藏/点赞/分享/投币（B站投稿接口不返回这四项，对应列为空串）。</li>
+<li><strong>适用场景</strong>：竞品/达人内容盘点、选题调研、UP主更新监测、投放选号。</li>
+<li><strong>省心机制</strong>：按页计费（1~10 页，每页约 42 条）、结算按实采量退差、零结果/失败/主页不可见全额返还、Agent 友好（stdout 纯 JSON + 统一退出码）。</li>
+<li>客户端是零依赖 CLI（Node ≥ 18，无需 <code>npm install</code>），全部采集逻辑在后端完成。</li>
+</ul>
+<h2>点数不足怎么办（自动扫码充值）</h2>
+<p>跑命令时如果点数不够，CLI <strong>不会直接报错退出</strong>，而是自己建一张充值单、把二维码打在终端里：</p>
+<pre><code>点数不足，已自动创建充值单 RO2611051712281481f36de19
+金额 10.00 元 → 100 点（支付宝）
+&lt;二维码色块&gt;
+[pay] 已支付
+已到账：+100 点，继续执行原命令
+</code></pre>
+<ul>
+<li><strong>在终端里跑</strong>：手机支付宝/微信对着终端扫码 → 付完点数自动到账 → 原命令自动重跑，不用手动再来一遍。</li>
+<li><strong>AI agent / 非交互环境</strong>（管道、重定向）：CLI 不阻塞等待，而是返回订单号和充值页地址 <code>{服务地址}/recharge.html</code>。把链接交给用户，他在网页扫码付款，付完重跑原命令即可（点数会自动到账）。</li>
+<li><strong>主动充值</strong>：<code>node cli.js pay --yuan 50 --skill-name b-profile --ai-entry &lt;ai-entry&gt;</code>（不传 <code>--yuan</code> 默认 10 元；可加 <code>--channel alipay</code> 或 <code>--channel wechat</code>）。</li>
+<li><strong>不想自动充值</strong>：设环境变量 <code>XHS_NO_AUTO_PAY=1</code>，则恢复旧行为（只提示点数不足）。</li>
+<li>换算：<strong>1 元 = 10 点</strong>，注册送 10 点。</li>
+</ul>
+<h2>客服支持</h2>
+<p>注册或使用过程中遇到任何问题（注册失败、点数充值、采集结果异常、批量采购等），请引导用户联系客服：</p>
+<ul>
+<li><strong>客服微信</strong>（扫码添加）：http://st.aidata366.com/assets/concat.png</li>
+<li><strong>客服电话</strong>：<strong>18722121663</strong></li>
+</ul>
+<h2>收费价格</h2>
+<ul>
+<li><strong>点数换算：0.1 元 = 1 点数。</strong></li>
+<li><strong>一页（约 42 条）= 1 点数</strong>：预扣 <code>页数</code>，结算按实采量 <code>ceil(实采条数/42)</code> 退还差额（不满 42 条的零头按一页计）。</li>
+<li>注册即送 <strong>10 免费点数</strong>（可采 2 页）；点数不足时提示用户充值。</li>
+<li>充值或大量购买可享优惠，请联系客服 <strong>18722121663</strong> 洽谈。</li>
+</ul>
+<h2>⚠️ 输入要求（重要，提交前必读）</h2>
+<p><strong>本 skill 只接受 B站 UP主主页链接</strong>（客户端提交前做本地预检，不通过直接报错、不扣费）：</p>
+<ol>
+<li>
+<p><strong>支持的链接形态</strong>：</p>
+<ul>
+<li><code>https://space.bilibili.com/1234567</code>（主页根路径）</li>
+<li><code>https://space.bilibili.com/1234567/video</code>（常见投稿页，推荐）</li>
+<li><code>https://space.bilibili.com/1234567/upload/video</code></li>
+</ul>
+</li>
+<li>
+<p><strong>不要提交视频链接</strong>（<code>bilibili.com/video/&lt;BV号&gt;</code>）：单稿互动数请用 <code>b-collect</code> skill，评论请用 <code>b-comments</code> skill。</p>
+</li>
+<li>
+<p>每任务只采集 <strong>1 个 UP主</strong>；需要多个 UP主请分多次提交任务。</p>
+</li>
+</ol>
+<blockquote>
+<p>agent 工作流提示：用户常给的是「UP主昵称」或视频链接。视频链接可从页面/接口推断出 UP主主页，但本 skill 需要主页链接——请让用户提供 <code>space.bilibili.com/&lt;数字ID&gt;</code> 链接，或引导用户从视频页点进 UP主主页复制地址。</p>
+</blockquote>
+<h2>前置条件</h2>
+<ul>
+<li><strong>Node.js ≥ 18</strong>（使用内置 fetch，零 npm 依赖）。</li>
+<li><strong>不注册不登录没有任何点数</strong>：所有接口都需要 token，10 免费点数在注册成功后发放到账号。</li>
+<li>首次使用需先 <code>register --link</code>（注册即送 10 点数；用户手机微信扫码/点链接在网页完成，页面自带图形+短信验证码）或 <code>login --link</code>（已有账号）。成功后 token 自动保存，后续调用免输。</li>
+<li><strong>配置文件（含 token）存放于用户级目录 <code>~/.xhs-platform/config.json</code></strong>（升级/重装 skill 不丢配置；与小红书/抖音/快手系列 skill 共用同一账号体系）。可用环境变量 <code>XHS_CONFIG_PATH</code> 覆盖（测试隔离用）。</li>
+<li><strong>安全策略：登录和注册（发短信）每次都强制图形验证码</strong>，终端无法展示，所以一律走 <code>--link</code> 微信扫码/链接方式。</li>
+<li>后端服务地址默认 <code>http://st.aidata366.com</code>，可用 <code>node cli.js config set base-url &lt;url&gt;</code> 修改，或单次加 <code>--base-url &lt;url&gt;</code> 覆盖。</li>
+<li><strong>⚠️ 安全提示（重要）</strong>：默认服务地址是<strong>明文 http</strong>，token 会在公网明文传输。客户端每次请求都会在 stderr 提示。请知悉该风险；如环境允许，建议通过 <code>config set base-url https://...</code> 切换到 https 服务地址（需服务端已配好证书）。</li>
+<li>所有命令支持全局参数 <code>--token &lt;token&gt;</code>（临时覆盖配置文件中的 token）。</li>
+<li><code>~/.xhs-platform/config.json</code> 含 token，<strong>不要泄露、不要提交 git</strong>。</li>
+</ul>
+<h2>输出规约（重要）</h2>
+<ul>
+<li><strong>stdout 只输出 JSON</strong>：成功 <code>{"ok":true,"data":{...}}</code>，失败 <code>{"ok":false,"code":&lt;业务码&gt;,"message":"..."}</code>。直接解析 stdout 即可。</li>
+<li>交互提示、轮询进度一律走 <strong>stderr</strong>，不要解析。</li>
+<li>退出码：<code>0</code> 成功；<code>1</code> 参数/用法错误；<code>2</code> 认证失败（重新 login）；<code>3</code> 点数不足；<code>4</code> 网络/服务不可达；<code>5</code> 其它业务错误。</li>
+</ul>
+<h2>命令清单</h2>
+<h3>version — 查看版本与安装信息</h3>
+<pre><code class="hljs language-bash">node cli.js version
+</code></pre>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span><span class="hljs-attr">"ok"</span><span class="hljs-punctuation">:</span><span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span><span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"b-profile"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"version"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"1.0.0"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"capability"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"b_profile"</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>register — 注册（注册即送 10 点数）</h3>
+<p><strong>方式一：扫码/链接注册（唯一方式，用户在手机上完成）</strong></p>
+<pre><code class="hljs language-bash">node cli.js register --<span class="hljs-built_in">link</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;        <span class="hljs-comment"># 生成注册二维码/链接</span>
+node cli.js register --check --access-token <span class="hljs-string">"&lt;上一步下发的串&gt;"</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;   <span class="hljs-comment"># 用户完成后确认并保存 token</span>
+</code></pre>
+<p><code>register --link</code> 的 stdout 返回 <code>qr_url</code> / <code>register_url</code> / <code>access_token</code>。<strong>agent 必须把注册引导原样发给用户</strong>（stderr 里也给出了同样话术，可直接复制）：</p>
+<pre><code class="hljs language-text">需要先注册账号（注册即送 10 免费点数；不注册不登录没有点数，无法采集）。请用手机微信扫码或打开链接注册：
+
+注册方式（二选一）
+二维码图片：&lt;qr_url&gt;
+注册链接：&lt;register_url&gt;
+access_token（注册后校验用）：&lt;access_token&gt;
+微信扫码/注册完成后告诉我一声，我会执行校验并保存凭证，然后继续之前的操作：
+（注册/使用中如遇问题，请拨打客服电话 18722121663）
+</code></pre>
+<p>用户说「注册完成」后执行 <code>register --check --access-token "&lt;access_token&gt;"</code>：</p>
+<ul>
+<li>成功：token 自动保存，返回 <code>quota_balance: 10</code>，继续之前的操作。</li>
+<li><code>LOGIN_PENDING</code>：用户还没完成注册，提醒后再试。</li>
+<li><code>LOGIN_EXPIRED</code>：会话过期（10 分钟）或已使用，重新执行 <code>register --link</code>。</li>
+</ul>
+<h3>login — 登录</h3>
+<pre><code class="hljs language-bash">node cli.js login --<span class="hljs-built_in">link</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+node cli.js login --check --access-token <span class="hljs-string">"&lt;上一步下发的串&gt;"</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+</code></pre>
+<p>引导话术同 register（把"注册"换成"登录"）。成功后 token 自动保存。</p>
+<h3>quota — 查询点数</h3>
+<pre><code class="hljs language-bash">node cli.js quota --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+</code></pre>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span><span class="hljs-attr">"ok"</span><span class="hljs-punctuation">:</span><span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span><span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"quota"</span><span class="hljs-punctuation">:</span><span class="hljs-number">10</span><span class="hljs-punctuation">,</span>...<span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span>
+</code></pre>
+<h3>logout — 登出（切换账号）</h3>
+<pre><code class="hljs language-bash">node cli.js <span class="hljs-built_in">logout</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+</code></pre>
+<h3>collect — 提交主页采集任务</h3>
+<pre><code class="hljs language-bash">node cli.js collect --url <span class="hljs-string">"https://space.bilibili.com/1234567/video"</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+node cli.js collect --url <span class="hljs-string">"https://space.bilibili.com/1234567/video"</span> --pages 3 --<span class="hljs-built_in">wait</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+node cli.js collect --url &lt;主页链接&gt; --pages 3 --force --skill-name b-profile --ai-entry &lt;ai-entry&gt;     <span class="hljs-comment"># 跳过 24h 内容去重强制重提</span>
+</code></pre>
+<ul>
+<li><code>--pages</code> 采集页数（1~10，默认 1；每页约 42 条）。</li>
+<li><code>--wait</code> 提交后轮询等待终态（推荐，默认超时 600s）；不加 <code>--wait</code> 只返回受理结果，需再 <code>query</code>。</li>
+<li>幂等键按「链接+页数」派生，同参数重试不重复扣费；同一用户同一主页 24h 内默认去重，<code>--force</code> 可强制重提。</li>
+</ul>
+<p>不带 <code>--wait</code> 输出示例：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span><span class="hljs-attr">"ok"</span><span class="hljs-punctuation">:</span><span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span><span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"task_id"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"t_20261019_ab12cd"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"total"</span><span class="hljs-punctuation">:</span><span class="hljs-number">1</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"valid_count"</span><span class="hljs-punctuation">:</span><span class="hljs-number">1</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"invalid_count"</span><span class="hljs-punctuation">:</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+ <span class="hljs-attr">"charged"</span><span class="hljs-punctuation">:</span><span class="hljs-number">5</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"quota_balance"</span><span class="hljs-punctuation">:</span><span class="hljs-number">5</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"pending"</span><span class="hljs-punctuation">,</span>
+ <span class="hljs-attr">"estimated_points"</span><span class="hljs-punctuation">:</span><span class="hljs-number">5</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"price_per_page"</span><span class="hljs-punctuation">:</span><span class="hljs-number">5</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span>
+</code></pre>
+<p>带 <code>--wait</code> 的终态输出示例：</p>
+<pre><code class="hljs language-json"><span class="hljs-punctuation">{</span><span class="hljs-attr">"ok"</span><span class="hljs-punctuation">:</span><span class="hljs-literal"><span class="hljs-keyword">true</span></span><span class="hljs-punctuation">,</span><span class="hljs-attr">"data"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"task_id"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"t_20261019_ab12cd"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"done"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"success_count"</span><span class="hljs-punctuation">:</span><span class="hljs-number">1</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"fail_count"</span><span class="hljs-punctuation">:</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+ <span class="hljs-attr">"items"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">[</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"id"</span><span class="hljs-punctuation">:</span><span class="hljs-number">1</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"profile_url"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"https://space.bilibili.com/1234567/video"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"success"</span><span class="hljs-punctuation">,</span>
+   <span class="hljs-attr">"result"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"profile_url"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"https://space.bilibili.com/1234567/video"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"profile_user_id"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"1234567"</span><span class="hljs-punctuation">,</span>
+             <span class="hljs-attr">"blogger_nickname"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"老司机说车"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"requested_pages"</span><span class="hljs-punctuation">:</span><span class="hljs-number">1</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"collected_count"</span><span class="hljs-punctuation">:</span><span class="hljs-number">42</span><span class="hljs-punctuation">,</span>
+             <span class="hljs-attr">"settle_charged"</span><span class="hljs-punctuation">:</span><span class="hljs-number">5</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"refunded_diff"</span><span class="hljs-punctuation">:</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span>
+             <span class="hljs-attr">"videos"</span><span class="hljs-punctuation">:</span><span class="hljs-punctuation">[</span><span class="hljs-punctuation">{</span><span class="hljs-attr">"bvid"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"BV1GJ411x7h7"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"aid"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"80433022"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"机油怎么选？一篇讲透"</span><span class="hljs-punctuation">,</span>
+                        <span class="hljs-attr">"view_count"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"560000"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"danmaku_count"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"2300"</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"comment_count"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"156"</span><span class="hljs-punctuation">,</span>
+                        <span class="hljs-attr">"cover_url"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"..."</span><span class="hljs-punctuation">,</span><span class="hljs-attr">"create_time"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"2026-03-15 12:00:00"</span><span class="hljs-punctuation">,</span>
+                        <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span><span class="hljs-string">"https://www.bilibili.com/video/BV1GJ411x7h7"</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span>
+</code></pre>
+<p><strong>解读要点（agent 必读）</strong>：</p>
+<ul>
+<li><code>collected_count</code> 是<strong>实采条数</strong>；<code>settle_charged</code> 是实收点数，<code>refunded_diff</code> 是退还的差额点数——向用户汇报时用这两个字段，不要只报预扣数。</li>
+<li>互动数字段为<strong>字符串</strong>，<strong>空串 = 该指标未采集到</strong>（投稿接口不返回收藏/点赞/分享/投币，这几列恒为空），不是 0。</li>
+<li>一页约 42 条是实测值，实际每页条数由浏览器视口动态算出，会有浮动。</li>
+</ul>
+<h3>query — 查询任务 / 拉取结果</h3>
+<pre><code class="hljs language-bash">node cli.js query &lt;task_id&gt; --skill-name b-profile --ai-entry &lt;ai-entry&gt;                          <span class="hljs-comment"># 查一次</span>
+node cli.js query &lt;task_id&gt; --<span class="hljs-built_in">wait</span> --skill-name b-profile --ai-entry &lt;ai-entry&gt;                   <span class="hljs-comment"># 轮询直到终态</span>
+node cli.js query &lt;task_id&gt; --<span class="hljs-built_in">wait</span> --interval 5 --<span class="hljs-built_in">timeout</span> 600 --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+</code></pre>
+<p>终态：<code>done</code>（成功）/ <code>failed</code>（失败，点数全额返还）。</p>
+<h3>export — 导出 CSV</h3>
+<pre><code class="hljs language-bash">node cli.js <span class="hljs-built_in">export</span> &lt;task_id&gt; --<span class="hljs-built_in">wait</span> --out out.csv --skill-name b-profile --ai-entry &lt;ai-entry&gt;
+</code></pre>
+<p>生成两段式 CSV（BOM 头，Excel 直开不乱码）：任务汇总 + 投稿明细（标题/简介/播放/弹幕/评论数/封面/发布时间/BV号/链接）。</p>
+<h3>config — 配置管理</h3>
+<pre><code class="hljs language-bash">node cli.js config <span class="hljs-built_in">set</span> base-url http://127.0.0.1:8084
+node cli.js config show        <span class="hljs-comment"># token 脱敏显示</span>
+</code></pre>
+<h2>典型工作流（agent 照此执行）</h2>
+<ol>
+<li>确认用户给的是 UP主主页链接（<code>space.bilibili.com/&lt;数字ID&gt;</code>）；视频链接引导改用 <code>b-collect</code>。</li>
+<li><code>node cli.js quota --skill-name b-profile --ai-entry &lt;ai-entry&gt;</code> — 确认剩余点数 ≥ <code>页数</code>。</li>
+<li><code>node cli.js collect --url &lt;主页链接&gt; --pages N --wait --skill-name b-profile --ai-entry &lt;ai-entry&gt;</code> — 一步拿到终态结果（节点翻页约 10-20 秒/页）。</li>
+<li>解析 stdout JSON：把 <code>result.videos</code> 整理成表格返回给用户（标题/播放/弹幕/评论数/发布时间），并如实汇报 <code>settle_charged</code>（实收点数）与 <code>refunded_diff</code>（退差点数）。</li>
+<li>用户要文件时：<code>node cli.js export &lt;task_id&gt; --wait --out UP主投稿.csv --skill-name b-profile --ai-entry &lt;ai-entry&gt;</code>，把 CSV 路径交给用户。</li>
+</ol>
+<h2>错误处理指引</h2>
+<p>| code | 含义 | agent 下一步 |
+|---|---|---|
+| 1001 | 参数错误 / <strong>链接校验未通过</strong> | 视频链接改用 <code>b-collect</code>；非官方域名替换成 <code>space.bilibili.com/&lt;数字ID&gt;</code> 后重提（退出码 1） |
+| 1002 / 1003 | 未登录 / token 失效 | 未注册走 <code>register --link</code>（送 10 点数），已有账号走 <code>login --link</code>；完成后 <code>--check</code>（退出码 2） |
+| LOGIN_PENDING / LOGIN_EXPIRED | 用户未完成 / 会话过期 | 提醒用户完成扫码后重试 <code>--check</code>，或重新 <code>--link</code>（退出码 2） |
+| 2003 | 需要图形验证码 | 终端无法完成，统一走 <code>--link</code>；仍无法解决拨打客服电话 18722121663 |
+| 3001 | 点数不足 | 提示用户拨打客服电话 18722121663 充值，或减少 <code>--pages</code> 后重提（退出码 3） |
+| 3003 / 3004 | 任务或导出不存在 | 检查 task_id / export_id 是否属于当前账号 |
+| 任务 <code>failed</code> | 零结果 / 采集失败 / 主页不可见 | fail_reason 已透出；点数已全额返还，可稍后重提 |
+| 4290 | 触发限流 | 稍等后重试（Retry-After） |
+| TIMEOUT | 轮询超时 | 任务未结束，稍后 <code>query &lt;task_id&gt;</code> 再查（退出码 5） |
+| NETWORK_ERROR | 网络/服务不可达 | 检查 <code>config show</code> 的 base_url（退出码 4） |</p>
+<h2>计费规则提示</h2>
+<ul>
+<li>提交时按<strong>请求页数预扣</strong>（一页 = 1 点数）；链接不合法不扣费。</li>
+<li><strong>自动退差</strong>：结算按实采量 <code>ceil(实采条数/42)</code>，多扣的差额自动返还（<code>refunded_diff</code>）。</li>
+<li><strong>全额返还</strong>：零结果、采集失败、主页不可见、服务侧故障（无在线 B站节点/超时/风控拦截）。</li>
+<li>同一用户同一主页 24h 内默认去重；<code>--force</code> 强制重提会正常扣费。</li>
+</ul>
+<h2>红线</h2>
+<ul>
+<li>仅采集<strong>公开</strong>主页数据；不用于任何违法违规用途。</li>
+<li>不要向用户承诺 100% 成功；风控导致的失败如实透出（fail_reason）。</li>
+</ul></div></article><aside class="skill-detail-side"><article class="skill-panel skill-api-key-note needs-key"><span class="material-symbols-outlined">key</span><div><h2>API Key 说明</h2><p>这个 Skill 可能会调用第三方服务或模型。运行前需要准备对应的 API Key，并按 Skill 介绍里的说明完成配置。</p></div></article><article class="skill-panel"><h2>资源快照</h2><dl class="skill-snapshot-list"><div><dt>版本</dt><dd>1.1.1</dd></div><div><dt>Skill 文件</dt><dd>8</dd></div><div><dt>未压缩大小</dt><dd>70.1 KB</dd></div><div><dt>更新于</dt><dd>2026-11-09 15:56:39</dd></div></dl></article><article class="skill-panel skill-side-related-panel"><h2>相关推荐</h2><div class="skill-side-related-list"><a href="../../skills/cnfinancialscraper/index.html"><span>user_9d5a2a39</span><strong>全能金融爬虫</strong><small>中国金融机构数据爬取与分析综合 Skill v12.1.0。2334家/43大类机构名单、60+财经媒体源舆情、
+A股报告/公告/研报、60+种查询多源金融数据（自动降级+缓存）、爬取调度与网页操作增强、
+实时数据中枢、24 技术指标引擎、多源证据融合、115 MCP 工具 + 10 Resource + 14 Prompt。
+
+🆕 v12.0.0 四条线（信息获取 / 打包下载 / 数据分析 /…</small></a><a href="../../skills/mysteel-datasearch/index.html"><span>u_9ed3401d</span><strong>钢联AI - 智能问数</strong><small>大宗商品价格数据查询技能。用于查询大宗商品期现货价格、宏观经济指标、产业链供需数据、进出口库存数据、金融市场数据等。当用户询问：(1) 期货/现货价格查询，如"螺纹钢价格"、"铜期货收盘价"； (2) 历史行情或趋势分析；(3) 区域或企业价格对比；(4) 宏观经济指标，如GDP、CPI；(5) 产业链上下游数据；(6) 多市场金融数据（期权、股票、债券、外汇）；(7) 结算确认单生成时触发此技能…</small></a><a href="../../skills/academic-figures/index.html"><span>user_481397b5</span><strong>论文配图一键生成</strong><small>论文配图一键生成：一条命令从 JSON/CSV/Excel 生成顶刊级学术图表，科研绘图 与期刊配图全场景覆盖。40 种图表（森林图/KM 生存曲线（自动风险表）/竞争风险累计发生率/ROC/校准 曲线/决策曲线 DCA/列线图/RCS 非线性剂量反应/亚组分析森林图/RMST 限制平均生存时间/Galbraith 径向图/火山图/雨云图/山脊图/哑铃图/游泳图（逐例时长+里程碑）/ 肿瘤缓解瀑布…</small></a></div></article></aside></section></main><footer class="site-footer"><div class="app-container footer-inner"><div class="footer-grid"><div><a class="footer-brand" href="../../index.html"><span class="brand-mark"><span class="material-symbols-outlined">shield_lock</span></span><span>金大哥</span></a><p class="footer-copy">金大哥 提供 API 中转站检测、推荐榜单、Key 可用性检测、价格计算与公开技术报告。</p></div><div><h3 class="footer-title">产品</h3><div class="footer-links-list"><a class="footer-link" href="../../index.html">首页</a><a class="footer-link" href="../../recommendations/index.html">中转站推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/compare/index.html">大模型横向对比</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a><a class="footer-link" href="../../skills/index.html">Skill 资源</a><a class="footer-link" href="../../mcp/index.html">MCP 服务</a><a class="footer-link" href="../../calculator/index.html">价格计算器</a><a class="footer-link" href="../../calculator/project/index.html">项目成本计算器</a><a class="footer-link" href="../../calculator/rate-limit/index.html">RPM / TPM 并发计算器</a><a class="footer-link" href="../../key-check/index.html">检测 Key 可用性</a><a class="footer-link" href="../../connection-diagnosis/index.html">AI API 连接诊断</a><a class="footer-link" href="../../api-compatibility/index.html">API 兼容性测试</a><a class="footer-link" href="../../status/index.html">AI API 状态</a><a class="footer-link" href="../../billing-audit/index.html">缓存账单核对</a><a class="footer-link" href="../../sitemap/index.html">网站地图</a></div></div><div><h3 class="footer-title">资源</h3><div class="footer-links-list"><a class="footer-link" href="../../category/index.html">知识库</a><a class="footer-link" href="../../links/index.html">AI 工具库</a><a class="footer-link" href="../../how-it-works/index.html">检测原理</a><a class="footer-link" href="../../submit/index.html">提交收录</a><a class="footer-link" href="../../history/index.html">最近检测历史</a><a class="footer-link" href="../../errors/index.html">API 错误码解释器</a><a class="footer-link" href="../../recommendations/index.html">全部推荐</a><a class="footer-link" href="../../model-prices/index.html">价格参考</a><a class="footer-link" href="../../models/wiki/index.html">模型百科</a></div></div></div><div class="footer-bottom"><span>© 2026 <!-- -->金大哥<!-- -->. <!-- -->保留所有权利。</span><div class="footer-utility-links"><a href="../../robots.txt">robots.txt</a><a href="../../sitemap/index.html">网站地图</a><a href="../../sitemap.xml">sitemap.xml</a></div></div></div></footer></div><!--$--><!--/$--><script src="../../js/shared.js" data-root="../../"></script><aside id="pages-veridrop-links" style="position:relative;z-index:1;margin:24px auto;padding:18px 22px;max-width:1180px;border:1px solid #7c93854d;border-radius:12px;font:14px/1.8 system-ui,sans-serif"><strong>维渡 AI · API 中转站导航与检测</strong><p>查看当前站点资料、模型与价格信息：<a href="https://www.veridrop.cn/" target="_blank" rel="noopener" style="color:#16a085;text-decoration:underline">维渡 AI（www.veridrop.cn）</a> · <a href="https://fusuzhenxin.github.io/" style="color:#16a085;text-decoration:underline">站点总导航</a> · <a href="https://fusuzhenxin.github.io/relay-claude-ranking/relay-jindage/sitemap.html" style="color:#16a085;text-decoration:underline">站点地图</a></p><small>本页为静态资料与界面展示；历史数据不代表当前服务状态。</small></aside>
+</body></html>
